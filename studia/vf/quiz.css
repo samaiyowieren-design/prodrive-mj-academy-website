@@ -291,3 +291,50 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 #vRoom.avQuizMode #avGrid b{padding:2px} #vRoom.avQuizMode #avGrid b svg{width:12px;height:12px}
 #vRoom.avQuizMode #avPages{margin:3px 0}
 @media(max-width:600px){#vRoom.avQuizMode #avGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Call lobby and in-class status */
+.rModal [hidden]{display:none!important}
+#rMake,#rSendInvite{display:flex;align-items:center;justify-content:center;gap:8px}
+#rMake{width:100%;font-weight:750}
+#rMake svg{width:20px;height:20px}
+#rPreLink{width:100%;margin-bottom:12px}
+#rPreLink small{display:block;color:#26476d}
+#rBefore{display:flex;width:100%;gap:6px;flex-wrap:wrap}
+#rBefore div{flex:auto;text-align:center;padding:9px 5px;background:#102e51;color:white;border-radius:10px;font-size:14px}
+#rBefore span{color:#ff9797}
+.rModal #rJoin .rLink button{width:auto;margin:8px 2px 0}
+.rModal #rJoin .rLink{display:flex;gap:3px}
+#rJoin .rLink input{min-height:36px;margin:0}
+#rOnly{font-size:15px}
+#avWelcome{padding:10px 12px 14px;border-bottom:1px solid #39638c}
+#avWelcome strong{font-size:21px;color:#ffdc7f}
+#avWelcome p{margin:6px 0 12px;line-height:1.35;font-size:15px}
+#vRoom #rSendInvite{min-height:44px;padding:8px 14px;border-radius:22px}
+#vRoom #rClock{font:700 14px system-ui;font-variant-numeric:tabular-nums;background:#124c4e;color:#b1ffda;border:1px solid #308174;border-radius:22px;padding:5px 10px}
+#vRoom .rTop{gap:7px}
+#vRoom .rTop b{flex:1;overflow-wrap:anywhere;font-size:14px}
+#vRoom .rTop b:before{display:none}
+#rClock:before{content:'';width:7px;height:7px;border-radius:50%;background:#7fffc1;margin-right:5px}
+#rArrival:not(:empty){border-radius:8px;margin:4px 8px;padding:8px 11px;background:#d3ffee;color:#073a31;font-weight:650;overflow-wrap:anywhere}
+#avGrid img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+#avGrid small{position:absolute;left:4px;top:5px;background:#05203fc9;padding:3px 6px;border-radius:6px;font-size:11px;color:#ffdf80}
+#avGrid>div:only-child{grid-column:1/-1}
+#vRoom.avQuizMode #avGrid>div:only-child{grid-column:auto}
+#vRoom.avQuizMode #avGrid small{display:none}
+#vRoom #avQuickCam[aria-pressed=true]{background:#ffdf79;color:#05203f}
+@media(min-width:900px){#avGrid>div:only-child{height:32vh}#vRoom.avQuizMode #avGrid>div:only-child{height:90px}}
+@media(max-width:370px){#vRoom .rTop #rInvite{padding:5px}#vRoom .rTop b{font-size:13px}}
+
+#avStill{position:absolute;top:0;left:0;object-fit:contain;width:100%;height:100%}
+#avSharePane span:not(:empty){background:#021933dc;border-radius:8px;padding:5px 9px;align-self:end;margin-bottom:8px}
+#vRoom #avBar button+button,#vRoom #avModes button+button,#rSendInvite svg,#rMake svg{margin-left:3px}
+#vRoom #avModes button svg,#rSendInvite svg,#rMake svg{margin-right:4px}
+#vRoom .rTop b,#avHeading,#avWelcome,#vRoom #rClock{font-family:Arial,sans-serif}
+#rJoin button:disabled{opacity:.55}
+#rJoin .rLink button{font-size:14px}
+#rJoin .rLink a{font-size:14px}
+
+#avPermission{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px;background:#163e61;border:1px solid #dcb653;border-radius:12px;margin:6px 0;color:#fff}
+#avPermission span{flex:1;min-width:120px;font-weight:650;font-size:14px}
+#vRoom #rLeaveQuick,#vRoom #avQuickLeave{background:#a72b3d;color:#fff;border-color:#dc6d73;font-weight:700}
+#vRoom #avQuickShare:disabled,#vRoom #avShare:disabled{opacity:.55}
+#vRoom #avPermission[hidden],#vRoom #avQuickShare[hidden],#vRoom #avQuickLeave[hidden],#vRoom #rLeaveQuick[hidden],#vRoom #avQuiz[hidden]{display:none!important}
