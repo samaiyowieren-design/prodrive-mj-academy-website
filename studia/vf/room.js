@@ -138,7 +138,7 @@ window.studyRoom=(()=>{
   if(!r.started&&$('#rInfo')&&pop.open){
    $('#rInfo').textContent=msg;$('#rJoin button').disabled=false;$('#rName').readOnly=false;$('#rRoomClose').hidden=true
    if($('#rPractice'))$('#rPractice').hidden=false
-  }else {if(page==='quiz')render(false);toast(msg)}
+  }else {if(r.solo)goHome();else if(page==='quiz')render(false);toast(msg)}
  }
  function disconnect(r){
   r.generation++;r.ready=false
@@ -149,9 +149,12 @@ window.studyRoom=(()=>{
  function stop(){
   const r=room;if(!r)return
   clearTimeout(r.changeTimer);clearTimeout(r.inkTimer)
-  if(r.prefs){
+  if(r.solo){
    if(pop.open)pop.close()
-   Object.assign(state,r.prefs)
+   state=r.solo
+   current=state.last&&state.sessions[state.last]?state.last:''
+   review=hidden=false;homeScroll=0;page='home'
+   history.replaceState(null,'',location.pathname)
   }
   room=null
   disconnect(r);r.call?.dispose();$('#rAlert')?.remove()
@@ -170,7 +173,9 @@ window.studyRoom=(()=>{
   const r=room;if(!r)return
   if(r.started&&r.ready)await Promise.all([send(r,{type:'bye'}),...Array.from(r.waiting.values(),u=>direct(r,u.p,{type:'closed'}))]).catch(()=>{})
   if(room!==r)return
-  stop();history.replaceState(null,'',location.pathname);render(false)
+  stop()
+  if(r.solo){goHome();return}
+  history.replaceState(null,'',location.pathname);render(false)
  }
  // The link identifies the host's public key. Only approved guests receive
  // the quiz set and group key, over a separate Web Crypto channel per guest.
@@ -408,8 +413,17 @@ window.studyRoom=(()=>{
    const rosterChanged=JSON.stringify(m.who)!==r.listKey||before?.lang!==view?.lang
    r.listKey=JSON.stringify(m.who)
    if(moving){r.marks=[];if(pop.open)pop.close()}
+   // The follower deck never becomes a resumable solo exercise.
+   if(!r.solo){
+    r.solo=state
+    // Older builds stored the live deck under "shared". Keep unrelated solo work.
+    if(state.last==='shared'&&state.sessions.shared?.ids.join('.')===ids.join('.')){
+     const sessions={...state.sessions};delete sessions.shared
+     r.solo={...state,sessions,last:null}
+    }
+    state={...state,sessions:{},last:null,log:{},stars:[...(state.stars||[])]}
+   }
    if(view){
-    if(!r.prefs)r.prefs={lang:state.lang,night:!!state.night}
     state.lang=view.lang;state.night=!!view.night
    }
    r.view=view;r.ids=ids
@@ -521,8 +535,9 @@ window.studyRoom=(()=>{
    r.call=window.createClassCall(r,{send:async(m,pub)=>{
     const msg={...m,type:'av'}
     if(!pub)return send(r,{...msg,pub:r.pub})
+    if(m.op==='preview'&&(r.socket?.bufferedAmount>32000||!r.ready))return
     const peer=await pair(r,pub,true)
-    if(peer&&peer.id===m.to&&r.people.has(peer.id)&&r.call.connected)
+    if(room===r&&peer&&peer.id===m.to&&r.people.has(peer.id)&&r.call.connected)
      await post(r,peer.key,msg,{mode:'media',from:r.pub,to:peer.id,sender:r.id})
    },sync:()=>sync(r),leave})
    $('#rCount').onclick=()=>$('#rCount').classList.remove('rUnread')
@@ -574,7 +589,7 @@ window.studyRoom=(()=>{
    r.speech={serial:r.seq+1,id,rate,index:r.idx}
    sync(r)
   },start,mount,inkChange,inkPreview,changed,newSet,leave,
-  personal(s){return room?.prefs?{...s,...room.prefs}:s},
+  personal(s){return room?.solo||s},
   get view(){return room?.started&&!room.host?room.view:null},
   get revealed(){return !!this.view&&chosen(this.view,session().i)},
   get active(){return !!room?.started},get follow(){return room?.started&&!room.host},

@@ -278,3 +278,6 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
  #avActions svg,#avModes svg{width:17px;height:17px}
 }
 @media(max-width:380px){#avSound svg,#avModes svg{display:none}}
+
+#avGrid img{position:absolute;inset:0;top:0;left:0;width:100%;height:100%;object-fit:cover}
+#avGrid small{position:absolute;top:5px;left:5px;border-radius:6px;color:#ffe8ab;background:#071e39e8;font:bold 11px/1.2 system-ui;padding:4px 6px}
