@@ -4,6 +4,8 @@ window.createClassCall=function(r,{send,sync,leave}){
  const host=r.host, me=r.id, lead=host?me:r.lead, roomEl=$('#vRoom')
  const local=[null,null,null], peers=new Map(), remote=new Map()
  let mode='quiz',paused=null,connected=false,dead=false,revision=0,videoPage=0,epoch=0
+ const waitingOffers=new Map()
+ const iceServers=[{urls:'stun:stun.l.google.com:19302'},...(Array.isArray(window.PRODRIVE_ICE_SERVERS)?window.PRODRIVE_ICE_SERVERS:[])]
  let audioBlocked=false,serial=-1,reading=null,pending=null,retryTimer,unlockTimer,speechKey='',lastRoster=''
  const el=id=>roomEl.querySelector('#'+id)
  const icon=(name,off=false)=>{
@@ -18,7 +20,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   }
   return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+d[name]+(off?' M2 2L22 22':'')+'"/></svg>'
  }
- el('avActions').innerHTML='<span id="avSound"></span><button id="avDiscuss" class="avGold"></button><button id="avQuick" hidden></button>'
+ el('avActions').innerHTML='<span id="avSound"></span><button id="avDiscuss" class="avGold"></button><button id="avConnect" class="avGold"></button><button id="avQuick" hidden></button><button id="avQuickCam" hidden></button><button id="avQuickAudio"></button>'
  roomEl.insertAdjacentHTML('beforeend',`
   <div id="avMsg" role="status"></div><button id="avRetry" class="avGold" hidden></button>
   <section id="avStage" hidden>
@@ -38,11 +40,14 @@ window.createClassCall=function(r,{send,sync,leave}){
  function labels(){
   const show=mode==='screen',quiz=mode==='quiz'
   roomEl.closest('.vStudio')?.classList.toggle('vCalling',!quiz)
-  el('avStage').hidden=quiz;el('avActions').hidden=!quiz
+  roomEl.classList.toggle('avQuizMode',quiz)
+  el('avStage').hidden=quiz&&(!connected||(!local[1]&&![...remote.values()].some(p=>p.on&&p.cam)));el('avActions').hidden=!quiz
   el('avSound').innerHTML=ic('sound')+tr('Audio per tutti|Audio for everyone|Audio for everybody')
   el('avDiscuss').hidden=!host
   el('avDiscuss').innerHTML=icon('video')+tr('Torna alla videochiamata|Return to video call|Go back to video call')
-  el('avQuick').hidden=!connected
+  el('avQuick').hidden=el('avQuickCam').hidden=!connected
+  el('avConnect').hidden=connected;el('avConnect').textContent=tr('Collegati audio/video|Connect audio/video|Connect audio/video')
+  el('avQuickAudio').textContent=tr('Attiva audio|Enable audio|Allow sound')
   el('avConsent').hidden=connected
   el('avConsent').querySelector('span').textContent=tr('Chiamata diretta. Gli altri possono vedere il tuo IP. Microfono e video spenti.|Direct call. Others may see your IP. Mic and camera start off.|Direct call. Others fit see your IP. Mic and camera dey off.')
   el('avJoin').textContent=tr('Collegati|Connect|Connect')
@@ -55,12 +60,11 @@ window.createClassCall=function(r,{send,sync,leave}){
    label(id,'mic',local[0]?tr('Disattiva microfono|Mute|Mute'):tr('Attiva microfono|Unmute|Open mic'),!local[0])
    el(id).setAttribute('aria-pressed',String(!!local[0]))
   }
-  label('avCam','video',local[1]?tr('Spegni videocamera|Stop video|Stop video'):tr('Accendi videocamera|Start video|Start video'),!local[1])
-  el('avCam').setAttribute('aria-pressed',String(!!local[1]))
+  for(const id of ['avCam','avQuickCam']){label(id,'video',local[1]?tr('Spegni videocamera|Stop video|Stop video'):tr('Accendi videocamera|Start video|Start video'),!local[1]);el(id).setAttribute('aria-pressed',String(!!local[1]))}
   label('avPeople','people',tr('Partecipanti|People|People'));label('avChat','chat','Chat')
   label('avEnd','end',host?tr('Termina chiamata|End call|End call'):tr('Esci|Leave|Comot'))
   el('avRetry').textContent=tr('Attiva audio|Enable audio|Allow sound')
-  for(const id of ['avMic','avCam'])el(id).disabled=!connected
+  for(const id of ['avMic','avCam','avQuickCam'])el(id).disabled=!connected
  }
  // A serial represents a deliberate play or stop. Heartbeats never replay a completed reading.
  function cancelRead(){
@@ -103,7 +107,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   }
   for(const p of peers.values())if(p.audio.srcObject)hear(p)
  }
- el('avRetry').onclick=unlock
+ el('avRetry').onclick=el('avQuickAudio').onclick=unlock
  function follow(m){
   if(host||dead)return
   const next=['screen','call'].includes(m.mode)?m.mode:'quiz'
@@ -131,7 +135,7 @@ window.createClassCall=function(r,{send,sync,leave}){
    cancelRead()
   }
   epoch++;if(next!=='screen')stop(2)
-  if(next==='quiz'){stop(1);paused=null}
+  if(next==='quiz'){paused=null}
   mode=next;el('rDetail').open=false;info('');labels()
   window.scrollTo(0,0)
   if(next==='quiz'&&host)$('#vNumbers')?.realign?.()
@@ -149,7 +153,8 @@ window.createClassCall=function(r,{send,sync,leave}){
   if(e.currentTarget===el('avChat'))el('rChat').querySelector('input').focus()
   else el('rDetail').scrollIntoView({block:'center'})
  }
- el('avJoin').onclick=()=>{
+ el('avJoin').onclick=el('avConnect').onclick=(event)=>{
+  if(event?.currentTarget===el('avConnect')&&!confirm(tr('Chiamata diretta: gli altri possono vedere il tuo IP. Collegarti con microfono e videocamera spenti?|Direct call: others may see your IP. Connect with mic and camera off?|Direct call: others fit see your IP. Connect with mic and camera off?')))return
   if(!window.RTCPeerConnection)return info(tr('Prova un altro browser per le chiamate.|Try another browser for calls.|Try another browser for calls.'))
   connected=true;info('');labels();unlock();publish()
  }
@@ -171,7 +176,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   }
  }
  el('avMic').onclick=el('avQuick').onclick=()=>toggle(0)
- el('avCam').onclick=()=>toggle(1)
+ el('avCam').onclick=el('avQuickCam').onclick=()=>toggle(1)
  el('avShare').onclick=()=>{
   if(!navigator.mediaDevices?.getDisplayMedia)return info(tr('Per condividere lo schermo usa un computer. Qui puoi condividere il quiz.|Use a computer to share a screen. You can still present the quiz here.|Use computer to share screen. You fit share quiz here.'))
   if(!connected){el('avJoin').focus();return info(tr('Prima tocca Collegati.|Tap Connect first.|Tap Connect first.'))}
@@ -188,7 +193,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   const screen=mode==='screen'&&(host?local[2]:peers.get(lead)?.tracks[2])
   attach(el('avCast'),screen)
   el('avSharePane').querySelector('span').textContent=screen?'':connected?tr('Connessione allo schermo…|Connecting to screen…|Dey connect…'):tr('Tocca Collegati|Tap Connect|Tap Connect')
-  const grid=el('avGrid'),ids=mode==='quiz'?[]:visible()
+  const grid=el('avGrid'),ids=visible()
   while(grid.children.length>ids.length)grid.lastChild.remove()
   ids.forEach((id,i)=>{
    let tile=grid.children[i]
@@ -199,7 +204,7 @@ window.createClassCall=function(r,{send,sync,leave}){
    }
    const name=r.people.get(id).name
    const other=remote.get(id),mine=id===me
-   const track=mine?local[1]:other?.cam&&peers.get(id)?.tracks[1]
+   const track=mine?local[1]:other?.on&&other.cam?peers.get(id)?.tracks[1]:null
    tile.querySelector('i').textContent=Array.from(name)[0].toUpperCase()
    tile.querySelector('span').textContent=(id===lead?'★ ':'')+name
    tile.querySelector('b').innerHTML=icon('mic',mine?!local[0]:!other?.mic)
@@ -217,14 +222,14 @@ window.createClassCall=function(r,{send,sync,leave}){
  function roster(){
   if(dead)return
   const key=[...r.people.keys()].join()
-  for(const id of remote.keys())if(!r.people.has(id)){close(id);remote.delete(id)}
+  for(const id of remote.keys())if(!r.people.has(id)){close(id);remote.delete(id);waitingOffers.delete(id)}
   videoPage=Math.max(0,Math.min(videoPage,Math.ceil(r.people.size/6)-1))
   labels();paint()
   if(key!==lastRoster){lastRoster=key;if(connected)publish()}
  }
  function announce(){
   if(dead||!r.ready)return
-  send({op:'state',rev:++revision,on:connected,mic:!!local[0],cam:!!local[1],share:!!local[2],visible:mode==='quiz'?[]:visible()}).catch(()=>{})
+  send({op:'state',rev:++revision,on:connected,mic:!!local[0],cam:!!local[1],share:!!local[2],visible:visible()}).catch(()=>{})
  }
  function publish(){
   if(dead)return
@@ -250,12 +255,12 @@ window.createClassCall=function(r,{send,sync,leave}){
  }
  function outgoing(id){
   const other=remote.get(id)
-  return [local[0],other?.visible.includes(me)?local[1]:null,host?local[2]:null]
+  return [local[0],other?.visible?.includes(me)?local[1]:null,host?local[2]:null]
  }
  function needed(id){
   const other=remote.get(id)
   return !dead&&connected&&r.people.has(id)&&other?.on&&(outgoing(id).some(Boolean)||other.mic||
-    other.cam&&mode!=='quiz'&&visible().includes(id)||id===lead&&other.share)
+    other.cam&&visible().includes(id)||id===lead&&other.share)
  }
  // Each pair negotiates once, with separate fixed senders for mic, camera and the host's screen.
  function update(p){
@@ -276,7 +281,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   negotiate(id).catch(()=>{})
  }
  function newPeer(id,tag){
-  const pc=new RTCPeerConnection({iceServers:[{urls:'stun:stun.l.google.com:19302'}],bundlePolicy:'max-bundle'})
+  const pc=new RTCPeerConnection({iceServers,bundlePolicy:'max-bundle'})
   const p={pc,tag,id,used:Date.now(),audio:new Audio(),tracks:[]}
   peers.set(id,p)
   p.timer=setTimeout(()=>fail(p),26000)
@@ -286,6 +291,7 @@ window.createClassCall=function(r,{send,sync,leave}){
    if(pc.iceConnectionState==='failed')fail(p)
    if(pc.iceConnectionState==='disconnected')p.timer=setTimeout(()=>{if(pc.iceConnectionState==='disconnected')fail(p)},10000)
   }
+  pc.onconnectionstatechange=()=>{if(pc.connectionState==='failed')fail(p)}
   pc.ontrack=e=>{
    if(peers.get(id)!==p)return
    const n=pc.getTransceivers().indexOf(e.transceiver)
@@ -297,7 +303,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   return p
  }
  async function negotiate(id,offer){
-  if(offer)close(id)
+  if(offer){const existing=peers.get(id);if(existing?.tag===offer.tag){if(existing.wire&&remote.get(id)?.pub)await send(existing.wire,remote.get(id).pub);return}close(id)}
   const p=newPeer(id,offer?offer.tag:Date.now()),pc=p.pc
   try{
    if(offer){
@@ -310,10 +316,10 @@ window.createClassCall=function(r,{send,sync,leave}){
    await pc.setLocalDescription(await (offer?pc.createAnswer():pc.createOffer()))
    await new Promise(resolve=>{
     if(pc.iceGatheringState==='complete')return resolve()
-    const timer=setTimeout(resolve,4000)
+    const timer=setTimeout(resolve,8000)
     pc.onicecandidate=e=>{if(!e.candidate){clearTimeout(timer);resolve()}}
    })
-   if(peers.get(id)===p)await send({op:pc.localDescription.type,sdp:pc.localDescription.sdp,to:id,tag:p.tag},remote.get(id).pub)
+   if(peers.get(id)===p){p.wire={op:pc.localDescription.type,sdp:pc.localDescription.sdp,to:id,tag:p.tag};await send(p.wire,remote.get(id).pub);if(!offer){const retry=()=>{if(!dead&&peers.get(id)===p&&!p.pc.remoteDescription){if(remote.get(id)?.pub)send(p.wire,remote.get(id).pub).catch(()=>{});setTimeout(retry,3500)}};setTimeout(retry,3500)}}
   }catch{fail(p)}
  }
  function receive(m){
@@ -323,21 +329,23 @@ window.createClassCall=function(r,{send,sync,leave}){
    if(!Number.isSafeInteger(m.rev)||typeof m.pub!=='string'||m.pub.length!==87||!Array.isArray(m.visible)||m.visible.length>6)return
    if(old&&old.rev>=m.rev&&Date.now()-old.at<30000)return
    remote.set(id,{...m,at:Date.now()})
-   if(!m.on)close(id)
+   if(!m.on){close(id);waitingOffers.delete(id)}
    else if(connected){
     if(!old?.on)announce()
     refresh(id)
+    const queued=waitingOffers.get(id);if(queued){waitingOffers.delete(id);receive(queued)}
    }
-   paint();return
+   labels();paint();return
   }
-  if(!connected||!old?.on||m.to!==me||typeof m.sdp!=='string'||m.sdp.length>60000||!Number.isSafeInteger(m.tag))return
+  if(!connected||m.to!==me||typeof m.sdp!=='string'||m.sdp.length>60000||!Number.isSafeInteger(m.tag))return
+  if(!old?.on){if(m.op==='offer'&&id<me){waitingOffers.set(id,m);announce()}return}
   if(m.op==='offer'&&id<me)negotiate(id,m).catch(()=>{})
   const p=peers.get(id)
   if(m.op==='answer'&&me<id&&p&&p.tag===m.tag&&!p.pc.remoteDescription)
    p.pc.setRemoteDescription({type:'answer',sdp:m.sdp}).catch(()=>fail(p))
  }
  function pause(){
-  epoch++;cancelRead()
+  epoch++;cancelRead();waitingOffers.clear()
   for(let i=0;i<3;i++)stop(i)
   for(const id of peers.keys())close(id)
   if(connected){connected=false;announce()}
@@ -353,3 +361,4 @@ window.createClassCall=function(r,{send,sync,leave}){
  function dispose(){clearInterval(timer);dead=true;pause()}
  return {roster,follow,discuss,receive,pause,dispose,get mode(){return mode},get paused(){return paused},get connected(){return connected}}
 }
+

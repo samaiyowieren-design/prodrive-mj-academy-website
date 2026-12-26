@@ -278,3 +278,16 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
  #avActions svg,#avModes svg{width:17px;height:17px}
 }
 @media(max-width:380px){#avSound svg,#avModes svg{display:none}}
+
+
+/* Small video strip while the teacher presents the quiz. Class controls stay available. */
+#vRoom.avQuizMode #avHeading,#vRoom.avQuizMode #avModes,#vRoom.avQuizMode #avBar{display:none!important}
+#vRoom.avQuizMode #avStage{padding:5px;background:#0b2d50}
+#vRoom.avQuizMode #avDisplay{margin:0}
+#vRoom.avQuizMode #avGrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+#vRoom.avQuizMode #avGrid>div{height:clamp(62px,10vh,110px)}
+#vRoom.avQuizMode #avGrid span{font-size:10px;padding:2px 3px}
+#vRoom.avQuizMode #avGrid i{font-size:18px;min-width:32px}
+#vRoom.avQuizMode #avGrid b{padding:2px} #vRoom.avQuizMode #avGrid b svg{width:12px;height:12px}
+#vRoom.avQuizMode #avPages{margin:3px 0}
+@media(max-width:600px){#vRoom.avQuizMode #avGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}

@@ -138,7 +138,7 @@ window.studyRoom=(()=>{
   if(!r.started&&$('#rInfo')&&pop.open){
    $('#rInfo').textContent=msg;$('#rJoin button').disabled=false;$('#rName').readOnly=false;$('#rRoomClose').hidden=true
    if($('#rPractice'))$('#rPractice').hidden=false
-  }else {if(page==='quiz')render(false);toast(msg)}
+  }else {render(false);toast(msg)}
  }
  function disconnect(r){
   r.generation++;r.ready=false
@@ -153,8 +153,13 @@ window.studyRoom=(()=>{
    if(pop.open)pop.close()
    Object.assign(state,r.prefs)
   }
+  if(!r.host&&r.solo){
+   if(r.solo.hadShared)state.sessions.shared=r.solo.shared;else delete state.sessions.shared;
+   state.last=r.solo.last;current=r.solo.current;page='home';review=false;hidden=false;
+  }
   room=null
   disconnect(r);r.call?.dispose();$('#rAlert')?.remove()
+  if(!r.host&&r.solo){history.replaceState(null,'',location.pathname);save()}
   if(r.host&&r.started){
    try{sessionStorage.removeItem(cacheKey())}catch{}
    if(location.hash.startsWith('#host='))history.replaceState(null,'',location.pathname)
@@ -167,8 +172,10 @@ window.studyRoom=(()=>{
   if(room===r)stop()
  }
  async function leave(){
-  const r=room;if(!r)return
-  if(r.started&&r.ready)await Promise.all([send(r,{type:'bye'}),...Array.from(r.waiting.values(),u=>direct(r,u.p,{type:'closed'}))]).catch(()=>{})
+  const r=room;if(!r||r.leaving)return
+  if(!r.host&&r.started&&!confirm(tr('Vuoi uscire dal gruppo? Tornerai alla schermata di studio, non al quiz condiviso.|Leave the class? You will return to the study home, not the shared quiz.|You wan comot from class? You go return to study home, no be shared quiz.')))return
+  r.leaving=true
+  if(r.started&&r.ready)await Promise.race([Promise.all([send(r,{type:'bye'}),...Array.from(r.waiting.values(),u=>direct(r,u.p,{type:'closed'}))]).catch(()=>{}),new Promise(resolve=>setTimeout(resolve,1200))])
   if(room!==r)return
   stop();history.replaceState(null,'',location.pathname);render(false)
  }
@@ -438,6 +445,7 @@ window.studyRoom=(()=>{
  }
 
  function enter(r){
+  if(!r.host)r.solo={hadShared:Object.prototype.hasOwnProperty.call(state.sessions,'shared'),shared:state.sessions.shared,last:state.last,current};
   r.started=true
   if(pop.open)pop.close()
   const i=r.idx
@@ -574,9 +582,10 @@ window.studyRoom=(()=>{
    r.speech={serial:r.seq+1,id,rate,index:r.idx}
    sync(r)
   },start,mount,inkChange,inkPreview,changed,newSet,leave,
-  personal(s){return room?.prefs?{...s,...room.prefs}:s},
+  personal(s){const r=room;if(!r?.solo)return r?.prefs?{...s,...r.prefs}:s;const sessions={...s.sessions};if(r.solo.hadShared)sessions.shared=r.solo.shared;else delete sessions.shared;return {...s,...r.prefs,last:r.solo.last,sessions}},
   get view(){return room?.started&&!room.host?room.view:null},
   get revealed(){return !!this.view&&chosen(this.view,session().i)},
   get active(){return !!room?.started},get follow(){return room?.started&&!room.host},
-  check(){if(room?.started&&(page!=='quiz'||room.session&&room.session!==session())){stop();return false}return true}}
+  check(){if(room?.started&&(page!=='quiz'||room.session&&room.session!==session())){const r=room;if(!r.host&&r.ready)send(r,{type:'bye'}).catch(()=>{});stop();return false}return true}}
 })()
+

@@ -251,7 +251,7 @@ function ribbons(){
   if(page!=='quiz')return
   const b=e.target.closest('[data-act]'),a=b?.dataset.act
   if(following()){
-   if(a==='vReturn'){block(e);studyRoom.leave();return}
+   if(a==='vReturn'||e.target.closest('.vBrand a, .brand')){block(e);studyRoom.leave();return}
    if(e.target.closest('#vRoom,.vLeaveLesson,.avUnlock'))return
    if(a||pop.contains(e.target)||e.target.closest('.vWork button,#vTools,.vFlags,.vToolsRow'))block(e)
    return
@@ -322,3 +322,4 @@ function ribbons(){
  }
  return {prepare,render:draw,card,key,capture,decode,reflect,reviewGroup,lockDialog}
 })()
+
