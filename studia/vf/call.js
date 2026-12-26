@@ -4,7 +4,7 @@ window.createClassCall=function(r,{send,sync,leave}){
  const host=r.host, me=r.id, lead=host?me:r.lead, roomEl=$('#vRoom')
  const local=[null,null,null], peers=new Map(), remote=new Map()
  let mode='quiz',paused=null,connected=false,dead=false,revision=0,videoPage=0,epoch=0
- const waitingOffers=new Map()
+ const waitingOffers=new Map(), requesting=new Set()
  const iceServers=[{urls:'stun:stun.l.google.com:19302'},...(Array.isArray(window.PRODRIVE_ICE_SERVERS)?window.PRODRIVE_ICE_SERVERS:[])]
  let audioBlocked=false,serial=-1,reading=null,pending=null,retryTimer,unlockTimer,speechKey='',lastRoster=''
  const el=id=>roomEl.querySelector('#'+id)
@@ -159,9 +159,10 @@ window.createClassCall=function(r,{send,sync,leave}){
   connected=true;info('');labels();unlock();publish()
  }
  async function toggle(i){
-  if(!connected||dead||i===2&&!host)return
+  if(!connected||dead||requesting.has(i)||i===2&&!host)return
   if(local[i]){stop(i);labels();publish();return}
   const version=epoch
+  requesting.add(i)
   info('')
   try{
    const devices=navigator.mediaDevices
@@ -173,7 +174,7 @@ window.createClassCall=function(r,{send,sync,leave}){
    if(i===2)switchMode('screen');else {labels();publish()}
   }catch{
    if(!dead&&epoch===version)info(i===2?tr('Condivisione annullata o non disponibile. Riprendi il quiz o usa un computer.|Sharing cancelled or unavailable. Resume the quiz or use a computer.|Screen no share. Continue quiz or use computer.'):tr('Controlla i permessi di microfono e videocamera.|Check microphone and camera permissions.|Check mic and camera permission.'))
-  }
+  }finally{requesting.delete(i)}
  }
  el('avMic').onclick=el('avQuick').onclick=()=>toggle(0)
  el('avCam').onclick=el('avQuickCam').onclick=()=>toggle(1)
@@ -263,18 +264,16 @@ window.createClassCall=function(r,{send,sync,leave}){
     other.cam&&visible().includes(id)||id===lead&&other.share)
  }
  // Each pair negotiates once, with separate fixed senders for mic, camera and the host's screen.
- function update(p){
+ async function update(p){
   if(!p.ready)return
   const tracks=outgoing(p.id)
-  p.pc.getTransceivers().forEach((t,i)=>{
-   if(i<3&&t.sender.track!==tracks[i])t.sender.replaceTrack(tracks[i]).catch(()=>fail(p))
-  })
+  await Promise.all(p.pc.getTransceivers().slice(0,3).map((t,i)=>t.sender.track===tracks[i]?null:t.sender.replaceTrack(tracks[i])))
  }
  function refresh(id){
   const p=peers.get(id)
   if(p){
    if(!needed(id)&&Date.now()-p.used>25000)close(id)
-   else {if(needed(id))p.used=Date.now();update(p)}
+   else {if(needed(id))p.used=Date.now();update(p).catch(()=>fail(p))}
    return
   }
   if(!needed(id)||me>id)return
@@ -288,8 +287,8 @@ window.createClassCall=function(r,{send,sync,leave}){
   pc.oniceconnectionstatechange=()=>{
    if(peers.get(id)!==p)return
    if(['connected','completed'].includes(pc.iceConnectionState)){clearTimeout(p.timer);info('')}
-   if(pc.iceConnectionState==='failed')fail(p)
-   if(pc.iceConnectionState==='disconnected')p.timer=setTimeout(()=>{if(pc.iceConnectionState==='disconnected')fail(p)},10000)
+   if(pc.iceConnectionState==='failed')return fail(p)
+   if(pc.iceConnectionState==='disconnected'){clearTimeout(p.timer);p.timer=setTimeout(()=>{if(pc.iceConnectionState==='disconnected')fail(p)},10000)}
   }
   pc.onconnectionstatechange=()=>{if(pc.connectionState==='failed')fail(p)}
   pc.ontrack=e=>{
@@ -312,7 +311,8 @@ window.createClassCall=function(r,{send,sync,leave}){
     if(slots.length!==3||slots.map(t=>t.receiver.track.kind).join()!=='audio,video,video')throw Error()
     slots.forEach(t=>t.direction='sendrecv')
    }else for(const kind of ['audio','video','video'])pc.addTransceiver(kind,{direction:'sendrecv'})
-   p.ready=true;update(p)
+   p.ready=true;await update(p)
+   if(peers.get(id)!==p)return
    await pc.setLocalDescription(await (offer?pc.createAnswer():pc.createOffer()))
    await new Promise(resolve=>{
     if(pc.iceGatheringState==='complete')return resolve()
@@ -342,7 +342,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   if(m.op==='offer'&&id<me)negotiate(id,m).catch(()=>{})
   const p=peers.get(id)
   if(m.op==='answer'&&me<id&&p&&p.tag===m.tag&&!p.pc.remoteDescription)
-   p.pc.setRemoteDescription({type:'answer',sdp:m.sdp}).catch(()=>fail(p))
+   {if(!p.answering){p.answering=true;p.pc.setRemoteDescription({type:'answer',sdp:m.sdp}).catch(()=>fail(p))}}
  }
  function pause(){
   epoch++;cancelRead();waitingOffers.clear()

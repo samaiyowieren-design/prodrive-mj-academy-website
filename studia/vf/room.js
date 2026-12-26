@@ -2,6 +2,7 @@
 // Temporary student groups. The host presents the quiz. Guest scores remain private.
 // The invitation fragment stays in the browser. No teacher credentials are used.
 window.studyRoom=(()=>{
+ const MAX_STUDENTS=30, MAX_PEOPLE=MAX_STUDENTS+1
  const title=()=>tr('Studia insieme|Study together|Study together')
  const project='sdwhproxgfejszlgawpx.supabase.co'
  const hex=b=>Array.from(new Uint8Array(b),n=>n.toString(16).padStart(2,'0')).join('')
@@ -270,7 +271,7 @@ window.studyRoom=(()=>{
    if(m.type==='cancel'){r.waiting.delete(p.id);alerts(r);return}
    if(m.type!=='request'||!named(m.name))return
    if(r.denied.has(p.id))return direct(r,p,{type:'deny'})
-   if(!r.people.has(p.id)&&r.people.size>=30)return direct(r,p,{type:'full'})
+   if(!r.people.has(p.id)&&r.people.size>=MAX_PEOPLE)return direct(r,p,{type:'full'})
    if(r.allowed.has(p.id))return admit(r,p,m.name)
    if(!r.waiting.has(p.id)){
     if(r.waiting.size>=50)return direct(r,p,{type:'full'})
@@ -322,7 +323,7 @@ window.studyRoom=(()=>{
   return {seq:++r.seq,i:r.idx,ids:r.ids,view,mode:r.call?.mode||'quiz',speech:r.speech,who:Array.from(r.people,([id,p])=>[id,p.name])}
  }
  function admit(r,p,name){
-  if(!r.people.has(p.id)&&r.people.size>=30)return direct(r,p,{type:'full'})
+  if(!r.people.has(p.id)&&r.people.size>=MAX_PEOPLE)return direct(r,p,{type:'full'})
   const fresh=!r.people.has(p.id)
   r.allowed.add(p.id);r.people.set(p.id,{name,at:Date.now()})
   if(fresh){roster(r);sync(r)}
@@ -405,7 +406,7 @@ window.studyRoom=(()=>{
   if(!m||!isID(m.id)||m.id===r.id||m.to&&m.to!==r.id)return
 
   if(m.type==='alive'&&r.host&&r.people.has(m.id)){r.people.get(m.id).at=Date.now();return}
-  if(m.type==='sync'&&!r.host&&(!r.lead||m.id===r.lead)&&Number.isSafeInteger(m.seq)&&m.seq>r.seq&&Array.isArray(m.who)&&m.who.length<=30&&m.who.every(v=>Array.isArray(v)&&isID(v[0])&&named(v[1]))&&Number.isInteger(m.i)&&m.i>=0&&valid(m.ids||r.ids)&&m.i<(m.ids||r.ids).length){
+  if(m.type==='sync'&&!r.host&&(!r.lead||m.id===r.lead)&&Number.isSafeInteger(m.seq)&&m.seq>r.seq&&Array.isArray(m.who)&&m.who.length<=MAX_PEOPLE&&m.who.every(v=>Array.isArray(v)&&isID(v[0])&&named(v[1]))&&Number.isInteger(m.i)&&m.i>=0&&valid(m.ids||r.ids)&&m.i<(m.ids||r.ids).length){
    const people=new Map(m.who.map(([id,name])=>[id,{name}]))
    if(!people.has(r.id)||!people.has(m.id))return
    const before=r.view,ids=m.ids||r.ids,view=studyUI.decode(m.view,ids.length)
@@ -502,11 +503,11 @@ window.studyRoom=(()=>{
  function roster(r){
   if(!$('#vRoom'))return
   $('#rInvite').innerHTML=ic('share')+inviting()
-  $('.rTop b').textContent=r.host?tr('Aula|Class|Class')+' '+licence()+' · '+r.people.size+'/30':r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name+' · '+tr('Solo visione|View only|Watch only'):tr('In gruppo|Joined|You don join')
+  $('.rTop b').textContent=r.host?tr('Aula|Class|Class')+' '+licence()+' · '+Math.max(0,r.people.size-1)+'/'+MAX_STUDENTS+' '+tr('studenti|students|students'):r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name+' · '+tr('Solo visione|View only|Watch only'):tr('In gruppo|Joined|You don join')
   $('#rExit').textContent=tr('Esci|Leave|Comot')
   $('#rNet').textContent=r.notice||''
   const list=[...r.people],count=list.length
-  $('#rCount').textContent=title()+' · '+count+'/30'
+  $('#rCount').textContent=title()+' · '+count+'/'+MAX_PEOPLE
   r.page=Math.min(r.page,Math.floor((count-1)/6))
   $('#rList').innerHTML=list.slice(r.page*6,r.page*6+6).map(([id,p])=>'<span>'+(id===(r.host?r.id:r.lead)?'★ ':'')+esc(p.name)+'</span>').join('')
   $('#rPages').hidden=count<=6
