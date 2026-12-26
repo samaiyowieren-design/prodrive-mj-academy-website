@@ -456,13 +456,13 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 #teach,#share,#courseSwitch,.sheet button[data-act=load]{display:none!important}
 .phone .pMenu a{display:block;color:inherit;padding-block:12px}
 @media(max-width:500px){.studyReview{gap:6px}.studyReview button{font-size:13px;padding:8px}}
-</style><link rel="stylesheet" href="vf/quiz.css?v=2"></head>
+</style><link rel="stylesheet" href="vf/quiz.css?v=3"></head>
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-D.js"></script><script src="vf/quiz.js"></script><script src="vf/room.js?v=2"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-D.js"></script><script src="vf/quiz.js?v=3"></script><script src="vf/room.js?v=3"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -606,7 +606,7 @@ function loadCourse(c,language){
  fillBook();if(student)page=current?(session().finished?'result':'quiz'):'welcome';
  save()
 }
-function save(){try{localStorage.setItem(code(),JSON.stringify(state));localStorage.setItem('prodrive.solo.1.language',langs[state.lang]);if(page==='quiz')localStorage.setItem('prodrive.solo.1.recent',course)}catch{saved=false}}
+function save(){try{const local=window.studyRoom?.personal?.(state)||state;localStorage.setItem(code(),JSON.stringify(local));localStorage.setItem('prodrive.solo.1.language',langs[local.lang]);if(page==='quiz')localStorage.setItem('prodrive.solo.1.recent',course)}catch{saved=false}}
 const cue=()=>session()?.exam&&!session().finished;
 const count=s=>Object.keys(s.answers).length;
 const chosen=(s,i)=>Object.prototype.hasOwnProperty.call(s.answers,i);
@@ -836,7 +836,7 @@ function getCard(name){
  }
  return (pending.get(file)?.job||Promise.resolve(cache.get(file))).then(map=>{if(!map[name])throw Error('Missing card');return map[name]})
 }
-function canShow(){return !cue()&&!hidden&&(chosen(session(),session().i)||session().finished)}
+function canShow(){return window.studyRoom?.revealed||!cue()&&!hidden&&(chosen(session(),session().i)||session().finished)}
 function visiblePic(q){
  const local=custom.get(q.id);
  if(!local&&q.deck)return window.studyUI.card(q);
@@ -922,7 +922,7 @@ function quiz(){
 }
 function answer(v){
  const s=session(),q=getQ(),i=s.i;
- if(s.finished||chosen(s,i)&&!cue()||v===null&&(s.exam||student||!teaching))return;
+ if(window.studyRoom?.revealed||s.finished||chosen(s,i)&&!cue()||v===null&&(s.exam||student||!teaching))return;
  if(cue()&&s.deadline&&!remaining(s))return finish(true);
  s.answers[i]=v;if(!s.exam&&v!==null)state.log[q.id]=v;
  hidden=false;save();
@@ -937,7 +937,7 @@ function move(i){
 function advance(){
  const s=session(),first=s.ids.findIndex((_,j)=>!chosen(s,j));
  if(s.finished&&s.i===s.ids.length-1){page='result';render();return}
- if(!s.finished&&!s.exam&&first===-1)return finish(false);
+ if(!s.finished&&!s.exam&&first===-1)return window.studyRoom?.active?studyUI.reviewGroup():finish(false);
  if(s.i===s.ids.length-1&&cue())return askSubmit();
  if(s.i===s.ids.length-1&&first===s.i){toast(w('tip'));return}
  move(s.i+1<s.ids.length?s.i+1:first)
@@ -1201,7 +1201,7 @@ const classroomInk=(()=>{
   ctx.globalAlpha=1
  }
  function finish(){if(currentStroke)window.studyRoom?.inkChange();currentStroke=null}
- function choose(id){
+ function choose(id,restoring=false){
   finish();
   if(id==='clear'){strokes=[];drawing=''}
   else if(id==='tidy')tidy(strokes[strokes.length-1]);
@@ -1212,7 +1212,7 @@ const classroomInk=(()=>{
   else if(id==='pointer')drawing='';
   else if(id==='pen'||id==='marker'){mode=id;drawing=drawing===id?'':id}
   else if(colors[Number(id)]){color=Number(id);drawing=drawing||mode}
-  sync();paint();window.studyRoom?.inkChange()
+  sync();paint();if(!restoring)window.studyRoom?.inkChange()
  }
  function point(e){
   const r=ink.getBoundingClientRect();
@@ -1227,7 +1227,7 @@ const classroomInk=(()=>{
  let frame;
  ink.onpointermove=e=>{
   if(currentStroke?.id!==e.pointerId)return;
-  currentStroke.points.push(point(e));
+  currentStroke.points.push(point(e));window.studyRoom?.inkPreview?.();
   if(!frame)frame=requestAnimationFrame(()=>{frame=0;paint()})
  };
  ink.onpointerup=ink.onpointercancel=ink.onlostpointercapture=e=>{

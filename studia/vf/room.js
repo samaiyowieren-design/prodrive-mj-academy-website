@@ -1,5 +1,5 @@
 'use strict';
-// Temporary student groups. Each student answers in their own local quiz.
+// Temporary student groups. The host presents the quiz. Guest scores remain private.
 // The invitation fragment stays in the browser. No teacher credentials are used.
 window.studyRoom=(()=>{
  const title=()=>tr('Studia insieme|Study together|Study together')
@@ -103,7 +103,8 @@ window.studyRoom=(()=>{
   if(fromLink&&host){begin('shared',ids,true);history.replaceState(null,'',location.pathname);return}
   const create=tr('Crea gruppo|Create group|Create group'),request=tr('Chiedi di entrare|Ask to join|Ask to join')
   const intro=host?tr('Crea il gruppo, poi manda il link su WhatsApp. Decidi tu chi entra.|Create the group, then send the link on WhatsApp. You choose who joins.|Create group, send link for WhatsApp. Na you go choose who go enter.'):tr('Inserisci il tuo nome. Chi ha creato il gruppo deve accettarti.|Enter your name. The host needs to accept your request.|Enter your name. The host go accept your request.')
-  openDialog('<h2>'+title()+' · '+esc(licence())+'</h2><p>'+intro+'</p><form id="rJoin"><label>'+tr('Soprannome|Nickname|Nickname')+'<input autocomplete="off" maxlength="24" required id="rName"></label><button class="gold" type="submit">'+(host?create:request)+'</button></form><p id="rInfo" aria-live="polite"></p><button id="rRoomClose" class="outline" hidden>'+tr('Annulla|Cancel|Cancel')+'</button>'+(host?'<details id="rPractice"><summary>'+tr('Solo esercizi, senza gruppo|Questions only, no group|Questions only, no group')+'</summary>'+invite(seed?location.origin+'/g/#'+course+'.s.'+seed:original(ids))+'</details>':''),'rModal')
+  const notice=host?tr('Il gruppo vedrà le tue risposte e spiegazioni.|The group will see your answers and explanations.|Everyone go see your answers and explanations.'):tr('Seguirai le domande, le risposte e le spiegazioni di chi guida.|You’ll follow the host’s questions, answers and explanations.|You go see the host questions, answers and explanations.')
+  openDialog('<h2>'+title()+' · '+esc(licence())+'</h2><p>'+intro+' '+notice+'</p><form id="rJoin"><label>'+tr('Soprannome|Nickname|Nickname')+'<input autocomplete="off" maxlength="24" required id="rName"></label><button class="gold" type="submit">'+(host?create:request)+'</button></form><p id="rInfo" aria-live="polite"></p><button id="rRoomClose" class="outline" hidden>'+tr('Annulla|Cancel|Cancel')+'</button>'+(host?'<details id="rPractice"><summary>'+tr('Solo esercizi, senza gruppo|Questions only, no group|Questions only, no group')+'</summary>'+invite(seed?location.origin+'/g/#'+course+'.s.'+seed:original(ids))+'</details>':''),'rModal')
   if(host)copy()
   $('#rRoomClose').onclick=()=>{if(room)sendCancel(room);pop.close()}
   $('#rJoin').onsubmit=e=>{
@@ -142,6 +143,11 @@ window.studyRoom=(()=>{
  }
  function stop(){
   const r=room;if(!r)return
+  clearTimeout(r.changeTimer);clearTimeout(r.inkTimer)
+  if(r.prefs){
+   if(pop.open)pop.close()
+   Object.assign(state,r.prefs)
+  }
   room=null
   disconnect(r);endMedia(r);$('#rAlert')?.remove()
   if(r.host&&r.started){
@@ -260,7 +266,7 @@ window.studyRoom=(()=>{
   if(m.type!=='allow'||!valid(m.ids)||typeof m.secret!=='string'||m.secret.length!==43)return
   const key=await groupKey(m.secret)
   if(room!==r)return
-  r.key=key;r.lead=p.id;r.ids=m.ids
+  r.key=key;r.lead=p.id;if(!r.started)r.ids=m.ids
   receive(r,{...m,type:'sync'})
   if(r.started)status(r,'')
  }
@@ -290,7 +296,9 @@ window.studyRoom=(()=>{
   }
  }
  function snapshot(r){
-  return {seq:++r.seq,i:r.idx,present:!!r.stream,who:Array.from(r.people,([id,p])=>[id,p.name])}
+  const view=studyUI.capture()
+  r.lastView=JSON.stringify(view)
+  return {seq:++r.seq,i:r.idx,ids:r.ids,view,present:!!r.stream,who:Array.from(r.people,([id,p])=>[id,p.name])}
  }
  function admit(r,p,name){
   if(!r.people.has(p.id)&&r.people.size>=30)return direct(r,p,{type:'full'})
@@ -298,7 +306,7 @@ window.studyRoom=(()=>{
   r.allowed.add(p.id);r.people.set(p.id,{name,at:Date.now()})
   if(fresh){roster(r);sync(r)}
   direct(r,p,{type:'allow',secret:r.secret,ids:r.ids,...snapshot(r)})
-  if(fresh&&r.marks.length)setTimeout(()=>{if(room===r)inkChange()},500)
+  if(r.marks.length)setTimeout(()=>{if(room===r)inkChange()},500)
   persist(r)
  }
  function retryNetwork(r){
@@ -376,15 +384,31 @@ window.studyRoom=(()=>{
   if(!m||!isID(m.id)||m.id===r.id||m.to&&m.to!==r.id)return
 
   if(m.type==='alive'&&r.host&&r.people.has(m.id)){r.people.get(m.id).at=Date.now();return}
-  if(m.type==='sync'&&!r.host&&(!r.lead||m.id===r.lead)&&Number.isSafeInteger(m.seq)&&m.seq>r.seq&&Array.isArray(m.who)&&m.who.length<=30&&m.who.every(v=>Array.isArray(v)&&isID(v[0])&&named(v[1]))&&Number.isInteger(m.i)&&m.i>=0&&m.i<r.ids.length){
+  if(m.type==='sync'&&!r.host&&(!r.lead||m.id===r.lead)&&Number.isSafeInteger(m.seq)&&m.seq>r.seq&&Array.isArray(m.who)&&m.who.length<=30&&m.who.every(v=>Array.isArray(v)&&isID(v[0])&&named(v[1]))&&Number.isInteger(m.i)&&m.i>=0&&valid(m.ids||r.ids)&&m.i<(m.ids||r.ids).length){
    const people=new Map(m.who.map(([id,name])=>[id,{name}]))
    if(!people.has(r.id)||!people.has(m.id))return
-   r.lead=m.id;r.people=people;r.last=Date.now();status(r,'');r.seq=m.seq;r.idx=m.i
+   const before=r.view,ids=m.ids||r.ids,view=studyUI.decode(m.view,ids.length)
+   const newDeck=r.ids.join('.')!==ids.join('.')
+   const moving=!r.started||newDeck||r.idx!==m.i
+   const redraw=view&&(before?.codes!==view.codes||before?.lang!==view.lang||before?.night!==view.night)
+   const rosterChanged=JSON.stringify(m.who)!==r.listKey||r.present!==!!m.present||before?.lang!==view?.lang
+   r.listKey=JSON.stringify(m.who)
+   if(moving){r.marks=[];if(pop.open)pop.close()}
+   if(view){
+    if(!r.prefs)r.prefs={lang:state.lang,night:!!state.night}
+    state.lang=view.lang;state.night=!!view.night
+   }
+   r.view=view;r.ids=ids
+   r.lead=m.id;r.people=people;r.last=Date.now();if(r.notice)status(r,'');r.seq=m.seq;r.idx=m.i
    if(!m.present&&r.present)endMedia(r)
    r.present=!!m.present
    if(!r.started)enter(r)
-   else if(session().i!==m.i){r.marks=[];if(pop.open)pop.close();move(m.i)}
-   roster(r);return
+   else if(newDeck){r.session=null;begin('shared',ids,true);if(m.i)move(m.i)}
+   else if(session().i!==m.i)move(m.i)
+   else if(redraw)render(false)
+   if(view)studyUI.reflect(view,moving?null:before)
+   if(rosterChanged)roster(r)
+   return
   }
   if(!r.started||!r.people.has(m.id))return
   if(m.type==='bye'){
@@ -412,13 +436,36 @@ window.studyRoom=(()=>{
   }else{begin('shared',r.ids,true);if(i)move(i)}
   if(r.host&&!r.restored)showLink(r)
  }
+ // Send the newest state on a short trailing timer, including the final scroll
+ // position. The periodic full snapshot also repairs an interrupted connection.
+ function changed(){
+  const r=room
+  if(!r?.started||!r.host||!r.ready||r.changeTimer)return
+  r.changeTimer=setTimeout(()=>{
+   r.changeTimer=0
+   if(room===r&&r.ready&&page==='quiz'&&JSON.stringify(studyUI.capture())!==r.lastView)sync(r)
+  },120)
+ }
+ function newSet(ids){
+  const r=room
+  if(!r?.host||!r.started||!valid(ids))return
+  r.ids=ids;r.session=null;r.marks=[]
+  begin('shared',ids,true)
+  sync(r)
+ }
  function sync(r){
   if(!r.host)return
   send(r,{type:'sync',...snapshot(r)})
   persist(r)
  }
+ function inkPreview(){
+  const r=room
+  if(!r?.started||!r.host||r.inkTimer)return
+  r.inkTimer=setTimeout(()=>{if(room===r)inkChange()},180)
+ }
  function inkChange(){
   const r=room;if(!r?.started||!r.host)return
+  clearTimeout(r.inkTimer);r.inkTimer=0
   r.marks=classroomInk.exportMarks().map(s=>({...s,points:s.points.map(p=>p.map(x=>+x.toFixed(4)))}))
   send(r,{type:'ink',idx:r.idx,strokes:r.marks})
  }
@@ -432,7 +479,8 @@ window.studyRoom=(()=>{
  function roster(r){
   if(!$('#vRoom'))return
   $('#rInvite').innerHTML=ic('share')+inviting()
-  $('.rTop b').textContent=r.host?tr('Gestisci gruppo|Group host|You be host'):tr('In gruppo|Joined|You don join')
+  $('.rTop b').textContent=r.host?tr('Gestisci gruppo|Group host|You be host'):r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name:tr('In gruppo|Joined|You don join')
+  $('#rExit').textContent=tr('Esci|Leave|Comot')
   $('#rNet').textContent=r.notice||''
   const list=[...r.people],count=list.length
   $('#rCount').textContent=title()+' · '+count+'/30'
@@ -468,7 +516,7 @@ window.studyRoom=(()=>{
    }
   }
   roster(r);alerts(r)
-  if(changed||!old)sync(r)
+  if(changed||!old)sync(r);else if(r.host)window.studyRoom.changed()
   if(r.marks.length)classroomInk.receiveMarks(r.marks)
  }
  // Screen sharing is opt-in on both ends. The quiz continues if media fails.
@@ -579,6 +627,10 @@ window.studyRoom=(()=>{
  document.addEventListener('DOMContentLoaded',()=>{
   new MutationObserver(()=>{if(room?.host&&room.waiting.size)alerts(room)}).observe(pop,{attributes:true,attributeFilter:['open'],childList:true})
  })
- return {start,mount,inkChange,leave,get active(){return !!room?.started},get follow(){return room?.started&&!room.host},
+ return {start,mount,inkChange,inkPreview,changed,newSet,leave,
+  personal(s){return room?.prefs?{...s,...room.prefs}:s},
+  get view(){return room?.started&&!room.host?room.view:null},
+  get revealed(){return !!this.view&&chosen(this.view,session().i)},
+  get active(){return !!room?.started},get follow(){return room?.started&&!room.host},
   check(){if(room?.started&&(page!=='quiz'||room.session&&room.session!==session())){stop();return false}return true}}
 })()

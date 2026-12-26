@@ -188,3 +188,12 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 #rAlert{box-shadow:0 6px 17px #0114263b}
 #rReady{margin-top:5px}
 .rModal #rJoin button:disabled{opacity:.68}
+
+#vNumbers.vFollowing{overflow:hidden;touch-action:pan-y pinch-zoom;scroll-snap-type:none;cursor:default}
+.vFollowing button:disabled,.vConnected .vPick:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+.vConnected .vPick[aria-pressed=true] span{-webkit-text-fill-color:transparent}
+#vRoom .rTop b{overflow-wrap:anywhere}
+
+.vReviewGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}
+.vReviewGrid button{min-height:44px;background:#087442;color:white;font-size:18px;border-radius:8px;opacity:1}
+.vReviewGrid .miss{background:#a3213c}
