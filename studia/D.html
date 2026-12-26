@@ -456,13 +456,13 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 #teach,#share,#courseSwitch,.sheet button[data-act=load]{display:none!important}
 .phone .pMenu a{display:block;color:inherit;padding-block:12px}
 @media(max-width:500px){.studyReview{gap:6px}.studyReview button{font-size:13px;padding:8px}}
-</style><link rel="stylesheet" href="vf/quiz.css?v=10"></head>
+</style><link rel="stylesheet" href="vf/quiz.css?v=11"></head>
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-D.js"></script><script src="vf/quiz.js?v=10"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-D.js"></script><script src="vf/quiz.js?v=11"></script><script src="vf/call.js?v=11"></script><script src="vf/room.js?v=11"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -568,8 +568,10 @@ function progress(){
 }
 function openDialog(html,cl=''){
  pop.className=cl;pop.innerHTML=btn('close',ic('x'),'close','aria-label="'+w('close')+'"')+html;
- if(window.studyRoom?.follow)studyUI.lockDialog();
- pop.showModal();pop.scrollTop=0
+ if(window.studyRoom?.follow){studyUI.lockDialog();pop.classList.add('avPresentation');pop.show()}
+ else if(window.studyRoom?.active&&/^(vExplain|vReview|vLang|lightbox)$/.test(cl)){pop.classList.add('avPresentation');pop.show()}
+ else pop.showModal();
+ pop.scrollTop=0
 }
 
 Object.assign(words,{

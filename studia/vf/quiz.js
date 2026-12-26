@@ -52,16 +52,17 @@ function ribbons(){
   for(const summary of pop.querySelectorAll('summary')){
    summary.tabIndex=-1;summary.setAttribute('aria-disabled','true')
   }
-  const exit=document.createElement('button')
-  exit.type='button';exit.className='vLeaveLesson'
-  exit.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 12q10-9 20 0l-3 4-4-2v-3H9v3l-4 2z"/></svg> '+tr('Lascia la lezione|Leave class|Comot from class')
-  exit.onclick=()=>studyRoom.leave()
-  const dock=document.createElement('div');dock.className='vHangFooter';dock.append(exit);pop.append(dock)
   const heading=pop.querySelector('h2,img')
   if(heading){heading.tabIndex=-1;heading.setAttribute('autofocus','')}
  }
  function block(e){e.preventDefault();e.stopImmediatePropagation()}
 
+ // The presentation is a non-modal overlay so call controls remain clickable.
+ document.addEventListener('DOMContentLoaded',()=>{
+  const update=()=>document.body.classList.toggle('avPresenting',pop.open&&pop.classList.contains('avPresentation'))
+  new MutationObserver(update).observe(pop,{attributes:true,attributeFilter:['open','class']})
+  update()
+ })
  const changed=()=>window.studyRoom?.changed()
  const ratio=(n,d)=>d>0?Math.round(1000*Math.max(0,Math.min(1,n/d))):0
  function panel(){
@@ -309,8 +310,8 @@ function ribbons(){
   if(page!=='quiz')return
   const b=e.target.closest('[data-act]'),a=b?.dataset.act
   if(following()){
-   if(a==='vReturn'||e.target.closest('.vBrand a, .brand')){block(e);studyRoom.leave();return}
-   if(e.target.closest('#vRoom,.vLeaveLesson,.avUnlock'))return
+   if(a==='vReturn'||e.target.closest('.vBrand a, .brand')){block(e);return}
+   if(e.target.closest('#vRoom'))return
    if(a||pop.contains(e.target)||e.target.closest('.vWork button,#vTools,.vFlags,.vToolsRow'))block(e)
    return
   }

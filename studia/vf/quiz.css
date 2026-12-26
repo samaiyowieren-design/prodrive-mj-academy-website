@@ -210,7 +210,6 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 .vViewer #vZoom{overflow:hidden}
 .vViewer .vLeft>button:disabled,.vViewer .vToolsRow button:disabled,.vViewer #whyRead{opacity:.55}
 .vViewer .vLeft #vHelp[aria-expanded=true]{opacity:1}
-.vViewer dialog .vLeaveLesson{display:block;width:fit-content;margin:16px auto 4px;min-height:42px;padding:8px 18px;font:600 15px system-ui;color:#fff;background:#102e52;border:1px solid #879db6;border-radius:10px}
 .vViewer dialog.lightbox img{max-height:calc(90vh - 74px)}
 .vViewer dialog :focus:not(:focus-visible){outline:none}
 #rReading{display:block;color:#ffdc75;font-size:14px;padding:0 10px 6px}
@@ -281,7 +280,7 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 
 
 /* Small video strip while the teacher presents the quiz. Class controls stay available. */
-#vRoom.avQuizMode #avHeading,#vRoom.avQuizMode #avModes,#vRoom.avQuizMode #avBar{display:none!important}
+#vRoom.avQuizMode #avHeading,#vRoom.avQuizMode #avModes{display:none!important}
 #vRoom.avQuizMode #avStage{padding:5px;background:#0b2d50}
 #vRoom.avQuizMode #avDisplay{margin:0}
 #vRoom.avQuizMode #avGrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
@@ -315,7 +314,6 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 #vRoom .rTop b:before{display:none}
 #rClock:before{content:'';width:7px;height:7px;border-radius:50%;background:#7fffc1;margin-right:5px}
 #rArrival:not(:empty){border-radius:8px;margin:4px 8px;padding:8px 11px;background:#d3ffee;color:#073a31;font-weight:650;overflow-wrap:anywhere}
-#avGrid img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
 #avGrid small{position:absolute;left:4px;top:5px;background:#05203fc9;padding:3px 6px;border-radius:6px;font-size:11px;color:#ffdf80}
 #avGrid>div:only-child{grid-column:1/-1}
 #vRoom.avQuizMode #avGrid>div:only-child{grid-column:auto}
@@ -324,7 +322,6 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 @media(min-width:900px){#avGrid>div:only-child{height:32vh}#vRoom.avQuizMode #avGrid>div:only-child{height:90px}}
 @media(max-width:370px){#vRoom .rTop #rInvite{padding:5px}#vRoom .rTop b{font-size:13px}}
 
-#avStill{position:absolute;top:0;left:0;object-fit:contain;width:100%;height:100%}
 #avSharePane span:not(:empty){background:#021933dc;border-radius:8px;padding:5px 9px;align-self:end;margin-bottom:8px}
 #vRoom #avBar button+button,#vRoom #avModes button+button,#rSendInvite svg,#rMake svg{margin-left:3px}
 #vRoom #avModes button svg,#rSendInvite svg,#rMake svg{margin-right:4px}
@@ -337,7 +334,7 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 #avPermission span{flex:1;min-width:120px;font-weight:650;font-size:14px}
 #vRoom #rLeaveQuick,#vRoom #avQuickLeave{background:#a72b3d;color:#fff;border-color:#dc6d73;font-weight:700}
 #vRoom #avQuickShare:disabled,#vRoom #avShare:disabled{opacity:.55}
-#vRoom #avPermission[hidden],#vRoom #avQuickShare[hidden],#vRoom #avQuickLeave[hidden],#vRoom #rLeaveQuick[hidden],#vRoom #avQuiz[hidden]{display:none!important}
+#vRoom #avPermission[hidden],#vRoom #avQuiz[hidden]{display:none!important}
 
 /* Fit-first, continuously adjustable explanation illustration. */
 .vfOn dialog.vExplain.vLarge{width:min(98vw,1080px);max-width:98vw;padding:clamp(12px,3vw,26px)}
@@ -358,12 +355,7 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 .vViewer .vLarge #vZoom{touch-action:pan-y}
 @media(max-width:430px){#vZoomControls{gap:4px;padding:5px}#vZoomControls button{min-width:32px;padding:6px 7px}#vZoomRange{min-width:45px}}
 /* Red hang-up button stays at the bottom of lesson and explanation views. */
-#rLeaveDock{position:fixed;bottom:max(7px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:90;pointer-events:none}
-#vRoom #rLeaveQuick,.vViewer dialog .vLeaveLesson{display:inline-flex!important;align-items:center;justify-content:center;gap:9px;min-height:47px;padding:11px 20px;border-radius:28px;border:1px solid #ff7b82;background:#d12b39;color:white;font:700 15px system-ui;box-shadow:0 3px 12px #0005;pointer-events:auto}
-#rLeaveQuick svg,.vLeaveLesson svg{width:22px;height:22px}
 .vConnected:not(.vCalling) .vSpace{padding-bottom:62px}
-.vViewer dialog .vHangFooter{position:sticky;bottom:-16px;z-index:10;padding:10px 0 8px;display:flex;justify-content:center;background:linear-gradient(transparent,#fff 24%)}
-.vViewer dialog .vLeaveLesson{margin:0}
 body.rDeparted{background:#061b36!important;color:white}
 body.rDeparted .top,body.rDeparted #foot{display:none!important}
 body.rDeparted #app{width:100%;max-width:none;min-height:100dvh;margin:0;padding:20px;display:grid;place-items:center}
@@ -374,3 +366,18 @@ body.rDeparted #app{width:100%;max-width:none;min-height:100dvh;margin:0;padding
 .rDeparture button{width:100%;min-height:48px;margin:6px 0;border-radius:10px;font-weight:700}
 .rDeparture .gold{background:#ffd264;color:#092644}
 .rDeparture .outline{color:white;border-color:#7a96b6;background:transparent}
+
+/* One persistent classroom control dock, separate from the shared content. */
+#vRoom #avBar{position:fixed;top:auto;bottom:0;left:0;right:0;margin:0;padding:9px 10px 10px;padding-bottom:max(10px,env(safe-area-inset-bottom,0px));z-index:210;display:flex;justify-content:center;align-items:center;background:#081d37f5;border-top:1px solid #57789a;box-shadow:0 -4px 18px #0004}
+#vRoom #avBar button{flex:none;min-height:44px}
+#vRoom #avBar #avRetry{width:auto;border-radius:20px;font-size:12px;padding:0 10px}
+#vRoom #avBar button[aria-pressed=true]{background:#ffdf79;color:#05203f}
+.vConnected{padding-bottom:82px}
+.vConnected:not(.vCalling) .vSpace{padding-bottom:22px}
+.vfOn dialog.avPresentation[open]{position:fixed;top:10px;left:0;right:0;bottom:82px;bottom:calc(82px + env(safe-area-inset-bottom,0px));margin:auto;z-index:200;max-height:calc(100vh - 106px);max-height:calc(100dvh - 106px - env(safe-area-inset-bottom));box-shadow:0 10px 38px #0007;overscroll-behavior:contain}
+body.avPresenting::before{content:'';position:fixed;top:0;bottom:0;left:0;right:0;z-index:190;background:#031025dc}
+#vRoom.avWatching #avSharePane{height:clamp(200px,56dvh,780px)}
+#vRoom.avWatching #avCast{object-fit:contain;pointer-events:none}
+#vRoom.avWatching #avHeading{padding-bottom:2px}
+#avGrid small:not([hidden]){position:absolute;top:6px;left:5px;max-width:70%;color:#ffe2a0;background:#091d36e8;padding:4px 7px;border-radius:6px;font-size:11px}
+@media(max-width:380px){#vRoom #avBar{gap:4px;padding-inline:5px}#vRoom #avBar button{width:42px;height:44px}#vRoom #avBar #avEnd{width:58px}}
