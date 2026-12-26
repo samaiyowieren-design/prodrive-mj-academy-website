@@ -463,13 +463,13 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
  .courseP .academyAd,.courseQP .academyAd{--vehicle:url('v3/coach.webp')}.courseQ .academyAd,.courseM .academyAd,.courseQM .academyAd{--vehicle:url('assets/topic_07.webp')}
  .sheet .academyAd .adVehicle{background-size:cover}.courseB .sheet .adVehicle{background-image:url('collection/covers.png');background-size:200% 310%;background-position:0 10%}
  @media(max-width:730px){.hero .scene{width:100%;height:65%}.heroContent{max-width:100%}}
- </style></head>
+ </style><link rel="stylesheet" href="vf/quiz.css"></head>
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script src="vf/quiz.js"></script><script src="vf/room.js"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -770,7 +770,7 @@ function render(top=true){
  $('#teach').innerHTML=ic(teaching?'exit':'full')+'<span>'+w(teaching?'exit':'teach')+'</span>';$('#teach').title=w(teaching?'exit':'teach');$('#teach').setAttribute('aria-pressed',String(teaching));
  $('#share').innerHTML=ic('share')+w('share');$('#share').title=w('desk');
  $('#foot').innerHTML='<span>PRODRIVE M&amp;J ACADEMY · '+licence()+' · '+tr('Studio autonomo|Self-study|Self-study')+'</span>'+(!saved?'<b>'+w('noStore')+'</b>':'')+btn('about',ic('info')+w('about'));
- phoneFrame(); if(page==="quiz"&&isPhone())phoneQuiz();else ({home,progress,quiz,result:results,welcome})[page]();window.updateClassQuiz?.();
+ phoneFrame(); if(window.studyUI?.render()){}else if(page==="quiz"&&isPhone())phoneQuiz();else ({home,progress,quiz,result:results,welcome})[page]();window.updateClassQuiz?.();
  if(top)window.scrollTo({top:0,behavior:'instant'})
 }
 function welcome(){
@@ -851,6 +851,7 @@ function getCard(name){
 function canShow(){return !cue()&&!hidden&&(chosen(session(),session().i)||session().finished)}
 function visiblePic(q){
  const local=custom.get(q.id);
+ if(!local&&q.deck)return window.studyUI.card(q);
  return local?Promise.resolve(local):getCard(q.card)
 }
 function hydrate(q){
@@ -937,9 +938,9 @@ function answer(v){
  if(cue()&&s.deadline&&!remaining(s))return finish(true);
  s.answers[i]=v;if(!s.exam&&v!==null)state.log[q.id]=v;
  hidden=false;save();
- if(cue()&&i<s.ids.length-1)return move(i+1);
+ if(!window.studyUI&&cue()&&i<s.ids.length-1)return move(i+1);
  render(false);
- if(isPhone()){if(canShow())$('#phoneFeedback')?.scrollIntoView({block:'start'});return} if(window.innerWidth<760&&!s.exam)document.querySelector('.statusline').scrollIntoView({block:'start'})
+ if(window.studyUI)return; if(isPhone()){if(canShow())$('#phoneFeedback')?.scrollIntoView({block:'start'});return} if(window.innerWidth<760&&!s.exam)document.querySelector('.statusline').scrollIntoView({block:'start'})
 }
 function move(i){
  const s=session();if(i<0||i>=s.ids.length)return;
@@ -1050,7 +1051,7 @@ function endRead(){
  cleanBuffer();
  clearTimeout(pauseID);
  const el=activeRead&&$('#'+activeRead);
- if(el)el.innerHTML=ic('sound')+(activeRead==='preview'?testLabel():w('read'));
+ if(el)el.innerHTML=ic('sound')+(el.classList.contains('vSpeaker')?'':activeRead==='preview'?testLabel():w('read'));
  activeRead='';utterance=null;speaking=false
 }
 function stopAudio(){
@@ -1083,7 +1084,7 @@ function speak(id='read'){
  const sample=tr('Benvenuti in aula. Oggi studiamo insieme i segnali stradali.|Welcome to class. Today we will study road signs together.|Welcome to class. Today we go learn about road signs together.');
  const msg=id==='preview'?sample:getQ()[id==='whyRead'?'e':'q'][state.lang];
  const parts=[msg],token=playToken,rate=voicePref().rate;
- activeRead=id;speaking=true;$('#'+id).innerHTML=ic('sound')+w('stop');
+ activeRead=id;speaking=true;$('#'+id).innerHTML=ic('sound')+(id==='read'&&window.studyUI?'':w('stop'));
  const fail=()=>{
   if(playToken!==token)return;
   endRead();
@@ -1110,7 +1111,7 @@ window.addEventListener('pagehide',stopAudio);
 function closeZoomIfNeeded(){if(pop.open&&pop.className==='lightbox')pop.close()}
 async function zoom(signOnly=false){
  if(page!=='quiz')return;
- const q=getQ(),sign=signOnly||!canShow();
+ const q=getQ(),sign=signOnly||!canShow()||!q.card;
  if(sign&&!q.sign)return;
  try{
   const src=sign?art(q.sign):await visiblePic(q);
@@ -1211,7 +1212,7 @@ const classroomInk=(()=>{
   }
   ctx.globalAlpha=1
  }
- function finish(){currentStroke=null}
+ function finish(){if(currentStroke)window.studyRoom?.inkChange();currentStroke=null}
  function choose(id){
   finish();
   if(id==='clear'){strokes=[];drawing=''}
@@ -1223,7 +1224,7 @@ const classroomInk=(()=>{
   else if(id==='pointer')drawing='';
   else if(id==='pen'||id==='marker'){mode=id;drawing=drawing===id?'':id}
   else if(colors[Number(id)]){color=Number(id);drawing=drawing||mode}
-  sync();paint()
+  sync();paint();window.studyRoom?.inkChange()
  }
  function point(e){
   const r=ink.getBoundingClientRect();
@@ -1250,7 +1251,7 @@ const classroomInk=(()=>{
  };
  function mount(){
   const box=$('#classPens');if(!box)return;
-  grid=$('.sheet .bodyGrid');grid.append(ink);
+  grid=$('.vFocus')||$('.sheet .bodyGrid');grid.append(ink);
   box.onclick=e=>{const b=e.target.closest('button[data-ink]');if(b&&!b.disabled)choose(b.dataset.ink)};
   observer=new ResizeObserver(paint);observer.observe(grid);sync()
  }
@@ -1258,7 +1259,7 @@ const classroomInk=(()=>{
   observer?.disconnect();observer=null;grid=null;finish();drawing='';strokes=[];
   ink.hidden=true;document.body.classList.remove('drawing')
  }
- return {toolbar,mount,reset,choose}
+ return {toolbar,mount,reset,choose,exportMarks:()=>strokes.slice(-32).map(({hex,marker,points})=>({hex,marker,points:points.filter((_,i)=>!(i%Math.ceil(points.length/100)))})),receiveMarks:marks=>{strokes=marks;sync();paint()}}
 })();
 function clearInk(){classroomInk.reset()}
 
@@ -1268,7 +1269,7 @@ function download(blob,name){
 }
 function report(){
  const s=session(),txt=['PRODRIVE M&J ACADEMY · '+licence(),w('score')+' '+(s.ids.length-mistakes().length)+' / '+s.ids.length,'',
- ...s.ids.map((id,i)=>{const q=byId.get(id);return (i+1)+'. ID '+id+' · '+q.q[state.lang]+'\n'+w('your')+' · '+(s.answers[i]==null?'—':vf(s.answers[i]))+'   '+w('label')+' · '+vf(q.a)+'\n'})];
+ ...s.ids.map((id,i)=>{const q=byId.get(id);return (i+1)+'. '+q.q[state.lang]+'\n'+w('your')+' · '+(s.answers[i]==null?'—':vf(s.answers[i]))+'   '+w('label')+' · '+vf(q.a)+'\n'})];
  download(new Blob(['\uFEFF',txt.join('\r\n')],{type:'text/plain;charset=utf-8'}),'PRODRIVE_'+course+'_Result.txt')
 }
 function goHome(){
@@ -1329,6 +1330,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{
  if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||pop.open||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
+ if(window.studyUI?.key(e))return;
  if(e.key==='Escape'&&drawing){classroomInk.choose('pointer');return}
  if(e.key==='Escape'&&teaching){toggleTeaching();return}
  if(page!=='quiz')return;
@@ -1344,10 +1346,12 @@ let initial=BUNDLE.course||'C';
 const entry=new URLSearchParams(window.location?.search||'');
 
 const entryLang=langs.indexOf(entry.get('lang'));
+window.studyUI?.prepare();
 loadCourse(initial,!student&&entryLang>=0?entryLang:undefined);render();setInterval(tick,1000);tick();
 
 if(!student){
  switch(entry.get('action')){
+ case 'together':window.studyRoom?.start();break;
  case 'progress':page='progress';render();break;
  case 'resume':resumeOrStart();break;case 'audio':voiceDialog();break;
  case 'exam':startExam();break;

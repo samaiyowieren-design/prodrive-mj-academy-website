@@ -1,0 +1,153 @@
+body.vfOn,.phone body.vfOn{background:#031630;color:white;overflow:auto}
+.vfOn #foot,.vfOn [hidden],.vfOn .top{display:none!important}
+body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-height:0;height:auto;margin:0}
+.vStudio{max-width:1550px;margin:auto;padding:0 1.5vw 10px;background:linear-gradient(130deg,#0f385f,#02142a);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.vStudio button{touch-action:manipulation;cursor:pointer;min-width:0}
+.vLine,.vToolsRow,.vRow,.vStatus,.vDock,.vLeft,#vTray,.vFocus,.vLangs,.vBrand,.vFlags,.vBrand a{display:flex;align-items:center}
+.vLine{padding:5px 0;min-height:50px}
+.vLine>b{font-size:clamp(16px,1.55vw,24px);color:#ffdc75;white-space:nowrap;margin:0 14px 0 5px}
+.vLine>span{font-size:17px;font-weight:bold;flex:1;min-width:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vLine button{width:42px;height:40px;border:none;color:white;border-radius:9px;font-size:23px}
+.vLine button:hover,.vLine button[aria-pressed=true],.vLine .vSubmit{background:#ffd667;color:#062043}
+.vLine .vSubmit{font-size:14px;width:auto;padding:0 9px;margin:0 6px}
+.vLine .revStar{color:#ffda61}
+.vToolsRow{margin-left:auto}
+.vLine svg{height:23px;width:23px}
+#vTools{padding:3px 0 7px;text-align:center}
+#classPens{background:white;color:#0b2856}
+.vSpace{flex:auto;display:flex;align-items:stretch}
+.vWork{min-width:0;flex:1;display:flex;flex-direction:column;background:#062141;border:1px solid #6faccf;border-radius:15px;overflow:hidden}
+.vSheet{background:#fff;flex:1;display:flex;flex-direction:column;padding:0 3% 6px;color:#0a1d36;border-radius:12px}
+.vRow{justify-content:space-between}
+.vRow button{height:39px;font-size:17px}
+#vLess,#vMore{width:42px;font:700 29px/1 Arial}
+.vRow button:disabled,.vArrow:disabled{opacity:.52}
+#vNumbers{display:flex;overflow:auto hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:pan-x pinch-zoom;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#vNumbers::-webkit-scrollbar{display:none}
+#vNumbers button{flex:0 0 10%;height:clamp(38px,4.2vw,57px);font-size:clamp(14px,1.7vw,23px);cursor:inherit;min-width:0;scroll-snap-align:start}
+#vNumbers button span{display:grid;place-items:center;width:calc(100% - 5px);height:89%;border:1.6px solid #b6c4d7;border-radius:7px}
+#vNumbers button.vRight span,#vNumbers button.vDone span{background:#078042;color:white;border-color:#037239}
+#vNumbers .vWrong span{background:#bb2944;color:white;border-color:#c53552}
+#vNumbers [aria-current=step] span{border:3px solid #f3b300;box-shadow:0 0 0 1px #ffdb66}
+#vNumbers.vDrag{cursor:grabbing;scroll-snap-type:none}
+.vTrack{margin:5px 2px 0;height:4px;background:#dce7f1;border-radius:6px;overflow:hidden}
+#vThumb{background:#dc9a00;height:100%}
+.vFocus{flex:auto;position:relative;justify-content:center;text-align:center;min-height:145px;padding:12px 0}
+.vFocus #ink{inset:0;width:100%;height:100%;z-index:5}
+.vFocus h2{color:inherit;font:800 clamp(24px,2.52vw,38px)/1.23 Arial,sans-serif;letter-spacing:-.025em;text-decoration:underline;text-underline-offset:.12em;text-decoration-thickness:.07em;margin:0 auto;max-width:31em;overflow-wrap:anywhere}
+.vSign{position:relative;flex:none;width:24%;margin:0 3% 0 0}
+.vSign img{max-width:100%;max-height:24vh;object-fit:contain;background:white}
+.vSign svg{position:absolute;bottom:0;right:0;background:#082043;color:white;width:27px;height:27px;padding:4px;border-radius:50%}
+.vOriginal{display:block;color:#a05404;margin-top:8px}
+.vStatus{justify-content:center;min-height:35px;font-weight:bold}
+.vStatus small{font-size:14px}
+.vFeedback{border-radius:7px;padding:6px 12px;color:#0b672f;background:#e0f9e9}
+.vFeedback svg{margin:0 5px}
+.vBad{color:#a11636;background:#ffedf1}
+.vNight .vSheet{background:#111b26;color:#f8fbff}
+.vNight .vOriginal{color:#ffd457}
+.vWork .academyAd{height:clamp(58px,9vh,89px);border:1.5px solid #f4cb59;border-radius:10px;margin:5px 0 0;grid-template-columns:30% 1fr auto;padding:0}
+.vWork .adVehicle{height:100%;display:block}
+.vWork .adWords{position:static;display:block;padding:0 10px}
+.vWork .adWords small{display:none}
+.vWork .adWords strong{display:block;font-size:clamp(13px,1.45vw,22px)}
+.vDock{background:linear-gradient(160deg,#103f74,#031a38);padding:10px 0}
+.vLeft{position:relative;justify-content:center;width:42%;height:88px;border-right:1px solid #94b5dd}
+.vLeft>button{height:54px;width:54px;border:2px solid white;color:white;border-radius:13px;margin:0 12px;font-size:0}
+.vLeft svg{width:32px;height:32px}
+.vLeft #vHelp svg{fill:currentColor;stroke-width:.7}
+.vLeft #vHelp[aria-expanded=true]{background:#ffd559;color:#082043}
+#vTray{width:min(230px,98%);background:white;bottom:calc(50% + 37px);position:absolute;border-radius:10px;box-shadow:0 3px 14px #0005;color:#09274c;z-index:12;left:50%;transform:translateX(-50%)}
+#vTray:before{content:'';position:absolute;bottom:-6px;left:28%;background:white;width:13px;height:13px;transform:rotate(45deg)}
+#vTray button{width:33.33%;height:55px;z-index:1}
+#vTray button:hover{background:#fff1b7;border-radius:10px}
+#vTray button:first-child svg{fill:#ffce00}
+.vLeft .vSpeaker{border-radius:50%}
+.vChoices{display:grid;grid-template-columns:1fr 1fr;justify-items:center;width:58%;padding:0 10%;gap:8px}
+.vPick i,.vPick span,.vArrow{display:grid;place-items:center;background:white;color:#092855}
+.vPick i{width:clamp(54px,5vw,71px);height:clamp(54px,5vw,71px);font:normal clamp(30px,3vw,40px)/1 Arial;border-radius:5px}
+.vPick span{position:relative;border:2px solid currentColor;width:76%;height:76%;border-radius:50%;background:none}
+.vPick[aria-pressed=true] i{background:#71ed85;box-shadow:inset 0 0 0 2px #15934a}
+.vPick[aria-pressed=true] span{color:transparent;border-color:#18813c}
+.vPick[aria-pressed=true] span:before,.vPick[aria-pressed=true] span:after{content:'';position:absolute;width:112%;height:5px;border-radius:4px;background:#082757;transform:rotate(45deg)}
+.vPick[aria-pressed=true] span:after{transform:rotate(-45deg)}
+.vChoices .vArrow{width:46px;height:46px;border-radius:50%}
+.vArrow svg{width:29px;height:29px;stroke-width:2.6}
+.vChoices button:enabled:hover{box-shadow:0 0 0 3px #ffd65b}
+.vfOn dialog{padding:26px;color:#092547;max-height:90vh;overflow:auto;background:white}
+.vfOn dialog.lightbox{padding:0}
+.vfOn dialog.vExplain{width:min(96vw,790px);font-size:18px}
+.vfOn dialog.vLarge{width:98vw;max-width:98vw}
+#vZoom{display:block;margin:10px auto 0;width:100%;overflow:auto}
+#vZoom img{width:100%;max-width:100%;display:block}
+.vLarge #vZoom img{width:max(100%,1080px);max-width:none}
+#vZoom span{display:block;padding-top:6px}
+.vLangs{flex-wrap:wrap}
+.vLangs button{margin:4px}
+.vBrand{justify-content:space-between;min-height:58px;border-bottom:1px solid #74a8ca}
+.vBrand a{font-size:clamp(15px,2vw,29px);font-weight:900;color:#ffda6c;text-decoration:none}
+.vBrand img{height:clamp(40px,4.4vw,70px);border-radius:50%;margin:4px 12px 4px 0}
+.vFlags button{flex-direction:column;font-size:clamp(12px,1.16vw,18px);margin:0 1.6vw;gap:0;line-height:1.3}
+.vFlags svg{width:clamp(45px,5vw,80px);height:auto}
+.vFlags button[aria-pressed=true]{color:#ffdb59;border-bottom:3px solid}
+@media(max-width:760px){
+.vStudio{padding:0 7px 6px}
+.vBrand{min-height:48px}
+.vBrand a{font-size:12px;max-width:43%;line-height:1.15}
+.vBrand img{height:36px;margin-right:5px}
+.vFlags button{margin:0 4px;font-size:11px}
+.vLine>span{display:none}.vLine{min-height:43px;padding:3px 0}
+.vLine>b{font-size:clamp(12px,3.8vw,16px);white-space:normal;margin:0 3px;line-height:1.14}
+.vLine button{width:34px;height:37px}.vLine .vSubmit{font-size:12px;padding:0 4px;margin:0 2px}
+.vLine #clock{font-size:13px}
+.vSheet{padding:0 8px 4px}
+.vRow button{height:36px;font-size:16px}
+#vNumbers button span{width:calc(100% - 3px);border-radius:5px}
+.vFocus{flex-direction:column;min-height:135px}
+.vFocus h2{font-size:clamp(18px,5.25vw,25px)}
+.vStatus small,.vFeedback{font-size:13px}
+.vFeedback{padding:5px 4px;gap:2px}
+.vSign{width:auto;margin:0 0 10px 0}.vSign img{max-height:17vh;max-width:64vw}
+.vWork .academyAd{grid-template-columns:1fr auto;position:relative;height:clamp(60px,10vh,84px)}
+.vWork .academyAd .adWords{position:absolute;top:3px;left:0;padding:0 4px;max-width:65%;background:#031b3dc9}
+.vWork .academyAd .adVehicle{background-size:cover;background-position:center}
+.vWork .adWords strong{font-size:10px;line-height:1.24}
+.vWork .academyAd a{margin:0 7px;min-height:39px;font-size:13px;padding:0 7px}
+.vWork .academyAd svg{width:19px;height:19px}
+.vLeft{width:47%;height:90px}
+.vLeft>button{width:46px;height:46px;margin:0 6px}
+.vChoices{padding:0 3%;width:53%}
+.vChoices .vArrow{width:44px;height:44px}
+#vTray{bottom:calc(50% + 34px);max-width:96%}
+#vTray button{height:46px}
+#vTray svg{width:25px;height:25px}
+.vfOn dialog{padding:20px 14px}
+.vfOn dialog h2{padding-right:34px}
+}
+#vRoom{width:clamp(265px,24vw,355px);margin-left:10px;border:1px solid #6091b8;border-radius:15px;background:#0c3053;color:#fff;align-self:flex-start;overflow:hidden}
+#rCount{cursor:pointer;font-size:17px;font-weight:bold;padding:13px;color:#ffdc75}
+#rCount.rUnread:after{content:' •';color:#62f689}
+#rBody{padding:0 12px 12px}
+#rList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#rList span{padding:8px 6px;border-radius:7px;background:#1a4771;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+#rPages,.rButtons,#rChat,#rJoin,.rLink{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+#vRoom button{min-height:37px;border:1px solid #8daec5;border-radius:9px;color:white;font-size:15px;padding:4px 10px}
+#vRoom #rShare,#vRoom #rInvite{background:#ffdf79;color:#062043;font-weight:700}
+#rShare,#rVideo{width:100%;margin-top:7px}
+#rExit{background:#821c30}
+#rChat input,#rJoin input,.rLink input{box-sizing:border-box;min-width:0;flex:1;background:white;color:#0b2947;border:1px solid #aebdd0;border-radius:8px;padding:9px 7px;font:16px Arial;margin-right:6px}
+#rStatus{font-size:14px;color:#ffdf79}
+#rLog{max-height:24vh;overflow:auto;overflow-wrap:anywhere;font-size:15px}
+#rLog p{margin:5px 0}
+#rLog b{color:#ffdc75}
+.rModal hr{border:0;border-top:1px solid #afbdd3;margin:18px 0}
+.rModal .rLink,#rJoin{flex-wrap:wrap;justify-content:flex-start}
+#rJoin label,.rLink input{width:100%;display:block;flex-basis:100%}
+#rJoin input{width:100%;margin:6px 0}
+.rModal button.gold,.rModal a{border-radius:8px;font-size:16px;margin-right:8px;padding:10px 12px;margin-top:7px;min-height:40px}
+.rModal a{background:#087843;color:white;text-decoration:none}
+@media(max-width:899px){
+.vConnected .vSpace{flex-direction:column}
+#vRoom{width:100%;order:-1;margin:0 0 5px}
+#rCount{font-size:15px;padding:8px 12px}
+}

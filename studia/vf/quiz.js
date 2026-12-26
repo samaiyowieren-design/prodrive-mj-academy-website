@@ -1,0 +1,156 @@
+'use strict';
+window.studyUI=(()=>{
+ let lastSession,offset=0,pen=false
+ const turn=()=>window.studyRoom?.active
+ const sButton=(act,label,content,cl='',attrs='')=>btn(act,content,cl,'aria-label="'+esc(label)+'" title="'+esc(label)+'" '+attrs)
+ const tg='Italiano|English|Pidgin English'.split('|')
+function ribbons(){
+ return '<div class="vFlags">'+langs.map((code,i)=>{
+ const cloth=code==='en'?
+   '<path fill="#fff" d="M0 0h110v56H0z"/><path fill="#cd1032" d="M50 0h10v56H50z M0 20C42 37 63 -1 110 16v9C63 8 42 46 0 29z"/>':
+   '<path fill="'+(i===0?'#00954e':'#008859')+'" d="M0 0h110v56H0z"/><path fill="white" d="M39 0h34l-8 56H31z"/>'+(i===0?'<path fill="#e91029" d="M73 0h40v56H65z"/>':'');
+ const curve='M2 5C35 29 73 -11 108 7L97 18L105 33C68 12 33 55 2 32L13 20Z';
+ return '<button data-act="phoneLang" data-i="'+i+'" aria-pressed="'+(i===state.lang)+'"><svg aria-hidden="true" viewBox="0 0 110 46" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="flow'+i+'"><path d="'+curve+'"/></clipPath><linearGradient id="silk'+i+'" x1="0%" y1="50%" x2="100%" y2="62%">'+
+ '<stop offset="0" stop-color="#000" stop-opacity=".33"/><stop offset=".23" stop-color="#fff" stop-opacity=".36"/><stop offset=".43" stop-color="#000" stop-opacity=".11"/><stop offset=".62" stop-color="#000" stop-opacity=".22"/><stop offset=".81" stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#000" stop-opacity=".27"/></linearGradient></defs>'+
+ '<g clip-path="url(#flow'+i+')">'+cloth+'<path d="M0 0h110v50H0z" fill="url(#silk'+i+')"/><path d="'+curve+'" stroke="#ffffff70" stroke-width="1.2" fill="none"/></g></svg><span>'+['Italiano','English','Pidgin English'][i]+'</span></button>'
+ }).join('')+'</div>';
+}
+ function prepare(){
+  words.shared='Scheda condivisa|Shared questions|Shared questions'
+  if(!window.prodriveB||BUNDLE.course!=='B')return
+  for(const q of BUNDLE.bank.B.flat()){
+   const row=window.prodriveB[q.id];if(!row)continue
+   q.deck=row.slice(0,3);q.card='b'+q.id+'.webp';q.q=[q.q[0],row[3],row[4]];q.e=row.slice(5,8)
+  }
+  window.prodriveB=null
+ }
+ const decks=new Map(),urls=new Map()
+ async function card(q){
+  if(urls.has(q.id))return urls.get(q.id)
+  const [file,pos,len]=q.deck
+  if(!decks.has(file)){
+   if(decks.size>=4)decks.delete(decks.keys().next().value)
+   decks.set(file,fetch('vf/b'+file+'.bin').then(res=>{if(!res.ok)throw Error();return res.blob()}).catch(e=>{decks.delete(file);throw e}))
+  }
+  const blob=await decks.get(file)
+  if(blob.size<pos+len)throw Error()
+  if(urls.size>35){const old=urls.keys().next().value;URL.revokeObjectURL(urls.get(old));urls.delete(old)}
+  const url=URL.createObjectURL(blob.slice(pos,pos+len,'image/webp'));urls.set(q.id,url);return url
+ }
+ function railUI(s){
+  const rail=$('#vNumbers'),N=s.ids.length,visible=Math.min(10,N),unit=()=>rail.clientWidth/visible
+  let drag=null,block=false
+  const clamp=x=>Math.min(N-visible,Math.max(0,x))
+  const scroll=(i,smooth=true)=>rail.scrollTo({left:clamp(i)*unit(),behavior:smooth&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'auto'})
+  function update(){
+   if(!rail.isConnected||!rail.clientWidth)return
+   const x=clamp(rail.scrollLeft/unit());offset=Math.round(x)
+   $('#vRange').textContent=tr('Domande da '+(offset+1)+' a '+(offset+visible)+'|Questions '+(offset+1)+'–'+(offset+visible)+'|Questions '+(offset+1)+'–'+(offset+visible))
+   $('#vThumb').style.cssText='width:'+100*visible/N+'%;transform:translateX('+100*x/visible+'%)'
+   $('#vLess').disabled=offset===0;$('#vMore').disabled=offset===N-visible
+  }
+  if(lastSession!==s){offset=Math.floor(s.i/10)*10;lastSession=s}
+  if(s.i<offset||s.i>=offset+visible)offset=s.i<offset?s.i:s.i-visible+1
+  rail.onscroll=update;scroll(offset,false);update()
+  $('#vRange').onclick=()=>scroll(Math.floor(s.i/10)*10)
+  $('#vLess').onclick=()=>scroll(offset-visible);$('#vMore').onclick=()=>scroll(offset+visible)
+  rail.onwheel=e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&clamp(offset+Math.sign(e.deltaY))!==offset){e.preventDefault();scroll(offset+3*Math.sign(e.deltaY))}}
+  rail.onpointerdown=e=>{block=false;if(e.pointerType==='mouse'&&e.button===0)drag={x:e.clientX,left:rail.scrollLeft,id:e.pointerId}}
+  rail.onpointermove=e=>{
+   if(!drag||drag.id!==e.pointerId||!(e.buttons&1))return
+   const dx=e.clientX-drag.x
+   if(!block&&Math.abs(dx)<4)return
+   if(!block){rail.setPointerCapture(e.pointerId);rail.classList.add('vDrag');block=true}
+   rail.scrollLeft=drag.left-dx
+  }
+  rail.onpointerup=rail.onpointercancel=rail.onlostpointercapture=()=>{if(!drag)return;drag=null;rail.classList.remove('vDrag');if(block)scroll(Math.round(rail.scrollLeft/unit()))}
+  rail.addEventListener('click',e=>{if(block&&e.detail){e.preventDefault();e.stopPropagation()}},true)
+ }
+ function menu(on){
+  const tray=$('#vTray');if(!tray)return
+  tray.hidden=!on;$('#vHelp').setAttribute('aria-expanded',String(on))
+ }
+ function key(e){
+  if(page!=='quiz')return false
+  if(e.key==='Escape'&&!$('#vTray')?.hidden){menu(false);return true}
+  if(turn()&&window.studyRoom.follow&&['arrowleft','arrowright'].includes(e.key.toLowerCase())){e.preventDefault();return true}
+  return false
+ }
+ const iconLang='<svg viewBox="0 0 28 28" stroke="currentColor" fill="white" stroke-width="1.8"><rect x="11" y="11" width="16" height="16" rx="3"/><rect x="1" y="1" width="16" height="16" rx="3"/><path d="M4 6h10M9 4v2m3 0q-1 5-7 8m1-7q1 4 7 7M16 24l4-9 4 9m-6-3h4" fill="none"/></svg>'
+ const iconList='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6"><path d="M3 6h2m2 0h14M3 12h2m2 0h14M3 18h2m2 0h14"/></svg>'
+ function explain(){
+  if(cue())return toast(w('examFormat')+' · '+w('edit'))
+  if(!canShow())return toast(w('answerFirst'))
+  const q=getQ(),lang=state.lang,has=q.card||q.sign,e=q.e[lang]||q.e[0],x=q.x?.[lang]
+  const note=tr('Scheda illustrata non ancora disponibile.|Illustration not yet available.|Picture never ready yet.')
+  const photo=has?'<button id="vZoom" aria-label="'+w('zoom')+'"><img id="vCard" alt="'+w(q.card?'card':'sign')+'"><span>'+ic('zoom')+' '+w('zoom')+'</span></button>':''
+  openDialog('<h2>'+w('explain')+'</h2><strong>'+w('label')+' · '+vf(q.a)+'</strong>'+ (e?'<p>'+esc(e)+'</p>'+btn('whyRead',ic('sound')+w('read'),'outline','id="whyRead"'):'')+(x?'<details><summary>'+w('example')+'</summary>'+esc(x)+'</details>':'')+photo+'<p id="vMissing">'+(!q.card?note:'')+'</p>','vExplain')
+  if(!has)return
+  const img=$('#vCard')
+  const fallback=()=>{if(img!==$('#vCard'))return;img.onerror=null;$('#vMissing').textContent=note;if(q.sign)img.src=art(q.sign);else $('#vZoom').hidden=true}
+  img.onerror=fallback
+  ;(q.card?visiblePic(q):Promise.resolve(art(q.sign))).then(src=>{if(!src)fallback();else img.src=src}).catch(fallback)
+  $('#vZoom').onclick=()=>{const big=pop.classList.toggle('vLarge');$('#vZoom span').textContent=big?tr('Riduci|Reduce|Reduce'):w('zoom');if(big)$('#vZoom').scrollIntoView({block:'nearest'})}
+ }
+ function language(){
+  openDialog('<h2>'+tr('Lingua|Language|Language')+'</h2><div class="vLangs">'+tg.map((name,i)=>btn('phoneLang',name,state.lang===i?'gold':'outline','data-i="'+i+'" aria-pressed="'+(i===state.lang)+'"')).join('')+'</div><p>'+esc(getQ().q[0])+'</p>'+btn('phoneVoice',ic('sound')+voiceTitle(),'outline'),'vLang')
+ }
+ document.addEventListener('click',e=>{
+  if(page!=='quiz')return
+  const b=e.target.closest('[data-act]'),a=b?.dataset.act
+  if(a==='vHelp'){menu($('#vTray').hidden);return}
+  menu(false)
+  if(a==='vLight')explain()
+  if(a==='vLang')language()
+  if(a==='vTopic')choose(getQ().t)
+  if(a==='vPen'){pen=!pen;$('#vTools').hidden=!pen;classroomInk.choose(pen?'pen':'pointer');b.setAttribute('aria-pressed',String(pen))}
+  if(a==='vShare')window.studyRoom?.start()
+  if(a==='vDark'){state.night=!state.night;save();render(false)}
+  if(a==='vReturn')window.studyRoom?.leave()
+ },true)
+ function renderQuiz(){
+  const s=session(),q=getQ(),i=s.i,n=s.ids.length,ans=s.answers[i],answered=chosen(s,i),good=q.a===ans,locked=s.finished||answered&&!cue(),show=canShow(),live=turn()
+  const follow=live&&studyRoom.follow
+  const chooseBtn=v=>sButton(v?'yes':'no',vf(v),'<i><span>'+(v?'V':'F')+'</span></i>','vPick','aria-pressed="'+(ans===v)+'" '+(locked?'disabled':''))
+  const nav=(act,label,sym,off)=>sButton(act,label,ic(sym),'vArrow',off?'disabled':'')
+  const numbers=s.ids.map((id,j)=>{
+   const status=chosen(s,j)?cue()?'vDone':s.answers[j]===byId.get(id).a?'vRight':'vWrong':s.finished?'vWrong':''
+   return btn('jump','<span>'+(j+1)+'</span>',status,'data-i="'+j+'" '+(i===j?'aria-current="step"':'')+(follow?' disabled':''))
+  }).join('')
+  const sign=q.sign?sButton('sign',w('sign'),picture(art(q.sign),w('sign'))+ic('zoom'),'vSign'):''
+  const note=state.lang&&q.q[0]===q.q[state.lang]?'<small class="vOriginal">Italiano · '+tr('Testo originale|Original wording|Original question')+'</small>':''
+  const notice=show?'<button class="vFeedback '+(good?'vOK':'vBad')+'" data-act="vLight">'+ic(good?'check':'x')+' '+w(!answered?'skipped':good?'good':'wrong')+' · '+vf(q.a)+' '+ic('bulb')+' '+w('explain')+'</button>':''
+  const help=tr('Aiuto|Help|Help')
+  const tray='<div id="vTray" hidden>'+sButton('vLight',w('explain'),ic('bulb'))+sButton('vTopic',w('topics')+' · '+title(q.t),iconList)+sButton('vLang',tr('Lingua|Language|Language'),iconLang)+'</div>'
+  const actions=sButton('vHelp',help,ic('grid'),'','id="vHelp" aria-expanded="false" aria-controls="vTray"')+sButton('speak',w('read'),ic('sound'),'vSpeaker','id="read"')
+  const timer=cue()&&s.deadline?'<b id="clock">'+clock(s)+'</b>':''
+  const next=cue()&&i===n-1?'submit':'next'
+  const titleBar=cue()?w('exam'):current==='mix'?w('mix'):w('practice')
+  const liveBtn=live||cue()||s.finished?'':sButton('vShare',tr('Studia insieme|Study together|Study together'),ic('share'),'vInvite')
+  const prevRoom=$('#vRoom')
+  root.innerHTML=`<section class="vStudio ${live?'vConnected':''} ${state.night?'vNight':''}">
+   <div class="vBrand"><a href="../index.html"><img src="assets/logo.jpg" alt="">PRODRIVE M&amp;J ACADEMY</a>${ribbons()}</div><div class="vLine">${sButton(live?'vReturn':'home',live?tr('Esci|Leave|Comot'):w('topics'),ic('back'))}<b>${esc(licence())}</b><span>${esc(title(q.t))}</span>
+    <div class="vToolsRow">${timer}${cue()?btn('submit',w('submit'),'vSubmit'):''}${liveBtn}${starBtn(q.id)}${sButton('vDark',tr('Contrasto|Contrast|Contrast'),'◐')}${sButton('vPen',w('pen'),ic('pen'),'','aria-pressed="'+pen+'"')}</div>
+   </div>
+   <div id="vTools" ${pen?'':'hidden'}>${classroomInk.toolbar()}</div>
+   <div class="vSpace"><div class="vWork">
+   <div class="vSheet"><div class="vRow"><button id="vLess" aria-label="−10">‹</button><button id="vRange"></button><button id="vMore" aria-label="+10">›</button></div>
+   <div id="vNumbers">${numbers}</div><div class="vTrack"><div id="vThumb"></div></div>
+   <div class="vFocus">${sign}<div><h2 aria-live="polite">${esc(q.q[state.lang])}</h2>${note}</div></div>
+   <div class="vStatus">${notice||'<small>'+esc(titleBar)+' · '+count(s)+' / '+n+'</small>'}${saved?'':'<small>'+w('noStore')+'</small>'}</div></div>
+   ${academyAd()}
+   <div class="vDock"><div class="vLeft">${tray}${actions}</div><div class="vChoices">${chooseBtn(true)}${chooseBtn(false)}${nav('prev',w('previous'),'back',!i||follow)}${nav(next,w(next==='submit'?'submit':!cue()&&count(s)===n?'result':'next'),'arrow',follow)}</div></div>
+   </div></div></section>`
+  classroomInk.mount()
+  if(pen)classroomInk.choose('pen')
+  if(live)studyRoom.mount(prevRoom)
+  railUI(s)
+ }
+ function draw(){
+  window.studyRoom?.check()
+  if(page!=='quiz'||teaching||student){pen=false;document.body.classList.remove('vfOn');return false}
+  document.body.classList.add('vfOn')
+  renderQuiz();return true
+ }
+ return {prepare,render:draw,card,key}
+})()
