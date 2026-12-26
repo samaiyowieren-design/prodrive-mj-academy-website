@@ -103,7 +103,7 @@ window.studyRoom=(()=>{
   if(fromLink&&host){begin('shared',ids,true);history.replaceState(null,'',location.pathname);return}
   const create=tr('Crea gruppo|Create group|Create group'),request=tr('Chiedi di entrare|Ask to join|Ask to join')
   const intro=host?tr('Crea il gruppo, poi manda il link su WhatsApp. Decidi tu chi entra.|Create the group, then send the link on WhatsApp. You choose who joins.|Create group, send link for WhatsApp. Na you go choose who go enter.'):tr('Inserisci il tuo nome. Chi ha creato il gruppo deve accettarti.|Enter your name. The host needs to accept your request.|Enter your name. The host go accept your request.')
-  const notice=host?tr('Il gruppo vedrà le tue risposte e spiegazioni.|The group will see your answers and explanations.|Everyone go see your answers and explanations.'):tr('Seguirai le domande, le risposte e le spiegazioni di chi guida.|You’ll follow the host’s questions, answers and explanations.|You go see the host questions, answers and explanations.')
+  const notice=host?tr('Il gruppo vedrà le tue risposte e spiegazioni.|The group will see your answers and explanations.|Everyone go see your answers and explanations.'):tr('Solo chi guida controlla il quiz, le immagini e la lettura. Puoi usare la chat.|Only the host controls the quiz, images and read-aloud. You can chat.|Na only the host fit control quiz, pictures and reading. You fit chat.')
   openDialog('<h2>'+title()+' · '+esc(licence())+'</h2><p>'+intro+' '+notice+'</p><form id="rJoin"><label>'+tr('Soprannome|Nickname|Nickname')+'<input autocomplete="off" maxlength="24" required id="rName"></label><button class="gold" type="submit">'+(host?create:request)+'</button></form><p id="rInfo" aria-live="polite"></p><button id="rRoomClose" class="outline" hidden>'+tr('Annulla|Cancel|Cancel')+'</button>'+(host?'<details id="rPractice"><summary>'+tr('Solo esercizi, senza gruppo|Questions only, no group|Questions only, no group')+'</summary>'+invite(seed?location.origin+'/g/#'+course+'.s.'+seed:original(ids))+'</details>':''),'rModal')
   if(host)copy()
   $('#rRoomClose').onclick=()=>{if(room)sendCancel(room);pop.close()}
@@ -479,7 +479,7 @@ window.studyRoom=(()=>{
  function roster(r){
   if(!$('#vRoom'))return
   $('#rInvite').innerHTML=ic('share')+inviting()
-  $('.rTop b').textContent=r.host?tr('Gestisci gruppo|Group host|You be host'):r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name:tr('In gruppo|Joined|You don join')
+  $('.rTop b').textContent=r.host?tr('Gestisci gruppo|Group host|You be host'):r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name+' · '+tr('Solo visione|View only|Watch only'):tr('In gruppo|Joined|You don join')
   $('#rExit').textContent=tr('Esci|Leave|Comot')
   $('#rNet').textContent=r.notice||''
   const list=[...r.people],count=list.length
@@ -502,7 +502,7 @@ window.studyRoom=(()=>{
   const el=old||document.createElement('aside');el.id='vRoom'
   $('.vSpace').append(el)
   if(!old){
-   el.innerHTML='<div class="rTop"><b></b><button id="rInvite"></button></div><p id="rNet" class="rNet" role="status"></p><details id="rDetail" '+(innerWidth>=900?'open':'')+'><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><button id="rShare" hidden></button><video controls autoplay playsinline id="rVideo" hidden></video><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
+   el.innerHTML='<div class="rTop"><b></b><button id="rInvite"></button></div><span id="rReading" role="status" hidden></span><p id="rNet" class="rNet" role="status"></p><details id="rDetail" '+(innerWidth>=900?'open':'')+'><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><button id="rShare" hidden></button><video controls autoplay playsinline id="rVideo" hidden></video><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
    $('#rInvite').onclick=()=>showLink(r);$('#rInvite').hidden=!r.host
    $('#rExit').onclick=leave
    $('#rShare').onclick=()=>media(r)

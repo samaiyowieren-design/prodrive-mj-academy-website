@@ -197,3 +197,20 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 .vReviewGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}
 .vReviewGrid button{min-height:44px;background:#087442;color:white;font-size:18px;border-radius:8px;opacity:1}
 .vReviewGrid .miss{background:#a3213c}
+
+/* The host drives the lesson. Keep shared answers and signs at full contrast. */
+.vViewer .vStudio button:disabled,.vViewer dialog button:disabled,.vViewer dialog summary{cursor:default}
+.vViewer .vSign:disabled,.vViewer #vZoom:disabled,.vViewer .vFeedback:disabled{opacity:1;color:inherit}
+.vViewer .vFeedback.vOK:disabled{color:#075c31}
+.vViewer .vFeedback.vBad:disabled{color:#891d35}
+.vViewer .vSign svg,.vViewer #vZoom span{display:none}
+.vViewer .vSign,.vViewer #vZoom,.vViewer dialog img,.vViewer .lightbox{
+ touch-action:pan-y;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+.vViewer .vSign img,.vViewer dialog img{-webkit-user-drag:none;pointer-events:none}
+.vViewer #vZoom{overflow:hidden}
+.vViewer .vLeft>button:disabled,.vViewer .vToolsRow button:disabled,.vViewer #whyRead{opacity:.55}
+.vViewer .vLeft #vHelp[aria-expanded=true]{opacity:1}
+.vViewer dialog .vLeaveLesson{display:block;width:fit-content;margin:16px auto 4px;min-height:42px;padding:8px 18px;font:600 15px system-ui;color:#fff;background:#102e52;border:1px solid #879db6;border-radius:10px}
+.vViewer dialog.lightbox img{max-height:calc(90vh - 74px)}
+.vViewer dialog :focus:not(:focus-visible){outline:none}
+#rReading{display:block;color:#ffdc75;font-size:14px;padding:0 10px 6px}

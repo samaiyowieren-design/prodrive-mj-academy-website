@@ -40,6 +40,28 @@ function ribbons(){
  // Describe quiz controls only. Never copy page HTML, chat drafts, invitations or
  // admission dialogs. Each browser uses its own course data and image renderer.
  const liveView=()=>window.studyRoom?.view
+ const following=()=>!!window.studyRoom?.follow
+ // Lock the lesson, not the surrounding room. Chat, leaving, and optional
+ // viewing of a host's desktop stream are local participant controls.
+ function lockQuiz(){
+  for(const b of root.querySelectorAll('.vWork button,.vToolsRow button,.vFlags button,#vTools button'))b.disabled=true
+ }
+ function lockDialog(){
+  pop.querySelector('.close')?.remove()
+  for(const b of pop.querySelectorAll('button'))b.disabled=true
+  for(const summary of pop.querySelectorAll('summary')){
+   summary.tabIndex=-1;summary.setAttribute('aria-disabled','true')
+  }
+  const exit=document.createElement('button')
+  exit.type='button';exit.className='vLeaveLesson'
+  exit.textContent=tr('Esci dal gruppo|Leave group|Leave group')
+  exit.onclick=()=>studyRoom.leave()
+  pop.append(exit)
+  const heading=pop.querySelector('h2,img')
+  if(heading){heading.tabIndex=-1;heading.setAttribute('autofocus','')}
+ }
+ function block(e){e.preventDefault();e.stopImmediatePropagation()}
+
  const changed=()=>window.studyRoom?.changed()
  const ratio=(n,d)=>d>0?Math.round(1000*Math.max(0,Math.min(1,n/d))):0
  function panel(){
@@ -56,7 +78,7 @@ function ribbons(){
   if(!rail||!work||page!=='quiz')return null
   const cells=rail.scrollLeft*Math.min(s.ids.length,10)/(rail.clientWidth||1)
   const codes=s.ids.map((_,j)=>s.answers[j]===true?'V':s.answers[j]===false?'F':'-').join('')
-  return {codes,lang:state.lang,night:!!state.night,x:Math.round(cells*1000),from:offset,
+  return {codes,reading:activeRead==='read'||activeRead==='whyRead',lang:state.lang,night:!!state.night,x:Math.round(cells*1000),from:offset,
    tray:!$('#vTray').hidden,kind,big:kind==='why'&&pop.classList.contains('vLarge'),
    example:kind==='why'&&!!pop.querySelector('details')?.open,
    y:kind?ratio(pop.scrollTop,pop.scrollHeight-pop.clientHeight):0,
@@ -82,7 +104,12 @@ function ribbons(){
  function reflect(v,prev){
   if(!v||v!==liveView()||!$('#vNumbers'))return
   $('#vNumbers').followHost?.(v)
-  if(v.tray||prev?.tray)menu(v.tray)
+  menu(!!v.tray)
+  const badge=$('#rReading')
+  if(badge){
+   badge.hidden=!v.reading
+   badge.textContent=v.reading?tr('Lettura in corso|Host reading aloud|Host dey read am'):''
+  }
   $('#vTools').hidden=!v.tools
   $('[data-act=vPen]').setAttribute('aria-pressed',String(!!v.tools))
   for(const b of document.querySelectorAll('#classPens button')){
@@ -97,7 +124,7 @@ function ribbons(){
     if(v.kind==='language')language()
     if(v.kind==='topic')choose(getQ().t)
     if(v.kind==='review')reviewGroup()
-    if(v.kind==='sign'||v.kind==='photo')zoom(v.kind==='sign')
+    if(v.kind==='sign'||v.kind==='photo')zoom(v.kind==='sign',v)
    }
    if(v.kind==='why'){
     const details=pop.querySelector('details')
@@ -134,6 +161,12 @@ function ribbons(){
   },true)
   document.addEventListener('click',changed,true)
   document.addEventListener('toggle',changed,true)
+  pop.addEventListener('cancel',e=>{if(following())block(e)})
+  for(const event of ['dragstart','contextmenu','dblclick']){
+   document.addEventListener(event,e=>{
+    if(following()&&e.target.closest('.vSign,#vZoom,dialog img,.lightbox'))block(e)
+   },true)
+  }
   pop.addEventListener('load',refresh,true)
   pop.addEventListener('close',changed)
   new MutationObserver(changed).observe(pop,{attributes:true,attributeFilter:['class','open'],childList:true})
@@ -150,10 +183,11 @@ function ribbons(){
    $('#vThumb').style.cssText='width:'+100*visible/N+'%;transform:translateX('+100*x/visible+'%)'
    $('#vLess').disabled=!!v||offset===0;$('#vMore').disabled=!!v||offset===N-visible;changed()
   }
-  if(liveView()){
+  if(following()){
    rail.classList.add('vFollowing')
    rail.followHost=v=>{scroll(v.x/1000,false);update()}
-   rail.followHost(liveView());$('#vRange').disabled=true
+   if(liveView())rail.followHost(liveView());else {scroll(Math.floor(s.i/10)*10,false);update()}
+   $('#vRange').disabled=true
    return
   }
   rail.realign=()=>{scroll(offset,false);update()}
@@ -180,14 +214,18 @@ function ribbons(){
  }
  function key(e){
   if(page!=='quiz')return false
+  if(following()){
+   if(['v','f','z','arrowleft','arrowright','escape'].includes(e.key.toLowerCase()))e.preventDefault()
+   return true
+  }
   if(e.key==='Escape'&&!$('#vTray')?.hidden){menu(false);return true}
-  if(turn()&&window.studyRoom.follow&&['arrowleft','arrowright'].includes(e.key.toLowerCase())){e.preventDefault();return true}
   return false
  }
  const iconLang='<svg viewBox="0 0 28 28" stroke="currentColor" fill="white" stroke-width="1.8"><rect x="11" y="11" width="16" height="16" rx="3"/><rect x="1" y="1" width="16" height="16" rx="3"/><path d="M4 6h10M9 4v2m3 0q-1 5-7 8m1-7q1 4 7 7M16 24l4-9 4 9m-6-3h4" fill="none"/></svg>'
  const iconList='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6"><path d="M3 6h2m2 0h14M3 12h2m2 0h14M3 18h2m2 0h14"/></svg>'
  function explain(){
   if(cue())return toast(w('examFormat')+' · '+w('edit'))
+  if(following()&&liveView()?.kind!=='why')return
   if(!canShow())return toast(w('answerFirst'))
   const q=getQ(),lang=state.lang,has=q.card||q.sign,e=q.e[lang]||q.e[0],x=q.x?.[lang]
   const note=tr('Scheda illustrata non ancora disponibile.|Illustration not yet available.|Picture never ready yet.')
@@ -198,7 +236,7 @@ function ribbons(){
   const fallback=()=>{if(img!==$('#vCard'))return;img.onerror=null;$('#vMissing').textContent=note;if(q.sign)img.src=art(q.sign);else $('#vZoom').hidden=true}
   img.onerror=fallback
   ;(q.card?visiblePic(q):Promise.resolve(art(q.sign))).then(src=>{if(!src)fallback();else img.src=src}).catch(fallback)
-  $('#vZoom').onclick=resizePhoto
+  if(!following())$('#vZoom').onclick=resizePhoto
  }
  function language(){
   openDialog('<h2>'+tr('Lingua|Language|Language')+'</h2><div class="vLangs">'+tg.map((name,i)=>btn('phoneLang',name,state.lang===i?'gold':'outline','data-i="'+i+'" aria-pressed="'+(i===state.lang)+'"')).join('')+'</div><p>'+esc(getQ().q[0])+'</p>'+btn('phoneVoice',ic('sound')+voiceTitle(),'outline'),'vLang')
@@ -206,9 +244,11 @@ function ribbons(){
  document.addEventListener('click',e=>{
   if(page!=='quiz')return
   const b=e.target.closest('[data-act]'),a=b?.dataset.act
-  if(liveView()&&['set','phoneLang','vDark','vPen'].includes(a)){
-   e.preventDefault();e.stopImmediatePropagation()
-   toast(tr('Segui chi guida il gruppo|Following the host|You dey follow the host'));return
+  if(following()){
+   if(a==='vReturn'){block(e);studyRoom.leave();return}
+   if(e.target.closest('#vRoom,.vLeaveLesson'))return
+   if(a||pop.contains(e.target)||e.target.closest('.vWork button,#vTools,.vFlags,.vToolsRow'))block(e)
+   return
   }
   if(turn()&&a==='set'&&!studyRoom.follow){
    e.preventDefault();e.stopImmediatePropagation()
@@ -227,7 +267,7 @@ function ribbons(){
  },true)
  function renderQuiz(){
   const view=liveView(),own=session()
-  const s=view?{...own,answers:{...own.answers,...view.answers}}:own
+  const s=view?{...own,answers:view.answers}:own
   const q=getQ(),i=s.i,n=s.ids.length,ans=s.answers[i],answered=chosen(s,i),good=q.a===ans,locked=s.finished||answered&&!cue(),show=canShow(),live=turn()
   const follow=live&&studyRoom.follow
   const chooseBtn=v=>sButton(v?'yes':'no',vf(v),'<i><span>'+(v?'V':'F')+'</span></i>','vPick','aria-pressed="'+(ans===v)+'" '+(locked?'disabled':''))
@@ -261,16 +301,18 @@ function ribbons(){
    <div class="vDock"><div class="vLeft">${tray}${actions}</div><div class="vChoices">${chooseBtn(true)}${chooseBtn(false)}${nav('prev',w('previous'),'back',!i||follow)}${nav(next,w(next==='submit'?'submit':!cue()&&count(s)===n?'result':'next'),'arrow',follow)}</div></div>
    </div></div></section>`
   classroomInk.mount()
-  if(pen&&!view)classroomInk.choose('pen',true)
+  if(pen&&!follow)classroomInk.choose('pen',true)
   railUI(s)
+  if(follow)lockQuiz()
   if(live)studyRoom.mount(prevRoom)
   if(view)reflect(view,view)
  }
  function draw(){
   window.studyRoom?.check()
+  document.body.classList.toggle('vViewer',following())
   if(page!=='quiz'||teaching||student){pen=false;document.body.classList.remove('vfOn');return false}
   document.body.classList.add('vfOn')
   renderQuiz();return true
  }
- return {prepare,render:draw,card,key,capture,decode,reflect,reviewGroup}
+ return {prepare,render:draw,card,key,capture,decode,reflect,reviewGroup,lockDialog}
 })()

@@ -463,13 +463,13 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
  .courseP .academyAd,.courseQP .academyAd{--vehicle:url('v3/coach.webp')}.courseQ .academyAd,.courseM .academyAd,.courseQM .academyAd{--vehicle:url('assets/topic_07.webp')}
  .sheet .academyAd .adVehicle{background-size:cover}.courseB .sheet .adVehicle{background-image:url('collection/covers.png');background-size:200% 310%;background-position:0 10%}
  @media(max-width:730px){.hero .scene{width:100%;height:65%}.heroContent{max-width:100%}}
- </style><link rel="stylesheet" href="vf/quiz.css?v=3"></head>
+ </style><link rel="stylesheet" href="vf/quiz.css?v=4"></head>
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-B.js"></script><script src="vf/b-data.js"></script><script src="vf/quiz.js?v=3"></script><script src="vf/room.js?v=3"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-B.js"></script><script src="vf/b-data.js"></script><script src="vf/quiz.js?v=4"></script><script src="vf/room.js?v=4"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -575,6 +575,7 @@ function progress(){
 }
 function openDialog(html,cl=''){
  pop.className=cl;pop.innerHTML=btn('close',ic('x'),'close','aria-label="'+w('close')+'"')+html;
+ if(window.studyRoom?.follow)studyUI.lockDialog();
  pop.showModal();pop.scrollTop=0
 }
 
@@ -934,7 +935,7 @@ function quiz(){
 }
 function answer(v){
  const s=session(),q=getQ(),i=s.i;
- if(window.studyRoom?.revealed||s.finished||chosen(s,i)&&!cue()||v===null&&(s.exam||student||!teaching))return;
+ if(window.studyRoom?.follow||s.finished||chosen(s,i)&&!cue()||v===null&&(s.exam||student||!teaching))return;
  if(cue()&&s.deadline&&!remaining(s))return finish(true);
  s.answers[i]=v;if(!s.exam&&v!==null)state.log[q.id]=v;
  hidden=false;save();
@@ -1052,7 +1053,7 @@ function endRead(){
  clearTimeout(pauseID);
  const el=activeRead&&$('#'+activeRead);
  if(el)el.innerHTML=ic('sound')+(el.classList.contains('vSpeaker')?'':activeRead==='preview'?testLabel():w('read'));
- activeRead='';utterance=null;speaking=false
+ activeRead='';utterance=null;speaking=false;window.studyRoom?.changed()
 }
 function stopAudio(){
  playToken++;
@@ -1074,6 +1075,7 @@ function speechParts(message){
  return parts
 }
 function speak(id='read'){
+ if(window.studyRoom?.follow)return;
  if(activeRead===id){stopAudio();return}
  if(id!=='preview'&&(page!=='quiz'||id==='whyRead'&&!canShow()))return;
  clearSample();const switching=speaking;
@@ -1084,7 +1086,7 @@ function speak(id='read'){
  const sample=tr('Benvenuti in aula. Oggi studiamo insieme i segnali stradali.|Welcome to class. Today we will study road signs together.|Welcome to class. Today we go learn about road signs together.');
  const msg=id==='preview'?sample:getQ()[id==='whyRead'?'e':'q'][state.lang];
  const parts=[msg],token=playToken,rate=voicePref().rate;
- activeRead=id;speaking=true;$('#'+id).innerHTML=ic('sound')+(id==='read'&&window.studyUI?'':w('stop'));
+ activeRead=id;speaking=true;window.studyRoom?.changed();$('#'+id).innerHTML=ic('sound')+(id==='read'&&window.studyUI?'':w('stop'));
  const fail=()=>{
   if(playToken!==token)return;
   endRead();
@@ -1109,13 +1111,13 @@ pop.onclose=()=>{clearSample();if(activeRead==='preview')stopAudio()};
 window.addEventListener('pagehide',stopAudio);
 
 function closeZoomIfNeeded(){if(pop.open&&pop.className==='lightbox')pop.close()}
-async function zoom(signOnly=false){
- if(page!=='quiz')return;
+async function zoom(signOnly=false,view=null){
+ if(page!=='quiz'||window.studyRoom?.follow&&(!view||view!==studyRoom.view||view.kind!==(signOnly?'sign':'photo')))return;
  const q=getQ(),sign=signOnly||!canShow()||!q.card;
  if(sign&&!q.sign)return;
  try{
   const src=sign?art(q.sign):await visiblePic(q);
-  if(page==='quiz'&&getQ()===q&&!pop.open&&(sign||canShow()))openDialog(picture(src,w(sign?'sign':'card'),sign?'sign':'contain'),'lightbox')
+  if(page==='quiz'&&getQ()===q&&!pop.open&&(sign||canShow())&&(!view||studyRoom.view?.kind===view.kind))openDialog(picture(src,w(sign?'sign':'card'),sign?'sign':'contain'),'lightbox')
  }catch{toast(w('packError'))}
 }
 // The canvas covers the question, explanations and illustration only.
