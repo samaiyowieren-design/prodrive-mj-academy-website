@@ -3,14 +3,64 @@
 // The invitation fragment stays in the browser. No teacher credentials are used.
 window.studyRoom=(()=>{
  const title=()=>tr('Studia insieme|Study together|Study together')
- const retry=()=>tr('Gruppo non disponibile. Puoi usare la stessa scheda in autonomia.|Room unavailable. You can practise the same questions on your own.|Room no connect. You fit practise the same questions yourself.')
  const project='sdwhproxgfejszlgawpx.supabase.co'
  const hex=b=>Array.from(new Uint8Array(b),n=>n.toString(16).padStart(2,'0')).join('')
  const random=n=>crypto.getRandomValues(new Uint8Array(n))
  const enc=new TextEncoder(),dec=new TextDecoder()
  let room=null
  const valid=ids=>Array.isArray(ids)&&ids.length>0&&ids.length<=40&&ids.every(id=>Number.isSafeInteger(id)&&byId.has(id))
- const link=(ids,secret='')=>location.origin+location.pathname+'?action=together#'+(secret?'room='+secret+'&':'')+'set='+ids.join('.')
+ const pack=b=>{let s='';for(const n of new Uint8Array(b))s+=String.fromCharCode(n);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+ const unpack=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))
+ const shortLink=r=>location.origin+'/g/#'+course+'.'+r.token
+ const original=ids=>location.origin+location.pathname+'?action=together#set='+ids.join('.')
+ // A short seed is enough for the separate, unsynchronised mixed exercise.
+ // A deliberately chosen set still uses its exact IDs for independent practice.
+ function practice(seed){
+  const pool=Array.from(byId.keys()).sort((a,b)=>a-b)
+  let n=parseInt(seed,16)>>>0
+  for(let i=0;i<Math.min(40,pool.length);i++){
+   n=(Math.imul(n,1664525)+1013904223)>>>0
+   const j=i+Math.floor(n/4294967296*(pool.length-i))
+   const id=pool[i];pool[i]=pool[j];pool[j]=id
+  }
+  return pool.slice(0,40)
+ }
+ const roomId=/^[A-Za-z0-9_-]{22}$/
+ const publicId=/^[A-Za-z0-9_-]{87}$/
+ const isID=id=>typeof id==='string'&&/^[a-f0-9]{24}$/.test(id)
+ const named=s=>typeof s==='string'&&s.trim().length>0&&s.length<=24
+ const reconnectText=()=>tr('Riconnessione in corso… Resta qui. Il link non cambia.|Reconnecting… Stay here. The link stays the same.|We dey reconnect. Stay here, na the same link.')
+ const readyText=()=>tr('Richiesta inviata. Attendi che chi ha creato il gruppo ti accetti.|Request sent. Wait for the host to accept you.|Request don go. Wait make the host accept you.')
+ const seekingText=()=>tr('Cerco il gruppo. Chiedi a chi lo ha creato di tornare su PRODRIVE. Riprovo automaticamente.|Looking for the group. Ask the host to return to PRODRIVE. Retrying automatically.|We dey find the group. Tell the host to come back to PRODRIVE. We go try again.')
+ const retry=()=>tr('Impossibile avviare il gruppo. Apri il link completo in Chrome o Safari e riprova.|Could not start. Open the full link in Chrome or Safari and retry.|Open the full link for Chrome or Safari and try again.')
+ const inviting=()=>tr('Invita|Invite|Invite')
+ const cacheKey=()=> 'pd.room.2.'+course
+ function persist(r){
+  if(!r.host||!r.started||!r.identity)return
+  try{sessionStorage.setItem(cacheKey(),JSON.stringify({name:r.name,ids:r.ids,idx:r.idx,identity:r.identity,token:r.token,secret:r.secret,seq:r.seq,allowed:[...r.allowed],denied:[...r.denied],until:Date.now()+10800000}))}catch{}
+ }
+ function recover(token){
+  try{
+   const data=JSON.parse(sessionStorage.getItem(cacheKey()))
+   if(data?.token===token&&data.until>Date.now()&&valid(data.ids)&&named(data.name))return data
+  }catch{}
+ }
+ let sound
+ function enableSound(){
+  try{
+   sound=sound||new (window.AudioContext||window.webkitAudioContext)()
+   sound.resume().catch(()=>{})
+  }catch{}
+ }
+ function ring(){
+  try{
+   if(sound?.state!=='running')return
+   const o=sound.createOscillator(),v=sound.createGain(),now=sound.currentTime
+   o.frequency.setValueAtTime(660,now);o.frequency.setValueAtTime(880,now+.12)
+   v.gain.setValueAtTime(0,now);v.gain.linearRampToValueAtTime(.052,now+.02);v.gain.exponentialRampToValueAtTime(.001,now+.38)
+   o.connect(v);v.connect(sound.destination);o.start();o.stop(now+.4)
+  }catch{}
+ }
  function invite(url){
   return '<div class="rLink"><input aria-label="Link" readonly value="'+esc(url)+'"><button class="gold" type="button" id="rCopy">'+tr('Copia link|Copy link|Copy link')+'</button><a rel="noopener noreferrer" target="_blank" href="https://wa.me/?text='+encodeURIComponent('PRODRIVE M&J Academy · '+licence()+'\n'+url)+'">WhatsApp</a></div>'
  }
@@ -28,116 +78,308 @@ window.studyRoom=(()=>{
   }
  }
  function showLink(r){
-  openDialog('<h2>'+title()+' · '+esc(licence())+'</h2><p>'+tr('Invita i compagni. Tieni aperta questa pagina e cambia domanda con le frecce.|Invite classmates. Keep this page open and use the arrows to lead the quiz.|Invite your friends. Keep this page open and use arrows to change question.')+'</p>'+invite(link(r.ids,r.secret)),'rModal')
+  openDialog('<h2>'+inviting()+' · '+esc(licence())+'</h2>'+invite(shortLink(r))+'<p class="rHint">'+tr('Dopo WhatsApp torna qui. Quando compare il nome, tocca Accetta. Tieni aperta questa pagina.|After WhatsApp, come back here. When a name appears, tap Accept. Keep this page open.|After WhatsApp, come back here. When name show, tap Accept. Leave this page open.')+'</p><button class="gold" id="rReady">'+tr('Torna al gruppo|Back to group|Go back to group')+'</button>','rModal')
   copy()
+  $('#rReady').onclick=()=>pop.close()
  }
  function start(){
   if(room)return
-  const args=new URLSearchParams(location.hash.slice(1)),secret=args.get('room'),given=(args.get('set')||'').split('.').map(Number)
-  const fromLink=valid(given),host=!secret
+  const args=new URLSearchParams(location.hash.slice(1)),token=args.get('join')||args.get('host')
+  const sheet=args.get('sheet')
+  if(!token&&sheet&&/^[a-f0-9]{8}$/.test(sheet)){
+   history.replaceState(null,'',location.pathname);begin('shared',practice(sheet),true);return
+  }
+  const given=(args.get('set')||'').split('.').map(Number)
+  const fromLink=valid(given),restored=args.has('host')&&recover(token)
+  const host=!token||!!restored
   const here=page==='quiz'&&!session().exam&&!session().finished
-  const ids=fromLink?given:here?session().ids.slice(0,40):sample([...byId.values()])
-  if(!valid(ids)||secret&&!/^[a-f0-9]{64}$/.test(secret)||args.has('set')&&!fromLink)return toast(tr('Link non valido|Invalid link|Link no correct'))
+  const seed=!here&&host&&!restored&&!fromLink?hex(random(4)):null
+  const ids=restored?restored.ids:fromLink?given:!host?null:here?session().ids.slice(0,40):practice(seed)
+  if(args.has('room')||((args.has('join')||args.has('host'))&&!roomId.test(token))||(args.has('set')&&!fromLink)){
+   openDialog('<h2>'+title()+'</h2><p>'+tr('Chiedi un nuovo link breve a chi ha creato il gruppo.|Ask the host for a new short invitation.|Ask the host for new short link.')+'</p>'+(fromLink?'<button id="rSolo" class="gold">'+tr('Studia da solo|Study on your own|Study by yourself')+'</button>':''),'rModal')
+   if(fromLink)$('#rSolo').onclick=()=>{history.replaceState(null,'',location.pathname);begin('shared',ids,true)}
+   return
+  }
   if(fromLink&&host){begin('shared',ids,true);history.replaceState(null,'',location.pathname);return}
-  openDialog('<h2>'+title()+' · '+esc(licence())+'</h2><p>'+tr('Tutti vedono la stessa domanda. Le risposte restano personali. Chi ha il link può entrare e vedere soprannomi e chat.|Everyone follows the same question. Your answers stay private. Anyone with the link can join and see nicknames and chat.|Everybody go see the same question. Your answer na your own. Anybody with link fit enter, see names and chat.')+'</p><form id="rJoin"><label>'+tr('Soprannome|Nickname|Nickname')+'<input autocomplete="off" maxlength="24" required id="rName"></label><button class="gold" type="submit">'+(host?tr('Crea gruppo|Create group|Create group'):tr('Entra nel gruppo|Join group|Join group'))+'</button></form><p id="rInfo" role="status"></p><hr>'+(host?'<p>'+tr('Solo link alla scheda, senza diretta|Share just the questions, without a live room|Share only the questions, no live room')+'</p>'+invite(link(ids)):'<button class="outline" id="rSolo">'+tr('Studia da solo|Study on your own|Study by yourself')+'</button>'),'rModal')
-  copy()
-  if(!host)$('#rSolo').onclick=()=>{stop();begin('shared',ids,true);history.replaceState(null,'',location.pathname)}
+  const create=tr('Crea gruppo|Create group|Create group'),request=tr('Chiedi di entrare|Ask to join|Ask to join')
+  const intro=host?tr('Crea il gruppo, poi manda il link su WhatsApp. Decidi tu chi entra.|Create the group, then send the link on WhatsApp. You choose who joins.|Create group, send link for WhatsApp. Na you go choose who go enter.'):tr('Inserisci il tuo nome. Chi ha creato il gruppo deve accettarti.|Enter your name. The host needs to accept your request.|Enter your name. The host go accept your request.')
+  openDialog('<h2>'+title()+' · '+esc(licence())+'</h2><p>'+intro+'</p><form id="rJoin"><label>'+tr('Soprannome|Nickname|Nickname')+'<input autocomplete="off" maxlength="24" required id="rName"></label><button class="gold" type="submit">'+(host?create:request)+'</button></form><p id="rInfo" aria-live="polite"></p><button id="rRoomClose" class="outline" hidden>'+tr('Annulla|Cancel|Cancel')+'</button>'+(host?'<details id="rPractice"><summary>'+tr('Solo esercizi, senza gruppo|Questions only, no group|Questions only, no group')+'</summary>'+invite(seed?location.origin+'/g/#'+course+'.s.'+seed:original(ids))+'</details>':''),'rModal')
+  if(host)copy()
+  $('#rRoomClose').onclick=()=>{if(room)sendCancel(room);pop.close()}
   $('#rJoin').onsubmit=e=>{
    e.preventDefault()
    const name=$('#rName').value.trim()
-   if(!name||room)return
-   const r=room={host,ids,name,secret:secret||hex(random(32)),id:hex(random(12)),idx:here&&!fromLink?session().i:0,people:new Map(),peers:new Map(),seq:0,page:0,chat:[],started:false,ref:1,queue:Promise.resolve(),marks:[]}
-   $('#rJoin button').disabled=true;$('#rInfo').textContent=tr('Connessione…|Connecting…|Dey connect…')
-   pop.addEventListener('close',()=>{if(room===r&&!r.started)stop()},{once:true})
-   r.timeout=setTimeout(()=>fail(r),16000)
-   connect(r).catch(()=>fail(r))
+   if(!named(name)||room)return
+   if(host)enableSound()
+   const r=room={host,name,ids,token,idx:restored?restored.idx:here&&!fromLink?session().i:0,people:new Map(),peers:new Map(),seq:restored?Math.max(restored.seq,Date.now()):0,page:0,chat:[],started:false,queue:Promise.resolve(),marks:[],waiting:new Map(),allowed:new Set(restored?.allowed||[]),denied:new Set(restored?.denied||[]),pairs:new Map(),generation:0,retries:0,restored:!!restored}
+   $('#rName').readOnly=true;$('#rJoin button').disabled=true;$('#rRoomClose').hidden=false
+   if($('#rPractice'))$('#rPractice').hidden=true
+   status(r,tr('Connessione…|Connecting…|Dey connect…'))
+   pop.addEventListener('close',()=>{if(room===r&&!r.started)sendCancel(r)},{once:true})
+   setup(r,restored).then(()=>{if(room===r)connect(r)}).catch(()=>fail(r))
   }
+  if(restored){$('#rName').value=restored.name;$('#rJoin button').click()}
+ }
+ function status(r,msg){
+  if(room!==r)return
+  r.notice=msg
+  const el=$(r.started?'#rNet':'#rInfo')
+  if(el)el.textContent=msg
  }
  function fail(r,msg=retry()){
   if(room!==r)return
   stop()
-  if($('#rInfo')&&pop.open){$('#rInfo').textContent=msg;$('#rJoin button').disabled=false}
-  else {if(page==='quiz')render(false);toast(msg)}
+  if(!r.started&&$('#rInfo')&&pop.open){
+   $('#rInfo').textContent=msg;$('#rJoin button').disabled=false;$('#rName').readOnly=false;$('#rRoomClose').hidden=true
+   if($('#rPractice'))$('#rPractice').hidden=false
+  }else {if(page==='quiz')render(false);toast(msg)}
+ }
+ function disconnect(r){
+  r.generation++;r.ready=false
+  clearTimeout(r.reconnect);clearTimeout(r.deadline);clearInterval(r.timer)
+  const socket=r.socket;r.socket=null
+  if(socket){socket.onclose=socket.onerror=socket.onmessage=socket.onopen=null;socket.close()}
  }
  function stop(){
   const r=room;if(!r)return
   room=null
-  clearInterval(r.beat);clearInterval(r.tick);clearTimeout(r.timeout)
-  endMedia(r);r.socket?.close()
+  disconnect(r);endMedia(r);$('#rAlert')?.remove()
+  if(r.host&&r.started){
+   try{sessionStorage.removeItem(cacheKey())}catch{}
+   if(location.hash.startsWith('#host='))history.replaceState(null,'',location.pathname)
+  }
+ }
+ async function sendCancel(r){
+  if(r.cancelling)return
+  r.cancelling=true
+  if(!r.host&&r.direct&&r.ready)await direct(r,r.direct,{type:'cancel'}).catch(()=>{})
+  if(room===r)stop()
  }
  async function leave(){
   const r=room;if(!r)return
-  if(r.started)await send(r,{type:'bye'})
+  if(r.started&&r.ready)await Promise.all([send(r,{type:'bye'}),...Array.from(r.waiting.values(),u=>direct(r,u.p,{type:'closed'}))]).catch(()=>{})
   if(room!==r)return
   stop();history.replaceState(null,'',location.pathname);render(false)
  }
- function frame(r,event,payload,topic=r.topic){
-  if(room===r&&r.socket.readyState===1)r.socket.send(JSON.stringify({topic,event,payload,ref:String(r.ref++)}))
- }
- async function send(r,msg){
-  if(room!==r||!r.ready)return
-  const iv=random(12)
-  const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},r.key,enc.encode(JSON.stringify({...msg,id:r.id})))
-  let bytes=''
-  for(const n of new Uint8Array(data))bytes+=String.fromCharCode(n)
-  frame(r,'broadcast',{type:'broadcast',event:'study',payload:{iv:hex(iv),data:btoa(bytes)}})
- }
- async function connect(r){
-  const res=await fetch('https://'+project+'/functions/v1/website-messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'public_config'})})
-  const key=(await res.json()).publishable_key
-  if(!res.ok||!key||!/^(sb_publishable_|eyJ)/.test(key))throw Error()
-  const raw=Uint8Array.from(r.secret.match(/../g),n=>parseInt(n,16))
-  r.topic='realtime:pd-'+hex(await crypto.subtle.digest('SHA-256',raw))
-  r.key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['encrypt','decrypt'])
-  if(room!==r)return
-  const sock=r.socket=new WebSocket('wss://'+project+'/realtime/v1/websocket?apikey='+encodeURIComponent(key)+'&vsn=1.0.0')
-  sock.onopen=()=>frame(r,'phx_join',{config:{broadcast:{self:false,ack:false},presence:{enabled:false},postgres_changes:[],private:false},...(key.startsWith('eyJ')?{access_token:key}:{})})
-  sock.onclose=sock.onerror=()=>fail(r)
-  sock.onmessage=e=>{
-   if(room!==r||typeof e.data!=='string'||e.data.length>190000)return
-   let f;try{f=JSON.parse(e.data)}catch{return}
-   if(f?.topic!==r.topic)return
-   if(f.event==='phx_error'||f.event==='phx_close')return fail(r)
-   if(f.event==='phx_reply'&&f.ref==='1'){
-    if(f.payload.status!=='ok')return fail(r)
-    r.ready=true
-    r.beat=setInterval(()=>frame(r,'heartbeat',{},'phoenix'),22000)
-    if(r.host){r.people.set(r.id,{name:r.name,at:Date.now()});enter(r)}
-    else send(r,{type:'hi',name:r.name})
-    r.tick=setInterval(()=>{
-     if(r.host){
-      for(const [id,p] of r.people)if(id!==r.id&&Date.now()-p.at>60000){r.people.delete(id);closePeer(r,id)}
-      sync(r);roster(r)
-     }else if(r.started&&Date.now()-r.last>60000)fail(r)
-     else send(r,{type:'hi',name:r.name})
-    },r.host?10000:12500)
-   }
-   if(f.event!=='broadcast'||f.payload?.event!=='study')return
-   const b=f.payload.payload
-   if(!b||typeof b.data!=='string'||typeof b.iv!=='string'||!/^[a-f0-9]{24}$/.test(b.iv))return
-   r.queue=r.queue.then(async()=>{
-    const iv=Uint8Array.from(b.iv.match(/../g),n=>parseInt(n,16))
-    const data=await crypto.subtle.decrypt({name:'AES-GCM',iv},r.key,Uint8Array.from(atob(b.data),v=>v.charCodeAt(0)))
-    if(room===r)receive(r,JSON.parse(dec.decode(data)))
-   }).catch(()=>{})
+ // The link identifies the host's public key. Only approved guests receive
+ // the quiz set and group key, over a separate Web Crypto channel per guest.
+ const curve={name:'ECDH',namedCurve:'P-256'}
+ const digest=async bytes=>new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
+ const groupKey=secret=>crypto.subtle.importKey('raw',unpack(secret),'AES-GCM',false,['encrypt','decrypt'])
+ async function setup(r,restored){
+  if(restored){
+   r.identity=restored.identity
+   r.private=await crypto.subtle.importKey('jwk',r.identity.private,curve,false,['deriveKey'])
+   r.pub=r.identity.pub
+  }else{
+   const keys=await crypto.subtle.generateKey(curve,true,['deriveKey'])
+   r.private=keys.privateKey
+   r.pub=pack(await crypto.subtle.exportKey('raw',keys.publicKey))
+   if(r.host)r.identity={pub:r.pub,private:await crypto.subtle.exportKey('jwk',r.private)}
   }
+  const hash=await digest(unpack(r.pub));r.id=hex(hash.slice(0,12))
+  if(r.host){
+   r.secret=restored?.secret||pack(random(32));r.key=await groupKey(r.secret)
+   r.token=pack(hash.slice(0,16))
+   r.people.set(r.id,{name:r.name,at:Date.now()})
+  }
+  r.topic='realtime:pd2-'+course+'-'+r.token
  }
- const isID=id=>typeof id==='string'&&/^[a-f0-9]{24}$/.test(id)
- const named=s=>typeof s==='string'&&s.length>0&&s.length<=24
- function receive(r,m){
-  if(!m||!isID(m.id)||m.id===r.id||m.to&&m.to!==r.id)return
-  if(m.type==='hi'&&r.host&&named(m.name)){
-   const known=r.people.has(m.id)
-   if(!known&&r.people.size>=30)return send(r,{type:'full',to:m.id})
-   r.people.set(m.id,{name:m.name,at:Date.now()})
-   if(!known){roster(r);sync(r);if(r.marks.length)inkChange()}
+ async function pair(r,pub){
+  if(typeof pub!=='string'||!publicId.test(pub)||pub===r.pub)return
+  if(r.pairs.has(pub))return r.pairs.get(pub)
+  const raw=unpack(pub),hash=await digest(raw)
+  if(pack(raw)!==pub||raw[0]!==4||!r.host&&pack(hash.slice(0,16))!==r.token)return
+  const other=await crypto.subtle.importKey('raw',raw,curve,false,[])
+  const key=await crypto.subtle.deriveKey({name:'ECDH',public:other},r.private,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+  const p={pub,key,id:hex(hash.slice(0,12))}
+  if(r.pairs.size>=100)r.pairs.delete(r.pairs.keys().next().value)
+  r.pairs.set(pub,p)
+  return p
+ }
+ function frame(r,event,payload,topic=r.topic){
+  if(room===r&&r.socket?.readyState===1)r.socket.send(JSON.stringify({topic,event,payload,ref:String(r.ref++)}))
+ }
+ function broadcast(r,payload){
+  if(r.ready)frame(r,'broadcast',{type:'broadcast',event:'study',payload})
+ }
+ async function post(r,key,msg,meta){
+  if(room!==r||!r.ready||!key)return
+  const iv=random(12)
+  const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(JSON.stringify({...msg,id:r.id})))
+  broadcast(r,{...meta,iv:hex(iv),data:pack(data)})
+ }
+ const direct=(r,p,msg)=>post(r,p.key,msg,{mode:'direct',from:r.pub,to:p.id})
+ const send=(r,msg)=>post(r,r.key,msg,{mode:'room'})
+ function ask(r){
+  if(r.host||!r.ready||r.cancelling)return
+  if(!r.direct)broadcast(r,{mode:'hello',from:r.pub})
+  else direct(r,r.direct,{type:'request',name:r.name})
+ }
+ async function packet(r,b){
+  if(!b||room!==r||!r.ready||r.cancelling)return
+  if(b.mode==='hello'&&r.host){
+   const p=await pair(r,b.from)
+   if(p)broadcast(r,{mode:'host',to:p.id,from:r.pub})
    return
   }
-  if(m.type==='full'&&!r.started)return fail(r,tr('Gruppo completo|Room full|Room don full'))
+  if(b.mode==='host'&&!r.host&&b.to===r.id){
+   const p=await pair(r,b.from)
+   if(p){r.direct=p;ask(r)}
+   return
+  }
+  if(typeof b.data!=='string'||typeof b.iv!=='string'||!/^[a-f0-9]{24}$/.test(b.iv))return
+  const lobby=b.mode==='direct'
+  if(lobby?b.to!==r.id:b.mode!=='room'||!r.key)return
+  const p=lobby?await pair(r,b.from):null
+  if(lobby&&!p)return
+  const iv=Uint8Array.from(b.iv.match(/../g),n=>parseInt(n,16))
+  const data=await crypto.subtle.decrypt({name:'AES-GCM',iv},lobby?p.key:r.key,unpack(b.data))
+  if(room!==r||!r.ready)return
+  const m=JSON.parse(dec.decode(data))
+  if(!lobby)return receive(r,m)
+  if(m.id!==p.id)return
+  if(r.host){
+   if(m.type==='cancel'){r.waiting.delete(p.id);alerts(r);return}
+   if(m.type!=='request'||!named(m.name))return
+   if(r.denied.has(p.id))return direct(r,p,{type:'deny'})
+   if(!r.people.has(p.id)&&r.people.size>=30)return direct(r,p,{type:'full'})
+   if(r.allowed.has(p.id))return admit(r,p,m.name)
+   if(!r.waiting.has(p.id)){
+    if(r.waiting.size>=50)return direct(r,p,{type:'full'})
+    r.waiting.set(p.id,{p,name:m.name,at:Date.now()})
+    alerts(r);ring()
+   }else r.waiting.get(p.id).at=Date.now()
+   return direct(r,p,{type:'waiting'})
+  }
+  r.last=Date.now();r.direct=p
+  if(m.type==='closed')return fail(r,tr('Il gruppo è terminato.|Group ended.|Group don end.'))
+  if(m.type==='deny')return fail(r,tr('Richiesta rifiutata da chi ha creato il gruppo.|The host declined your request.|Host no accept your request.'))
+  if(m.type==='full')return fail(r,tr('Gruppo completo|Room full|Room don full'))
+  if(m.type==='waiting'){status(r,readyText());return}
+  if(m.type!=='allow'||!valid(m.ids)||typeof m.secret!=='string'||m.secret.length!==43)return
+  const key=await groupKey(m.secret)
+  if(room!==r)return
+  r.key=key;r.lead=p.id;r.ids=m.ids
+  receive(r,{...m,type:'sync'})
+  if(r.started)status(r,'')
+ }
+ function alerts(r){
+  if(room!==r||!r.host)return
+  let panel=$('#rAlert')
+  if(!r.waiting.size){panel?.remove();return}
+  if(!panel){panel=document.createElement('section');panel.id='rAlert';panel.setAttribute('role','alert')}
+  const parent=pop.open?pop:document.body
+  if(panel.parentNode!==parent){parent.prepend(panel);if(pop.open)pop.scrollTop=0}
+  const keys=Array.from(r.waiting.keys()).join(',')
+  if(panel.dataset.keys===keys)return
+  panel.dataset.keys=keys
+  panel.innerHTML='<h3>'+tr('Richieste di accesso|Join requests|Dem wan join')+' · '+r.waiting.size+'</h3>'+Array.from(r.waiting,([id,user])=>'<div class="rPerson"><strong dir="auto">'+esc(user.name)+'</strong><div class="rChoice"><button class="rYes" data-allow="'+id+'">'+tr('Accetta|Accept|Accept')+'</button><button data-deny="'+id+'">'+tr('Rifiuta|Decline|Decline')+'</button></div></div>').join('')
+  panel.onclick=e=>{
+   const b=e.target.closest('button');if(!b||room!==r)return
+   const id=b.dataset.allow||b.dataset.deny,u=r.waiting.get(id)
+   if(!u)return
+   r.waiting.delete(id);alerts(r)
+   if(b.dataset.allow){
+    admit(r,u.p,u.name)
+    if(!r.waiting.size&&pop.open&&$('#rReady'))pop.close()
+    if($('#rDetail'))$('#rDetail').open=true
+   }else{
+    r.denied.add(id);persist(r);direct(r,u.p,{type:'deny'})
+   }
+  }
+ }
+ function snapshot(r){
+  return {seq:++r.seq,i:r.idx,present:!!r.stream,who:Array.from(r.people,([id,p])=>[id,p.name])}
+ }
+ function admit(r,p,name){
+  if(!r.people.has(p.id)&&r.people.size>=30)return direct(r,p,{type:'full'})
+  const fresh=!r.people.has(p.id)
+  r.allowed.add(p.id);r.people.set(p.id,{name,at:Date.now()})
+  if(fresh){roster(r);sync(r)}
+  direct(r,p,{type:'allow',secret:r.secret,ids:r.ids,...snapshot(r)})
+  if(fresh&&r.marks.length)setTimeout(()=>{if(room===r)inkChange()},500)
+  persist(r)
+ }
+ function retryNetwork(r){
+  if(room!==r||r.cancelling)return
+  disconnect(r);status(r,reconnectText())
+  const delay=Math.min(12000,750*2**Math.min(4,r.retries++))
+  r.reconnect=setTimeout(()=>connect(r),delay)
+ }
+ function pulse(r){
+  if(room!==r||!r.ready)return
+  const now=Date.now()
+  if(now-r.pong>39000)return retryNetwork(r)
+  if(now-r.ping>14000){r.ping=now;frame(r,'heartbeat',{},'phoenix')}
+  if(!r.host){
+   if(!r.started){
+    if(now-r.last>25000)status(r,seekingText())
+    ask(r)
+   }else if(now-r.last>24000){
+    status(r,seekingText());ask(r)
+   }else if(now-r.sent>12000){r.sent=now;send(r,{type:'alive'})}
+   return
+  }
+  let changed=false
+  for(const [id,p] of r.people)if(id!==r.id&&now-p.at>90000){r.people.delete(id);closePeer(r,id);changed=true}
+  for(const [id,u] of r.waiting)if(now-u.at>120000)r.waiting.delete(id)
+  alerts(r)
+  if(changed||now-r.sent>9000){r.sent=now;sync(r);roster(r)}
+ }
+ async function connect(r){
+  if(room!==r)return
+  disconnect(r)
+  const gen=r.generation,live=()=>room===r&&gen===r.generation
+  const lost=()=>{if(live())retryNetwork(r)}
+  r.deadline=setTimeout(lost,18000)
+  try{
+   if(!r.api){
+    const res=await fetch('https://'+project+'/functions/v1/website-messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'public_config'})})
+    const key=(await res.json()).publishable_key
+    if(!live())return
+    if(!res.ok||!key||!/^(sb_publishable_|eyJ)/.test(key))throw Error()
+    r.api=key
+   }
+   const key=r.api
+   r.ref=1
+   const sock=r.socket=new WebSocket('wss://'+project+'/realtime/v1/websocket?apikey='+encodeURIComponent(key)+'&vsn=1.0.0')
+   sock.onopen=()=>frame(r,'phx_join',{config:{broadcast:{self:false,ack:false},presence:{enabled:false},postgres_changes:[],private:false},...(key.startsWith('eyJ')?{access_token:key}:{})})
+   sock.onclose=sock.onerror=lost
+   sock.onmessage=e=>{
+    if(!live()||typeof e.data!=='string'||e.data.length>190000)return
+    let f;try{f=JSON.parse(e.data)}catch{return}
+    if(f?.topic==='phoenix'&&f.event==='phx_reply'){r.pong=Date.now();return}
+    if(f?.topic!==r.topic)return
+    if(f.event==='phx_error'||f.event==='phx_close')return lost()
+    if(f.event==='phx_reply'&&f.ref==='1'){
+     if(f.payload.status!=='ok')return lost()
+     clearTimeout(r.deadline);r.ready=true;r.retries=0
+     r.ping=r.pong=r.sent=Date.now();r.last=r.last||Date.now()
+     if(r.host){
+      if(!r.started)enter(r)
+      else {sync(r);roster(r);alerts(r)}
+      status(r,'')
+     }else{
+      status(r,r.started?reconnectText():tr('Richiesta in corso… Resta qui.|Requesting access… Stay here.|We dey ask. Stay here.'))
+      ask(r)
+     }
+     r.timer=setInterval(()=>pulse(r),5000)
+     return
+    }
+    if(f.event!=='broadcast'||f.payload?.event!=='study')return
+    r.queue=r.queue.then(()=>{if(live())return packet(r,f.payload.payload)}).catch(()=>{})
+   }
+  }catch{lost()}
+ }
+ function receive(r,m){
+  if(!m||!isID(m.id)||m.id===r.id||m.to&&m.to!==r.id)return
+
+  if(m.type==='alive'&&r.host&&r.people.has(m.id)){r.people.get(m.id).at=Date.now();return}
   if(m.type==='sync'&&!r.host&&(!r.lead||m.id===r.lead)&&Number.isSafeInteger(m.seq)&&m.seq>r.seq&&Array.isArray(m.who)&&m.who.length<=30&&m.who.every(v=>Array.isArray(v)&&isID(v[0])&&named(v[1]))&&Number.isInteger(m.i)&&m.i>=0&&m.i<r.ids.length){
    const people=new Map(m.who.map(([id,name])=>[id,{name}]))
    if(!people.has(r.id)||!people.has(m.id))return
-   r.lead=m.id;r.people=people;r.last=Date.now();r.seq=m.seq;r.idx=m.i
+   r.lead=m.id;r.people=people;r.last=Date.now();status(r,'');r.seq=m.seq;r.idx=m.i
    if(!m.present&&r.present)endMedia(r)
    r.present=!!m.present
    if(!r.started)enter(r)
@@ -147,7 +389,7 @@ window.studyRoom=(()=>{
   if(!r.started||!r.people.has(m.id))return
   if(m.type==='bye'){
    if(r.lead===m.id)return fail(r,tr('Il gruppo è terminato.|Group ended.|Group don end.'))
-   if(r.host){r.people.delete(m.id);closePeer(r,m.id);roster(r);sync(r)}
+   if(r.host){r.people.delete(m.id);r.allowed.delete(m.id);closePeer(r,m.id);roster(r);sync(r)}
   }
   if(m.type==='ink'&&r.lead===m.id&&m.idx===r.idx&&Array.isArray(m.strokes)&&m.strokes.length<=32&&m.strokes.every(s=>s&&/^#[a-f0-9]{6}$/i.test(s.hex)&&Array.isArray(s.points)&&s.points.length>0&&s.points.length<=100&&s.points.every(p=>Array.isArray(p)&&p.length===2&&p.every(n=>Number.isFinite(n)&&Math.abs(n)<3)))){
    r.marks=m.strokes;classroomInk.receiveMarks(r.marks)
@@ -155,15 +397,25 @@ window.studyRoom=(()=>{
   if(m.type==='say'&&typeof m.text==='string'&&m.text.length<=300)message(r,m.id,m.text)
   if(m.to===r.id&&['watch','offer','answer','unwatch'].includes(m.type))signal(r,m).catch(()=>mediaError(r,m.id))
  }
+
  function enter(r){
-  clearTimeout(r.timeout);r.started=true
+  r.started=true
   if(pop.open)pop.close()
+  const i=r.idx
+  if(r.host){
+   history.replaceState(null,'',location.pathname+'?action=together#host='+r.token)
+   persist(r)
+  }
   if(page==='quiz'&&r.host&&!session().exam&&!session().finished){r.session=session();render(false)}
-  else{begin('shared',r.ids,true);if(r.idx)move(r.idx)}
-  if(r.host)showLink(r)
+  else if(r.restored&&session()?.ids.join('.')===r.ids.join('.')&&!session().finished&&!session().exam){
+   page='quiz';move(i)
+  }else{begin('shared',r.ids,true);if(i)move(i)}
+  if(r.host&&!r.restored)showLink(r)
  }
  function sync(r){
-  if(r.host)send(r,{type:'sync',seq:++r.seq,i:r.idx,present:!!r.stream,who:Array.from(r.people,([id,p])=>[id,p.name])})
+  if(!r.host)return
+  send(r,{type:'sync',...snapshot(r)})
+  persist(r)
  }
  function inkChange(){
   const r=room;if(!r?.started||!r.host)return
@@ -179,6 +431,9 @@ window.studyRoom=(()=>{
  }
  function roster(r){
   if(!$('#vRoom'))return
+  $('#rInvite').innerHTML=ic('share')+inviting()
+  $('.rTop b').textContent=r.host?tr('Gestisci gruppo|Group host|You be host'):tr('In gruppo|Joined|You don join')
+  $('#rNet').textContent=r.notice||''
   const list=[...r.people],count=list.length
   $('#rCount').textContent=title()+' · '+count+'/30'
   r.page=Math.min(r.page,Math.floor((count-1)/6))
@@ -199,7 +454,7 @@ window.studyRoom=(()=>{
   const el=old||document.createElement('aside');el.id='vRoom'
   $('.vSpace').append(el)
   if(!old){
-   el.innerHTML='<details id="rDetail" '+(innerWidth>=900?'open':'')+'><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rInvite">'+ic('share')+' '+w('share')+'</button><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><button id="rShare" hidden></button><video controls autoplay playsinline id="rVideo" hidden></video><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
+   el.innerHTML='<div class="rTop"><b></b><button id="rInvite"></button></div><p id="rNet" class="rNet" role="status"></p><details id="rDetail" '+(innerWidth>=900?'open':'')+'><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><button id="rShare" hidden></button><video controls autoplay playsinline id="rVideo" hidden></video><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
    $('#rInvite').onclick=()=>showLink(r);$('#rInvite').hidden=!r.host
    $('#rExit').onclick=leave
    $('#rShare').onclick=()=>media(r)
@@ -212,7 +467,7 @@ window.studyRoom=(()=>{
     message(r,r.id,text);send(r,{type:'say',text});input.value=''
    }
   }
-  roster(r)
+  roster(r);alerts(r)
   if(changed||!old)sync(r)
   if(r.marks.length)classroomInk.receiveMarks(r.marks)
  }
@@ -294,7 +549,36 @@ window.studyRoom=(()=>{
   })
   if(pc===r.peers.get(id))send(r,{type:pc.localDescription.type,sdp:pc.localDescription.sdp,to:id})
  }
- window.addEventListener('pagehide',stop)
+
+ function wake(){
+  const r=room
+  if(!r||!r.topic||document.hidden||r.cancelling)return
+  if(r.host){alerts(r);if(r.waiting.size&&r.away)ring()}
+  r.away=false
+  if(!r.ready||r.socket?.readyState!==1||Date.now()-r.pong>21000){
+   if(r.socket?.readyState!==0)connect(r)
+   return
+  }
+  frame(r,'heartbeat',{},'phoenix')
+  if(r.host)sync(r);else ask(r)
+ }
+ document.addEventListener('pointerdown',()=>{if(room?.host&&sound?.state!=='running')enableSound()},{passive:true})
+ window.addEventListener('pagehide',()=>{
+  if(!room)return
+  persist(room);disconnect(room);endMedia(room)
+ })
+ document.addEventListener('visibilitychange',()=>{
+  if(!room)return
+  if(document.hidden){room.away=true;persist(room)}
+  else wake()
+ })
+ window.addEventListener('pageshow',e=>{if(e.persisted)wake()})
+ window.addEventListener('online',wake)
+ window.addEventListener('offline',()=>{if(room)retryNetwork(room)})
+ // Keep the host's decision visible even when the invitation or a quiz dialog is open.
+ document.addEventListener('DOMContentLoaded',()=>{
+  new MutationObserver(()=>{if(room?.host&&room.waiting.size)alerts(room)}).observe(pop,{attributes:true,attributeFilter:['open'],childList:true})
+ })
  return {start,mount,inkChange,leave,get active(){return !!room?.started},get follow(){return room?.started&&!room.host},
   check(){if(room?.started&&(page!=='quiz'||room.session&&room.session!==session())){stop();return false}return true}}
 })()
