@@ -112,6 +112,11 @@ window.studyRoom=(()=>{
    const name=$('#rName').value.trim()
    if(!named(name)||room)return
    if(host)enableSound()
+   else try{
+    // Request device playback from the student's own join gesture.
+    const init=new SpeechSynthesisUtterance(' ')
+    init.volume=0;window.speechSynthesis.speak(init)
+   }catch{}
    const r=room={host,name,ids,token,idx:restored?restored.idx:here&&!fromLink?session().i:0,people:new Map(),peers:new Map(),seq:restored?Math.max(restored.seq,Date.now()):0,page:0,chat:[],started:false,queue:Promise.resolve(),marks:[],waiting:new Map(),allowed:new Set(restored?.allowed||[]),denied:new Set(restored?.denied||[]),pairs:new Map(),generation:0,retries:0,restored:!!restored}
    $('#rName').readOnly=true;$('#rJoin button').disabled=true;$('#rRoomClose').hidden=false
    if($('#rPractice'))$('#rPractice').hidden=true
@@ -149,7 +154,7 @@ window.studyRoom=(()=>{
    Object.assign(state,r.prefs)
   }
   room=null
-  disconnect(r);endMedia(r);$('#rAlert')?.remove()
+  disconnect(r);r.call?.dispose();$('#rAlert')?.remove()
   if(r.host&&r.started){
    try{sessionStorage.removeItem(cacheKey())}catch{}
    if(location.hash.startsWith('#host='))history.replaceState(null,'',location.pathname)
@@ -191,11 +196,11 @@ window.studyRoom=(()=>{
   }
   r.topic='realtime:pd2-'+course+'-'+r.token
  }
- async function pair(r,pub){
+ async function pair(r,pub,media=false){
   if(typeof pub!=='string'||!publicId.test(pub)||pub===r.pub)return
-  if(r.pairs.has(pub))return r.pairs.get(pub)
+  if(r.pairs.has(pub)&&(r.host||media||pub===r.direct?.pub))return r.pairs.get(pub)
   const raw=unpack(pub),hash=await digest(raw)
-  if(pack(raw)!==pub||raw[0]!==4||!r.host&&pack(hash.slice(0,16))!==r.token)return
+  if(pack(raw)!==pub||raw[0]!==4||!r.host&&!media&&pack(hash.slice(0,16))!==r.token)return
   const other=await crypto.subtle.importKey('raw',raw,curve,false,[])
   const key=await crypto.subtle.deriveKey({name:'ECDH',public:other},r.private,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
   const p={pub,key,id:hex(hash.slice(0,12))}
@@ -235,6 +240,15 @@ window.studyRoom=(()=>{
    return
   }
   if(typeof b.data!=='string'||typeof b.iv!=='string'||!/^[a-f0-9]{24}$/.test(b.iv))return
+  if(b.mode==='media'){
+   if(!r.started||b.to!==r.id||!r.call?.connected||!r.people.has(b.sender))return
+   const peer=await pair(r,b.from,true)
+   if(!peer||peer.id!==b.sender)return
+   const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:Uint8Array.from(b.iv.match(/../g),n=>parseInt(n,16))},peer.key,unpack(b.data))
+   const msg=JSON.parse(dec.decode(bytes))
+   if(room===r&&msg.type==='av'&&msg.id===peer.id&&msg.to===r.id)receive(r,msg)
+   return
+  }
   const lobby=b.mode==='direct'
   if(lobby?b.to!==r.id:b.mode!=='room'||!r.key)return
   const p=lobby?await pair(r,b.from):null
@@ -243,7 +257,7 @@ window.studyRoom=(()=>{
   const data=await crypto.subtle.decrypt({name:'AES-GCM',iv},lobby?p.key:r.key,unpack(b.data))
   if(room!==r||!r.ready)return
   const m=JSON.parse(dec.decode(data))
-  if(!lobby)return receive(r,m)
+  if(!lobby){if(m.type!=='av'||m.op==='state')receive(r,m);return}
   if(m.id!==p.id)return
   if(r.host){
    if(m.type==='cancel'){r.waiting.delete(p.id);alerts(r);return}
@@ -275,7 +289,7 @@ window.studyRoom=(()=>{
   let panel=$('#rAlert')
   if(!r.waiting.size){panel?.remove();return}
   if(!panel){panel=document.createElement('section');panel.id='rAlert';panel.setAttribute('role','alert')}
-  const parent=pop.open?pop:document.body
+  const parent=pop.open?pop:$('#avPending')||document.body
   if(panel.parentNode!==parent){parent.prepend(panel);if(pop.open)pop.scrollTop=0}
   const keys=Array.from(r.waiting.keys()).join(',')
   if(panel.dataset.keys===keys)return
@@ -289,16 +303,16 @@ window.studyRoom=(()=>{
    if(b.dataset.allow){
     admit(r,u.p,u.name)
     if(!r.waiting.size&&pop.open&&$('#rReady'))pop.close()
-    if($('#rDetail'))$('#rDetail').open=true
+    if($('#rDetail'))$('#rDetail').open=false
    }else{
     r.denied.add(id);persist(r);direct(r,u.p,{type:'deny'})
    }
   }
  }
  function snapshot(r){
-  const view=studyUI.capture()
+  const view=r.call?.paused||studyUI.capture()
   r.lastView=JSON.stringify(view)
-  return {seq:++r.seq,i:r.idx,ids:r.ids,view,present:!!r.stream,who:Array.from(r.people,([id,p])=>[id,p.name])}
+  return {seq:++r.seq,i:r.idx,ids:r.ids,view,mode:r.call?.mode||'quiz',speech:r.speech,who:Array.from(r.people,([id,p])=>[id,p.name])}
  }
  function admit(r,p,name){
   if(!r.people.has(p.id)&&r.people.size>=30)return direct(r,p,{type:'full'})
@@ -330,7 +344,7 @@ window.studyRoom=(()=>{
    return
   }
   let changed=false
-  for(const [id,p] of r.people)if(id!==r.id&&now-p.at>90000){r.people.delete(id);closePeer(r,id);changed=true}
+  for(const [id,p] of r.people)if(id!==r.id&&now-p.at>90000){r.people.delete(id);changed=true}
   for(const [id,u] of r.waiting)if(now-u.at>120000)r.waiting.delete(id)
   alerts(r)
   if(changed||now-r.sent>9000){r.sent=now;sync(r);roster(r)}
@@ -391,7 +405,7 @@ window.studyRoom=(()=>{
    const newDeck=r.ids.join('.')!==ids.join('.')
    const moving=!r.started||newDeck||r.idx!==m.i
    const redraw=view&&(before?.codes!==view.codes||before?.lang!==view.lang||before?.night!==view.night)
-   const rosterChanged=JSON.stringify(m.who)!==r.listKey||r.present!==!!m.present||before?.lang!==view?.lang
+   const rosterChanged=JSON.stringify(m.who)!==r.listKey||before?.lang!==view?.lang
    r.listKey=JSON.stringify(m.who)
    if(moving){r.marks=[];if(pop.open)pop.close()}
    if(view){
@@ -400,26 +414,27 @@ window.studyRoom=(()=>{
    }
    r.view=view;r.ids=ids
    r.lead=m.id;r.people=people;r.last=Date.now();if(r.notice)status(r,'');r.seq=m.seq;r.idx=m.i
-   if(!m.present&&r.present)endMedia(r)
-   r.present=!!m.present
+
    if(!r.started)enter(r)
    else if(newDeck){r.session=null;begin('shared',ids,true);if(m.i)move(m.i)}
    else if(session().i!==m.i)move(m.i)
    else if(redraw)render(false)
-   if(view)studyUI.reflect(view,moving?null:before)
+   const wasCall=r.call?.mode!=='quiz'
+   r.call?.follow(m)
+   if(view&&r.call?.mode==='quiz')studyUI.reflect(view,moving||wasCall?null:before)
    if(rosterChanged)roster(r)
    return
   }
   if(!r.started||!r.people.has(m.id))return
   if(m.type==='bye'){
    if(r.lead===m.id)return fail(r,tr('Il gruppo è terminato.|Group ended.|Group don end.'))
-   if(r.host){r.people.delete(m.id);r.allowed.delete(m.id);closePeer(r,m.id);roster(r);sync(r)}
+   if(r.host){r.people.delete(m.id);r.allowed.delete(m.id);roster(r);sync(r)}
   }
   if(m.type==='ink'&&r.lead===m.id&&m.idx===r.idx&&Array.isArray(m.strokes)&&m.strokes.length<=32&&m.strokes.every(s=>s&&/^#[a-f0-9]{6}$/i.test(s.hex)&&Array.isArray(s.points)&&s.points.length>0&&s.points.length<=100&&s.points.every(p=>Array.isArray(p)&&p.length===2&&p.every(n=>Number.isFinite(n)&&Math.abs(n)<3)))){
    r.marks=m.strokes;classroomInk.receiveMarks(r.marks)
   }
   if(m.type==='say'&&typeof m.text==='string'&&m.text.length<=300)message(r,m.id,m.text)
-  if(m.to===r.id&&['watch','offer','answer','unwatch'].includes(m.type))signal(r,m).catch(()=>mediaError(r,m.id))
+  if(m.type==='av')r.call?.receive(m)
  }
 
  function enter(r){
@@ -479,7 +494,7 @@ window.studyRoom=(()=>{
  function roster(r){
   if(!$('#vRoom'))return
   $('#rInvite').innerHTML=ic('share')+inviting()
-  $('.rTop b').textContent=r.host?tr('Gestisci gruppo|Group host|You be host'):r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name+' · '+tr('Solo visione|View only|Watch only'):tr('In gruppo|Joined|You don join')
+  $('.rTop b').textContent=r.host?tr('Aula|Class|Class')+' '+licence()+' · '+r.people.size+'/30':r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name+' · '+tr('Solo visione|View only|Watch only'):tr('In gruppo|Joined|You don join')
   $('#rExit').textContent=tr('Esci|Leave|Comot')
   $('#rNet').textContent=r.notice||''
   const list=[...r.people],count=list.length
@@ -489,9 +504,7 @@ window.studyRoom=(()=>{
   $('#rPages').hidden=count<=6
   $('#rPg').textContent=(r.page+1)+' / '+Math.ceil(count/6)
   $('#rBack').disabled=!r.page;$('#rNext').disabled=(r.page+1)*6>=count
-  const b=$('#rShare')
-  b.hidden=r.host?!navigator.mediaDevices?.getDisplayMedia||!window.RTCPeerConnection:!r.present||!window.RTCPeerConnection
-  b.textContent=r.host?r.stream?tr('Interrompi|Stop sharing|Stop sharing'):tr('Condividi schermo|Share screen|Share screen'):r.peers.size?tr('Chiudi video|Close video|Close video'):tr('Guarda schermo|View screen|See screen')
+  r.call?.roster()
  }
  function mount(old){
   const r=room
@@ -500,12 +513,18 @@ window.studyRoom=(()=>{
   if(changed)r.marks=[]
   r.idx=session().i
   const el=old||document.createElement('aside');el.id='vRoom'
-  $('.vSpace').append(el)
+  $('.vSpace').before(el)
   if(!old){
-   el.innerHTML='<div class="rTop"><b></b><button id="rInvite"></button></div><span id="rReading" role="status" hidden></span><p id="rNet" class="rNet" role="status"></p><details id="rDetail" '+(innerWidth>=900?'open':'')+'><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><button id="rShare" hidden></button><video controls autoplay playsinline id="rVideo" hidden></video><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
+   el.innerHTML='<div id="avPin"><div class="rTop"><b></b><button id="rInvite"></button></div><div id="avPending"></div><span id="rReading" role="status" hidden></span><p id="rNet" class="rNet" role="status"></p><div id="avActions"></div></div><details id="rDetail"><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
    $('#rInvite').onclick=()=>showLink(r);$('#rInvite').hidden=!r.host
    $('#rExit').onclick=leave
-   $('#rShare').onclick=()=>media(r)
+   r.call=window.createClassCall(r,{send:async(m,pub)=>{
+    const msg={...m,type:'av'}
+    if(!pub)return send(r,{...msg,pub:r.pub})
+    const peer=await pair(r,pub,true)
+    if(peer&&peer.id===m.to&&r.people.has(peer.id)&&r.call.connected)
+     await post(r,peer.key,msg,{mode:'media',from:r.pub,to:peer.id,sender:r.id})
+   },sync:()=>sync(r),leave})
    $('#rCount').onclick=()=>$('#rCount').classList.remove('rUnread')
    $('#rBack').onclick=()=>{r.page--;roster(r)}
    $('#rNext').onclick=()=>{r.page++;roster(r)}
@@ -519,85 +538,6 @@ window.studyRoom=(()=>{
   if(changed||!old)sync(r);else if(r.host)window.studyRoom.changed()
   if(r.marks.length)classroomInk.receiveMarks(r.marks)
  }
- // Screen sharing is opt-in on both ends. The quiz continues if media fails.
- function closePeer(r,id){
-  const pc=r.peers.get(id)
-  if(pc){clearTimeout(pc.timer);r.peers.delete(id);pc.close()}
- }
- function endMedia(r){
-  for(const id of r.peers.keys())closePeer(r,id)
-  if(r.stream)r.stream.getTracks().forEach(t=>t.stop())
-  r.stream=null
-  const video=$('#rVideo')
-  if(video){video.srcObject=null;video.hidden=true}
- }
- function mediaError(r,id){
-  if(room!==r)return
-  closePeer(r,id)
-  if(!r.host)endMedia(r)
-  $('#rStatus').textContent=tr('Video non disponibile. Il quiz continua.|Screen unavailable. The quiz continues.|Video no connect. Quiz still dey work.')
-  roster(r)
- }
- async function media(r){
-  if(r.stream||r.peers.size){
-   if(!r.host)send(r,{type:'unwatch',to:r.lead})
-   endMedia(r);sync(r);roster(r);$('#rStatus').textContent='';return
-  }
-  if(!confirm(tr('Connessione diretta con IP visibile ai partecipanti collegati. Condividi solo con persone fidate. Continuare?|Direct connections can reveal your IP to connected participants. Share only with people you trust. Continue?|People wey connect fit see your IP. Share only with people wey you trust. Continue?')))return
-  if(r.host){
-   try{
-    const stream=await navigator.mediaDevices.getDisplayMedia({video:{width:{ideal:1280},frameRate:{ideal:12}},audio:false})
-    if(room!==r){stream.getTracks().forEach(t=>t.stop());return}
-    r.stream=stream
-    stream.getVideoTracks()[0].onended=()=>{if(r.stream===stream&&r===room){endMedia(r);sync(r);roster(r)}}
-    sync(r)
-   }catch{return}
-  }else{
-   if(!r.present)return
-   peer(r,r.lead);send(r,{type:'watch',to:r.lead})
-   $('#rStatus').textContent=tr('Connessione…|Connecting…|Dey connect…')
-  }
-  roster(r)
- }
- function peer(r,id){
-  closePeer(r,id)
-  const pc=new RTCPeerConnection({iceServers:[{urls:'stun:stun.l.google.com:19302'}]})
-  r.peers.set(id,pc)
-  const current=()=>room===r&&r.peers.get(id)===pc
-  pc.timer=setTimeout(()=>{if(current())mediaError(r,id)},28000)
-  pc.oniceconnectionstatechange=()=>{
-   if(!current())return
-   if(['connected','completed'].includes(pc.iceConnectionState))clearTimeout(pc.timer)
-   if(pc.iceConnectionState==='failed')mediaError(r,id)
-  }
-  if(!r.host)pc.ontrack=e=>{
-   if(!current()||e.track.kind!=='video')return
-   const v=$('#rVideo');v.hidden=false;v.muted=true;v.srcObject=new MediaStream([e.track]);$('#rStatus').textContent=''
-  }
-  return pc
- }
- async function signal(r,m){
-  const id=m.id
-  if(m.type==='unwatch'&&r.host)return closePeer(r,id)
-  let pc=r.peers.get(id)
-  if(r.host&&r.stream&&m.type==='watch'){
-   pc=peer(r,id)
-   pc.addTrack(r.stream.getVideoTracks()[0],r.stream)
-   await pc.setLocalDescription(await pc.createOffer())
-  }else if(pc&&typeof m.sdp==='string'&&m.sdp.length<30000){
-   if(r.host&&m.type==='answer'&&pc.signalingState==='have-local-offer')return pc.setRemoteDescription({type:'answer',sdp:m.sdp})
-   if(r.host||id!==r.lead||m.type!=='offer'||pc.remoteDescription)return
-   await pc.setRemoteDescription({type:'offer',sdp:m.sdp})
-   await pc.setLocalDescription(await pc.createAnswer())
-  }else return
-  await new Promise(resolve=>{
-   if(pc.iceGatheringState==='complete')return resolve()
-   const timer=setTimeout(resolve,4500)
-   pc.onicecandidate=e=>{if(!e.candidate){clearTimeout(timer);resolve()}}
-  })
-  if(pc===r.peers.get(id))send(r,{type:pc.localDescription.type,sdp:pc.localDescription.sdp,to:id})
- }
-
  function wake(){
   const r=room
   if(!r||!r.topic||document.hidden||r.cancelling)return
@@ -613,7 +553,7 @@ window.studyRoom=(()=>{
  document.addEventListener('pointerdown',()=>{if(room?.host&&sound?.state!=='running')enableSound()},{passive:true})
  window.addEventListener('pagehide',()=>{
   if(!room)return
-  persist(room);disconnect(room);endMedia(room)
+  persist(room);room.call?.pause();disconnect(room)
  })
  document.addEventListener('visibilitychange',()=>{
   if(!room)return
@@ -627,7 +567,13 @@ window.studyRoom=(()=>{
  document.addEventListener('DOMContentLoaded',()=>{
   new MutationObserver(()=>{if(room?.host&&room.waiting.size)alerts(room)}).observe(pop,{attributes:true,attributeFilter:['open'],childList:true})
  })
- return {start,mount,inkChange,inkPreview,changed,newSet,leave,
+ return {discuss(){if(room?.host)room.call?.discuss()},
+  read(id,rate){
+   const r=room
+   if(!r?.started||!r.host||!r.call||r.call.mode!=='quiz')return
+   r.speech={serial:r.seq+1,id,rate,index:r.idx}
+   sync(r)
+  },start,mount,inkChange,inkPreview,changed,newSet,leave,
   personal(s){return room?.prefs?{...s,...room.prefs}:s},
   get view(){return room?.started&&!room.host?room.view:null},
   get revealed(){return !!this.view&&chosen(this.view,session().i)},

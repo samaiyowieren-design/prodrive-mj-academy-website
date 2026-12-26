@@ -214,3 +214,67 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 .vViewer dialog.lightbox img{max-height:calc(90vh - 74px)}
 .vViewer dialog :focus:not(:focus-visible){outline:none}
 #rReading{display:block;color:#ffdc75;font-size:14px;padding:0 10px 6px}
+
+/* Class controls stay above the lesson, including on narrow screens. */
+.vStatus:empty,.vStudio.vCalling .vSpace,.vCalling .vLine,.vCalling #vTools,#vRoom [hidden]{display:none!important}
+#vRoom{display:contents;overflow:visible}
+#avPin,#rDetail,#avStage,#avMsg,#avRetry{background:#0b2d50;border:1px solid #618eb0;border-radius:14px;color:#f5fbff;margin:4px 0;min-width:0}
+#avPin{position:sticky;top:0;top:env(safe-area-inset-top,0px);z-index:60;box-shadow:0 3px 12px #00132b33}
+#avPending #rAlert{position:static;transform:none;width:auto;margin:0 6px 6px;padding:7px 10px;max-height:30vh;overflow:auto;background:#10395c}
+#avPending #rAlert .rPerson{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:3px 0}
+#avPending #rAlert .rChoice{margin:0;gap:5px}
+#avPending #rAlert button{min-height:42px;padding:6px;font-size:14px;background:#a5283c}
+#avPending #rAlert button.rYes{background:#86f0b4;color:#003d28}
+#avPending #rAlert strong{font-size:16px;flex:1}
+#vRoom .rTop b:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#76e5a5;margin-right:6px}
+#avActions,#avHeading,#avModes,#avPages,#avBar,#avConsent,#avSound,#avActions button,#avModes button,#avBar button{display:flex;align-items:center;justify-content:center;gap:8px}
+#avActions,#avHeading,#avConsent{justify-content:space-between;padding:6px 9px;border-top:1px solid #426688}
+#avActions,#avModes,#avConsent,#avHeading{flex-wrap:wrap}
+#avSound,#avHeading{color:#ffdc7f;font-size:15px;font-weight:700}
+#avConsent,#avMsg{font-size:14px;line-height:1.35}
+#avConsent span{flex:1;min-width:155px}
+#avMsg:empty{display:none}
+#avMsg{padding:10px;color:#ffdd85}
+#vRoom svg{width:21px;height:21px;flex:none}
+#vRoom button.avGold,#vRoom #avBar button[aria-pressed=true],#vRoom #avQuick[aria-pressed=true]{color:#0a2442;background:linear-gradient(125deg,#ffe8a0,#ffc547);border-color:#ffe4a0;font-weight:750}
+#vRoom button.avRed{color:white;background:#c73243;border-color:#ee6675}
+#vRoom button:focus-visible{outline:3px solid #6cc4ff}
+#vRoom button:disabled{opacity:.5}
+#avStage{padding:8px}
+#avHeading{border:0}
+#avGrid,#avDisplay{display:grid;gap:8px;min-width:0}
+#avDisplay{grid-template-columns:100%;margin:8px auto}
+#avFaces{min-width:0}
+#avGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#avGrid>div,#avSharePane{position:relative;background:linear-gradient(145deg,#113e67,#041629);overflow:hidden;border:1px solid #4275a2;border-radius:12px;display:grid;place-items:center}
+#avGrid>div{height:clamp(115px,26vh,360px)}
+#avGrid video,#avCast{position:absolute;width:100%;height:100%;object-fit:cover;inset:0;top:0;left:0}
+#avGrid i{font:700 28px system-ui;color:#ffda78;background:#23507c;border-radius:50%;padding:6px;text-align:center;min-width:50px}
+#avGrid span,#avGrid b{position:absolute;bottom:5px;left:5px;background:#021933d9;padding:4px 8px;border-radius:8px;color:white;font:600 14px system-ui;max-width:95%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#avGrid b{bottom:auto;left:auto;top:5px;right:5px;display:flex;padding:5px}
+#avGrid b svg{width:16px;height:16px}
+#avSharePane{height:58vh;background:#021327}
+#avCast{object-fit:contain}
+#avSharePane span{position:relative}
+#avModes,#avBar,#avPages{margin:10px auto 4px}
+#vRoom #avBar button{height:48px;width:48px;border-radius:50%;background:#16446f}
+#vRoom #avBar #avEnd{background:#c73243;width:62px;border-radius:25px}
+#vRoom #avModes button,#vRoom #avJoin,#vRoom #avDiscuss{min-height:43px}
+#avBar{gap:clamp(5px,2vw,20px)}
+#rBody{max-width:820px;margin:auto}
+@media(min-width:900px){
+ #avDisplay.avSharing{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+ .avSharing #avGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .avSharing #avGrid>div{height:18vh}
+}
+@media(max-width:899px){
+ #avGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #avGrid>div{height:clamp(110px,17vh,220px)}
+ #avSharePane{height:38vh}
+ #avActions,#avSound,#avModes{gap:4px}
+ #avActions{padding:5px}
+ #avSound,#vRoom #avActions button,#vRoom #avModes button{font-size:13px}
+ #vRoom #avModes button,#vRoom #avActions button{padding:5px 7px;gap:4px}
+ #avActions svg,#avModes svg{width:17px;height:17px}
+}
+@media(max-width:380px){#avSound svg,#avModes svg{display:none}}

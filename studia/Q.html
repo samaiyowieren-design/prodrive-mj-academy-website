@@ -463,13 +463,13 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
  .courseP .academyAd,.courseQP .academyAd{--vehicle:url('v3/coach.webp')}.courseQ .academyAd,.courseM .academyAd,.courseQM .academyAd{--vehicle:url('assets/topic_07.webp')}
  .sheet .academyAd .adVehicle{background-size:cover}.courseB .sheet .adVehicle{background-image:url('collection/covers.png');background-size:200% 310%;background-position:0 10%}
  @media(max-width:730px){.hero .scene{width:100%;height:65%}.heroContent{max-width:100%}}
- </style><link rel="stylesheet" href="vf/quiz.css?v=4"></head>
+ </style><link rel="stylesheet" href="vf/quiz.css?v=5"></head>
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script src="vf/quiz.js?v=4"></script><script src="vf/room.js?v=4"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script src="vf/quiz.js?v=5"></script><script src="vf/call.js?v=5"></script><script src="vf/room.js?v=5"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -1057,6 +1057,7 @@ function endRead(){
 }
 function stopAudio(){
  playToken++;
+ if(activeRead==='read'||activeRead==='whyRead')window.studyRoom?.read('');
  const running=!!utterance;endRead();
  if(running)window.speechSynthesis.cancel()
 }
@@ -1080,13 +1081,13 @@ function speak(id='read'){
  if(id!=='preview'&&(page!=='quiz'||id==='whyRead'&&!canShow()))return;
  clearSample();const switching=speaking;
  stopAudio();
- const engine=window.speechSynthesis,voice=selectedVoice(localVoices());
+ const engine=window.speechSynthesis,voice=selectedVoice(localVoices())||(window.studyRoom?.active&&engine?{automatic:true,lang:state.lang?'en-GB':'it-IT'}:null);
  if(!voice||(!voice.wave&&!window.SpeechSynthesisUtterance)){if(id!=='preview')voiceDialog();else $('#voiceNotice').textContent=w('voice');return}
  if(state.lang===2&&!voice.lang.toLowerCase().startsWith('pcm')&&id!=='preview')toast(w('voiceAlt'));
  const sample=tr('Benvenuti in aula. Oggi studiamo insieme i segnali stradali.|Welcome to class. Today we will study road signs together.|Welcome to class. Today we go learn about road signs together.');
  const msg=id==='preview'?sample:getQ()[id==='whyRead'?'e':'q'][state.lang];
  const parts=[msg],token=playToken,rate=voicePref().rate;
- activeRead=id;speaking=true;window.studyRoom?.changed();$('#'+id).innerHTML=ic('sound')+(id==='read'&&window.studyUI?'':w('stop'));
+ activeRead=id;speaking=true;if(id!=='preview')window.studyRoom?.read(id,rate);window.studyRoom?.changed();$('#'+id).innerHTML=ic('sound')+(id==='read'&&window.studyUI?'':w('stop'));
  const fail=()=>{
   if(playToken!==token)return;
   endRead();
@@ -1098,7 +1099,7 @@ function speak(id='read'){
   if(!parts.length){endRead();return}
   try{
    const a=utterance=new window.SpeechSynthesisUtterance(parts.shift());
-   a.voice=voice;a.lang=voice.lang;if(rate!==1)a.rate=rate;
+   if(!voice.automatic)a.voice=voice;a.lang=voice.lang;if(rate!==1)a.rate=rate;
    a.onend=()=>{if(token!==playToken||utterance!==a)return;utterance=null;if(parts.length)pauseID=setTimeout(next,85);else endRead()};
    a.onerror=()=>{if(utterance===a)fail()};
    engine.speak(a)

@@ -143,6 +143,11 @@ function ribbons(){
   const correct=s.ids.filter((id,j)=>byId.get(id).a===answers[j]).length
   const buttons=s.ids.map((id,j)=>btn('vReviewQ',String(j+1),answers[j]===byId.get(id).a?'right':'miss','data-i="'+j+'" '+(liveView()?'disabled':''))).join('')
   openDialog('<h2>'+tr('Risultato di chi guida|Host result|Host result')+'</h2><strong>'+correct+' / '+s.ids.length+'</strong><div class="vReviewGrid">'+buttons+'</div>','vReview')
+  if(!following()&&window.studyRoom?.active){
+   const b=document.createElement('button');b.className='gold'
+   b.textContent=tr('Torna alla videochiamata|Return to video call|Go back to video call')
+   b.onclick=()=>studyRoom.discuss();pop.append(b)
+  }
  }
  function resizePhoto(){
   const big=pop.classList.toggle('vLarge')
@@ -213,6 +218,7 @@ function ribbons(){
   tray.hidden=!on;$('#vHelp').setAttribute('aria-expanded',String(on));changed()
  }
  function key(e){
+  if($('.vCalling'))return true
   if(page!=='quiz')return false
   if(following()){
    if(['v','f','z','arrowleft','arrowright','escape'].includes(e.key.toLowerCase()))e.preventDefault()
@@ -246,7 +252,7 @@ function ribbons(){
   const b=e.target.closest('[data-act]'),a=b?.dataset.act
   if(following()){
    if(a==='vReturn'){block(e);studyRoom.leave();return}
-   if(e.target.closest('#vRoom,.vLeaveLesson'))return
+   if(e.target.closest('#vRoom,.vLeaveLesson,.avUnlock'))return
    if(a||pop.contains(e.target)||e.target.closest('.vWork button,#vTools,.vFlags,.vToolsRow'))block(e)
    return
   }
@@ -263,7 +269,7 @@ function ribbons(){
   if(a==='vPen'){pen=!pen;$('#vTools').hidden=!pen;classroomInk.choose(pen?'pen':'pointer');b.setAttribute('aria-pressed',String(pen))}
   if(a==='vShare')window.studyRoom?.start()
   if(a==='vDark'){state.night=!state.night;save();render(false)}
-  if(a==='vReturn')window.studyRoom?.leave()
+  if(a==='vReturn')window.studyRoom?.discuss()
  },true)
  function renderQuiz(){
   const view=liveView(),own=session()
@@ -288,7 +294,7 @@ function ribbons(){
   const liveBtn=live||cue()||s.finished?'':sButton('vShare',tr('Studia insieme|Study together|Study together'),ic('share'),'vInvite')
   const prevRoom=$('#vRoom')
   root.innerHTML=`<section translate="no" class="vStudio ${live?'vConnected':''} ${state.night?'vNight':''}">
-   <div class="vBrand"><a href="../index.html"><img src="assets/logo.jpg" alt="">PRODRIVE M&amp;J ACADEMY</a>${ribbons()}</div><div class="vLine">${sButton(live?'vReturn':'home',live?tr('Esci|Leave|Comot'):w('topics'),ic('back'))}<b>${esc(licence())}</b><span>${esc(title(q.t))}</span>
+   <div class="vBrand"><a href="../index.html"><img src="assets/logo.jpg" alt="">PRODRIVE M&amp;J ACADEMY</a>${ribbons()}</div><div class="vLine">${sButton(live?'vReturn':'home',live?follow?tr('Esci|Leave|Comot'):tr('Torna alla videochiamata|Return to video call|Go back to video call'):w('topics'),ic('back'))}<b>${esc(licence())}</b><span>${esc(title(q.t))}</span>
     <div class="vToolsRow">${timer}${cue()?btn('submit',w('submit'),'vSubmit'):''}${liveBtn}${starBtn(q.id)}${sButton('vDark',tr('Contrasto|Contrast|Contrast'),'◐')}${sButton('vPen',w('pen'),ic('pen'),'','aria-pressed="'+pen+'"')}</div>
    </div>
    <div id="vTools" ${pen?'':'hidden'}>${classroomInk.toolbar()}</div>
@@ -296,7 +302,7 @@ function ribbons(){
    <div class="vSheet"><div class="vRow"><button id="vLess" aria-label="−10">‹</button><button id="vRange"></button><button id="vMore" aria-label="+10">›</button></div>
    <div id="vNumbers">${numbers}</div><div class="vTrack"><div id="vThumb"></div></div>
    <div class="vFocus">${sign}<div><h2 aria-live="polite">${esc(q.q[state.lang])}</h2>${note}</div></div>
-   <div class="vStatus">${notice||'<small>'+esc(titleBar)+' · '+count(s)+' / '+n+'</small>'}${saved?'':'<small>'+w('noStore')+'</small>'}</div></div>
+   <div class="vStatus">${notice||''}${saved?'':'<small>'+w('noStore')+'</small>'}</div></div>
    ${academyAd()}
    <div class="vDock"><div class="vLeft">${tray}${actions}</div><div class="vChoices">${chooseBtn(true)}${chooseBtn(false)}${nav('prev',w('previous'),'back',!i||follow)}${nav(next,w(next==='submit'?'submit':!cue()&&count(s)===n?'result':'next'),'arrow',follow)}</div></div>
    </div></div></section>`
