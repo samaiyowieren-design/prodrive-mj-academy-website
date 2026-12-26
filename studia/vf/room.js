@@ -8,7 +8,7 @@ window.studyRoom=(()=>{
  const hex=b=>Array.from(new Uint8Array(b),n=>n.toString(16).padStart(2,'0')).join('')
  const random=n=>crypto.getRandomValues(new Uint8Array(n))
  const enc=new TextEncoder(),dec=new TextDecoder()
- let room=null
+ let room=null, resumeOnce=null
  const valid=ids=>Array.isArray(ids)&&ids.length>0&&ids.length<=40&&ids.every(id=>Number.isSafeInteger(id)&&byId.has(id))
  const pack=b=>{let s='';for(const n of new Uint8Array(b))s+=String.fromCharCode(n);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
  const unpack=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))
@@ -36,6 +36,61 @@ window.studyRoom=(()=>{
  const retry=()=>tr('Impossibile avviare il gruppo. Apri il link completo in Chrome o Safari e riprova.|Could not start. Open the full link in Chrome or Safari and retry.|Open the full link for Chrome or Safari and try again.')
  const inviting=()=>tr('Invita|Invite|Invite')
  const cacheKey=()=> 'pd.room.2.'+course
+ const inviteKey=token=>'pd.room.guest.'+course+'.'+token
+ const endedKey=token=>'pd.room.ended.'+course+'.'+token
+ function readGuest(token){
+  if(!roomId.test(token||''))return null
+  try{
+   const data=JSON.parse(localStorage.getItem(inviteKey(token)))
+   if(data?.until>Date.now()&&named(data.name)&&publicId.test(data.identity?.pub||'')&&data.identity.private?.d)return data
+   localStorage.removeItem(inviteKey(token))
+  }catch{}
+  return null
+ }
+ function rememberGuest(r){
+  if(r.host||!r.started||!r.identity||!roomId.test(r.token||''))return
+  try{localStorage.setItem(inviteKey(r.token),JSON.stringify({name:r.name,identity:r.identity,until:Date.now()+86400000}))}catch{}
+ }
+ function knownEnded(token){
+  try{return Number(localStorage.getItem(endedKey(token)))>Date.now()}catch{return false}
+ }
+ function markEnded(token){
+  if(!roomId.test(token||''))return
+  try{localStorage.removeItem(inviteKey(token));localStorage.setItem(endedKey(token),String(Date.now()+86400000))}catch{}
+ }
+ const groupEnded=()=>tr('La lezione è terminata|The class has ended|Class don finish')
+ const notAvailable=()=>tr('Lezione non disponibile|Class unavailable|Class no dey available')
+ function departure(token,ended=false,unavailable=false){
+  if(pop.open)pop.close()
+  render(false)
+  document.body.classList.add('rDeparted')
+  root.innerHTML='<section id="rDeparture" class="rDeparture" translate="no"><img src="assets/logo.jpg" alt="PRODRIVE M&amp;J ACADEMY"><h1>'+esc(ended?groupEnded():unavailable?notAvailable():tr('Hai lasciato la lezione|You left the class|You don comot from class'))+'</h1><p>'+esc(ended?tr('Questo link è scaduto. Chiedi un nuovo invito per la prossima lezione.|This invitation has expired. Ask for a new link for the next class.|This link don expire. Ask for new link for next class.'):unavailable?tr('La lezione potrebbe essere terminata o il docente non è connesso. Riprova solo se è ancora in corso.|The class may have ended or the host may be offline. Try again if it is still running.|Class fit don finish or host no dey online. Try again if e still dey run.'):tr('Puoi rientrare senza una nuova approvazione finché la lezione è in corso.|You can rejoin without another approval while the class is running.|You fit enter again without new approval while class dey go on.'))+'</p>'+(!ended?'<button id="rRejoin" class="gold">'+esc(unavailable?tr('Riprova|Try again|Try again'):tr('Rientra nella lezione|Rejoin class|Enter class again'))+'</button>':'')+'<button id="rBackStudy" class="outline">'+tr('Torna allo studio|Back to study|Go back to study')+'</button></section>'
+  if($('#rRejoin'))$('#rRejoin').onclick=()=>{
+   if(room?.parked){resumeOnce={token:room.token,name:room.name,identity:room.identity};stop()}
+   document.body.classList.remove('rDeparted')
+   render(false)
+   history.replaceState(null,'',location.pathname+'?action=together#join='+token)
+   start(true)
+  }
+  $('#rBackStudy').onclick=()=>{
+   if(room?.parked)stop()
+   history.replaceState(null,'',location.pathname)
+   document.body.classList.remove('rDeparted');render(false)
+  }
+  window.scrollTo(0,0)
+ }
+ function endGuest(r){
+  if(room!==r)return
+  const token=r.token;markEnded(token);stop()
+  history.replaceState(null,'',location.pathname+'?action=together#join='+token)
+  departure(token,true)
+ }
+ function unavailableGuest(r){
+  if(room!==r)return
+  const token=r.token;stop()
+  history.replaceState(null,'',location.pathname+'?action=together#join='+token)
+  departure(token,false,true)
+ }
  function persist(r){
   if(!r.host||!r.started||!r.identity)return
   try{sessionStorage.setItem(cacheKey(),JSON.stringify({opened:r.opened,name:r.name,ids:r.ids,idx:r.idx,identity:r.identity,token:r.token,secret:r.secret,seq:r.seq,allowed:[...r.allowed],denied:[...r.denied],until:Date.now()+10800000}))}catch{}
@@ -96,7 +151,7 @@ window.studyRoom=(()=>{
   copy()
   $('#rReady').onclick=()=>pop.close()
  }
- function start(){
+ function start(quick=false){
   if(room)return
   const args=new URLSearchParams(location.hash.slice(1)),token=args.get('join')||args.get('host')
   const sheet=args.get('sheet')
@@ -106,6 +161,9 @@ window.studyRoom=(()=>{
   const given=(args.get('set')||'').split('.').map(Number)
   const fromLink=valid(given),restored=args.has('host')&&recover(token)
   const host=!token||!!restored
+  if(token&&roomId.test(token)&&knownEnded(token)){departure(token,true);return}
+  const guestResume=!host?(resumeOnce?.token===token?resumeOnce:readGuest(token)):null
+  resumeOnce=null
   const here=page==='quiz'&&!session().exam&&!session().finished
   const seed=!here&&host&&!restored&&!fromLink?hex(random(4)):null
   const ids=restored?restored.ids:fromLink?given:!host?null:here?session().ids.slice(0,40):practice(seed)
@@ -120,10 +178,10 @@ window.studyRoom=(()=>{
   const intro=tr('Entra per primo, poi invita la classe su WhatsApp. Decidi tu chi entra.|Join first, then invite the class on WhatsApp. You choose who joins.|Enter first, then invite your class for WhatsApp. Na you go choose who fit join.')
   const only=tr('Entra senza audio e video|Join without audio or video|Enter without sound or video')
   const ready=tr('Entra|Join|Enter')
-  const request=tr('Chiedi di entrare|Ask to join|Ask to join')
+  const request=guestResume?tr('Rientra nella lezione|Rejoin class|Enter class again'):tr('Chiedi di entrare|Ask to join|Ask to join')
   const mediaText=tr('Chiamata diretta. Gli altri possono vedere il tuo IP. Fino a 4 persone, se necessario, il servizio di gruppo trasmette immagini cifrate della videocamera o dello schermo condiviso.|Direct call. Others may see your IP. In calls of up to 4, the group service may relay encrypted camera or shared screen images if needed.|Direct call. Others fit see your IP. For up to 4 people, group service fit pass encrypted pictures from camera or screen wey you share.')
   const off=tr('Puoi attivarli dopo l’ingresso.|Turn them on after joining.|You fit turn dem on after you enter.')
-  openDialog('<h2>'+(host?heading:title())+' · '+esc(licence())+'</h2>'+
+  openDialog('<h2>'+(host?heading:guestResume?request:title())+' · '+esc(licence())+'</h2>'+
    (pre?'<div id="rCreate"><p>'+intro+'</p><button class="gold" id="rMake">'+ic('share')+tr('Crea link|Create link|Create link')+'</button></div>':'')+
    '<form id="rJoin" '+(pre?'hidden':'')+'><div id="rPreLink"></div><label>'+tr('Il tuo nome|Your name|Your name')+'<input autocomplete="nickname" maxlength="24" required id="rName"></label>'+
    '<div id="rBefore"><div><span>✕</span> '+tr('Microfono spento|Mic off|Mic off')+'</div><div><span>✕</span> '+tr('Video spento|Camera off|Camera off')+'</div></div>'+
@@ -160,14 +218,16 @@ window.studyRoom=(()=>{
    }catch{}
    const quizOnly=(e.submitter||document.activeElement)===$('#rOnly')
    const audioVideo=!restored&&!quizOnly&&!!window.RTCPeerConnection
-   const r=room={host,name,ids,token,audioVideo,firstCall:host&&!here&&!restored&&!quizOnly,opened:restored?.opened||Date.now(),idx:restored?restored.idx:here&&!fromLink?session().i:0,people:new Map(),peers:new Map(),seq:restored?Math.max(restored.seq,Date.now()):0,page:0,chat:[],started:false,queue:Promise.resolve(),marks:[],waiting:new Map(),allowed:new Set(restored?.allowed||[]),denied:new Set(restored?.denied||[]),pairs:new Map(),generation:0,retries:0,restored:!!restored}
+   const r=room={host,name,ids,token,audioVideo,guestResume:!!guestResume,firstCall:host&&!here&&!restored&&!quizOnly,opened:restored?.opened||Date.now(),idx:restored?restored.idx:here&&!fromLink?session().i:0,people:new Map(),peers:new Map(),seq:restored?Math.max(restored.seq,Date.now()):0,page:0,chat:[],started:false,queue:Promise.resolve(),marks:[],waiting:new Map(),allowed:new Set(restored?.allowed||[]),denied:new Set(restored?.denied||[]),pairs:new Map(),generation:0,retries:0,restored:!!restored}
    $('#rName').readOnly=true;$('#rJoin').querySelectorAll('button').forEach(b=>b.disabled=true);$('#rRoomClose').hidden=false
    if($('#rPractice'))$('#rPractice').hidden=true
    status(r,tr('Connessione…|Connecting…|Dey connect…'))
    pop.addEventListener('close',()=>{if(room===r&&!r.started)sendCancel(r)},{once:true})
    if(pre){Object.assign(r,pre);r.people.get(r.id).name=name}
-   ;(pre?Promise.resolve():setup(r,restored)).then(()=>{if(room===r)connect(r)}).catch(()=>fail(r))
+   if(!host)r.joinLimit=setTimeout(()=>{if(room===r&&!r.started&&!r.hostSeen)unavailableGuest(r)},25000)
+   ;(pre?Promise.resolve():setup(r,restored||guestResume)).then(()=>{if(room===r)connect(r)}).catch(()=>fail(r))
   }
+  if(guestResume){$('#rName').value=guestResume.name;$('#rName').readOnly=true;if(quick)$('#rJoin [type=submit]').click()}
   if(restored){$('#rName').value=restored.name;$('#rJoin [type=submit]').click()}
  }
  function status(r,msg){
@@ -190,9 +250,9 @@ window.studyRoom=(()=>{
   const socket=r.socket;r.socket=null
   if(socket){socket.onclose=socket.onerror=socket.onmessage=socket.onopen=null;socket.close()}
  }
- function stop(){
+ function stop(park=false){
   const r=room;if(!r)return
-  clearTimeout(r.changeTimer);clearTimeout(r.inkTimer)
+  clearTimeout(r.changeTimer);clearTimeout(r.inkTimer);clearTimeout(r.joinLimit)
   if(r.prefs){
    if(pop.open)pop.close()
    Object.assign(state,r.prefs)
@@ -202,9 +262,13 @@ window.studyRoom=(()=>{
    if(r.solo.hadShared)state.sessions.shared=r.solo.shared;else delete state.sessions.shared;
    state.last=r.solo.last;current=r.solo.current;page='home';review=false;hidden=false;
   }
-  room=null
-  clearInterval(r.clock);clearTimeout(r.arrival);disconnect(r);r.call?.dispose();$('#rAlert')?.remove()
-  if(!r.host&&r.solo){history.replaceState(null,'',location.pathname);save()}
+  if(park){r.parked=true;r.started=false}
+  else room=null
+  clearInterval(r.clock);clearTimeout(r.arrival);if(!park)disconnect(r);r.call?.dispose();r.call=null;$('#rAlert')?.remove()
+  if(!r.host&&r.solo){
+   history.replaceState(null,'',park?location.pathname+'?action=together#join='+r.token:location.pathname)
+   r.solo=null;r.prefs=null;save()
+  }
   if(r.host&&r.started){
    try{sessionStorage.removeItem(cacheKey())}catch{}
    if(location.hash.startsWith('#host='))history.replaceState(null,'',location.pathname)
@@ -218,11 +282,24 @@ window.studyRoom=(()=>{
  }
  async function leave(){
   const r=room;if(!r||r.leaving)return
-  if(!r.host&&r.started&&!confirm(tr('Vuoi uscire dal gruppo? Tornerai alla schermata di studio, non al quiz condiviso.|Leave the class? You will return to the study home, not the shared quiz.|You wan comot from class? You go return to study home, no be shared quiz.')))return
   r.leaving=true
-  if(r.started&&r.ready)await Promise.race([Promise.all([send(r,{type:'bye'}),...Array.from(r.waiting.values(),u=>direct(r,u.p,{type:'closed'}))]).catch(()=>{}),new Promise(resolve=>setTimeout(resolve,1200))])
+  if(r.host){
+   r.ending=true;markEnded(r.token)
+   const peers=[...r.pairs.values()].filter(p=>r.allowed.has(p.id)||r.waiting.has(p.id))
+   if(r.started&&r.ready)await Promise.race([Promise.all([send(r,{type:'bye'}),...peers.map(p=>direct(r,p,{type:'closed'}))]).catch(()=>{}),new Promise(resolve=>setTimeout(resolve,1200))])
+   if(room!==r)return
+   stop();history.replaceState(null,'',location.pathname);render(false);return
+  }
+  const token=r.token
+  rememberGuest(r)
+  if(r.started&&r.ready&&r.direct)await Promise.race([direct(r,r.direct,{type:'depart'}).catch(()=>{}),new Promise(resolve=>setTimeout(resolve,800))])
   if(room!==r)return
-  stop();history.replaceState(null,'',location.pathname);render(false)
+  // Leave the active roster and close every camera/microphone/peer connection.
+  // Keep only the signalling subscription so the waiting screen learns when class ends.
+  stop(true)
+  r.leaving=false
+  history.replaceState(null,'',location.pathname+'?action=together#join='+token)
+  departure(token)
  }
  // The link identifies the host's public key. Only approved guests receive
  // the quiz set and group key, over a separate Web Crypto channel per guest.
@@ -238,7 +315,7 @@ window.studyRoom=(()=>{
    const keys=await crypto.subtle.generateKey(curve,true,['deriveKey'])
    r.private=keys.privateKey
    r.pub=pack(await crypto.subtle.exportKey('raw',keys.publicKey))
-   if(r.host)r.identity={pub:r.pub,private:await crypto.subtle.exportKey('jwk',r.private)}
+   r.identity={pub:r.pub,private:await crypto.subtle.exportKey('jwk',r.private)}
   }
   const hash=await digest(unpack(r.pub));r.id=hex(hash.slice(0,12))
   if(r.host){
@@ -275,13 +352,14 @@ window.studyRoom=(()=>{
  const direct=(r,p,msg)=>post(r,p.key,msg,{mode:'direct',from:r.pub,to:p.id})
  const send=(r,msg)=>post(r,r.key,msg,{mode:'room'})
  function ask(r){
-  if(r.host||!r.ready||r.cancelling)return
+  if(r.host||r.parked||!r.ready||r.cancelling||r.leaving)return
   if(!r.direct)broadcast(r,{mode:'hello',from:r.pub})
   else direct(r,r.direct,{type:'request',name:r.name})
  }
  async function packet(r,b){
   if(!b||room!==r||!r.ready||r.cancelling)return
   if(b.mode==='hello'&&r.host){
+   if(r.ending)return
    const p=await pair(r,b.from)
    if(p)broadcast(r,{mode:'host',to:p.id,from:r.pub})
    return
@@ -312,6 +390,11 @@ window.studyRoom=(()=>{
   if(!lobby){if(m.type!=='av'||m.op==='state')receive(r,m);return}
   if(m.id!==p.id)return
   if(r.host){
+   if(r.ending)return direct(r,p,{type:'closed'})
+   if(m.type==='depart'){
+    if(r.allowed.has(p.id)){r.people.delete(p.id);r.waiting.delete(p.id);roster(r);sync(r);alerts(r)}
+    return
+   }
    if(m.type==='cancel'){r.waiting.delete(p.id);alerts(r);return}
    if(m.type!=='request'||!named(m.name))return
    if(r.denied.has(p.id))return direct(r,p,{type:'deny'})
@@ -324,8 +407,9 @@ window.studyRoom=(()=>{
    }else r.waiting.get(p.id).at=Date.now()
    return direct(r,p,{type:'waiting'})
   }
-  r.last=Date.now();r.direct=p
-  if(m.type==='closed')return fail(r,tr('Il gruppo è terminato.|Group ended.|Group don end.'))
+  r.last=Date.now();r.direct=p;r.hostSeen=true;clearTimeout(r.joinLimit)
+  if(m.type==='closed')return endGuest(r)
+  if(r.parked||r.leaving)return
   if(m.type==='deny')return fail(r,tr('Richiesta rifiutata da chi ha creato il gruppo.|The host declined your request.|Host no accept your request.'))
   if(m.type==='full')return fail(r,tr('Gruppo completo|Room full|Room don full'))
   if(m.type==='waiting'){status(r,readyText());return}
@@ -387,6 +471,7 @@ window.studyRoom=(()=>{
   if(now-r.pong>39000)return retryNetwork(r)
   if(now-r.ping>14000){r.ping=now;frame(r,'heartbeat',{},'phoenix')}
   if(!r.host){
+   if(r.parked)return
    if(!r.started){
     if(now-r.last>25000)status(r,seekingText())
     ask(r)
@@ -435,6 +520,7 @@ window.studyRoom=(()=>{
       else {sync(r);roster(r);alerts(r)}
       status(r,'')
      }else{
+      if(r.parked){r.timer=setInterval(()=>pulse(r),5000);return}
       status(r,r.started?reconnectText():tr('Richiesta in corso… Resta qui.|Requesting access… Stay here.|We dey ask. Stay here.'))
       ask(r)
      }
@@ -448,6 +534,8 @@ window.studyRoom=(()=>{
  }
  function receive(r,m){
   if(!m||!isID(m.id)||m.id===r.id||m.to&&m.to!==r.id)return
+  if(!r.host&&r.lead===m.id&&m.type==='bye')return endGuest(r)
+  if(r.parked||r.leaving)return
 
   if(m.type==='alive'&&r.host&&r.people.has(m.id)){r.people.get(m.id).at=Date.now();return}
   if(m.type==='sync'&&!r.host&&(!r.lead||m.id===r.lead)&&Number.isSafeInteger(m.seq)&&m.seq>r.seq&&Array.isArray(m.who)&&m.who.length<=MAX_PEOPLE&&m.who.every(v=>Array.isArray(v)&&isID(v[0])&&named(v[1]))&&Number.isInteger(m.i)&&m.i>=0&&valid(m.ids||r.ids)&&m.i<(m.ids||r.ids).length){
@@ -479,8 +567,7 @@ window.studyRoom=(()=>{
   }
   if(!r.started||!r.people.has(m.id))return
   if(m.type==='bye'){
-   if(r.lead===m.id)return fail(r,tr('Il gruppo è terminato.|Group ended.|Group don end.'))
-   if(r.host){r.people.delete(m.id);r.allowed.delete(m.id);roster(r);sync(r)}
+   if(r.host){r.people.delete(m.id);roster(r);sync(r)}
   }
   if(m.type==='ink'&&r.lead===m.id&&m.idx===r.idx&&Array.isArray(m.strokes)&&m.strokes.length<=32&&m.strokes.every(s=>s&&/^#[a-f0-9]{6}$/i.test(s.hex)&&Array.isArray(s.points)&&s.points.length>0&&s.points.length<=100&&s.points.every(p=>Array.isArray(p)&&p.length===2&&p.every(n=>Number.isFinite(n)&&Math.abs(n)<3)))){
    r.marks=m.strokes;classroomInk.receiveMarks(r.marks)
@@ -491,7 +578,7 @@ window.studyRoom=(()=>{
 
  function enter(r){
   if(!r.host)r.solo={hadShared:Object.prototype.hasOwnProperty.call(state.sessions,'shared'),shared:state.sessions.shared,last:state.last,current};
-  r.started=true
+  r.started=true;clearTimeout(r.joinLimit);rememberGuest(r)
   if(pop.open)pop.close()
   const i=r.idx
   if(r.host){
@@ -546,9 +633,9 @@ window.studyRoom=(()=>{
  }
  function roster(r){
   if(!$('#vRoom'))return
-  $('#rInvite').innerHTML=ic('share')+inviting();$('#rLeaveQuick').textContent=tr('Esci|Leave|Comot')
+  $('#rInvite').innerHTML=ic('share')+inviting();$('#rLeaveQuick').innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 12q10-9 20 0l-3 4-4-2v-3H9v3l-4 2z"/></svg> '+(r.host?tr('Termina lezione|End class|End class'):tr('Lascia la lezione|Leave class|Comot from class'))
   $('.rTop b').textContent=r.host?tr('Aula|Class|Class')+' '+licence()+' · '+Math.max(0,r.people.size-1)+'/'+MAX_STUDENTS+' '+tr('studenti|students|students'):r.view?tr('Segui|Following|You dey follow')+' · '+r.people.get(r.lead).name+' · '+tr('Solo visione|View only|Watch only'):tr('In gruppo|Joined|You don join')
-  $('#rExit').textContent=tr('Esci|Leave|Comot')
+  $('#rExit').textContent=r.host?tr('Termina lezione|End class|End class'):tr('Lascia la lezione|Leave class|Comot from class')
   $('#rNet').textContent=r.notice||''
   const list=[...r.people],count=list.length
   if(r.seen){
@@ -578,8 +665,8 @@ window.studyRoom=(()=>{
   const el=old||document.createElement('aside');el.id='vRoom'
   $('.vSpace').before(el)
   if(!old){
-   el.innerHTML='<div id="avPin"><div class="rTop"><button id="rClock"></button><b></b><button id="rInvite"></button><button id="rLeaveQuick" class="avRed" hidden></button></div><div id="avPending"></div><div role="status" id="rArrival"></div><span id="rReading" role="status" hidden></span><p id="rNet" class="rNet" role="status"></p><div id="avActions"></div></div><details id="rDetail"><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
-   $('#rInvite').onclick=()=>showLink(r);$('#rInvite').hidden=!r.host;$('#rLeaveQuick').hidden=r.host;$('#rLeaveQuick').onclick=leave
+   el.innerHTML='<div id="avPin"><div class="rTop"><button id="rClock"></button><b></b><button id="rInvite"></button></div><div id="avPending"></div><div role="status" id="rArrival"></div><span id="rReading" role="status" hidden></span><p id="rNet" class="rNet" role="status"></p><div id="avActions"></div></div><details id="rDetail"><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit">'+tr('Esci|Leave|Comot')+'</button></div><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details><div id="rLeaveDock" hidden><button id="rLeaveQuick" class="avRed"></button></div>'
+   $('#rInvite').onclick=()=>showLink(r);$('#rInvite').hidden=!r.host;$('#rLeaveQuick').onclick=()=>{if(!r.host||confirm(tr('Terminare la lezione per tutti? Il link scadrà.|End the class for everyone? The invitation will expire.|End class for everybody? Link go expire.')))leave()}
    $('#rExit').onclick=leave
    const clock=$('#rClock'),tick=()=>{
     const seconds=Math.max(0,Math.floor((Date.now()-r.opened)/1000))
@@ -626,7 +713,7 @@ window.studyRoom=(()=>{
    return
   }
   frame(r,'heartbeat',{},'phoenix')
-  if(r.host)sync(r);else ask(r)
+  if(r.host)sync(r);else if(!r.parked)ask(r)
  }
  document.addEventListener('pointerdown',()=>{if(room&&sound?.state!=='running')enableSound()},{passive:true})
  window.addEventListener('pagehide',()=>{
@@ -656,6 +743,6 @@ window.studyRoom=(()=>{
   get view(){return room?.started&&!room.host?room.view:null},
   get revealed(){return !!this.view&&chosen(this.view,session().i)},
   get active(){return !!room?.started},get follow(){return room?.started&&!room.host},
-  check(){if(room?.started&&(page!=='quiz'||room.session&&room.session!==session())){const r=room;if(!r.host&&r.ready)send(r,{type:'bye'}).catch(()=>{});stop();return false}return true}}
+  check(){if(room?.started&&(page!=='quiz'||room.session&&room.session!==session())){const r=room;if(!r.host&&r.ready&&r.direct)direct(r,r.direct,{type:'depart'}).catch(()=>{});stop();return false}return true}}
 })()
 

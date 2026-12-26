@@ -42,7 +42,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   const show=mode==='screen',quiz=mode==='quiz'
   roomEl.closest('.vStudio')?.classList.toggle('vCalling',!quiz)
   roomEl.classList.toggle('avQuizMode',quiz)
-  el('avStage').hidden=quiz&&(!connected||(!local[1]&&![...remote.values()].some(p=>p.on&&p.cam)));el('avActions').hidden=!quiz
+  el('avStage').hidden=quiz&&(!connected||(!local[1]&&![...remote.values()].some(p=>p.on&&p.cam)));el('avActions').hidden=!quiz;el('rLeaveDock').hidden=!quiz
   el('avQuickShare').hidden=host||!quiz||!connected
   const allowed=host||permission===me
   const sharingText=allowed?tr('Condividi schermo|Share screen|Share screen'):requested?tr('Richiesta inviata|Request sent|Request don go'):tr('Chiedi di condividere|Request to share|Ask to share')

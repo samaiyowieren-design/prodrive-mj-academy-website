@@ -80,7 +80,7 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 .vfOn dialog.vLarge{width:98vw;max-width:98vw}
 #vZoom{display:block;margin:10px auto 0;width:100%;overflow:auto}
 #vZoom img{width:100%;max-width:100%;display:block}
-.vLarge #vZoom img{width:max(100%,1080px);max-width:none}
+
 #vZoom span{display:block;padding-top:6px}
 .vLangs{flex-wrap:wrap}
 .vLangs button{margin:4px}
@@ -338,3 +338,39 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 #vRoom #rLeaveQuick,#vRoom #avQuickLeave{background:#a72b3d;color:#fff;border-color:#dc6d73;font-weight:700}
 #vRoom #avQuickShare:disabled,#vRoom #avShare:disabled{opacity:.55}
 #vRoom #avPermission[hidden],#vRoom #avQuickShare[hidden],#vRoom #avQuickLeave[hidden],#vRoom #rLeaveQuick[hidden],#vRoom #avQuiz[hidden]{display:none!important}
+
+/* Fit-first, continuously adjustable explanation illustration. */
+.vfOn dialog.vExplain.vLarge{width:min(98vw,1080px);max-width:98vw;padding:clamp(12px,3vw,26px)}
+#vPhoto{margin-top:12px;min-width:0}
+#vZoom{width:100%;margin:0;overflow:auto;overscroll-behavior:contain;cursor:zoom-in}
+#vZoom img{display:block;width:100%;height:auto;max-width:100%;user-select:none;-webkit-user-drag:none}
+.vLarge #vZoom{height:clamp(180px,52dvh,560px);touch-action:none;cursor:grab;background:#e8edf3;border-radius:8px;display:block}
+.vLarge #vZoom:active{cursor:grabbing}
+.vLarge #vZoom img{max-width:none;min-height:0;object-fit:contain;pointer-events:none}
+#vZoomOpen{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;background:none;color:#0b2949;font-weight:700;border:0;padding:12px}
+#vZoomOpen svg{width:22px;height:22px}
+#vZoomControls{display:flex;align-items:center;gap:5px;flex-wrap:wrap;background:#f2f5f8;padding:8px;border:1px solid #d5deea;border-radius:8px;margin-bottom:8px;font-size:14px;color:#0b2949}
+#vZoomControls button{flex:none;padding:6px 9px;min-width:36px;min-height:38px;background:white;border:1px solid #bdc9d6;border-radius:7px;color:#0b2949;font-weight:700}
+#vZoomRange{flex:1;min-width:60px;width:90px;accent-color:#0b3562}
+#vZoomValue{font-variant-numeric:tabular-nums;min-width:42px}
+#vZoomControls[hidden],#vZoomOpen[hidden],.vViewer #vZoomOpen,.vViewer #vZoomControls{display:none!important}
+.vViewer #vZoom{overflow:hidden;touch-action:pan-y;cursor:default}
+.vViewer .vLarge #vZoom{touch-action:pan-y}
+@media(max-width:430px){#vZoomControls{gap:4px;padding:5px}#vZoomControls button{min-width:32px;padding:6px 7px}#vZoomRange{min-width:45px}}
+/* Red hang-up button stays at the bottom of lesson and explanation views. */
+#rLeaveDock{position:fixed;bottom:max(7px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:90;pointer-events:none}
+#vRoom #rLeaveQuick,.vViewer dialog .vLeaveLesson{display:inline-flex!important;align-items:center;justify-content:center;gap:9px;min-height:47px;padding:11px 20px;border-radius:28px;border:1px solid #ff7b82;background:#d12b39;color:white;font:700 15px system-ui;box-shadow:0 3px 12px #0005;pointer-events:auto}
+#rLeaveQuick svg,.vLeaveLesson svg{width:22px;height:22px}
+.vConnected:not(.vCalling) .vSpace{padding-bottom:62px}
+.vViewer dialog .vHangFooter{position:sticky;bottom:-16px;z-index:10;padding:10px 0 8px;display:flex;justify-content:center;background:linear-gradient(transparent,#fff 24%)}
+.vViewer dialog .vLeaveLesson{margin:0}
+body.rDeparted{background:#061b36!important;color:white}
+body.rDeparted .top,body.rDeparted #foot{display:none!important}
+body.rDeparted #app{width:100%;max-width:none;min-height:100dvh;margin:0;padding:20px;display:grid;place-items:center}
+.rDeparture{width:min(100%,460px);display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 22px;background:#0d2f51;border:1px solid #41648a;border-radius:22px;color:white}
+.rDeparture img{width:94px;height:94px;object-fit:cover;border-radius:50%;margin-bottom:20px}
+.rDeparture h1{font-size:clamp(23px,6vw,32px);line-height:1.2;margin:0 0 14px;color:white}
+.rDeparture p{font-size:16px;line-height:1.55;color:#d9e8f7;margin:0 0 24px}
+.rDeparture button{width:100%;min-height:48px;margin:6px 0;border-radius:10px;font-weight:700}
+.rDeparture .gold{background:#ffd264;color:#092644}
+.rDeparture .outline{color:white;border-color:#7a96b6;background:transparent}

@@ -48,15 +48,15 @@ function ribbons(){
  }
  function lockDialog(){
   pop.querySelector('.close')?.remove()
-  for(const b of pop.querySelectorAll('button'))b.disabled=true
+  for(const b of pop.querySelectorAll('button,input'))b.disabled=true
   for(const summary of pop.querySelectorAll('summary')){
    summary.tabIndex=-1;summary.setAttribute('aria-disabled','true')
   }
   const exit=document.createElement('button')
   exit.type='button';exit.className='vLeaveLesson'
-  exit.textContent=tr('Esci dal gruppo|Leave group|Leave group')
+  exit.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 12q10-9 20 0l-3 4-4-2v-3H9v3l-4 2z"/></svg> '+tr('Lascia la lezione|Leave class|Comot from class')
   exit.onclick=()=>studyRoom.leave()
-  pop.append(exit)
+  const dock=document.createElement('div');dock.className='vHangFooter';dock.append(exit);pop.append(dock)
   const heading=pop.querySelector('h2,img')
   if(heading){heading.tabIndex=-1;heading.setAttribute('autofocus','')}
  }
@@ -83,6 +83,8 @@ function ribbons(){
    example:kind==='why'&&!!pop.querySelector('details')?.open,
    y:kind?ratio(pop.scrollTop,pop.scrollHeight-pop.clientHeight):0,
    pan:pic&&kind==='why'?ratio(pic.scrollLeft,pic.scrollWidth-pic.clientWidth):0,
+   panY:pic&&kind==='why'?ratio(pic.scrollTop,pic.scrollHeight-pic.clientHeight):0,
+   zoom:pic&&kind==='why'?Number(pic.dataset.zoom)||100:100,
    scroll:ratio(window.scrollY,work.getBoundingClientRect().bottom+window.scrollY-innerHeight),
    tools:pen,tool:$('#classPens [aria-pressed=true][data-ink=pen],#classPens [aria-pressed=true][data-ink=marker]')?.dataset.ink||'pointer',
    color:Array.from(document.querySelectorAll('#classPens button[aria-pressed=true]')).find(b=>/^[0-5]$/.test(b.dataset.ink))?.dataset.ink||'0'}
@@ -93,12 +95,12 @@ function ribbons(){
    ![v.x,v.y,v.pan,v.scroll,v.from].every(Number.isSafeInteger))return null
   const answers={}
   Array.from(v.codes).forEach((a,i)=>{if(a!=='-')answers[i]=a==='V'})
-  return {...v,answers,tool:['pen','marker'].includes(v.tool)?v.tool:'pointer',color:typeof v.color==='string'&&/^[0-5]$/.test(v.color)?v.color:'0'}
+  return {...v,answers,zoom:Number.isSafeInteger(v.zoom)?Math.max(100,Math.min(400,v.zoom)):100,panY:Number.isSafeInteger(v.panY)?Math.max(0,Math.min(1000,v.panY)):0,tool:['pen','marker'].includes(v.tool)?v.tool:'pointer',color:typeof v.color==='string'&&/^[0-5]$/.test(v.color)?v.color:'0'}
  }
  function place(v){
   if(!v||v!==liveView()||!pop.open||!v.kind)return
   const pic=$('#vZoom')
-  if(pic&&v.kind==='why')pic.scrollLeft=v.pan*(pic.scrollWidth-pic.clientWidth)/1000
+  if(pic&&v.kind==='why'){pic.scrollLeft=v.pan*(pic.scrollWidth-pic.clientWidth)/1000;pic.scrollTop=v.panY*(pic.scrollHeight-pic.clientHeight)/1000}
   pop.scrollTop=v.y*(pop.scrollHeight-pop.clientHeight)/1000
  }
  function reflect(v,prev){
@@ -129,7 +131,7 @@ function ribbons(){
    if(v.kind==='why'){
     const details=pop.querySelector('details')
     if(details)details.open=!!v.example
-    if($('#vZoom')&&pop.classList.contains('vLarge')!==!!v.big)resizePhoto()
+    if($('#vZoom'))setPhotoZoom(v.zoom,!!v.big,false)
    }
    place(v)
   }
@@ -149,16 +151,72 @@ function ribbons(){
    b.onclick=()=>studyRoom.discuss();pop.append(b)
   }
  }
- function resizePhoto(){
-  const big=pop.classList.toggle('vLarge')
-  $('#vZoom span').textContent=big?tr('Riduci|Reduce|Reduce'):w('zoom')
-  if(big&&!liveView())$('#vZoom').scrollIntoView({block:'nearest'})
+ function setPhotoZoom(value,expanded=true,notify=true){
+  const pic=$('#vZoom'),img=$('#vCard');if(!pic||!img)return
+  const zoom=Math.round(Math.max(100,Math.min(400,Number(value)||100)))
+  const scale=zoom/100,oldZoom=Number(pic.dataset.zoom)||100
+  // Preserve the centre of the viewed image as magnification changes.
+  const cx=pic.scrollWidth>pic.clientWidth?(pic.scrollLeft+pic.clientWidth/2)/pic.scrollWidth:.5
+  const cy=pic.scrollHeight>pic.clientHeight?(pic.scrollTop+pic.clientHeight/2)/pic.scrollHeight:.5
+  pic.dataset.zoom=expanded?String(zoom):'100'
+  pop.classList.toggle('vLarge',expanded)
+  $('#vZoomControls').hidden=!expanded
+  $('#vZoomOpen').hidden=expanded
+  $('#vZoomRange').value=zoom;$('#vZoomValue').textContent=zoom+'%'
+  $('#vZoomMinus').disabled=following()||zoom<=100
+  $('#vZoomPlus').disabled=following()||zoom>=400
+  if(expanded){
+   const ratio=img.naturalWidth&&img.naturalHeight?img.naturalWidth/img.naturalHeight:1.6
+   const fit=Math.min(pic.clientWidth,Math.max(1,pic.clientHeight)*ratio)
+   img.style.width=Math.max(1,Math.round(fit*scale))+'px'
+   img.style.maxWidth='none'
+   img.style.marginInline=fit*scale<=pic.clientWidth?'auto':'0'
+   if(notify&&oldZoom!==zoom){
+    pic.scrollLeft=cx*pic.scrollWidth-pic.clientWidth/2;pic.scrollTop=cy*pic.scrollHeight-pic.clientHeight/2
+   }
+  }else{
+   img.style.width='';img.style.maxWidth='';img.style.marginInline=''
+   pic.scrollLeft=0;pic.scrollTop=0
+  }
+  if(notify)changed()
+ }
+ function setupPhotoZoom(){
+  const pic=$('#vZoom'),img=$('#vCard')
+  const open=()=>{setPhotoZoom(100,true);pic.scrollIntoView({block:'nearest'})}
+  if(following())return
+  $('#vZoomOpen').onclick=open
+  pic.onclick=()=>{if(!pop.classList.contains('vLarge'))open()}
+  pic.onkeydown=e=>{if(['Enter',' '].includes(e.key)&&!pop.classList.contains('vLarge')){e.preventDefault();open()}}
+  $('#vZoomMinus').onclick=()=>setPhotoZoom((Number(pic.dataset.zoom)||100)-25)
+  $('#vZoomPlus').onclick=()=>setPhotoZoom((Number(pic.dataset.zoom)||100)+25)
+  $('#vZoomFit').onclick=()=>setPhotoZoom(100)
+  $('#vZoomClose').onclick=()=>setPhotoZoom(100,false)
+  $('#vZoomRange').oninput=e=>setPhotoZoom(e.currentTarget.value)
+  const points=new Map();let pinch=null,drag=null
+  const distance=()=>{const [a,b]=points.values();return a&&b?Math.hypot(a.x-b.x,a.y-b.y):0}
+  pic.onpointerdown=e=>{
+   if(!pop.classList.contains('vLarge')||e.pointerType==='mouse'&&e.button!==0)return
+   points.set(e.pointerId,{x:e.clientX,y:e.clientY})
+   pic.setPointerCapture(e.pointerId)
+   if(points.size===1){drag={x:e.clientX,y:e.clientY,left:pic.scrollLeft,top:pic.scrollTop};pinch=null}
+   if(points.size===2){pinch={d:distance(),zoom:Number(pic.dataset.zoom)||100};drag=null}
+  }
+  pic.onpointermove=e=>{
+   if(!points.has(e.pointerId))return
+   points.set(e.pointerId,{x:e.clientX,y:e.clientY})
+   if(pinch&&points.size===2&&pinch.d>0)setPhotoZoom(pinch.zoom*distance()/pinch.d)
+   else if(drag&&points.size===1){pic.scrollLeft=drag.left+drag.x-e.clientX;pic.scrollTop=drag.top+drag.y-e.clientY}
+  }
+  const up=e=>{points.delete(e.pointerId);pinch=null;const a=points.values().next().value;drag=a?{x:a.x,y:a.y,left:pic.scrollLeft,top:pic.scrollTop}:null}
+  pic.onpointerup=pic.onpointercancel=pic.onlostpointercapture=up
+  img.draggable=false
+  pic.onwheel=e=>{if(!pop.classList.contains('vLarge')||!e.ctrlKey&&!e.metaKey)return;e.preventDefault();setPhotoZoom((Number(pic.dataset.zoom)||100)+(e.deltaY<0?10:-10))}
  }
  document.addEventListener('DOMContentLoaded',()=>{
   const refresh=()=>{
    const v=liveView()
-   if(v){$('#vNumbers')?.followHost?.(v);place(v)}
-   else changed()
+   if(v){$('#vNumbers')?.followHost?.(v);if(v.kind==='why'&&$('#vZoom'))setPhotoZoom(v.zoom,!!v.big,false);place(v)}
+   else {if($('#vZoom')&&pop.classList.contains('vLarge'))setPhotoZoom($('#vZoom').dataset.zoom,true,false);changed()}
   }
   window.addEventListener('resize',()=>{if(turn()&&!liveView())$('#vNumbers')?.realign?.();refresh()})
   document.addEventListener('scroll',e=>{
@@ -235,14 +293,14 @@ function ribbons(){
   if(!canShow())return toast(w('answerFirst'))
   const q=getQ(),lang=state.lang,has=q.card||q.sign,e=q.e[lang]||q.e[0],x=q.x?.[lang]
   const note=tr('Scheda illustrata non ancora disponibile.|Illustration not yet available.|Picture never ready yet.')
-  const photo=has?'<button id="vZoom" aria-label="'+w('zoom')+'"><img id="vCard" alt="'+w(q.card?'card':'sign')+'"><span>'+ic('zoom')+' '+w('zoom')+'</span></button>':''
+  const photo=has?'<div id="vPhoto"><div id="vZoomControls" hidden><button type="button" id="vZoomMinus" aria-label="'+tr('Riduci zoom|Zoom out|Reduce zoom')+'">−</button><input id="vZoomRange" type="range" min="100" max="400" step="1" value="100" aria-label="'+tr('Livello zoom|Zoom level|Zoom level')+'"><output id="vZoomValue">100%</output><button type="button" id="vZoomPlus" aria-label="'+tr('Aumenta zoom|Zoom in|Increase zoom')+'">+</button><button type="button" id="vZoomFit">'+tr('Adatta|Fit|Fit')+'</button><button type="button" id="vZoomClose" aria-label="'+tr('Chiudi zoom|Close zoom|Close zoom')+'">×</button></div><div id="vZoom" data-zoom="100" tabindex="0" aria-label="'+w('zoom')+'"><img id="vCard" alt="'+w(q.card?'card':'sign')+'"></div><button type="button" id="vZoomOpen" aria-label="'+w('zoom')+'">'+ic('zoom')+' '+w('zoom')+'</button></div>':''
   openDialog('<h2>'+w('explain')+'</h2><strong>'+w('label')+' · '+vf(q.a)+'</strong>'+ (e?'<p>'+esc(e)+'</p>'+btn('whyRead',ic('sound')+w('read'),'outline','id="whyRead"'):'')+(x?'<details><summary>'+w('example')+'</summary>'+esc(x)+'</details>':'')+photo+'<p id="vMissing">'+(!q.card?note:'')+'</p>','vExplain')
   if(!has)return
   const img=$('#vCard')
-  const fallback=()=>{if(img!==$('#vCard'))return;img.onerror=null;$('#vMissing').textContent=note;if(q.sign)img.src=art(q.sign);else $('#vZoom').hidden=true}
+  const fallback=()=>{if(img!==$('#vCard'))return;img.onerror=null;$('#vMissing').textContent=note;if(q.sign)img.src=art(q.sign);else $('#vPhoto').hidden=true}
   img.onerror=fallback
   ;(q.card?visiblePic(q):Promise.resolve(art(q.sign))).then(src=>{if(!src)fallback();else img.src=src}).catch(fallback)
-  if(!following())$('#vZoom').onclick=resizePhoto
+  setupPhotoZoom()
  }
  function language(){
   openDialog('<h2>'+tr('Lingua|Language|Language')+'</h2><div class="vLangs">'+tg.map((name,i)=>btn('phoneLang',name,state.lang===i?'gold':'outline','data-i="'+i+'" aria-pressed="'+(i===state.lang)+'"')).join('')+'</div><p>'+esc(getQ().q[0])+'</p>'+btn('phoneVoice',ic('sound')+voiceTitle(),'outline'),'vLang')
