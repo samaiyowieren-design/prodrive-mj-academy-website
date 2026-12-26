@@ -37,3 +37,9 @@ aside{font-size:14px;color:#465971;margin:24px 0 38px}
 .hero div{max-width:100%}.hero p{font-size:15px}
 #courses{gap:11px}.text{padding:10px}.text b{font-size:16px}.text span,.text strong{font-size:12px}.photo{aspect-ratio:1.65}
 }
+@supports not (aspect-ratio:2/1){
+.photo{flex:none;height:clamp(100px,11vw,136px)}
+.duo{top:0;bottom:0;left:0;right:48%}
+.bar img{margin-right:12px}
+@media(max-width:620px){.photo{height:27vw}.bar img{margin-right:7px}}
+}
