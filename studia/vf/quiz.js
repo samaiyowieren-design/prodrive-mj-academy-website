@@ -288,7 +288,7 @@ function ribbons(){
  const iconLang='<svg viewBox="0 0 28 28" stroke="currentColor" fill="white" stroke-width="1.8"><rect x="11" y="11" width="16" height="16" rx="3"/><rect x="1" y="1" width="16" height="16" rx="3"/><path d="M4 6h10M9 4v2m3 0q-1 5-7 8m1-7q1 4 7 7M16 24l4-9 4 9m-6-3h4" fill="none"/></svg>'
  const iconList='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6"><path d="M3 6h2m2 0h14M3 12h2m2 0h14M3 18h2m2 0h14"/></svg>'
  function explain(){
-  if(cue())return toast(w('examFormat')+' · '+w('edit'))
+  if(delayed())return toast(w('examFormat')+' · '+w('edit'))
   if(following()&&liveView()?.kind!=='why')return
   if(!canShow())return toast(w('answerFirst'))
   const q=getQ(),lang=state.lang,has=q.card||q.sign,e=q.e[lang]||q.e[0],x=q.x?.[lang]
@@ -332,12 +332,16 @@ function ribbons(){
  function renderQuiz(){
   const view=liveView(),own=session()
   const s=view?{...own,answers:view.answers}:own
-  const q=getQ(),i=s.i,n=s.ids.length,ans=s.answers[i],answered=chosen(s,i),good=q.a===ans,locked=s.finished||answered&&!cue(),show=canShow(),live=turn()
+  const q=getQ(),i=s.i,n=s.ids.length,ans=s.answers[i],answered=chosen(s,i),good=q.a===ans,locked=answerLocked(s,i),show=canShow(),live=turn()
   const follow=live&&studyRoom.follow
-  const chooseBtn=v=>sButton(v?'yes':'no',vf(v),'<i><span>'+(v?'V':'F')+'</span></i>','vPick','aria-pressed="'+(ans===v)+'" '+(locked?'disabled':''))
+  const chooseBtn=v=>{
+   const selected=ans===v;
+   const status=selected?(delayed()?'vNeutral':v===q.a?'vCorrect':'vIncorrect'):show&&v===q.a?'vCorrectOutline':'';
+   return sButton(v?'yes':'no',vf(v),'<i><span>'+(v?'V':'F')+'</span></i>','vPick '+status,'aria-pressed="'+selected+'" '+(locked?'disabled':''))
+  }
   const nav=(act,label,sym,off)=>sButton(act,label,ic(sym),'vArrow',off?'disabled':'')
   const numbers=s.ids.map((id,j)=>{
-   const status=chosen(s,j)?cue()?'vDone':s.answers[j]===byId.get(id).a?'vRight':'vWrong':s.finished?'vWrong':''
+   const status=chosen(s,j)?delayed()?'vDone':s.answers[j]===byId.get(id).a?'vRight':'vWrong':s.finished?'vWrong':''
    return btn('jump','<span>'+(j+1)+'</span>',status,'data-i="'+j+'" '+(i===j?'aria-current="step"':'')+(follow?' disabled':''))
   }).join('')
   const sign=q.sign?sButton('sign',w('sign'),picture(art(q.sign),w('sign'))+ic('zoom'),'vSign'):''
@@ -345,13 +349,13 @@ function ribbons(){
   const notice=show?'<button class="vFeedback '+(good?'vOK':'vBad')+'" data-act="vLight">'+ic(good?'check':'x')+' '+w(!answered?'skipped':good?'good':'wrong')+' · '+vf(q.a)+' '+ic('bulb')+' '+w('explain')+'</button>':''
   const help=tr('Aiuto|Help|Help')
   const tray='<div id="vTray" hidden>'+sButton('vLight',w('explain'),ic('bulb'))+sButton('vTopic',w('topics')+' · '+title(q.t),iconList)+sButton('vLang',tr('Lingua|Language|Language'),iconLang)+'</div>'
-  const actions=sButton('vHelp',help,ic('grid'),'','id="vHelp" aria-expanded="false" aria-controls="vTray"')+sButton('speak',w('read'),ic('sound'),'vSpeaker','id="read"')
+  const actions=sButton('vHelp',help,ic('grid'),'','id="vHelp" aria-expanded="false" aria-controls="vTray" '+(delayed()?'hidden':''))+sButton('speak',w('read'),ic('sound'),'vSpeaker','id="read"')
   const timer=cue()&&s.deadline?'<b id="clock">'+clock(s)+'</b>':''
   const next=cue()&&i===n-1?'submit':'next'
-  const titleBar=cue()?w('exam'):current==='mix'?w('mix'):w('practice')
+  const titleBar=s.exam?w('exam'):current==='mix'?w('mix'):w('practice')
   const liveBtn=live||cue()||s.finished?'':sButton('vShare',tr('Studia insieme|Study together|Study together'),ic('share'),'vInvite')
   const prevRoom=$('#vRoom')
-  root.innerHTML=`<section translate="no" class="vStudio ${live?'vConnected':''} ${state.night?'vNight':''}">
+  root.innerHTML=`<section translate="no" class="vStudio ${live?'vConnected':''} ${state.night?'vNight':''} ${s.exam?'vExam':''} ${delayed()?'vDelayed':''}">
    <div class="vBrand"><a href="../index.html"><img src="assets/logo.jpg" alt="">PRODRIVE M&amp;J ACADEMY</a>${ribbons()}</div><div class="vLine">${sButton(live?'vReturn':'home',live?follow?tr('Esci|Leave|Comot'):tr('Torna alla videochiamata|Return to video call|Go back to video call'):w('topics'),ic('back'))}<b>${esc(licence())}</b><span>${esc(title(q.t))}</span>
     <div class="vToolsRow">${timer}${cue()?btn('submit',w('submit'),'vSubmit'):''}${liveBtn}${starBtn(q.id)}${sButton('vDark',tr('Contrasto|Contrast|Contrast'),'◐')}${sButton('vPen',w('pen'),ic('pen'),'','aria-pressed="'+pen+'"')}</div>
    </div>
@@ -359,7 +363,7 @@ function ribbons(){
    <div class="vSpace"><div class="vWork">
    <div class="vSheet"><div class="vRow"><button id="vLess" aria-label="−10">‹</button><button id="vRange"></button><button id="vMore" aria-label="+10">›</button></div>
    <div id="vNumbers">${numbers}</div><div class="vTrack"><div id="vThumb"></div></div>
-   <div class="vFocus">${sign}<div><h2 aria-live="polite">${esc(q.q[state.lang])}</h2>${note}</div></div>
+   <div class="vFocus">${sign}<div><h2 aria-live="polite">${current==='keywords'?focusText(q):esc(q.q[state.lang])}</h2>${note}</div></div>
    <div class="vStatus">${notice||''}${saved?'':'<small>'+w('noStore')+'</small>'}</div></div>
    ${academyAd()}
    <div class="vDock"><div class="vLeft">${tray}${actions}</div><div class="vChoices">${chooseBtn(true)}${chooseBtn(false)}${nav('prev',w('previous'),'back',!i||follow)}${nav(next,w(next==='submit'?'submit':!cue()&&count(s)===n?'result':'next'),'arrow',follow)}</div></div>
