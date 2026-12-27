@@ -31,6 +31,20 @@ select{max-width:110px;background:var(--navy);border:1px solid var(--gold);borde
 .tile b{font:700 clamp(20px,4.7vw,32px)/1.07 Georgia,'Times New Roman',serif;overflow-wrap:anywhere;margin:2px 0 0}
 .tile:focus-visible,.back:focus-visible,select:focus-visible{outline:3px solid #ffc943;outline-offset:3px}
 .tile small{font-size:11px;opacity:.72}
+.tile.ai{background:#d4ad58;border-color:#e4c371}
+.tile.ai img{object-fit:contain}
+.tile{position:relative;overflow:hidden}
+.tile:before{content:'PRODRIVE M&J ACADEMY';position:absolute;inset:auto -12px 18px;font:700 12px Arial;letter-spacing:1px;color:#0a1e2d09;transform:rotate(-18deg);pointer-events:none}
+.tile b,.tile img,.tile .crop{position:relative}
+.tile .crop img{position:absolute}
+.course-footer{text-align:center;padding:0 19px 25px;color:#e5e9ec;font-size:14px}
+.social{margin:14px auto 0;background:var(--cream);border-radius:18px;color:var(--ink);padding:16px 8px;max-width:620px}
+.social h2{font:700 15px Arial;letter-spacing:.08em;margin:0 0 15px}
+.social-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.social-list a,.social-list button{display:flex;flex-direction:column;align-items:center;gap:7px;font:600 11px Arial;background:none;color:var(--ink);border:0;cursor:pointer;text-decoration:none;padding:0}
+.social-list .symbol{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;font:700 25px Arial;color:white}
+.symbol.facebook{background:#1877f2}.symbol.whatsapp{background:#139b54}.symbol.tiktok{background:#0d0e10}.symbol.youtube{background:#ee1320}
+
 dialog{background:var(--cream);color:var(--ink);border:1px solid var(--gold);border-radius:17px;width:min(90%,420px);padding:22px}
 dialog::backdrop{background:#0009}dialog h2{margin:0 0 14px;font:700 24px Georgia,serif}
 dialog a,dialog button{display:block;text-decoration:none;text-align:center;color:var(--ink);background:#f1d181;border:0;border-radius:10px;padding:12px;margin:10px 0 0;width:100%;font-size:16px;font-weight:bold;cursor:pointer}
@@ -44,6 +58,12 @@ dialog button{background:#e5e8e8}dialog p{line-height:1.5}
 <div class="top"><a class="back" id="back" href="../index.html"><span class="arrow" aria-hidden="true">‹</span><img id="course-icon" alt=""><span id="course-title"></span></a><select id="language" aria-label="Lingua / Language"><option value="it">🌐 IT</option><option value="en">🌐 EN</option><option value="pcm">🌐 PCM</option></select></div>
 <section class="hero"><h1 id="heading"></h1><p id="subtitle"></p><div id="hero" class="hero-photo"></div></section>
 <nav id="tiles" class="tiles" aria-label="Menu corso"></nav>
+<footer class="course-footer"><p id="theory"></p><section class="social"><h2>FOLLOW US ON</h2><div class="social-list">
+<button type="button" data-social="Facebook"><span class="symbol facebook" aria-hidden="true">f</span>Facebook</button>
+<a href="https://wa.me/2348058008779" target="_blank" rel="noopener noreferrer"><span class="symbol whatsapp" aria-hidden="true">☎</span>WhatsApp</a>
+<button type="button" data-social="TikTok"><span class="symbol tiktok" aria-hidden="true">♪</span>TikTok</button>
+<button type="button" data-social="YouTube"><span class="symbol youtube" aria-hidden="true">▶</span>YouTube</button>
+</div></section></footer>
 </main><dialog id="choices"><h2 id="dialog-title"></h2><div id="dialog-content"></div><button id="dialog-close" type="button"></button></dialog>
 <script>
 'use strict';
@@ -67,10 +87,16 @@ const actions=[
  ['exam','exam','Esame|Exam|Exam'],
  ['together','class','E-Class|E-Class|E-Class'],
  ['sheets','sheets','Schede Esame|Exam sheets|Exam sheets'],
- ['quiz','signs','Quiz misto|Mixed quiz|Mixed quiz'],
+ ['signs','signs','Cartelli|Road signs|Road signs'],
  ['manual','manual','Manuale|Handbook|Handbook'],
- ['progress','progress','Progressi|Progress|Progress']
+ ['progress','progress','I miei progressi|My progress|My progress'],
+ ['ai','ai','PRODRIVE AI|PRODRIVE AI|PRODRIVE AI'],
+ ['keywords','keywords','Parole Chiave|Key words|Key words'],
+ ['quiz','practice','Quiz di pratica|Practice quiz|Practice quiz'],
+ ['paths','path','Scegli percorso di studio|Choose study path|Choose study path']
 ];
+const suffix=label.replace(/^Patente /,'');
+const appLink='https://play.google.com/store/apps/details?id=com.prodrivemj.patentequiz';
 function render(){
  document.documentElement.lang=lang;
  document.title=label+' · PRODRIVE M&J ACADEMY';
@@ -89,17 +115,17 @@ function render(){
  if(course==='C'){
   hero.classList.add('truck');hero.style.backgroundImage='url("'+art('hero')+'")';
  }else{hero.classList.add('covers');hero.style.backgroundImage='';if(course==='D'){hero.className='hero-photo';hero.style.backgroundImage='url("v3/coach.webp")'}else if(course==='B'){}else if(course==='Q'){hero.classList.add('cover-q')}else if(course==='M'||course==='QM'){hero.classList.add('cover-m')}else{hero.classList.add('cover-p')}if(course==='QM'||course==='QP'){const dual=document.createElement('span');dual.className='dual';hero.append(dual)}}
+ $('theory').textContent=tr('Solo formazione teorica|Theory training only|Na theory training only');
  const tiles=$('tiles');tiles.replaceChildren();
  for(const [action,img,title] of actions){
-  const special=action==='sheets'||action==='manual';
-  const tile=document.createElement(special?'button':'a');tile.className='tile';
+  const special=['sheets','manual','ai','paths'].includes(action);
+  const tile=document.createElement(special?'button':'a');tile.className='tile'+(action==='ai'?' ai':'');
   if(special){tile.type='button';tile.addEventListener('click',()=>showDialog(action))}else tile.href=href(action);
   const photo=document.createElement('img');
-  const alternate=course!=='C' && (action==='together'||action==='manual');
+  const alternate=course!=='C' && ['together','manual','paths','quiz'].includes(action);
   photo.src=art(alternate?(action==='manual'?'topics':courses[course][1]):img);photo.alt='';
   if(course!=='C'&&(action==='exam'||action==='sheets')){const crop=document.createElement('span');crop.className='crop';crop.append(photo);tile.append(crop)}else tile.append(photo);
-  const name=document.createElement('b');name.textContent=tr(title)+(action==='exam'?' '+(course==='C'?'C / CE':course==='D'?'D / DE':course==='B'?'B':'CQC'):'');tile.append(name);
-  if(action==='manual'){const note=document.createElement('small');note.textContent=tr('Non disponibile online|Not available online|No dey online yet');tile.append(note)}
+  const name=document.createElement('b');name.textContent=tr(title)+(['exam','manual','quiz'].includes(action)?' '+suffix:'');tile.append(name);
   tiles.append(tile);
  }
 }
@@ -114,14 +140,31 @@ function showDialog(action){
  }else if(action==='teacher'){
   $('dialog-title').textContent=tr('Studio docente|Teacher studio|Teacher studio');
   const p=document.createElement('p');p.textContent=tr('Area riservata al docente. Per avviare la lezione, apri lo Studio sul portatile con START-CLASS.cmd.|Instructor access only. Open Studio on the teaching laptop using START-CLASS.cmd.|Na teacher only. Open Studio for laptop with START-CLASS.cmd.');box.append(p);
+ }else if(action==='paths'){
+  $('dialog-title').textContent=tr('Scegli percorso di studio|Choose study path|Choose study path');
+  add('Argomenti · teoria|Topics · theory|Topics · theory','topics');
+  add('Parole Chiave|Key words|Key words','keywords');
+  add('Cartelli|Road signs|Road signs','signs');
+  add('Quiz di pratica|Practice quiz|Practice quiz','quiz');
+  add('Esame|Exam|Exam','exam');
+  add('E-Class|E-Class|E-Class','together');
  }else{
-  $('dialog-title').textContent=tr('Manuale|Handbook|Handbook');
-  const p=document.createElement('p');p.textContent=tr('Il manuale non è ancora disponibile sul sito.|The handbook is not available on the website yet.|The handbook never dey for website yet.');box.append(p);
+  $('dialog-title').textContent=action==='ai'?'PRODRIVE AI':tr('Manuale|Handbook|Handbook')+' '+suffix;
+  const p=document.createElement('p');
+  p.textContent=action==='ai'?tr('PRODRIVE AI è disponibile nell’app. L’integrazione sul sito è in preparazione.|Use PRODRIVE AI in the app. Website integration is being prepared.|Use PRODRIVE AI for app. Website own dey come.'):tr('Il manuale non è ancora disponibile sul sito. Puoi usare l’app per consultare i contenuti disponibili.|The handbook is not yet available on the website. Use the app to access available material.|Handbook never dey website yet. Use app to see wetin dey available.');
+  box.append(p);
+  const a=document.createElement('a');a.textContent=tr('Apri l’app|Open the app|Open app');a.href=appLink;a.target='_blank';a.rel='noopener noreferrer';box.append(a);
  }
  $('dialog-close').textContent=tr('Chiudi|Close|Close');$('choices').showModal();
 }
 $('teacher').onclick=e=>{e.preventDefault();showDialog('teacher')};
 $('dialog-close').onclick=()=>$('choices').close();
+document.querySelectorAll('[data-social]').forEach(button=>button.onclick=()=>{
+ $('dialog-title').textContent=button.dataset.social;
+ const box=$('dialog-content');box.replaceChildren();const p=document.createElement('p');
+ p.textContent=tr('Il collegamento ufficiale non è ancora configurato sul sito.|The official link has not been configured on the website yet.|Official link never set for website yet.');box.append(p);
+ $('dialog-close').textContent=tr('Chiudi|Close|Close');$('choices').showModal();
+});
 $('language').onchange=()=>{lang=$('language').value;try{localStorage.setItem('prodrive.solo.1.language',lang)}catch{}params.set('course',course);params.set('lang',lang);params.set('from',from);history.replaceState(null,'','?'+params);render()};
 render();
 </script>

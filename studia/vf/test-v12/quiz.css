@@ -26,7 +26,8 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 #vNumbers::-webkit-scrollbar{display:none}
 #vNumbers button{flex:0 0 10%;height:clamp(38px,4.2vw,57px);font-size:clamp(14px,1.7vw,23px);cursor:inherit;min-width:0;scroll-snap-align:start}
 #vNumbers button span{display:grid;place-items:center;width:calc(100% - 5px);height:89%;border:1.6px solid #b6c4d7;border-radius:7px}
-#vNumbers button.vRight span,#vNumbers button.vDone span{background:#078042;color:white;border-color:#037239}
+#vNumbers button.vRight span{background:#078042;color:white;border-color:#037239}
+#vNumbers button.vDone span{background:#e8bc4e;color:#0a1d36;border-color:#aa7c17}
 #vNumbers .vWrong span{background:#bb2944;color:white;border-color:#c53552}
 #vNumbers [aria-current=step] span{border:3px solid #f3b300;box-shadow:0 0 0 1px #ffdb66}
 #vNumbers.vDrag{cursor:grabbing;scroll-snap-type:none}
@@ -67,10 +68,15 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 .vPick i,.vPick span,.vArrow{display:grid;place-items:center;background:white;color:#092855}
 .vPick i{width:clamp(54px,5vw,71px);height:clamp(54px,5vw,71px);font:normal clamp(30px,3vw,40px)/1 Arial;border-radius:5px}
 .vPick span{position:relative;border:2px solid currentColor;width:76%;height:76%;border-radius:50%;background:none}
-.vPick[aria-pressed=true] i{background:#71ed85;box-shadow:inset 0 0 0 2px #15934a}
-.vPick[aria-pressed=true] span{color:transparent;border-color:#18813c}
-.vPick[aria-pressed=true] span:before,.vPick[aria-pressed=true] span:after{content:'';position:absolute;width:112%;height:5px;border-radius:4px;background:#082757;transform:rotate(45deg)}
-.vPick[aria-pressed=true] span:after{transform:rotate(-45deg)}
+.vPick.vNeutral i{background:#e8bc4e;color:#0a1d36;box-shadow:inset 0 0 0 2px #aa7c17}
+.vPick.vCorrect i{background:#078042;color:#fff;box-shadow:inset 0 0 0 2px #037239}
+.vPick.vIncorrect i{background:#bf2635;color:#fff;box-shadow:inset 0 0 0 2px #9c182c}
+.vPick.vCorrectOutline i{box-shadow:inset 0 0 0 2px #078042}
+.vPick[aria-pressed=true] span{color:inherit;border-color:currentColor}
+.vPick.vCorrect[aria-pressed=true] span,.vPick.vIncorrect[aria-pressed=true] span{color:white}
+.vPick:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+.vStudio.vDelayed #vHelp{display:none!important}
+.vFocus mark.term,.vFocus mark.number{background:#fff0a8;color:#112039;border-radius:4px;padding:0 2px}
 .vChoices .vArrow{width:46px;height:46px;border-radius:50%}
 .vArrow svg{width:29px;height:29px;stroke-width:2.6}
 .vChoices button:enabled:hover{box-shadow:0 0 0 3px #ffd65b}
@@ -191,7 +197,7 @@ body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-hei
 
 #vNumbers.vFollowing{overflow:hidden;touch-action:pan-y pinch-zoom;scroll-snap-type:none;cursor:default}
 .vFollowing button:disabled,.vConnected .vPick:disabled{opacity:1;-webkit-text-fill-color:currentColor}
-.vConnected .vPick[aria-pressed=true] span{-webkit-text-fill-color:transparent}
+.vConnected .vPick[aria-pressed=true] span{-webkit-text-fill-color:currentColor}
 #vRoom .rTop b{overflow-wrap:anywhere}
 
 .vReviewGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}

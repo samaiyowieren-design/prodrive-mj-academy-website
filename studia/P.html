@@ -463,13 +463,31 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
  .courseP .academyAd,.courseQP .academyAd{--vehicle:url('v3/coach.webp')}.courseQ .academyAd,.courseM .academyAd,.courseQM .academyAd{--vehicle:url('assets/topic_07.webp')}
  .sheet .academyAd .adVehicle{background-size:cover}.courseB .sheet .adVehicle{background-image:url('collection/covers.png');background-size:200% 310%;background-position:0 10%}
  @media(max-width:730px){.hero .scene{width:100%;height:65%}.heroContent{max-width:100%}}
- </style><link rel="stylesheet" href="vf/quiz.css?v=10"></head>
+ 
+/* Approved correction colours, including desktop/phone fallback. */
+.examChoice.neutral{background:#fff;color:#092855;border:2px solid #aebdd0}
+.examChoice.neutralPick{background:#e8bc4e;color:#092855;border:2px solid #aa7c17}
+.examChoice.correctPick{background:#087c3c;color:#fff;opacity:1}
+.examChoice.wrongPick{background:#bf2635;color:#fff;opacity:1}
+.examChoice.correctOutline{background:#fff;color:#075c31;border:2px solid #087c3c}
+.examChoice:disabled{opacity:1}
+.dot.marked,.dot.marked.now,.pNum.marked{background:#e8bc4e;color:#092855}
+.dot.right,.dot.right.now{background:#087c3c;color:white}
+.dot.miss,.dot.miss.now{background:#bf2635;color:white}
+.pPick.rightKey b{background:#087c3c;color:#fff}
+.pPick.wrongKey b{background:#bf2635;color:#fff}
+.pPick.chosen b{background:#e8bc4e;color:#092855}
+.pPick.correctOutline b{border-color:#087c3c}
+.pPick:disabled{opacity:1}
+.examMode .actions{display:flex;justify-content:flex-end;gap:12px}
+.examMode .actions button{min-width:105px}
+</style><link rel="stylesheet" href="vf/quiz.css?v=13"></head>
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-P.js"></script><script src="vf/quiz.js?v=10"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-P.js"></script><script src="vf/quiz.js?v=13"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -616,6 +634,9 @@ function loadCourse(c,language){
 }
 function save(){try{const local=window.studyRoom?.personal?.(state)||state;localStorage.setItem(code(),JSON.stringify(local));localStorage.setItem('prodrive.solo.1.language',langs[local.lang]);if(page==='quiz')localStorage.setItem('prodrive.solo.1.recent',course)}catch{saved=false}}
 const cue=()=>session()?.exam&&!session().finished;
+// An active exam can reveal answers immediately without stopping its timer.
+const delayed=()=>cue()&&session().instant!==true;
+const answerLocked=(s,i)=>s.finished||(chosen(s,i)&&!(s.exam&&!s.finished&&s.instant!==true));
 const count=s=>Object.keys(s.answers).length;
 const chosen=(s,i)=>Object.prototype.hasOwnProperty.call(s.answers,i);
 function cover(t){
@@ -690,7 +711,7 @@ function phoneFrame(){
 }
 function phoneQuiz(){
  const s=session(),q=getQ(),i=s.i,n=s.ids.length,first=i-i%10;
- const locked=s.finished||(chosen(s,i)&&!cue()),show=canShow(),ans=s.answers[i];
+ const locked=answerLocked(s,i),show=canShow(),ans=s.answers[i];
  const activeExam=cue(),done=count(s)===n,correct=ans===q.a;
  const action=(act,label,glyph,attrs='')=>btn(act,ic(glyph),'pAction','aria-label="'+esc(label)+'" '+attrs);
  const back=action('home',w('topics'),'back');
@@ -704,7 +725,7 @@ function phoneQuiz(){
   ranges+=btn('jump',tr('Domande<br>da '+a+' a '+b+'|Questions<br>'+a+'–'+b+'|Question<br>'+a+' to '+b),'pRange','data-i="'+j+'" aria-pressed="'+(j===first)+'"');
  }
  for(let j=0;j<n;j++){
-  const status=chosen(s,j)?activeExam?'marked':s.answers[j]===byId.get(s.ids[j]).a?'correct':'wrong':s.finished?'wrong':'';
+  const status=chosen(s,j)?delayed()?'marked':s.answers[j]===byId.get(s.ids[j]).a?'correct':'wrong':s.finished?'wrong':'';
   const desc=status==='marked'?w('answered'):status==='correct'?w('good'):status==='wrong'?w('wrong'):'';
   dots+=btn('jump',String(j+1),'pNum '+status,'data-i="'+j+'" aria-label="'+esc((j+1)+' '+desc)+'"'+(j===i?' aria-current="step"':''));
  }
@@ -719,7 +740,7 @@ ${q.e[state.lang]?` <div class="pExplain"><b>${w('explain')}</b>${btn('whyRead',
  const toggle=locked?btn('toggle',w(hidden?'showKey':'hideAll'),'pToggle'):'';
  const choice=v=>{
   const label=vf(v).toUpperCase();
-  const status=show&&q.a===v?'rightKey':ans===v?(show?'wrongKey':'chosen'):'';
+  const status=ans===v?(delayed()?'chosen':v===q.a?'rightKey':'wrongKey'):(show&&q.a===v?'correctOutline':'');
   return btn(v?'yes':'no','<span>'+label+'</span><b><i>'+(v?'V':'F')+'</i></b>','pPick '+status,'aria-label="'+label+'" aria-pressed="'+(ans===v)+'"'+(locked?' disabled':''));
  };
  const arrow=(act,name,symbol,disabled=false)=>btn(act,'<span>'+name+'</span><b>'+ic(symbol)+'</b>','pArrow',disabled?'disabled':'');
@@ -727,7 +748,7 @@ ${q.e[state.lang]?` <div class="pExplain"><b>${w('explain')}</b>${btn('whyRead',
  const controls='<div class="pButtons">'+choice(true)+choice(false)+arrow('prev',tr('Indietro|Back|Back'),'back',i===0)+next+'</div>';
  const help=tr('Aiuto|Help|Help');
  const sound=btn('speak',ic('sound')+w('read'),'pSound','id="read"');
- const helpBtn=btn('phoneHelp',ic('grid')+'<span>'+help+'</span>','pHelp','aria-label="'+help+'"');
+ const helpBtn=delayed()?'':btn('phoneHelp',ic('grid')+'<span>'+help+'</span>','pHelp','aria-label="'+help+'"');
  root.innerHTML=`<section class="pQuiz">${head}<div class="pScroll"><div class="pContent">${nav}
  <div class="pFocus">${sign}<h2 class="pQuestion" aria-live="polite">${esc(q.q[state.lang])}</h2></div>
  ${feedback}${toggle}${saved?'':'<p>'+w('noStore')+'</p>'}</div></div>
@@ -746,6 +767,7 @@ ${q.e[state.lang]?` <div class="pExplain"><b>${w('explain')}</b>${btn('whyRead',
  if(show)hydrate(q);
 }
 function phoneHelp(){
+ if(delayed())return;
  const q=getQ();
  const language=tr('Lingua|Language|Language');
  const select=langs.map((lang,j)=>btn('phoneLang',['Italiano','English','Pidgin'][j],'','data-i="'+j+'" aria-pressed="'+(state.lang===j)+'"')).join('');
@@ -786,10 +808,10 @@ function choose(t){
  }
  openDialog('<h2>'+title(t)+'</h2><p>'+w('pick')+' · '+qs.length+' '+w('questions')+'</p><div class="sets">'+out+'</div>')
 }
-function begin(key,ids,replace=false,exam=false,minutes=0){
+function begin(key,ids,replace=false,exam=false,minutes=0,instant=false){
  if(page==='home')homeScroll=window.scrollY;
  if(pop.open)pop.close();current=key;review=false;
- if(replace||!state.sessions[key])state.sessions[key]={ids,answers:{},i:0,exam,minutes,deadline:minutes?Date.now()+minutes*60000:0,finished:false};
+ if(replace||!state.sessions[key])state.sessions[key]={ids,answers:{},i:0,exam,instant:exam&&instant===true,minutes,deadline:minutes?Date.now()+minutes*60000:0,finished:false};
  state.last=key;hidden=false;page=session().finished?'result':'quiz';save();render();tick()
 }
 function startSet(t,i=0){begin(t+'-'+i,setIds(t,i))}
@@ -807,11 +829,31 @@ function sample(rows){
  return ids.slice(0,40)
 }
 function mixed(){begin('mix',sample([...byId.values()]),true)}
-function startExam(){
+function startExam(fresh=false){
  const live=state.sessions.exam;
- if(live&&!live.finished)return begin('exam');
- openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+w('examInfo')+'</p><div class="actions">'+btn('timed',w('timed'),'gold')+btn('free',w('free'),'outline')+'</div>')
+ if(!fresh&&live&&!live.finished){
+  openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+tr('Hai un esame in corso.|You have an unfinished exam.|You get exam wey never finish.')+'</p><div class="actions">'+btn('resumeExam',w('same'),'gold')+btn('freshExam',w('againExam'),'outline')+'</div>');
+  return;
+ }
+ openDialog('<h2>'+tr('Vuoi la correzione istantanea durante il test?|Do you want instant correction during the test?|You wan see correction as you dey answer?')+'</h2><p>'+tr('SÌ: verde per le risposte corrette, rosso per gli errori. Non puoi cambiare una risposta. NO: puoi cambiare risposta e vedere gli errori solo dopo la consegna.|YES: correct answers turn green and mistakes turn red immediately. Answers cannot be changed. NO: change answers freely and see corrections only after submission.|YES: correct answer go green, wrong answer go red at once. You no fit change am. NO: change answer and see correction after you submit.')+'</p><div class="actions">'+btn('examModeNo',tr('NO|NO|NO'),'outline')+btn('examModeYes',tr('SÌ|YES|YES'),'gold')+'</div>','examMode');
 }
+let pendingInstant=false;
+function examDuration(instant){
+ pendingInstant=instant;
+ if(pop.open)pop.close();
+ openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+tr('Scegli la durata di esercitazione.|Choose your practice time limit.|Choose how long you wan practise.')+'</p><div class="actions">'+btn('timed',w('timed'),'gold')+btn('free',w('free'),'outline')+'</div>');
+}
+function signPractice(){
+ const signs=[...byId.values()].filter(q=>q.sign);
+ if(!signs.length){openDialog('<h2>'+tr('Cartelli|Road signs|Road signs')+'</h2><p>'+tr('Non ci sono immagini di cartelli in questo archivio. Apri gli argomenti per ripassare la teoria.|This question bank has no road-sign pictures. Open Topics to review theory.|Road-sign pictures no dey for this bank. Open Topics to revise theory.')+'</p><div class="actions">'+btn('close',w('close'),'gold')+'</div>');return}
+ begin('signs',sample(signs),true);
+}
+function keywordPractice(){
+ const rows=[...byId.values()].filter(q=>q.q[state.lang]?.match(focusTokens[state.lang]));
+ begin('keywords',sample(rows.length?rows:[...byId.values()]),true);
+}
+words.signs='Cartelli|Road signs|Road signs';
+words.keywords='Parole Chiave|Key words|Key words';
 function remaining(s){return Math.max(0,Math.ceil((s.deadline-Date.now())/1000))}
 function clock(s){const n=remaining(s);return pad(Math.floor(n/60))+':'+pad(n%60)}
 function tick(){
@@ -849,7 +891,7 @@ function getCard(name){
  }
  return (pending.get(file)?.job||Promise.resolve(cache.get(file))).then(map=>{if(!map[name])throw Error('Missing card');return map[name]})
 }
-function canShow(){return window.studyRoom?.revealed||!cue()&&!hidden&&(chosen(session(),session().i)||session().finished)}
+function canShow(){return !delayed()&&(!!window.studyRoom?.revealed||(!hidden&&(chosen(session(),session().i)||session().finished)))}
 function visiblePic(q){
  const local=custom.get(q.id);
  if(!local&&q.deck)return window.studyUI.card(q);
@@ -881,7 +923,7 @@ const focusTokens=[
 ];
 function focusText(q){
  const text=q.q[state.lang];
- if(!showTerms||!teaching||student)return esc(text);
+ if((!showTerms||!teaching||student)&&current!=='keywords')return esc(text);
  let out='',pos=0;
  for(const match of text.matchAll(focusTokens[state.lang])){
   out+=esc(text.slice(pos,match.index))+'<mark class="'+(/^\d/.test(match[0])?'number':'term')+'">'+esc(match[0])+'</mark>';pos=match.index+match[0].length
@@ -903,9 +945,9 @@ function connectFocus(q){
 
 function quiz(){
  const s=session(),q=getQ(),i=s.i,ans=s.answers[i],answered=chosen(s,i),good=q.a===ans,lang=state.lang;
- const complete=count(s)===s.ids.length,locked=answered&&!cue()||s.finished,show=canShow();
- const pick=v=>btn(v?'yes':'no',ic(v?'check':'x')+vf(v)+'<kbd aria-hidden="true">'+(v?'V':'F')+'</kbd>','answer '+(v?'yes':'no')+(typeof ans==='boolean'&&ans!==v?' muted':'')+(ans===v?' picked':''),'aria-pressed="'+(ans===v)+'" '+(locked?'disabled':''));
- const dots=s.ids.map((id,j)=>btn('jump',String(j+1),'dot '+(j===i?'now ':'')+(chosen(s,j)?cue()?'marked':s.answers[j]===null?'revealed':s.answers[j]===byId.get(id).a?'right':'miss':s.finished?'miss':''),'data-i="'+j+'" '+(j===i?'aria-current="step"':''))).join('');
+ const complete=count(s)===s.ids.length,locked=answerLocked(s,i),show=canShow();
+ const pick=v=>btn(v?'yes':'no',vf(v)+'<kbd aria-hidden="true">'+(v?'V':'F')+'</kbd>','answer examChoice '+(ans===v?(delayed()?'neutralPick':v===q.a?'correctPick':'wrongPick'):show&&v===q.a?'correctOutline':'neutral'),'aria-pressed="'+(ans===v)+'" '+(locked?'disabled':''));
+ const dots=s.ids.map((id,j)=>btn('jump',String(j+1),'dot '+(j===i?'now ':'')+(chosen(s,j)?delayed()?'marked':s.answers[j]===null?'revealed':s.answers[j]===byId.get(id).a?'right':'miss':s.finished?'miss':''),'data-i="'+j+'" '+(j===i?'aria-current="step"':''))).join('');
  const sign=q.sign?btn('sign',picture(art(q.sign),w('sign'))+ic('zoom'),'figure','aria-label="'+w('sign')+'"'):'';
  const toolbar=student?'':classroomInk.toolbar();
  const speakingBtn=btn('speak',ic('sound')+w('read'),'plain','id="read"')+btn('voice',voiceTitle(),'plain voiceBtn');
@@ -925,7 +967,7 @@ function quiz(){
  <div class="bodyGrid ${fig?'revealedGrid':'questionOnly'}"><div class="statement">
  <div class="prompt">${sign}<div><h2 id="classText">${focusText(q)}</h2>${lang?'<details><summary>'+w('flip')+'</summary><p lang="it">'+esc(q.q[0])+'</p></details>':''}</div></div>
  <div class="choices">${pick(true)}${pick(false)}</div>
- <div aria-live="polite" class="line statusline">${verdict}${toggle}${reveal}${show&&!fig&&!student?btn('load',ic('pic')+w('load'),'plain')+'<input id=upload type=file accept=image/* hidden>':''}${!locked?'<span class="tip">'+w(cue()?'edit':'answerFirst')+'</span>':''}</div>${why}
+ <div aria-live="polite" class="line statusline">${verdict}${toggle}${reveal}${show&&!fig&&!student?btn('load',ic('pic')+w('load'),'plain')+'<input id=upload type=file accept=image/* hidden>':''}${!locked?'<span class="tip">'+w(delayed()?'edit':'answerFirst')+'</span>':''}</div>${why}
  </div>${fig}</div>
  ${academyAd()}
  <div class="line controls">${btn('prev',ic('back')+w('previous'),'outline',i===0?'disabled':'')}<span>${count(s)} / ${s.ids.length}</span>${nextBtn}</div></section>
@@ -935,11 +977,11 @@ function quiz(){
 }
 function answer(v){
  const s=session(),q=getQ(),i=s.i;
- if(window.studyRoom?.follow||s.finished||chosen(s,i)&&!cue()||v===null&&(s.exam||student||!teaching))return;
+ if(window.studyRoom?.follow||answerLocked(s,i)||v===null&&(s.exam||student||!teaching))return;
  if(cue()&&s.deadline&&!remaining(s))return finish(true);
  s.answers[i]=v;if(!s.exam&&v!==null)state.log[q.id]=v;
  hidden=false;save();
- if(!window.studyUI&&cue()&&i<s.ids.length-1)return move(i+1);
+ if(delayed()&&i<s.ids.length-1)return move(i+1);
  render(false);
  if(window.studyUI)return; if(isPhone()){if(canShow())$('#phoneFeedback')?.scrollIntoView({block:'start'});return} if(window.innerWidth<760&&!s.exam)document.querySelector('.statusline').scrollIntoView({block:'start'})
 }
@@ -1314,7 +1356,7 @@ document.addEventListener('click',e=>{
  case 'start':resumeOrStart();break;case 'studentStart':studentStart();break;
  case 'open':enterTopic(+t);break;case 'choose':choose(+t);break;case 'set':startSet(+t,+i);break;
  case 'mix':mixed();break;case 'clear':filter='all';query='';home();break;
- case 'exam':startExam();break;case 'timed':case 'free':begin('exam',sample([...byId.values()]),true,true,act==='timed'?40:0);break;
+ case 'exam':startExam();break;case 'freshExam':pop.close();startExam(true);break;case 'resumeExam':begin('exam');break;case 'examModeYes':case 'examModeNo':examDuration(act==='examModeYes');break;case 'timed':case 'free':begin('exam',sample([...byId.values()]),true,true,act==='timed'?40:0,pendingInstant);break;
  case 'submit':askSubmit();break;case 'finish':finish(false);break;
  case 'yes':case 'no':answer(act==='yes');break;case 'reveal':answer(null);break;
  case 'jump':move(+i);break;case 'next':advance();break;case 'prev':move(session().i-1);break;
@@ -1322,7 +1364,7 @@ document.addEventListener('click',e=>{
  case 'again':begin('retry',mistakes(),true);break;
  case 'errors':begin('retry',sample(stats([...byId.values()]).bad),true);break;
  case 'more':{const [a,b]=current.split('-');startSet(+a,+b+1)}break;
- case 'restart':if(student)studentStart();else begin(current,session().ids,true,session().exam,session().minutes);break;
+ case 'restart':if(student)studentStart();else begin(current,session().ids,true,session().exam,session().minutes,session().instant);break;
  case 'teach':toggleTeaching();break;case 'toggle':hidden=!hidden;render(false);break;
  case 'close':pop.close();break;case 'zoom':zoom();break;
  case 'load':$('#upload').click();break;case 'remove':{const id=getQ().id;URL.revokeObjectURL(custom.get(id));custom.delete(id);render(false)}break;
@@ -1359,6 +1401,8 @@ if(!student){
  case 'resume':resumeOrStart();break;case 'audio':voiceDialog();break;
  case 'exam':startExam();break;
  case 'quiz':mixed();break;
+ case 'signs':signPractice();break;
+ case 'keywords':keywordPractice();break;
  case 'lab':startSet(0);break;
  case 'classReview':{
   const ids=[...new Set((entry.get('ids')||'').split(',').map(Number).filter(x=>byId.has(x)))].slice(0,40);
