@@ -381,3 +381,18 @@ body.avPresenting::before{content:'';position:fixed;top:0;bottom:0;left:0;right:
 #vRoom.avWatching #avHeading{padding-bottom:2px}
 #avGrid small:not([hidden]){position:absolute;top:6px;left:5px;max-width:70%;color:#ffe2a0;background:#091d36e8;padding:4px 7px;border-radius:6px;font-size:11px}
 @media(max-width:380px){#vRoom #avBar{gap:4px;padding-inline:5px}#vRoom #avBar button{width:42px;height:44px}#vRoom #avBar #avEnd{width:58px}}
+
+/* V12: a persistent local class clock and a reversible, local-only panel. */
+#rToolbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:61;display:flex;align-items:center;gap:8px;margin:4px 0;padding:4px 0;background:#0b2949}
+#vRoom #rClock{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:76px;min-height:42px;padding:5px 10px;font:700 14px/1 system-ui;font-variant-numeric:tabular-nums}
+#vRoom #rPanelToggle{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;min-height:42px;border:2px solid #ffdc75;border-radius:12px;background:#092441;color:#ffdc75;font-weight:750}
+#rPanelToggle .rChevron{font-size:25px;line-height:.75}
+#avPin{position:static;box-shadow:none}
+#avPending:empty{display:none}
+#vRoom.rPanelHidden #avPin,#vRoom.rPanelHidden #rDetail,#vRoom.rPanelHidden.avQuizMode #avStage{display:none!important}
+#vRoom #avBar #avEnd{width:auto;min-width:0;max-width:65%;padding:0 12px;gap:6px;border:1px solid #ff777d;border-radius:28px;background:#d12b39;color:white;font:700 13px/1.15 system-ui;white-space:nowrap}
+#vRoom #avBar #avEnd span{min-width:0}
+#vRoom #avBar #avRetry{position:absolute;bottom:calc(100% + 5px);right:10px;background:#ffdc75;color:#05203f;border-color:#ffdc75}
+#vRoom #avBar{gap:clamp(4px,1vw,12px)}
+#vRoom #avBar button+button{margin-left:0}
+@media(max-width:370px){#vRoom #avBar button{width:39px;height:44px;padding-inline:5px}#vRoom #avBar #avEnd{width:auto;padding-inline:8px;font-size:12px;gap:4px;max-width:128px;white-space:normal}#vRoom #avBar #avEnd svg{width:18px}}

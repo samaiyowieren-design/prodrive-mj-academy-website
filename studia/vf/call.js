@@ -1,6 +1,6 @@
 'use strict';
 // Call state lives across quiz renders. Only the presenter changes what the room sees.
-window.createClassCall=function(r,{send,sync,leave}){
+window.createClassCall=function(r,{send,sync,leave,expandPanel=()=>{}}){
  const host=r.host, me=r.id, lead=host?me:r.lead, roomEl=$('#vRoom')
  const local=[null,null,null,null], peers=new Map(), remote=new Map()
  let presenter=lead, permission=null, shareRequest=null, requested=false
@@ -43,7 +43,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   roomEl.closest('.vStudio')?.classList.toggle('vCalling',!quiz)
   roomEl.classList.toggle('avQuizMode',quiz)
   el('avStage').hidden=quiz&&(!local[1]&&![...remote.values()].some(p=>p.on&&p.cam));el('avActions').hidden=!quiz||watching
-  roomEl.classList.toggle('avWatching',watching);el('avPeople').hidden=el('avChat').hidden=watching;el('rDetail').hidden=watching;if(watching)el('rDetail').open=false
+  roomEl.classList.toggle('avWatching',watching);el('avPeople').hidden=el('avChat').hidden=watching||quiz;el('rDetail').hidden=watching;if(watching)el('rDetail').open=false
   const allowed=host||permission===me
   const sharingText=allowed?tr('Condividi schermo|Share screen|Share screen'):requested?tr('Richiesta inviata|Request sent|Request don go'):tr('Chiedi di condividere|Request to share|Ask to share')
   el('avPermission').hidden=!host||!shareRequest
@@ -68,7 +68,9 @@ window.createClassCall=function(r,{send,sync,leave}){
   }
   for(const id of ['avCam']){label(id,'video',local[1]?tr('Spegni videocamera|Stop video|Stop video'):tr('Accendi videocamera|Start video|Start video'),!local[1]);el(id).setAttribute('aria-pressed',String(!!local[1]))}
   label('avPeople','people',tr('Partecipanti|People|People'));label('avChat','chat','Chat')
-  label('avEnd','end',host?tr('Termina chiamata|End call|End call'):tr('Esci|Leave|Comot'))
+  const endText=host?tr('Termina lezione|End class|End class'):tr('Lascia la lezione|Leave class|Comot from class')
+  label('avEnd','end',endText)
+  el('avEnd').insertAdjacentHTML('beforeend','<span>'+esc(endText)+'</span>')
   el('avRetry').textContent=tr('Audio|Sound|Sound');el('avRetry').title=tr('Attiva audio|Enable audio|Allow sound');el('avRetry').setAttribute('aria-label',el('avRetry').title)
   for(const id of ['avMic','avCam'])el(id).disabled=!connected
  }
@@ -178,7 +180,7 @@ window.createClassCall=function(r,{send,sync,leave}){
   if(!host||confirm(tr('Terminare il gruppo per tutti?|End the group for everyone?|End group for everybody?')))leave()
  }
  el('avChat').onclick=el('avPeople').onclick=e=>{
-  el('rDetail').open=true;el('rCount').classList.remove('rUnread')
+  expandPanel();el('rDetail').open=true;el('rCount').classList.remove('rUnread')
   if(e.currentTarget===el('avChat'))el('rChat').querySelector('input').focus()
   else el('rDetail').scrollIntoView({block:'center'})
  }
