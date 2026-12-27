@@ -15,7 +15,88 @@ function ribbons(){
  '<g clip-path="url(#flow'+i+')">'+cloth+'<path d="M0 0h110v50H0z" fill="url(#silk'+i+')"/><path d="'+curve+'" stroke="#ffffff70" stroke-width="1.2" fill="none"/></g></svg><span>'+['Italiano','English','Pidgin English'][i]+'</span></button>'
  }).join('')+'</div>';
 }
+
+ // Multi-topic practice is local self-study; it never changes the classroom.
+ const topicSelections=new Map();
+ function selectedTopics(){
+  if(!topicSelections.has(course))topicSelections.set(course,new Set());
+  const selected=topicSelections.get(course);
+  for(const t of selected)if(!BANK[t]?.length)selected.delete(t);
+  return selected
+ }
+ function topicSelectionText(n){
+  return n+' '+tr(n===1?'argomento selezionato|topic selected|topic selected':'argomenti selezionati|topics selected|topics selected')
+ }
+ function topicStartText(n){
+  return '▶ '+tr('Inizia quiz|Start quiz|Start quiz')+' · '+n+' '+tr(n===1?'argomento|topic|topic':'argomenti|topics|topics')
+ }
+ function syncTopicPicker(){
+  const selected=selectedTopics(),n=selected.size;
+  const row=root.querySelector('#topicChoiceBar'),dock=root.querySelector('#topicChoiceDock');
+  if(!row||!dock)return;
+  row.querySelector('[data-topic-count]').textContent=topicSelectionText(n);
+  row.querySelector('[data-topic-clear]').disabled=!n;
+  row.querySelector('[data-topic-all]').disabled=BANK.every((qs,t)=>!qs.length||selected.has(t));
+  dock.hidden=!n;
+  dock.querySelector('button').textContent=topicStartText(n);
+  for(const wrapper of root.querySelectorAll('.topicPickWrap')){
+   const t=Number(wrapper.dataset.topic),on=selected.has(t),check=wrapper.querySelector('.topicCheck');
+   wrapper.classList.toggle('topicChecked',on);
+   check.setAttribute('aria-checked',String(on));
+   check.setAttribute('aria-label',tr(on?'Deseleziona argomento|Deselect topic|Unmark topic':'Seleziona argomento|Select topic|Mark topic')+' '+pad(t+1)+' · '+title(t));
+   check.querySelector('span').textContent=on?'✓':''
+  }
+ }
+ function topicQuiz(scope){
+  const topics=[...new Set(scope??selectedTopics())].filter(t=>Number.isInteger(t)&&BANK[t]?.length);
+  if(!topics.length)return false;
+  const groups=topics.map(t=>BANK[t]),limit=40;
+  const pool=[...new Map(groups.flat().map(q=>[q.id,q])).values()];
+  // Represent each marked topic where possible, then mix remaining questions.
+  const first=[...new Set(groups.slice(0,limit).map(qs=>sample(qs)[0]))];
+  const chosen=new Set(first);
+  const rest=sample(pool.filter(q=>!chosen.has(q.id))).slice(0,Math.max(0,limit-first.length));
+  const ids=sample([...first,...rest].map(id=>({id})));
+  if(!ids.length)return false;
+  begin('selectedTopics',ids,true);
+  session().topicScope=topics;save();
+  return true
+ }
+ function repeatTopics(){
+  if(page!=='result'||current!=='selectedTopics')return false;
+  const s=session(),scope=s.topicScope??s.ids.map(id=>byId.get(id)?.t);
+  return topicQuiz(scope)
+ }
+ function topicPicker(){
+  const grid=root.querySelector('#cards');
+  if(student||page!=='home'||window.studyRoom?.active||!grid)return;
+  let row=root.querySelector('#topicChoiceBar');
+  if(!row){
+   row=document.createElement('div');row.id='topicChoiceBar';
+   row.innerHTML='<strong data-topic-count role="status" aria-live="polite"></strong><div><button type="button" data-topic-clear>'+esc(tr('Deseleziona tutti|Clear all|Unmark all'))+'</button><button type="button" data-topic-all>'+esc(tr('Seleziona tutti|Select all|Mark all'))+'</button></div>';
+   grid.before(row);
+   row.querySelector('[data-topic-clear]').onclick=()=>{selectedTopics().clear();syncTopicPicker()};
+   row.querySelector('[data-topic-all]').onclick=()=>{const selected=selectedTopics();BANK.forEach((qs,t)=>{if(qs.length)selected.add(t)});syncTopicPicker()}
+  }
+  let dock=root.querySelector('#topicChoiceDock');
+  if(!dock){
+   dock=document.createElement('div');dock.id='topicChoiceDock';dock.hidden=true;
+   const start=document.createElement('button');start.type='button';start.onclick=()=>topicQuiz();
+   dock.append(start);grid.after(dock)
+  }
+  for(const tile of [...grid.querySelectorAll('button.tile[data-act="open"][data-t]')]){
+   if(tile.parentElement.classList.contains('topicPickWrap'))continue;
+   const t=Number(tile.dataset.t),wrapper=document.createElement('div'),check=document.createElement('button');
+   wrapper.className='topicPickWrap';wrapper.dataset.topic=String(t);
+   check.type='button';check.className='topicCheck';check.setAttribute('role','checkbox');
+   check.innerHTML='<span aria-hidden="true"></span>';
+   check.onclick=()=>{const selected=selectedTopics();if(selected.has(t))selected.delete(t);else selected.add(t);syncTopicPicker()};
+   tile.before(wrapper);wrapper.append(tile,check)
+  }
+  syncTopicPicker()
+ }
  function prepare(){
+  words.selectedTopics='Argomenti selezionati|Selected topics|Selected topics';
   words.shared='Scheda condivisa|Shared questions|Shared questions'
   if(!window.prodriveB||BUNDLE.course!=='B')return
   for(const q of BUNDLE.bank.B.flat()){
@@ -383,6 +464,6 @@ function ribbons(){
   document.body.classList.add('vfOn')
   renderQuiz();return true
  }
- return {prepare,render:draw,card,key,capture,decode,reflect,reviewGroup,lockDialog}
+ return {prepare,topicPicker,repeatTopics,render:draw,card,key,capture,decode,reflect,reviewGroup,lockDialog}
 })()
 
