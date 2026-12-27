@@ -383,7 +383,7 @@ const title=i=>(i<3?'Patente ':'')+classes[i][0];
 const site=location.protocol==='file:'?'https://www.prodrivemjacademy.it/':'';
 if(site)document.querySelectorAll('a[href="privacy.html"],a[href="delete-account.html"]').forEach(a=>a.href=site+a.getAttribute('href'));
 const studyURL=()=>site+'studia/?lang='+language;
-const href=(i,a='topics')=>site+'studia/'+ids[i]+'.html?lang='+language+'&action='+a;
+const href=(i,a='topics')=>a==='menu'?site+'studia/course.html?course='+ids[i]+'&lang='+language+'&from=home':site+'studia/'+ids[i]+'.html?lang='+language+'&action='+a;
 function row(i){
  let p=0;try{p=Math.min(100,Math.round(100*Object.keys(JSON.parse(localStorage.getItem('prodrive.solo.1.'+ids[i])||'{}').log||{}).length/totals[i]))}catch{}
  return '<a href="'+href(i,'progress')+'">'+title(i)+'<progress max="100" value="'+p+'"></progress>'+p+'%</a>'
@@ -397,13 +397,13 @@ let paused=false;
 function render(){
  document.getElementById('lang').value=language;
  setLanguage(language);
- document.querySelectorAll('a[data-course]').forEach(a=>a.href=href(ids.indexOf(a.dataset.course)));
+ document.querySelectorAll('a[data-course]').forEach(a=>a.href=href(ids.indexOf(a.dataset.course),'menu'));
  qs('#dash').innerHTML=`
 <header class="bar"><img class="mainLogo" alt="PRODRIVE M&amp;J Academy" src="assets/academy-logo.png"><div class="name"><b>PRODRIVE M&amp;J ACADEMY</b><i>Professional Driving &amp; CQC Training Centre</i></div><div class="langs">${ribbons()}</div>${act('teacher',icon('lock')+'<span>'+t(teacher)+'<small>Mr. SAM</small></span>','user')}</header>
 <nav>${menu.map(([k,a,i])=>act(k,icon(i)+t(a))).join('')}</nav>
 <div class="banner">${art(0,144,1536,203)}</div>
 <main><div class="titlebar"><h1 class="heading">${icon('stack')}${t('Scegli la tua categoria|Select Your Learning Category|Choose your course')}</h1><div class="paths"><a class="solo gold" href="${studyURL()}">${icon("book")}<span><small>${t('Area studenti|Student area|Student area')}</small><b>${t(study)}</b></span><i>→</i></a>${act("live",icon("air")+"<span><small>"+t("Aula virtuale|Classroom|Classroom")+"</small><b>"+t("Studia insieme|Study together|Study together")+"</b></span><i>→</i>","btn join")}</div></div>
-<section class="categories" id="courses">${ids.map((_,i)=>card(i,'topics')).join('')}</section>
+<section class="categories" id="courses">${ids.map((_,i)=>card(i,'menu')).join('')}</section>
 <div class="lower">
 <section class="preview tile"><strong><span class="onair">${icon('air')}</span>${t('Lezioni in diretta|Live Teaching|Live class')}</strong>
 <div class="video"><img src="academy/tutor.gif" alt="PRODRIVE"><button aria-label="${t('Pausa|Pause|Pause')}" data-act="pause" aria-pressed="false"></button></div>
