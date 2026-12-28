@@ -1,0 +1,82 @@
+{
+  "map": {
+    "3.232": {
+      "name": "app-recovered-v1-panel_green_a.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_green_a.png",
+      "sourceText": "Il pannello a sfondo verde con impressa in nero la lettera a può essere posto su veicoli, di massa complessiva a pieno carico superiore a 7,5 tonnellate, che trasportano prodotti alimentari freschi o altri prodotti deperibili."
+    },
+    "3.233": {
+      "name": "app-recovered-v1-panel_green_d.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_green_d.png",
+      "sourceText": "Il pannello a sfondo verde con impressa in nero la lettera d può essere posto su veicoli, di massa complessiva a pieno carico superiore a 7,5 tonnellate, che trasportano latte fresco."
+    },
+    "3.234": {
+      "name": "app-recovered-v1-panel_green_d.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_green_d.png",
+      "sourceText": "Il pannello a sfondo verde con impressa in nero la lettera d può essere posto su veicoli, di massa complessiva a pieno carico superiore a 7,5 tonnellate, che trasportano giornali quotidiani e periodici."
+    },
+    "3.235": {
+      "name": "app-recovered-v1-panel_green_d.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_green_d.png",
+      "sourceText": "Il pannello a sfondo verde con impressa in nero la lettera d può essere posto su veicoli, di massa complessiva a pieno carico superiore a 7,5 tonnellate, che trasportano prodotti per uso medico."
+    },
+    "3.236": {
+      "name": "app-recovered-v1-panel_yellow_R.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_yellow_R.png",
+      "sourceText": "Il pannello a sfondo giallo con impressa in nero la lettera R è posto sulla parte posteriore destra di veicoli che trasportano rifiuti pericolosi."
+    },
+    "3.241": {
+      "name": "app-recovered-v1-panel_green_a.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_green_a.png",
+      "sourceText": "Il pannello a sfondo verde con impressa in nero la lettera a indica che il veicolo su cui è posto trasporta azoto liquido."
+    },
+    "3.242": {
+      "name": "app-recovered-v1-panel_green_d.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_green_d.png",
+      "sourceText": "Il pannello a sfondo verde con impressa in nero la lettera d è posto su autobus che trasportano persone disabili."
+    },
+    "3.243": {
+      "name": "app-recovered-v1-panel_green_d.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_green_d.png",
+      "sourceText": "Il pannello a sfondo verde con impressa in nero la lettera d può essere posto su veicoli che trasportano imbarcazioni da diporto."
+    },
+    "3.244": {
+      "name": "app-recovered-v1-panel_yellow_R.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_yellow_R.png",
+      "sourceText": "Il pannello a sfondo giallo con impressa in nero la lettera R è posto su veicoli che trasportano prodotti alimentari refrigerati."
+    },
+    "3.245": {
+      "name": "app-recovered-v1-panel_yellow_R.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_yellow_R.png",
+      "sourceText": "Il pannello a sfondo giallo con impressa in nero la lettera R è posto sui veicoli, di massa complessiva a pieno carico superiore a 7,5 tonnellate, che trasportano posta raccomandata."
+    },
+    "3.246": {
+      "name": "app-recovered-v1-panel_adr_33_1203.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v1/panel_adr_33_1203.png",
+      "sourceText": "Il pannello in figura deve essere fissato davanti e dietro ai veicoli, di massa complessiva a pieno carico superiore a 7,5 tonnellate, che trasportano merci di tipo alimentare e ne indica rispettivamente il codice prodotto e la massa trasportata in chilogrammi."
+    }
+  },
+  "originals": {
+    "app-recovered-v1-panel_green_a.png": {
+      "archive": "PRODRIVE_Missing_Panels_CCE_Topic03_Audit_Fix.zip",
+      "archive_path": "assets/panel_green_a.png",
+      "sha256": "1f5466556a0a5a6b444bb967f6de21b914d4cca7f1c4e0af6582f1ef6a587342"
+    },
+    "app-recovered-v1-panel_green_d.png": {
+      "archive": "PRODRIVE_Missing_Panels_CCE_Topic03_Audit_Fix.zip",
+      "archive_path": "assets/panel_green_d.png",
+      "sha256": "a4de951210398a39d94b48d5419824a3ad075700df27c6170c8a119bc31eb49d"
+    },
+    "app-recovered-v1-panel_yellow_R.png": {
+      "archive": "PRODRIVE_Missing_Panels_CCE_Topic03_Audit_Fix.zip",
+      "archive_path": "assets/panel_yellow_R.png",
+      "sha256": "d3bd581c56c9a3c81d328028c504701731d0986c4afd0310970ca5fd935992f5"
+    },
+    "app-recovered-v1-panel_adr_33_1203.png": {
+      "archive": "PRODRIVE_Missing_Panels_CCE_Topic03_Audit_Fix.zip",
+      "archive_path": "assets/panel_adr_33_1203.png",
+      "sha256": "824730068f072b844980f6b4289ab54a5fe3a51b866529b026f735ac83715ac6"
+    }
+  },
+  "notes": "Exact V1 asset references and matching CSV statements; native V2 assets not substituted."
+}
