@@ -478,9 +478,9 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
-<main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
+<aside class="wrap" role="status" style="margin:12px auto;padding:10px 14px;border:1px solid #d5bd79;border-radius:10px;background:#fff8df;color:#483b1c;font-size:13px;font-weight:600">ANTEPRIMA DI VERIFICA · 3201 domande dall'app. 91 figure e 690 schede-immagine da completare. Non usare per esami reali.</aside><main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-C.js"></script><script src="vf/quiz-flow-preview.js?v=1"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=1"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-C.js"></script><script src="vf/app-bank-c-part1.js"></script><script src="vf/app-bank-c-part2.js"></script><script src="vf/app-bank-c-part3.js"></script><script src="vf/app-bank-c-part4.js"></script><script src="vf/app-bank-c-part5.js"></script><script src="vf/app-bank-c-part6.js"></script><script src="vf/app-bank-apply.js"></script><script>if(!window.PRODRIVE_APP_QA){document.documentElement.style.visibility="hidden";setTimeout(()=>{document.documentElement.style.visibility="visible";document.body.textContent="Anteprima non disponibile: archivio di verifica incompleto.";},0);throw Error("Incomplete app question bank");}</script><script src="vf/quiz-flow-preview.js?v=1"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=2"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -607,7 +607,7 @@ Object.assign(words,{
 const langs=['it','en','pcm'],pad=n=>String(n).padStart(2,'0'),SIZE=40;
 let state,course,byId,BANK,current='',page='home',saved=true,teaching=false,realFull=false,hidden=false,query='',filter='all',timer,custom=new Map(),homeScroll=0,review=false,speaking=false;
 const session=()=>state.sessions[current], getQ=()=>byId.get(session().ids[session().i]),licence=()=>course==='C'?'C/CE':'D/DE';
-const code=()=>'prodrive.flow.preview.1.'+course;
+const code=()=>'prodrive.flow.appqa.2.'+course;
 const num=n=>n.toLocaleString(langs[state.lang]==='it'?'it-IT':'en-GB');
 let quizLanguageBefore=null;
 const translationsDisabled=()=>!student&&!window.studyRoom?.active&&(page==='quiz'||page==='result')&&session()?.italianOnly===true;
@@ -832,6 +832,7 @@ function restartQuiz(){
  startPractice(key,ids,true,null,s.topicScope)
 }
 function begin(key,ids,replace=false,exam=false,minutes=0,instant=false,options={}){
+ if(exam&&Array.isArray(ids))ids=ids.filter(id=>!byId.get(id)?.qaMissingFigure);
  if(page==='home')homeScroll=window.scrollY;
  if(pop.open)pop.close();current=key;review=false;
  if(replace||!state.sessions[key]){
@@ -854,7 +855,7 @@ function enterTopic(t){
  if(k)begin(k);else if(BANK[t].some(q=>q.id in state.log))choose(t);else startSet(t)
 }
 function sample(rows){
- const ids=rows.map(q=>q.id);
+ const ids=rows.filter(q=>!q.qaMissingFigure).map(q=>q.id);
  for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
  return ids.slice(0,40)
 }
@@ -1005,6 +1006,7 @@ function quiz(){
  if(show){hydrate(q);$('#upload').onchange=e=>addPhoto(e.target.files[0],q.id)}
 }
 function answer(v){
+ if(getQ()?.qaMissingFigure){toast(tr('Figura originale da verificare: risposta disattivata.|Original figure pending: answering disabled.|Original figure never ready: answer disabled.'));return;}
  const s=session(),q=getQ(),i=s.i;
  if(window.studyRoom?.follow||answerLocked(s,i)||v===null&&(s.exam||student||!teaching))return;
  if(cue()&&s.deadline&&!remaining(s))return finish(true);
