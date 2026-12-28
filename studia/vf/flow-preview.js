@@ -15,14 +15,24 @@ window.studyFlow=(()=>{
  });
  function makeGroups(topics) {
    return topics.flatMap(t=>{
-     const list=ordered(t), out=[];
+     const list=ordered(t), out=[], native=BUNDLE.nativeSheets?.[t];
+     if(native){
+       let start=0;
+       native.forEach(([count,label],index)=>{
+         const rows=list.slice(start,start+count);
+         out.push({key:t+'_'+index,t,index,start,nativeTitle:label,rows,ids:rows.map(q=>q.id)});
+         start+=count;
+       });
+       if(start!==list.length)throw Error('Native sheet count mismatch');
+       return out;
+     }
      for(let i=0;i<list.length;i+=PAGE_SIZE){
        const rows=list.slice(i,i+PAGE_SIZE);
-       out.push({key:t+'_'+(i/PAGE_SIZE),t,index:i/PAGE_SIZE,rows,ids:rows.map(q=>q.id)});
+       out.push({key:t+'_'+(i/PAGE_SIZE),t,index:i/PAGE_SIZE,start:i,rows,ids:rows.map(q=>q.id)});
      }return out
    })
  }
- function name(g){return txt('Scheda','Sheet','Sheet')+' '+pad(g.index+1)}
+ function name(g){return txt('Scheda','Sheet','Sheet')+' '+pad(g.index+1)+(g.nativeTitle?' · '+g.nativeTitle.replace(/^\d+\)\s*/,''):'')}
  function where(g){return title(g.t)+' · '+name(g)}
  function activeGroups(){return groups.filter(g=>selected.has(g.key))}
  function openTopics(topics){
@@ -44,7 +54,7 @@ window.studyFlow=(()=>{
  }
  function card(g){
    const first=g.rows.find(q=>q.card)||g.rows[0], q=byId.get(first.id);
-   return '<article class="flowGroup"><button type="button" class="flowGroupOpen" data-flow="sheet" data-key="'+g.key+'"><div class="flowGroupImage">'+cover(g.t)+(q.card?'<img class="flowSheetPhoto" alt="" data-flow-photo="'+q.id+'" loading="lazy" hidden>':'')+'</div><h3>'+esc(name(g))+' · '+esc(title(g.t))+'</h3><p>'+lab('Domande','Questions')+' '+(g.index*PAGE_SIZE+1)+'–'+(g.index*PAGE_SIZE+g.rows.length)+'</p></button><label class="flowCheck"><input type="checkbox" data-flow-check="'+g.key+'" '+(selected.has(g.key)?'checked':'')+' aria-label="'+esc(where(g))+'"></label><div class="flowProgress">'+statsHTML(g)+'</div></article>'
+   return '<article class="flowGroup"><button type="button" class="flowGroupOpen" data-flow="sheet" data-key="'+g.key+'"><div class="flowGroupImage">'+cover(g.t)+(q.card?'<img class="flowSheetPhoto" alt="" data-flow-photo="'+q.id+'" loading="lazy" hidden>':'')+'</div><h3>'+esc(name(g))+' · '+esc(title(g.t))+'</h3><p>'+lab('Domande','Questions')+' '+(g.start+1)+'–'+(g.start+g.rows.length)+'</p></button><label class="flowCheck"><input type="checkbox" data-flow-check="'+g.key+'" '+(selected.has(g.key)?'checked':'')+' aria-label="'+esc(where(g))+'"></label><div class="flowProgress">'+statsHTML(g)+'</div></article>'
  }
  function updateSelection(){
    const n=selected.size, count=activeGroups().reduce((a,g)=>a+g.rows.length,0);
