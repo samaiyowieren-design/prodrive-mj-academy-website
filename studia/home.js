@@ -1,15 +1,15 @@
-const library=[["C","Patente C/CE",2571],["D","Patente D/DE",2496],["B","Patente B",7020],["Q","CQC Comune",479],["M","CQC Merci",81],["P","CQC Persone",146],["QM","CQC Comune + Merci",560],["QP","CQC Comune + Persone",625]];
+const library=[["C","Patente C/CE",3201],["D","Patente D/DE",2968],["B","Patente B",7020],["Q","CQC Comune",479],["M","CQC Merci",81],["P","CQC Persone",146],["QM","CQC Comune + Merci",560],["QP","CQC Comune + Persone",625]];
 const langs=['it','en','pcm'],params=new URLSearchParams(location.search),select=document.querySelector('#language');
 const read=k=>{try{return localStorage.getItem('prodrive.solo.1.'+k)}catch{return null}};
 let lang=[params.get('lang'),read('language'),'it'].find(l=>langs.includes(l));
 const t=s=>s.split('|')[langs.indexOf(lang)];
 function draw(){
  select.value=document.documentElement.lang=lang;
- const dest=k=>k+'.html?lang='+lang;
- const last=read('recent');
+ const dest=k=>k+(['C','D'].includes(k)?'-flow-preview':'')+'.html?lang='+lang;
+ let lastCD;try{lastCD=localStorage.getItem('prodrive.flow.preview.1.recent')}catch{}const last=['C','D'].includes(lastCD)?lastCD:read('recent');
  let resume='';
  document.querySelector('#courses').innerHTML=library.map(([id,label,total])=>{
-  let s;try{s=JSON.parse(read(id))}catch{}
+  let s;try{s=JSON.parse(['C','D'].includes(id)?localStorage.getItem('prodrive.flow.appqa.2.'+id):read(id))}catch{}
   const num=Object.keys(s?.log||{}).length,active=s?.sessions?.[s.last];
   if(id===last&&active&&!active.finished)resume='<a href="'+dest(id)+'&action=resume">'+t('Riprendi|Resume|Continue')+' · '+label+' →</a>';
   return '<a href="course.html?course='+id+'&lang='+lang+'&from=students"><span class="photo '+id+'">'+(id.length===2?'<span class="duo"></span>':'')+'</span><span class="text"><b>'+label+'</b><span>'+total.toLocaleString(lang==='it'?'it-IT':'en-GB')+' '+t('domande|questions|questions')+(id==='B'?' · IT':!['C','D'].includes(id)?' · '+t('Ripasso|Review|Revision'):'')+'</span><strong>'+(num?num+' / '+total:t('Apri corso|Open course|Open course'))+' →</strong><progress value="'+num+'" max="'+total+'"></progress></span></a>'

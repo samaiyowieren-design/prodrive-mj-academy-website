@@ -1,0 +1,168 @@
+{
+  "map": {
+    "3.227": {
+      "name": "app-recovered-v2-eccezionale_lunghezza.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/eccezionale_lunghezza.png",
+      "sourceText": "I veicoli eccezionali che eccedono in lunghezza i limiti di sagoma devono essere segnalati con due pannelli rettangolari retroriflettenti a fondo giallo, fissati anteriormente e posteriormente al veicolo, recanti la scritta in nero TRASPORTO ECCEZIONALE.",
+      "answer": true,
+      "teaching": true
+    },
+    "3.228": {
+      "name": "app-recovered-v2-eccezionale_lunghezza.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/eccezionale_lunghezza.png",
+      "sourceText": "I veicoli eccezionali che eccedono in lunghezza i limiti di sagoma devono essere segnalati con due pannelli rettangolari retroriflettenti di colore giallo, uno per lato, che sostituiscono i catadiottri laterali.",
+      "answer": true,
+      "teaching": true
+    },
+    "3.229": {
+      "name": "app-recovered-v2-eccezionale_larghezza.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/eccezionale_larghezza.png",
+      "sourceText": "I veicoli eccezionali che eccedono in larghezza i limiti di sagoma devono essere segnalati con due pannelli rettangolari retroriflettenti a strisce bianche e rosse posti anteriormente e posteriormente al veicolo, con il bordo esterno coincidente con la massima larghezza del veicolo.",
+      "answer": true,
+      "teaching": true
+    },
+    "3.230": {
+      "name": "app-recovered-v2-panel_green_d.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/panel_green_d.png",
+      "sourceText": "Il divieto di circolazione nei giorni festivi per i veicoli adibiti al trasporto di merci con massa complessiva a pieno carico superiore a 7,5 tonnellate non si applica ai veicoli muniti, su ciascuna fiancata e sul retro, di pannelli a sfondo verde con impressa in nero la lettera d.",
+      "answer": true,
+      "teaching": false
+    },
+    "3.231": {
+      "name": "app-recovered-v2-panel_green_a.png",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/panel_green_a.png",
+      "sourceText": "Il divieto di circolazione nei giorni festivi per i veicoli adibiti al trasporto di merci con massa complessiva a pieno carico superiore a 7,5 tonnellate non si applica ai veicoli muniti di pannelli a sfondo verde con impressa in nero la lettera a, autorizzati dal Prefetto.",
+      "answer": true,
+      "teaching": false
+    },
+    "3.237": {
+      "name": "app-recovered-v2-eccezionale_larghezza.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/eccezionale_larghezza.png",
+      "sourceText": "I veicoli eccezionali che eccedono in larghezza i limiti di sagoma devono essere segnalati con due pannelli quadrati retroriflettenti a fondo giallo, fissati su entrambe le fiancate del veicolo, recanti la scritta in nero TRASPORTO ECCEZIONALE.",
+      "answer": false,
+      "teaching": true
+    },
+    "3.238": {
+      "name": "app-recovered-v2-eccezionale_lunghezza.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/eccezionale_lunghezza.png",
+      "sourceText": "I veicoli eccezionali che eccedono in lunghezza i limiti di sagoma devono essere segnalati con due luci rosse supplementari.",
+      "answer": false,
+      "teaching": true
+    },
+    "3.239": {
+      "name": "app-recovered-v2-eccezionale_larghezza.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/eccezionale_larghezza.png",
+      "sourceText": "I veicoli eccezionali che eccedono in larghezza i limiti di sagoma devono essere segnalati con due pannelli retroriflettenti a strisce bianche e nere posti anteriormente e posteriormente al veicolo.",
+      "answer": false,
+      "teaching": true
+    },
+    "3.251": {
+      "name": "app-recovered-v2-pannelli_pesanti_confronto.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/pannelli_pesanti_confronto.png",
+      "sourceText": "I veicoli adibiti al trasporto di cose con massa complessiva a pieno carico superiore a 3,5 tonnellate devono essere equipaggiati con due pannelli retroriflettenti di tipo omologato applicati nella parte posteriore.",
+      "answer": true,
+      "teaching": true
+    },
+    "3.252": {
+      "name": "app-recovered-v2-pannelli_autocarro.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/pannelli_autocarro.png",
+      "sourceText": "Gli autoveicoli adibiti al trasporto di cose con massa complessiva a pieno carico superiore a 3,5 tonnellate devono essere equipaggiati con due pannelli posteriori retroriflettenti di tipo omologato a strisce oblique gialle e rosse.",
+      "answer": true,
+      "teaching": true
+    },
+    "3.253": {
+      "name": "app-recovered-v2-pannelli_rimorchio.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/pannelli_rimorchio.png",
+      "sourceText": "I rimorchi e i semirimorchi adibiti al trasporto di cose con massa complessiva a pieno carico superiore a 3,5 tonnellate devono essere equipaggiati con due pannelli posteriori retroriflettenti di tipo omologato di colore giallo con bordo rosso.",
+      "answer": true,
+      "teaching": true
+    },
+    "3.254": {
+      "name": "app-recovered-v2-pannelli_autocarro.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/pannelli_autocarro.png",
+      "sourceText": "Gli autoveicoli adibiti al trasporto di cose con massa complessiva a pieno carico superiore a 3,5 tonnellate devono essere equipaggiati con quattro pannelli posteriori retroriflettenti di tipo omologato a strisce oblique gialle e rosse.",
+      "answer": false,
+      "teaching": true
+    },
+    "3.255": {
+      "name": "app-recovered-v2-pannelli_rimorchio.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/pannelli_rimorchio.png",
+      "sourceText": "I rimorchi e i semirimorchi adibiti al trasporto di cose con massa complessiva a pieno carico superiore a 3,5 tonnellate devono essere equipaggiati con quattro pannelli posteriori retroriflettenti di tipo omologato di colore giallo con bordo rosso.",
+      "answer": false,
+      "teaching": true
+    },
+    "3.256": {
+      "name": "app-recovered-v2-pannelli_pesanti_confronto.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/pannelli_pesanti_confronto.png",
+      "sourceText": "I veicoli adibiti al trasporto di cose con massa complessiva a pieno carico superiore a 3,5 tonnellate devono essere equipaggiati con due pannelli retroriflettenti triangolari di colore giallo applicati nella parte posteriore.",
+      "answer": false,
+      "teaching": true
+    },
+    "3.258": {
+      "name": "app-recovered-v2-pannelli_pesanti_confronto.webp",
+      "expectedNative": "assets/topics/prodrive_missing_panels_v2/pannelli_pesanti_confronto.png",
+      "sourceText": "I veicoli adibiti al trasporto di cose con massa complessiva a pieno carico superiore a 3,5 tonnellate non devono essere segnalati in alcun modo specifico se circolano esclusivamente nelle ore diurne.",
+      "answer": false,
+      "teaching": true
+    }
+  },
+  "originals": {
+    "app-recovered-v2-eccezionale_lunghezza.webp": {
+      "archive": "PRODRIVE_CCE_Topic03_Panels_V2_15_Images_Installer.zip",
+      "archive_path": "assets/eccezionale_lunghezza.png",
+      "sha256": "5227288f193219e245d02a3c6d13972d2db615a4bf3a77dc36cc371a537cdbda",
+      "web_sha256": "0f4635135f34dd61913449820beff695f141d0a44df2f4018d238c9f39e54569",
+      "width": 1100,
+      "height": 790
+    },
+    "app-recovered-v2-eccezionale_larghezza.webp": {
+      "archive": "PRODRIVE_CCE_Topic03_Panels_V2_15_Images_Installer.zip",
+      "archive_path": "assets/eccezionale_larghezza.png",
+      "sha256": "4ee667bdadc7c715023e945aa823507a74cb90c33289521b9ea2d8f2f6cafa81",
+      "web_sha256": "7f8a8719f89762085d436d40555d5c2c708c266a47e61b836e6ff366439cf5bb",
+      "width": 1100,
+      "height": 790
+    },
+    "app-recovered-v2-panel_green_d.png": {
+      "archive": "PRODRIVE_CCE_Topic03_Panels_V2_15_Images_Installer.zip",
+      "archive_path": "assets/panel_green_d.png",
+      "sha256": "a4de951210398a39d94b48d5419824a3ad075700df27c6170c8a119bc31eb49d",
+      "web_sha256": "a4de951210398a39d94b48d5419824a3ad075700df27c6170c8a119bc31eb49d",
+      "width": 800,
+      "height": 800
+    },
+    "app-recovered-v2-panel_green_a.png": {
+      "archive": "PRODRIVE_CCE_Topic03_Panels_V2_15_Images_Installer.zip",
+      "archive_path": "assets/panel_green_a.png",
+      "sha256": "1f5466556a0a5a6b444bb967f6de21b914d4cca7f1c4e0af6582f1ef6a587342",
+      "web_sha256": "1f5466556a0a5a6b444bb967f6de21b914d4cca7f1c4e0af6582f1ef6a587342",
+      "width": 800,
+      "height": 800
+    },
+    "app-recovered-v2-pannelli_pesanti_confronto.webp": {
+      "archive": "PRODRIVE_CCE_Topic03_Panels_V2_15_Images_Installer.zip",
+      "archive_path": "assets/pannelli_pesanti_confronto.png",
+      "sha256": "5a723115c279994999d968673ce71471051ce4e36ae536e0f66bbdd8da85bab0",
+      "web_sha256": "5c926415fb8429916d8ecbebcc2332b6efa1cd5d98e89e69480bd7adf7044c04",
+      "width": 1100,
+      "height": 790
+    },
+    "app-recovered-v2-pannelli_autocarro.webp": {
+      "archive": "PRODRIVE_CCE_Topic03_Panels_V2_15_Images_Installer.zip",
+      "archive_path": "assets/pannelli_autocarro.png",
+      "sha256": "d27864db3d2c9b4c8cb744812c983730370ef76744a642dcab6a040f33f8c9a8",
+      "web_sha256": "566d360c4d98558ee2a2017b2709613f821b72ddf08cdc3c8fa9ee838537abc4",
+      "width": 1100,
+      "height": 790
+    },
+    "app-recovered-v2-pannelli_rimorchio.webp": {
+      "archive": "PRODRIVE_CCE_Topic03_Panels_V2_15_Images_Installer.zip",
+      "archive_path": "assets/pannelli_rimorchio.png",
+      "sha256": "5f6727b82398fc7e59b518ce96c4ed78f9a1b9cd45ee63b1b2932223d7ec80a2",
+      "web_sha256": "0bcea3dc75d678dff1d73ab999ceec98e03882353497e20b2ac6b3d8b166846f",
+      "width": 1100,
+      "height": 790
+    }
+  },
+  "notes": "Exact V2 installer CSV and native paths. Original illustrations are educational, not official road-legal hardware certifications. Five labelled teaching photo-diagrams (13 records) display only after answers/reveal; two plain panels (2 records) are allowed as question figures. No answers or question texts changed."
+}
