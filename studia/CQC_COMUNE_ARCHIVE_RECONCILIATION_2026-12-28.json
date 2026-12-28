@@ -1,0 +1,4297 @@
+{
+  "scope": "Archived CQC Comune Topics 3 and 4 only; not complete installed app or full official CQC exam bank",
+  "topics": [
+    {
+      "topic": 3,
+      "archive": "PRODRIVE_CQC_COMUNE_TOPIC03_COMPLETE.zip",
+      "archive_sha256": "6029f01e5ecc5b43265cbdd8ab7c3810c28effe9465c37c0b14ae0592fee2d02",
+      "title": "Cambio e dinamiche veicolo",
+      "questionCount": 206,
+      "sheets": [
+        {
+          "number": 1,
+          "title": "Malfunzionamento della frizione",
+          "count": 6,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S01_Q01",
+              "id": 300001,
+              "card": "qc300001.webp",
+              "answer": true,
+              "italian": "Lo slittamento della frizione può essere dovuto allo spingidisco danneggiato",
+              "asset": "assets/cqc/topic03/s01_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S01_Q02",
+              "id": 300002,
+              "card": "qc300002.webp",
+              "answer": true,
+              "italian": "Lo slittamento della frizione può essere dovuto al disco della frizione usurato",
+              "asset": "assets/cqc/topic03/s01_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S01_Q03",
+              "id": 300003,
+              "card": "qc300003.webp",
+              "answer": true,
+              "italian": "Lo slittamento della frizione può essere dovuto al disco della frizione imbrattato d’olio",
+              "asset": "assets/cqc/topic03/s01_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S01_Q04",
+              "id": 300004,
+              "card": "qc300004.webp",
+              "answer": false,
+              "italian": "Lo slittamento della frizione può essere dovuto alla mancanza di olio nella scatola del cambio",
+              "asset": "assets/cqc/topic03/s01_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S01_Q05",
+              "id": 300005,
+              "card": "qc300005.webp",
+              "answer": false,
+              "italian": "Lo slittamento della frizione può essere dovuto al fatto che il veicolo è ancora in rodaggio",
+              "asset": "assets/cqc/topic03/s01_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S01_Q06",
+              "id": 300006,
+              "card": "qc300006.webp",
+              "answer": false,
+              "italian": "Lo slittamento della frizione può essere dovuto alla cattiva equilibratura del disco della frizione",
+              "asset": "assets/cqc/topic03/s01_q06.webp"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Uso del cambio di velocità – potenza e consumi",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q01",
+              "id": 300007,
+              "card": "qc300007.webp",
+              "answer": true,
+              "italian": "Il cambio di velocità è necessario al fine di ottimizzare l’utilizzo del motore in funzione della velocità del veicolo, della pendenza della strada, della resistenza aerodinamica e del carico",
+              "asset": "assets/cqc/topic03/s02_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q02",
+              "id": 300008,
+              "card": "qc300008.webp",
+              "answer": true,
+              "italian": "In generale, il conducente deve scegliere la marcia più alta possibile per la velocità alla quale ha deciso di viaggiare",
+              "asset": "assets/cqc/topic03/s02_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q03",
+              "id": 300009,
+              "card": "qc300009.webp",
+              "answer": true,
+              "italian": "In generale, il conducente deve scegliere una marcia tale che mantenga i giri del motore nell’intervallo ottimale di minor consumo specifico indicato dal contagiri",
+              "asset": "assets/cqc/topic03/s02_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q04",
+              "id": 300010,
+              "card": "qc300010.webp",
+              "answer": true,
+              "italian": "In ogni condizione di marcia occorre mantenere un numero di giri del motore prossimo a quello di minor consumo specifico",
+              "asset": "assets/cqc/topic03/s02_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q05",
+              "id": 300011,
+              "card": "qc300011.webp",
+              "answer": true,
+              "italian": "Occorre inserire una marcia più bassa se il numero di giri del motore scende troppo sotto quello di coppia massima",
+              "asset": "assets/cqc/topic03/s02_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q06",
+              "id": 300012,
+              "card": "qc300012.webp",
+              "answer": false,
+              "italian": "Il motore deve essere utilizzato ad un regime (giri/minuto) compreso tra quello di coppia minima e quello di potenza massima in cui si ottengono il migliore rendimento e il minor consumo specifico di carburante",
+              "asset": "assets/cqc/topic03/s02_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q07",
+              "id": 300013,
+              "card": "qc300013.webp",
+              "answer": false,
+              "italian": "Inserendo una marcia più alta diminuisce il coefficiente di penetrazione aerodinamica (CX)",
+              "asset": "assets/cqc/topic03/s02_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q08",
+              "id": 300014,
+              "card": "qc300014.webp",
+              "answer": false,
+              "italian": "Il cambio di velocità consente di aumentare la forza di trazione alle alte velocità",
+              "asset": "assets/cqc/topic03/s02_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S02_Q09",
+              "id": 300015,
+              "card": "qc300015.webp",
+              "answer": false,
+              "italian": "Occorre inserire una marcia più alta se il numero di giri del motore scende troppo sotto quello di coppia massima",
+              "asset": "assets/cqc/topic03/s02_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Uso del cambio di velocità – variazioni della pendenza (I)",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S03_Q01",
+              "id": 300016,
+              "card": "qc300016.webp",
+              "answer": true,
+              "italian": "Nelle discese ripide bisogna impiegare le marce basse per sfruttare l’effetto frenante del motore",
+              "asset": "assets/cqc/topic03/s03_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S03_Q02",
+              "id": 300017,
+              "card": "qc300017.webp",
+              "answer": true,
+              "italian": "Nelle salite percorse con il veicolo carico occorre una marcia bassa, che corrisponde una forza di trazione maggiore",
+              "asset": "assets/cqc/topic03/s03_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S03_Q03",
+              "id": 300018,
+              "card": "qc300018.webp",
+              "answer": true,
+              "italian": "In discesa, l’uso di una marcia bassa consente di sfruttare l’effetto frenante del motore",
+              "asset": "assets/cqc/topic03/s03_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S03_Q04",
+              "id": 300019,
+              "card": "qc300019.webp",
+              "answer": true,
+              "italian": "Nelle salite percorse con il veicolo carico è opportuno mantenere il motore a un numero di giri compreso nell’intervallo ottimale indicato dal contagiri",
+              "asset": "assets/cqc/topic03/s03_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S03_Q05",
+              "id": 300020,
+              "card": "qc300020.webp",
+              "answer": false,
+              "italian": "In discesa l’uso di una marcia bassa (ridotta) aumenta gli spazi di frenatura",
+              "asset": "assets/cqc/topic03/s03_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S03_Q06",
+              "id": 300021,
+              "card": "qc300021.webp",
+              "answer": false,
+              "italian": "In discesa l’uso di una marcia bassa (ridotta) fa aumentare il consumo delle pastiglie dei freni",
+              "asset": "assets/cqc/topic03/s03_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S03_Q07",
+              "id": 300022,
+              "card": "qc300022.webp",
+              "answer": false,
+              "italian": "Nelle salite percorse con il veicolo carico non si devono mai usare le marce ridotte",
+              "asset": "assets/cqc/topic03/s03_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Uso del cambio di velocità – variazioni della pendenza (II)",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S04_Q01",
+              "id": 300023,
+              "card": "qc300023.webp",
+              "answer": true,
+              "italian": "Nelle salite percorse con il veicolo carico è opportuno cambiare la marcia quando l’indicatore del contagiri esce dall’intervallo ottimale",
+              "asset": "assets/cqc/topic03/s04_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S04_Q02",
+              "id": 300024,
+              "card": "qc300024.webp",
+              "answer": true,
+              "italian": "In discesa l’uso di una marcia bassa (ridotta) consente di stabilizzare la velocità del veicolo",
+              "asset": "assets/cqc/topic03/s04_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S04_Q03",
+              "id": 300025,
+              "card": "qc300025.webp",
+              "answer": true,
+              "italian": "In discesa l’uso di una marcia bassa (ridotta) consente di sfruttare l’effetto frenante del motore",
+              "asset": "assets/cqc/topic03/s04_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S04_Q04",
+              "id": 300026,
+              "card": "qc300026.webp",
+              "answer": true,
+              "italian": "Se aumenta la pendenza della strada, può essere opportuno ridurre la marcia",
+              "asset": "assets/cqc/topic03/s04_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S04_Q05",
+              "id": 300027,
+              "card": "qc300027.webp",
+              "answer": false,
+              "italian": "Occorre sempre inserire una marcia più alta per affrontare salite con il veicolo carico",
+              "asset": "assets/cqc/topic03/s04_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S04_Q06",
+              "id": 300028,
+              "card": "qc300028.webp",
+              "answer": false,
+              "italian": "Se aumenta la pendenza della strada è opportuno innestare marce più alte",
+              "asset": "assets/cqc/topic03/s04_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S04_Q07",
+              "id": 300029,
+              "card": "qc300029.webp",
+              "answer": false,
+              "italian": "Occorre inserire una marcia più alta per affrontare lunghe discese e sfruttare l’effetto frenante del motore",
+              "asset": "assets/cqc/topic03/s04_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Manutenzione del cambio",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q01",
+              "id": 300030,
+              "card": "qc300030.webp",
+              "answer": true,
+              "italian": "Periodicamente è necessario controllare il livello dell’olio della scatola del cambio per non danneggiare e/o usurare seriamente gli ingranaggi",
+              "asset": "assets/cqc/topic03/s05_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q02",
+              "id": 300031,
+              "card": "qc300031.webp",
+              "answer": true,
+              "italian": "Per verificare l’efficienza del cambio, è necessario porre attenzione alla rumorosità degli innesti delle marce",
+              "asset": "assets/cqc/topic03/s05_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q03",
+              "id": 300032,
+              "card": "qc300032.webp",
+              "answer": true,
+              "italian": "Periodicamente deve essere controllato il livello dell’olio del cambio di velocità per garantire la corretta lubrificazione degli ingranaggi",
+              "asset": "assets/cqc/topic03/s05_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q04",
+              "id": 300033,
+              "card": "qc300033.webp",
+              "answer": true,
+              "italian": "Periodicamente deve essere controllato il livello dell’olio del differenziale per consentire la corretta lubrificazione dei satelliti e dei planetari",
+              "asset": "assets/cqc/topic03/s05_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q05",
+              "id": 300034,
+              "card": "qc300034.webp",
+              "answer": false,
+              "italian": "Periodicamente deve essere controllato il livello dell’olio del cambio di velocità per garantire una maggiore scorrevolezza della frizione",
+              "asset": "assets/cqc/topic03/s05_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q06",
+              "id": 300035,
+              "card": "qc300035.webp",
+              "answer": false,
+              "italian": "Per verificare l’efficienza del cambio, periodicamente è necessario controllare l’assenza di perdite di olio dai tubi dell’impianto frenante",
+              "asset": "assets/cqc/topic03/s05_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q07",
+              "id": 300036,
+              "card": "qc300036.webp",
+              "answer": false,
+              "italian": "Per verificare l’efficienza del cambio, periodicamente è necessario controllare il gioco della corsa del pedale della frizione",
+              "asset": "assets/cqc/topic03/s05_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q08",
+              "id": 300037,
+              "card": "qc300037.webp",
+              "answer": false,
+              "italian": "Nel periodo invernale è opportuno aggiungere acqua all’olio del differenziale per renderlo più scorrevole",
+              "asset": "assets/cqc/topic03/s05_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q09",
+              "id": 300038,
+              "card": "qc300038.webp",
+              "answer": false,
+              "italian": "Periodicamente deve essere verificato il livello dell’olio del giunto elastico dell’albero della trasmissione",
+              "asset": "assets/cqc/topic03/s05_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S05_Q10",
+              "id": 300039,
+              "card": "qc300039.webp",
+              "answer": false,
+              "italian": "Periodicamente deve essere verificato il livello dell’olio del giunto cardanico dell’albero della trasmissione",
+              "asset": "assets/cqc/topic03/s05_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "forza di trazione",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S06_Q01",
+              "id": 300040,
+              "card": "qc300040.webp",
+              "answer": true,
+              "italian": "In salita deve aumentare la forza di trazione",
+              "asset": "assets/cqc/topic03/s06_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S06_Q02",
+              "id": 300041,
+              "card": "qc300041.webp",
+              "answer": true,
+              "italian": "L’aumento della forza di trazione si ottiene inserendo marce sempre più basse",
+              "asset": "assets/cqc/topic03/s06_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S06_Q03",
+              "id": 300042,
+              "card": "qc300042.webp",
+              "answer": true,
+              "italian": "Per avere una forza di trazione più elevata, occorre utilizzare una marcia più bassa",
+              "asset": "assets/cqc/topic03/s06_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S06_Q04",
+              "id": 300043,
+              "card": "qc300043.webp",
+              "answer": true,
+              "italian": "L’aumento della forza di trazione si ottiene inserendo le marce ridotte",
+              "asset": "assets/cqc/topic03/s06_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S06_Q05",
+              "id": 300044,
+              "card": "qc300044.webp",
+              "answer": false,
+              "italian": "L’aumento della forza di trazione si ottiene aumentando la lunghezza del veicolo",
+              "asset": "assets/cqc/topic03/s06_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S06_Q06",
+              "id": 300045,
+              "card": "qc300045.webp",
+              "answer": false,
+              "italian": "L’aumento della forza di trazione si può ottenere inserendo rapporti di trasmissione più alti",
+              "asset": "assets/cqc/topic03/s06_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S06_Q07",
+              "id": 300046,
+              "card": "qc300046.webp",
+              "answer": false,
+              "italian": "La forza di trazione alla periferia delle ruote è più bassa quando sono inserite marce basse",
+              "asset": "assets/cqc/topic03/s06_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "forza di trazione",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S07_Q01",
+              "id": 300047,
+              "card": "qc300047.webp",
+              "answer": true,
+              "italian": "La forza di trazione alla periferia delle ruote è più alta quando sono inserite marce basse",
+              "asset": "assets/cqc/topic03/s07_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S07_Q02",
+              "id": 300048,
+              "card": "qc300048.webp",
+              "answer": true,
+              "italian": "Aumentando il peso del veicolo, aumenta la forza di trazione necessaria",
+              "asset": "assets/cqc/topic03/s07_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S07_Q03",
+              "id": 300049,
+              "card": "qc300049.webp",
+              "answer": true,
+              "italian": "È necessario aumentare la forza di trazione con l’aumentare del carico",
+              "asset": "assets/cqc/topic03/s07_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S07_Q04",
+              "id": 300050,
+              "card": "qc300050.webp",
+              "answer": true,
+              "italian": "La forza di trazione alla periferia delle ruote deve aumentare se aumentano le resistenze che si oppongono al moto del veicolo",
+              "asset": "assets/cqc/topic03/s07_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S07_Q05",
+              "id": 300051,
+              "card": "qc300051.webp",
+              "answer": false,
+              "italian": "L’aumento della forza di trazione si ottiene inserendo marce sempre più alte",
+              "asset": "assets/cqc/topic03/s07_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S07_Q06",
+              "id": 300052,
+              "card": "qc300052.webp",
+              "answer": false,
+              "italian": "La forza di trazione alla periferia delle ruote è costante e non dipende dalla marcia inserita",
+              "asset": "assets/cqc/topic03/s07_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S07_Q07",
+              "id": 300053,
+              "card": "qc300053.webp",
+              "answer": false,
+              "italian": "Percorrendo le discese è necessaria una maggiore forza di trazione",
+              "asset": "assets/cqc/topic03/s07_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Pressione e controllo pneumatici",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q01",
+              "id": 300054,
+              "card": "qc300054.webp",
+              "answer": true,
+              "italian": "La pressione dei pneumatici va controllata periodicamente",
+              "asset": "assets/cqc/topic03/s08_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q02",
+              "id": 300055,
+              "card": "qc300055.webp",
+              "answer": true,
+              "italian": "La diversa pressione di gonfiaggio dei pneumatici di uno stesso asse può comportare uno scostamento dalla traiettoria rettilinea",
+              "asset": "assets/cqc/topic03/s08_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q03",
+              "id": 300056,
+              "card": "qc300056.webp",
+              "answer": true,
+              "italian": "Prima della partenza vanno controllate le condizioni dei pneumatici",
+              "asset": "assets/cqc/topic03/s08_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q04",
+              "id": 300057,
+              "card": "qc300057.webp",
+              "answer": true,
+              "italian": "La pressione dei pneumatici va controllata con pneumatici freddi",
+              "asset": "assets/cqc/topic03/s08_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q05",
+              "id": 300058,
+              "card": "qc300058.webp",
+              "answer": true,
+              "italian": "Prima della partenza va controllato che i pneumatici non siano sgonfi",
+              "asset": "assets/cqc/topic03/s08_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q06",
+              "id": 300059,
+              "card": "qc300059.webp",
+              "answer": false,
+              "italian": "Lo spessore del battistrada dei pneumatici non può essere inferiore a 1,6 mm, ma soltanto sulle ruote posteriori",
+              "asset": "assets/cqc/topic03/s08_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q07",
+              "id": 300060,
+              "card": "qc300060.webp",
+              "answer": false,
+              "italian": "La corretta pressione di gonfiaggio dei pneumatici è indipendente dal carico del veicolo",
+              "asset": "assets/cqc/topic03/s08_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q08",
+              "id": 300061,
+              "card": "qc300061.webp",
+              "answer": false,
+              "italian": "I pneumatici, se montati su ruote gemellate, devono essere gonfiate ad una pressione inferiore da quella prevista dal costruttore",
+              "asset": "assets/cqc/topic03/s08_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S08_Q09",
+              "id": 300062,
+              "card": "qc300062.webp",
+              "answer": false,
+              "italian": "La pressione dei pneumatici deve essere controllata una volta l’anno",
+              "asset": "assets/cqc/topic03/s08_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Pressione e controllo pneumatici",
+          "count": 8,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q01",
+              "id": 300063,
+              "card": "qc300063.webp",
+              "answer": true,
+              "italian": "Le ruote gemellate, se sgonfie, possono deteriorarsi a causa del loro reciproco sfregamento",
+              "asset": "assets/cqc/topic03/s09_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q02",
+              "id": 300064,
+              "card": "qc300064.webp",
+              "answer": true,
+              "italian": "Un’insufficiente pressione di gonfiaggio dei pneumatici provoca un eccessivo consumo dei bordi del battistrada",
+              "asset": "assets/cqc/topic03/s09_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q03",
+              "id": 300065,
+              "card": "qc300065.webp",
+              "answer": true,
+              "italian": "La mancata equilibratura del pneumatico può provocare un anomalo consumo del battistrada",
+              "asset": "assets/cqc/topic03/s09_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q04",
+              "id": 300066,
+              "card": "qc300066.webp",
+              "answer": true,
+              "italian": "L’eccessiva pressione di gonfiaggio dei pneumatici ne provoca un maggiore consumo della parte centrale",
+              "asset": "assets/cqc/topic03/s09_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q05",
+              "id": 300067,
+              "card": "qc300067.webp",
+              "answer": false,
+              "italian": "Nel caso di foratura di un pneumatico, la situazione è da considerarsi di emergenza se il veicolo non ha ruote gemellate",
+              "asset": "assets/cqc/topic03/s09_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q06",
+              "id": 300068,
+              "card": "qc300068.webp",
+              "answer": false,
+              "italian": "L’insufficiente pressione dei pneumatici diminuisce la possibilità dell’insorgenza del fenomeno dell’aquaplaning",
+              "asset": "assets/cqc/topic03/s09_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q07",
+              "id": 300069,
+              "card": "qc300069.webp",
+              "answer": false,
+              "italian": "Un’insufficiente pressione di gonfiaggio dei pneumatici ne provoca un eccessivo consumo della parte centrale",
+              "asset": "assets/cqc/topic03/s09_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S09_Q08",
+              "id": 300070,
+              "card": "qc300070.webp",
+              "answer": false,
+              "italian": "L’eccessiva pressione di gonfiaggio dei pneumatici ne provoca un maggiore consumo sui fianchi",
+              "asset": "assets/cqc/topic03/s09_q08.webp"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Pneumatici - efficienza e anomalie",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q01",
+              "id": 300071,
+              "card": "qc300071.webp",
+              "answer": true,
+              "italian": "La pressione dei pneumatici deve essere verificata frequentemente perché se non è corretta può rendere instabile la marcia del veicolo",
+              "asset": "assets/cqc/topic03/s10_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q02",
+              "id": 300072,
+              "card": "qc300072.webp",
+              "answer": true,
+              "italian": "I pneumatici devono essere controllati periodicamente perché soggetti a usura",
+              "asset": "assets/cqc/topic03/s10_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q03",
+              "id": 300073,
+              "card": "qc300073.webp",
+              "answer": true,
+              "italian": "I pneumatici devono essere controllati per accertare che il battistrada non abbia uno spessore inferiore a 1,6 mm",
+              "asset": "assets/cqc/topic03/s10_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q04",
+              "id": 300074,
+              "card": "qc300074.webp",
+              "answer": true,
+              "italian": "La pressione dei pneumatici deve essere verificata frequentemente perché se gonfiati non correttamente, si usurano precocemente",
+              "asset": "assets/cqc/topic03/s10_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q05",
+              "id": 300075,
+              "card": "qc300075.webp",
+              "answer": true,
+              "italian": "Sterzare a veicolo fermo può provocare una usura anomala dei pneumatici",
+              "asset": "assets/cqc/topic03/s10_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q06",
+              "id": 300076,
+              "card": "qc300076.webp",
+              "answer": false,
+              "italian": "I pneumatici devono essere controllati per accertare che il battistrada non abbia uno spessore inferiore a 6 mm",
+              "asset": "assets/cqc/topic03/s10_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q07",
+              "id": 300077,
+              "card": "qc300077.webp",
+              "answer": false,
+              "italian": "I pneumatici devono essere controllati periodicamente perché l’insufficiente pressione di gonfiaggio determina una precoce usura della zona centrale del battistrada",
+              "asset": "assets/cqc/topic03/s10_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q08",
+              "id": 300078,
+              "card": "qc300078.webp",
+              "answer": false,
+              "italian": "La non corretta equilibratura delle ruote diminuisce lo spazio di frenatura del veicolo",
+              "asset": "assets/cqc/topic03/s10_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S10_Q09",
+              "id": 300079,
+              "card": "qc300079.webp",
+              "answer": false,
+              "italian": "La non corretta regolazione della convergenza del veicolo diminuisce il rischio di sbandamento del veicolo",
+              "asset": "assets/cqc/topic03/s10_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Pneumatici - efficienza e anomalie",
+          "count": 6,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S11_Q01",
+              "id": 300080,
+              "card": "qc300080.webp",
+              "answer": true,
+              "italian": "Le sterzate a veicolo fermo possono danneggiare i pneumatici",
+              "asset": "assets/cqc/topic03/s11_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S11_Q02",
+              "id": 300081,
+              "card": "qc300081.webp",
+              "answer": true,
+              "italian": "La non corretta regolazione della convergenza delle ruote anteriori determina l'asimmetrico consumo dei pneumatici",
+              "asset": "assets/cqc/topic03/s11_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S11_Q03",
+              "id": 300082,
+              "card": "qc300082.webp",
+              "answer": true,
+              "italian": "I pneumatici devono essere controllati dopo aver percorso una strada in cattive condizioni o dissestata perché possono essere stati danneggiati",
+              "asset": "assets/cqc/topic03/s11_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S11_Q04",
+              "id": 300083,
+              "card": "qc300083.webp",
+              "answer": false,
+              "italian": "Una perdita di equilibratura delle ruote comporta che il veicolo tende a discostarsi dalla traiettoria rettilinea",
+              "asset": "assets/cqc/topic03/s11_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S11_Q05",
+              "id": 300084,
+              "card": "qc300084.webp",
+              "answer": false,
+              "italian": "È consentito montare sullo stesso asse pneumatici di tipo diverso, purché lo spessore del battistrada sia superiore a 1,6 mm",
+              "asset": "assets/cqc/topic03/s11_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S11_Q06",
+              "id": 300085,
+              "card": "qc300085.webp",
+              "answer": false,
+              "italian": "I pneumatici devono essere controllati periodicamente perché l'eccessiva pressione di gonfiaggio determina una precoce usura delle zone laterali del battistrada",
+              "asset": "assets/cqc/topic03/s11_q06.webp"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Angolo di deriva",
+          "count": 8,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q01",
+              "id": 300086,
+              "card": "qc300086.webp",
+              "answer": true,
+              "italian": "L'angolo di deriva è causato da forze trasversali che agiscono sui pneumatici",
+              "asset": "assets/cqc/topic03/s12_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q02",
+              "id": 300087,
+              "card": "qc300087.webp",
+              "answer": true,
+              "italian": "L'angolo di deriva è l'angolo che si crea tra la traiettoria ideale e quella reale del pneumatico",
+              "asset": "assets/cqc/topic03/s12_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q03",
+              "id": 300088,
+              "card": "qc300088.webp",
+              "answer": true,
+              "italian": "L'angolo di deriva è legato alla deformazione della carcassa del pneumatico",
+              "asset": "assets/cqc/topic03/s12_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q04",
+              "id": 300089,
+              "card": "qc300089.webp",
+              "answer": true,
+              "italian": "La deriva dei pneumatici è lo scostamento della traiettoria del pneumatico, rispetto a quella impostata del conducente",
+              "asset": "assets/cqc/topic03/s12_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q05",
+              "id": 300090,
+              "card": "qc300090.webp",
+              "answer": false,
+              "italian": "L'angolo di deriva dei pneumatici è causato dalla forza motrice nei veicoli a trazione anteriore",
+              "asset": "assets/cqc/topic03/s12_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q06",
+              "id": 300091,
+              "card": "qc300091.webp",
+              "answer": false,
+              "italian": "L'angolo di deriva non dipende dal carico che grava sui singoli assi",
+              "asset": "assets/cqc/topic03/s12_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q07",
+              "id": 300092,
+              "card": "qc300092.webp",
+              "answer": false,
+              "italian": "L'angolo di deriva dei pneumatici è indipendente dalla pressione di gonfiaggio dei pneumatici",
+              "asset": "assets/cqc/topic03/s12_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S12_Q08",
+              "id": 300093,
+              "card": "qc300093.webp",
+              "answer": false,
+              "italian": "L'angolo di deriva dei pneumatici è maggiore nei veicoli muniti di servosterzo",
+              "asset": "assets/cqc/topic03/s12_q08.webp"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Angolo di deriva",
+          "count": 8,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q01",
+              "id": 300094,
+              "card": "qc300094.webp",
+              "answer": true,
+              "italian": "La deriva dei pneumatici dipende dal carico del veicolo",
+              "asset": "assets/cqc/topic03/s13_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q02",
+              "id": 300095,
+              "card": "qc300095.webp",
+              "answer": true,
+              "italian": "La deriva dei pneumatici è influenzata dall'angolo di campanatura delle ruote che può favorire il cedimento dei fianchi",
+              "asset": "assets/cqc/topic03/s13_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q03",
+              "id": 300096,
+              "card": "qc300096.webp",
+              "answer": true,
+              "italian": "La deriva dipende dalla pressione dei pneumatici",
+              "asset": "assets/cqc/topic03/s13_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q04",
+              "id": 300097,
+              "card": "qc300097.webp",
+              "answer": true,
+              "italian": "La deriva dipende dalla forza trasversale che agisce sulle ruote in curva",
+              "asset": "assets/cqc/topic03/s13_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q05",
+              "id": 300098,
+              "card": "qc300098.webp",
+              "answer": false,
+              "italian": "La deriva dei pneumatici è l'angolo che si crea tra due assi del veicolo",
+              "asset": "assets/cqc/topic03/s13_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q06",
+              "id": 300099,
+              "card": "qc300099.webp",
+              "answer": false,
+              "italian": "La deriva dei pneumatici viene misurata in occasione della revisione periodica del veicolo",
+              "asset": "assets/cqc/topic03/s13_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q07",
+              "id": 300100,
+              "card": "qc300100.webp",
+              "answer": false,
+              "italian": "La maggior deriva delle ruote posteriori rispetto a quelle anteriori diminuisce il comportamento sovrasterzante del veicolo",
+              "asset": "assets/cqc/topic03/s13_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S13_Q08",
+              "id": 300101,
+              "card": "qc300101.webp",
+              "answer": false,
+              "italian": "La corretta manutenzione del veicolo impedisce il verificarsi del fenomeno della deriva",
+              "asset": "assets/cqc/topic03/s13_q08.webp"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Sottosterzo e Sovrasterzo",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q01",
+              "id": 300102,
+              "card": "qc300102.webp",
+              "answer": true,
+              "italian": "Il sottosterzo del veicolo in curva aumenta con l'aumentare della velocità",
+              "asset": "assets/cqc/topic03/s14_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q02",
+              "id": 300103,
+              "card": "qc300103.webp",
+              "answer": true,
+              "italian": "Nel sottosterzo, il veicolo curva meno di quanto di quanto voluto dal conducente",
+              "asset": "assets/cqc/topic03/s14_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q03",
+              "id": 300104,
+              "card": "qc300104.webp",
+              "answer": true,
+              "italian": "Nel sovrasterzo il veicolo tende a fare perno sulle ruote anteriori e ad andare in testacoda",
+              "asset": "assets/cqc/topic03/s14_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q04",
+              "id": 300105,
+              "card": "qc300105.webp",
+              "answer": true,
+              "italian": "Nel sottosterzo il veicolo tende ad allargare la curva",
+              "asset": "assets/cqc/topic03/s14_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q05",
+              "id": 300106,
+              "card": "qc300106.webp",
+              "answer": true,
+              "italian": "Nel sovrasterzo il veicolo curva più di quanto voluto dal conducente",
+              "asset": "assets/cqc/topic03/s14_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q06",
+              "id": 300107,
+              "card": "qc300107.webp",
+              "answer": true,
+              "italian": "Nel sovrasterzo il veicolo tende a girare su sé stesso facendo perno sulle ruote anteriori",
+              "asset": "assets/cqc/topic03/s14_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q07",
+              "id": 300108,
+              "card": "qc300108.webp",
+              "answer": false,
+              "italian": "Nel sovrasterzo il veicolo curva meno di quanto voluto dal conducente",
+              "asset": "assets/cqc/topic03/s14_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q08",
+              "id": 300109,
+              "card": "qc300109.webp",
+              "answer": false,
+              "italian": "Nel sovrasterzo il veicolo tende a proseguire per la tangente allargando la curva",
+              "asset": "assets/cqc/topic03/s14_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S14_Q09",
+              "id": 300110,
+              "card": "qc300110.webp",
+              "answer": false,
+              "italian": "Il sottosterzo aumenta la stabilità del veicolo in curva",
+              "asset": "assets/cqc/topic03/s14_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Sottosterzo e Sovrasterzo",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q01",
+              "id": 300111,
+              "card": "qc300111.webp",
+              "answer": true,
+              "italian": "Un veicolo si dice in sovrasterzo quando, ad esempio, per motivi di carico tende a deviare la traiettoria verso l'interno della curva e curva di più",
+              "asset": "assets/cqc/topic03/s15_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q02",
+              "id": 300112,
+              "card": "qc300112.webp",
+              "answer": true,
+              "italian": "Gli ammortizzatori scarichi possono aumentare il comportamento sottosterzante del veicolo",
+              "asset": "assets/cqc/topic03/s15_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q03",
+              "id": 300113,
+              "card": "qc300113.webp",
+              "answer": true,
+              "italian": "Un veicolo si dice sottosterzante quando l'angolo di deriva dei pneumatici dell'asse anteriore è superiore a quello dell'asse posteriore",
+              "asset": "assets/cqc/topic03/s15_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q04",
+              "id": 300114,
+              "card": "qc300114.webp",
+              "answer": true,
+              "italian": "Un veicolo si dice sovrasterzante quando l'angolo di deriva dei pneumatici dell'asse posteriore è maggiore di quello dei pneumatici dell'asse anteriore",
+              "asset": "assets/cqc/topic03/s15_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q05",
+              "id": 300115,
+              "card": "qc300115.webp",
+              "answer": true,
+              "italian": "Il sottosterzo è causato dalla maggior deriva delle ruote anteriori rispetto alle ruote posteriori",
+              "asset": "assets/cqc/topic03/s15_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q06",
+              "id": 300116,
+              "card": "qc300116.webp",
+              "answer": false,
+              "italian": "L'aumento del carico sull'asse posteriore del veicolo aumenta il sottosterzo",
+              "asset": "assets/cqc/topic03/s15_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q07",
+              "id": 300117,
+              "card": "qc300117.webp",
+              "answer": false,
+              "italian": "Nel sovrasterzo il veicolo tende a chiudere la traiettoria della curva per effetto della maggiore deriva delle ruote anteriori rispetto a quella delle ruote posteriori",
+              "asset": "assets/cqc/topic03/s15_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q08",
+              "id": 300118,
+              "card": "qc300118.webp",
+              "answer": false,
+              "italian": "Il comportamento sottosterzante del veicolo non è influenzato dalla pressione di gonfiaggio dei pneumatici",
+              "asset": "assets/cqc/topic03/s15_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S15_Q09",
+              "id": 300119,
+              "card": "qc300119.webp",
+              "answer": false,
+              "italian": "Nel sovrasterzo il veicolo non è in grado di girare a sufficienza",
+              "asset": "assets/cqc/topic03/s15_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Sottosterzo e Sovrasterzo",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q01",
+              "id": 300120,
+              "card": "qc300120.webp",
+              "answer": true,
+              "italian": "Per correggere il sovrasterzo di un veicolo a trazione posteriore si dovrà rilasciare l’acceleratore e agevolare la ripresa di direzionalità del veicolo",
+              "asset": "assets/cqc/topic03/s16_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q02",
+              "id": 300121,
+              "card": "qc300121.webp",
+              "answer": true,
+              "italian": "Per correggere il sovrasterzo occorre applicare correttamente il controsterzo",
+              "asset": "assets/cqc/topic03/s16_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q03",
+              "id": 300122,
+              "card": "qc300122.webp",
+              "answer": true,
+              "italian": "Quando il veicolo ha un comportamento sottosterzante tende a curvare meno di quanto voluto dal conducente",
+              "asset": "assets/cqc/topic03/s16_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q04",
+              "id": 300123,
+              "card": "qc300123.webp",
+              "answer": true,
+              "italian": "Per correggere il sovrasterzo può essere opportuno sterzare in senso opposto a quello della curva",
+              "asset": "assets/cqc/topic03/s16_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q05",
+              "id": 300124,
+              "card": "qc300124.webp",
+              "answer": true,
+              "italian": "Per correggere il sovrasterzo può essere richiesta una momentanea sterzata verso l’esterno della curva",
+              "asset": "assets/cqc/topic03/s16_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q06",
+              "id": 300125,
+              "card": "qc300125.webp",
+              "answer": false,
+              "italian": "Per correggere il sovrasterzo di può essere opportuno accelerare senza agire sul volante",
+              "asset": "assets/cqc/topic03/s16_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q07",
+              "id": 300126,
+              "card": "qc300126.webp",
+              "answer": false,
+              "italian": "In caso di comportamento sovrasterzante del veicolo bisogna frenare a fondo",
+              "asset": "assets/cqc/topic03/s16_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q08",
+              "id": 300127,
+              "card": "qc300127.webp",
+              "answer": false,
+              "italian": "Il sottosterzo del veicolo aumenta nelle curve in salita",
+              "asset": "assets/cqc/topic03/s16_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S16_Q09",
+              "id": 300128,
+              "card": "qc300128.webp",
+              "answer": false,
+              "italian": "Il sottosterzo del veicolo compensa l’effetto della deriva dei pneumatici",
+              "asset": "assets/cqc/topic03/s16_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Sottosterzo e Sovrasterzo",
+          "count": 6,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S17_Q01",
+              "id": 300129,
+              "card": "qc300129.webp",
+              "answer": true,
+              "italian": "Per correggere il sottosterzo occorre un momentaneo intervento sul volante verso l’interno della curva",
+              "asset": "assets/cqc/topic03/s17_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S17_Q02",
+              "id": 300130,
+              "card": "qc300130.webp",
+              "answer": true,
+              "italian": "Per correggere il sottosterzo occorre intervenire sullo sterzo e sull’acceleratore per ridare la corretta direzionalità al veicolo",
+              "asset": "assets/cqc/topic03/s17_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S17_Q03",
+              "id": 300131,
+              "card": "qc300131.webp",
+              "answer": true,
+              "italian": "Nel sovrasterzo il veicolo tende a chiudere la traiettoria in curva per l’effetto della maggiore deriva delle ruote posteriori",
+              "asset": "assets/cqc/topic03/s17_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S17_Q04",
+              "id": 300132,
+              "card": "qc300132.webp",
+              "answer": false,
+              "italian": "Per correggere il sovrasterzo è necessario un momentaneo e rapido intervento del volante verso l’interno della curva",
+              "asset": "assets/cqc/topic03/s17_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S17_Q05",
+              "id": 300133,
+              "card": "qc300133.webp",
+              "answer": false,
+              "italian": "Quando il veicolo ha un comportamento sottosterzante tende a curvare più di quanto richiesto dal conducente",
+              "asset": "assets/cqc/topic03/s17_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S17_Q06",
+              "id": 300134,
+              "card": "qc300134.webp",
+              "answer": false,
+              "italian": "Per correggere il sottosterzo occorre frenare a fondo",
+              "asset": "assets/cqc/topic03/s17_q06.webp"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Spazio di frenatura",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S18_Q01",
+              "id": 300135,
+              "card": "qc300135.webp",
+              "answer": true,
+              "italian": "Entro i limiti di aderenza lo spazio di frenata non dipende dal peso del veicolo",
+              "asset": "assets/cqc/topic03/s18_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S18_Q02",
+              "id": 300136,
+              "card": "qc300136.webp",
+              "answer": true,
+              "italian": "Lo spazio di frenatura è proporzionale al quadrato della velocità",
+              "asset": "assets/cqc/topic03/s18_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S18_Q03",
+              "id": 300137,
+              "card": "qc300137.webp",
+              "answer": true,
+              "italian": "A parità di forza frenante, lo spazio di frenatura è maggiore con l’aumentare dell’inerzia del veicolo",
+              "asset": "assets/cqc/topic03/s18_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S18_Q04",
+              "id": 300138,
+              "card": "qc300138.webp",
+              "answer": true,
+              "italian": "A parità di forza frenante, lo spazio di frenatura è maggiore con l’aumentare della massa del veicolo",
+              "asset": "assets/cqc/topic03/s18_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S18_Q05",
+              "id": 300139,
+              "card": "qc300139.webp",
+              "answer": false,
+              "italian": "Lo spazio di frenatura è inversamente proporzionale al quadrato della velocità",
+              "asset": "assets/cqc/topic03/s18_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Inerzia e frenatura",
+          "count": 4,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S19_Q01",
+              "id": 300140,
+              "card": "qc300140.webp",
+              "answer": true,
+              "italian": "Lo sfruttamento dell’inerzia del motore e della trasmissione consente di risparmiare carburante e freni",
+              "asset": "assets/cqc/topic03/s19_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S19_Q02",
+              "id": 300141,
+              "card": "qc300141.webp",
+              "answer": true,
+              "italian": "L’inerzia del veicolo può essere utilmente sfruttata per raggiungere il punto d’arresto",
+              "asset": "assets/cqc/topic03/s19_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S19_Q03",
+              "id": 300142,
+              "card": "qc300142.webp",
+              "answer": false,
+              "italian": "Un veicolo a pieno carico ha minor inerzia dello stesso veicolo scarico",
+              "asset": "assets/cqc/topic03/s19_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S19_Q04",
+              "id": 300143,
+              "card": "qc300143.webp",
+              "answer": false,
+              "italian": "La maggiore inerzia del veicolo consente di arrestare il veicolo in uno spazio più breve",
+              "asset": "assets/cqc/topic03/s19_q04.webp"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "forza di inerzia",
+          "count": 3,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S20_Q01",
+              "id": 300144,
+              "card": "qc300144.webp",
+              "answer": true,
+              "italian": "L’inerzia è la forza che si oppone alla variazione del moto del veicolo",
+              "asset": "assets/cqc/topic03/s20_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S20_Q02",
+              "id": 300145,
+              "card": "qc300145.webp",
+              "answer": false,
+              "italian": "Un veicolo ha maggiore inerzia in salita che in discesa",
+              "asset": "assets/cqc/topic03/s20_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S20_Q03",
+              "id": 300146,
+              "card": "qc300146.webp",
+              "answer": false,
+              "italian": "L’utilizzo di una marcia bassa consente di sfruttare meglio l’inerzia del veicolo",
+              "asset": "assets/cqc/topic03/s20_q03.webp"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "title": "Dinamica dello sbalzo",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S21_Q01",
+              "id": 300147,
+              "card": "qc300147.webp",
+              "answer": true,
+              "italian": "Lo sbalzo posteriore di un veicolo a due assi è la distanza tra il centro dell’asse posteriore e il limite della sagoma posteriore del veicolo",
+              "asset": "assets/cqc/topic03/s21_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S21_Q02",
+              "id": 300148,
+              "card": "qc300148.webp",
+              "answer": true,
+              "italian": "Il rischio di interferenza tra la parte posteriore della carrozzeria e il piano stradale, al termine di una rampa percorsa in discesa, aumenta con la lunghezza dello sbalzo posteriore",
+              "asset": "assets/cqc/topic03/s21_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S21_Q03",
+              "id": 300149,
+              "card": "qc300149.webp",
+              "answer": true,
+              "italian": "Il rischio di interferenza tra la parte posteriore della carrozzeria e il piano stradale all’inizio di una rampa percorsa in salita aumenta con la lunghezza dello sbalzo posteriore",
+              "asset": "assets/cqc/topic03/s21_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S21_Q04",
+              "id": 300150,
+              "card": "qc300150.webp",
+              "answer": false,
+              "italian": "Lo sbalzo di un veicolo a due assi è la distanza fra gli assi stessi",
+              "asset": "assets/cqc/topic03/s21_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S21_Q05",
+              "id": 300151,
+              "card": "qc300151.webp",
+              "answer": false,
+              "italian": "Il rischio di interferenza tra la parte posteriore della carrozzeria e il piano stradale al termine di una rampa percorsa in discesa aumenta con la lunghezza dello sbalzo anteriore",
+              "asset": "assets/cqc/topic03/s21_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S21_Q06",
+              "id": 300152,
+              "card": "qc300152.webp",
+              "answer": false,
+              "italian": "Il rischio di interferenza tra la parte posteriore della carrozzeria e il piano stradale all’inizio di una rampa percorsa in salita aumenta con la lunghezza del passo",
+              "asset": "assets/cqc/topic03/s21_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S21_Q07",
+              "id": 300153,
+              "card": "qc300153.webp",
+              "answer": false,
+              "italian": "Aumentando lo sbalzo posteriore aumenta l’effetto sottosterzante del veicolo",
+              "asset": "assets/cqc/topic03/s21_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "title": "Norme di comportamento",
+          "count": 8,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q01",
+              "id": 300154,
+              "card": "qc300154.webp",
+              "answer": true,
+              "italian": "Quando si entra in una galleria occorre aver preso nota delle disposizioni particolari previste dall’Ente proprietario",
+              "asset": "assets/cqc/topic03/s22_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q02",
+              "id": 300155,
+              "card": "qc300155.webp",
+              "answer": true,
+              "italian": "Il conducente di un veicolo pesante, superando pedoni e ciclisti deve tenersi ad adeguata distanza laterale da essi",
+              "asset": "assets/cqc/topic03/s22_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q03",
+              "id": 300156,
+              "card": "qc300156.webp",
+              "answer": true,
+              "italian": "La manovra di svolta dei veicoli alle intersezioni è condizionata dalla lunghezza del loro passo e del loro sbalzo",
+              "asset": "assets/cqc/topic03/s22_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q04",
+              "id": 300157,
+              "card": "qc300157.webp",
+              "answer": true,
+              "italian": "Per svoltare in corrispondenza di un’intersezione è opportuno che il conducente dell’autobus attenda che sia libera l’area dell’intersezione",
+              "asset": "assets/cqc/topic03/s22_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q05",
+              "id": 300158,
+              "card": "qc300158.webp",
+              "answer": false,
+              "italian": "Quando si entra in una galleria autostradale occorre accendere tutte le luci interne della cabina",
+              "asset": "assets/cqc/topic03/s22_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q06",
+              "id": 300159,
+              "card": "qc300159.webp",
+              "answer": false,
+              "italian": "Percorrendo le rotatorie a due corsie, i veicoli pesanti devono circolare sulla corsia di sinistra e non possono mai impegnare la corsia di destra",
+              "asset": "assets/cqc/topic03/s22_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q07",
+              "id": 300160,
+              "card": "qc300160.webp",
+              "answer": false,
+              "italian": "Nelle svolte a destra è consentito salire sul marciapiede con la ruota posteriore interna a bassa velocità",
+              "asset": "assets/cqc/topic03/s22_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S22_Q08",
+              "id": 300161,
+              "card": "qc300161.webp",
+              "answer": false,
+              "italian": "Per i veicoli di lunghezza superiore a 7 metri, nella svolta a destra, è obbligatorio spostarsi sul lato sinistro della carreggiata",
+              "asset": "assets/cqc/topic03/s22_q08.webp"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Incrocio malagevole",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S23_Q01",
+              "id": 300162,
+              "card": "qc300162.webp",
+              "answer": true,
+              "italian": "Quando l’incrocio tra due veicoli non sia possibile per la presenza di un ostacolo, il conducente la cui marcia è ostacolata, deve dare la precedenza ai veicoli provenienti in senso opposto",
+              "asset": "assets/cqc/topic03/s23_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S23_Q02",
+              "id": 300163,
+              "card": "qc300163.webp",
+              "answer": true,
+              "italian": "Il conducente la cui marcia è ostacolata da un cantiere, deve dare la precedenza ai veicoli che prevengono in senso opposto",
+              "asset": "assets/cqc/topic03/s23_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S23_Q03",
+              "id": 300164,
+              "card": "qc300164.webp",
+              "answer": true,
+              "italian": "Su strade a forte pendenza, in caso di incrocio malagevole, il veicolo che procede in salita, se dispone di una piazzola di sosta, deve dare la precedenza",
+              "asset": "assets/cqc/topic03/s23_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S23_Q04",
+              "id": 300165,
+              "card": "qc300165.webp",
+              "answer": false,
+              "italian": "Su strade a forte pendenza, in caso di incrocio malagevole, il veicolo che procede in salita, deve di regola arrestarsi e dare la precedenza",
+              "asset": "assets/cqc/topic03/s23_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S23_Q05",
+              "id": 300166,
+              "card": "qc300166.webp",
+              "answer": false,
+              "italian": "Su strade a forte pendenza, in caso di incrocio malagevole, il veicolo che procede in salita, se dispone di una piazzola di sosta, ha la precedenza",
+              "asset": "assets/cqc/topic03/s23_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "title": "Incrocio malagevole",
+          "count": 4,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S24_Q01",
+              "id": 300167,
+              "card": "qc300167.webp",
+              "answer": true,
+              "italian": "Su strade a forte pendenza, in caso di incrocio malagevole, il veicolo che procede in discesa, deve di regola arrestarsi e dare la precedenza",
+              "asset": "assets/cqc/topic03/s24_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S24_Q02",
+              "id": 300168,
+              "card": "qc300168.webp",
+              "answer": true,
+              "italian": "Se sulle strade di montagna l’incrocio tra un veicolo di m.m.c. inferiore a 3,5 t con altro di m.m.c. superiore a 3,5 t è malagevole, la retromarcia deve essere effettuata dal veicolo più leggero",
+              "asset": "assets/cqc/topic03/s24_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S24_Q03",
+              "id": 300169,
+              "card": "qc300169.webp",
+              "answer": false,
+              "italian": "Quando l’incrocio tra due veicoli non sia possibile per la presenza di un ostacolo, il conducente la cui marcia è ostacolata, ha la precedenza nei confronti dei veicoli provenienti in senso opposto",
+              "asset": "assets/cqc/topic03/s24_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S24_Q04",
+              "id": 300170,
+              "card": "qc300170.webp",
+              "answer": false,
+              "italian": "Il conducente la cui marcia è ostacolata da un cantiere, ha la precedenza nei confronti dei veicoli che prevengono in senso opposto",
+              "asset": "assets/cqc/topic03/s24_q04.webp"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "title": "Incrocio malagevole",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q01",
+              "id": 300171,
+              "card": "qc300171.webp",
+              "answer": true,
+              "italian": "Se un’autovettura e un autotreno si incrociano su strade di montagna dove non sia possibile il loro transito contemporaneo, l’eventuale manovra di retromarcia compete all’autovettura",
+              "asset": "assets/cqc/topic03/s25_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q02",
+              "id": 300172,
+              "card": "qc300172.webp",
+              "answer": true,
+              "italian": "Se un autotreno ed un autobus si incrociano su una strada in pendenza dove non sia possibile il loro transito contemporaneo, la manovra di retromarcia compete all’autobus",
+              "asset": "assets/cqc/topic03/s25_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q03",
+              "id": 300173,
+              "card": "qc300173.webp",
+              "answer": true,
+              "italian": "Se un autocarro o un autobus si incrociano su strade di montagna dove non sia possibile il loro transito contemporaneo, l’eventuale manovra di retromarcia compete all’autocarro",
+              "asset": "assets/cqc/topic03/s25_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q04",
+              "id": 300174,
+              "card": "qc300174.webp",
+              "answer": true,
+              "italian": "Se due autobus si incrociano su strade a forte pendenza, dove non sia possibile il loro transito contemporaneo, la manovra di retromarcia, se necessaria, compete al veicolo che procede in discesa",
+              "asset": "assets/cqc/topic03/s25_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q05",
+              "id": 300175,
+              "card": "qc300175.webp",
+              "answer": false,
+              "italian": "Se due autobus si incrociano su strade a forte pendenza, dove non sia possibile il loro transito contemporaneo, la manovra di retromarcia, se necessaria, compete al veicolo che lo ritiene opportuno",
+              "asset": "assets/cqc/topic03/s25_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q06",
+              "id": 300176,
+              "card": "qc300176.webp",
+              "answer": false,
+              "italian": "Se due autobus si incrociano su strade forte pendenza, dove non sia possibile il loro transito contemporaneo, la manovra di retromarcia, se necessaria, compete al veicolo che procede in salita",
+              "asset": "assets/cqc/topic03/s25_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q07",
+              "id": 300177,
+              "card": "qc300177.webp",
+              "answer": false,
+              "italian": "Se sulle strade di montagna l’incrocio tra un veicolo di massa massima complessiva è inferiore al 3,5 t con altro di massa massima complessiva superiore a 3,5 t sia malagevole, la retromarcia deve essere effettuata dal veicolo più pesante",
+              "asset": "assets/cqc/topic03/s25_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q08",
+              "id": 300178,
+              "card": "qc300178.webp",
+              "answer": false,
+              "italian": "Se un’autovettura e un autotreno si incrociano su strade di montagna dove non sia possibile il loro transito contemporaneo, l’eventuale manovra di retromarcia compete all’autotreno",
+              "asset": "assets/cqc/topic03/s25_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q09",
+              "id": 300179,
+              "card": "qc300179.webp",
+              "answer": false,
+              "italian": "Se un autotreno ed un autobus si incrociano su una strada in pendenza dove non sia possibile il loro transito contemporaneo, la manovra di retromarcia compete all’autotreno",
+              "asset": "assets/cqc/topic03/s25_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S25_Q10",
+              "id": 300180,
+              "card": "qc300180.webp",
+              "answer": false,
+              "italian": "Se un autocarro o un autobus si incrociano su strade di montagna dove non sia possibile il loro transito contemporaneo, l’eventuale manovra di retromarcia compete all’autobus",
+              "asset": "assets/cqc/topic03/s25_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "title": "Comportamento in caso di incidente",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q01",
+              "id": 300181,
+              "card": "qc300181.webp",
+              "answer": true,
+              "italian": "In un incidente stradale, se non si può spostare il veicolo, bisogna immediatamente segnalare il pericolo",
+              "asset": "assets/cqc/topic03/s26_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q02",
+              "id": 300182,
+              "card": "qc300182.webp",
+              "answer": true,
+              "italian": "Se non si riesce a liberare la carreggiata dal veicolo incidentato, bisogna attendere sul posto segnalando il pericolo",
+              "asset": "assets/cqc/topic03/s26_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q03",
+              "id": 300183,
+              "card": "qc300183.webp",
+              "answer": true,
+              "italian": "La segnalazione di pericolo serve ad allertare i conducenti dei veicoli che sopraggiungono",
+              "asset": "assets/cqc/topic03/s26_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q04",
+              "id": 300184,
+              "card": "qc300184.webp",
+              "answer": true,
+              "italian": "In caso di incidente i conducenti dei veicoli coinvolti devono rilevare i danni visibili",
+              "asset": "assets/cqc/topic03/s26_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q05",
+              "id": 300185,
+              "card": "qc300185.webp",
+              "answer": false,
+              "italian": "La segnalazione di pericolo tramite il segnale di veicolo fermo è vietata nei dossi",
+              "asset": "assets/cqc/topic03/s26_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q06",
+              "id": 300186,
+              "card": "qc300186.webp",
+              "answer": false,
+              "italian": "La segnalazione di pericolo può essere attuata alzando al massimo il volume dell’autoradio",
+              "asset": "assets/cqc/topic03/s26_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q07",
+              "id": 300187,
+              "card": "qc300187.webp",
+              "answer": false,
+              "italian": "La segnalazione di pericolo ha lo scopo di impedire il transito nei cantieri stradali",
+              "asset": "assets/cqc/topic03/s26_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q08",
+              "id": 300188,
+              "card": "qc300188.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale con danni alle sole cose si devono chiamare i Carabinieri",
+              "asset": "assets/cqc/topic03/s26_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q09",
+              "id": 300189,
+              "card": "qc300189.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale conviene allontanarsi per non farsi identificare",
+              "asset": "assets/cqc/topic03/s26_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S26_Q10",
+              "id": 300190,
+              "card": "qc300190.webp",
+              "answer": false,
+              "italian": "L’autorità deve essere avvisata se la caduta di materiale sulla strada è avvenuta di notte e non se è avvenuta di giorno",
+              "asset": "assets/cqc/topic03/s26_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "title": "Comportamento in caso di incidente",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S27_Q01",
+              "id": 300191,
+              "card": "qc300191.webp",
+              "answer": true,
+              "italian": "In un incidente stradale senza feriti si deve cercare di sgomberare la carreggiata per non arrecare pericolo per sé o per gli altri",
+              "asset": "assets/cqc/topic03/s27_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S27_Q02",
+              "id": 300192,
+              "card": "qc300192.webp",
+              "answer": true,
+              "italian": "In un incidente stradale, in caso di versamento di sostanze viscide sulla carreggiata, si deve segnalare il pericolo ai veicoli che sopraggiungono",
+              "asset": "assets/cqc/topic03/s27_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S27_Q03",
+              "id": 300193,
+              "card": "qc300193.webp",
+              "answer": true,
+              "italian": "In caso di incidente, se non si riesce a liberare la carreggiata dai veicoli, si può chiamare la Polizia stradale",
+              "asset": "assets/cqc/topic03/s27_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S27_Q04",
+              "id": 300194,
+              "card": "qc300194.webp",
+              "answer": false,
+              "italian": "In caso di incidente senza feriti, i conducenti devono annotare il numero dei chilometri percorsi dai veicoli",
+              "asset": "assets/cqc/topic03/s27_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S27_Q05",
+              "id": 300195,
+              "card": "qc300195.webp",
+              "answer": false,
+              "italian": "In caso di incidente i conducenti dei veicoli coinvolti devono sottoscrivere il modulo di constatazione amichevole di incidente in bianco, facendolo poi compilare dall’agenzia di assicurazione",
+              "asset": "assets/cqc/topic03/s27_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S27_Q06",
+              "id": 300196,
+              "card": "qc300196.webp",
+              "answer": false,
+              "italian": "In un incidente stradale senza feriti è obbligatorio chiamare gli agenti del traffico",
+              "asset": "assets/cqc/topic03/s27_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S27_Q07",
+              "id": 300197,
+              "card": "qc300197.webp",
+              "answer": false,
+              "italian": "In un incidente stradale senza feriti, bisogna comunque chiamare l’ambulanza telefonando al numero 118",
+              "asset": "assets/cqc/topic03/s27_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "title": "Comportamento in caso di incidente",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q01",
+              "id": 300198,
+              "card": "qc300198.webp",
+              "answer": true,
+              "italian": "La segnalazione di pericolo tramite il segnale di veicolo fermo ha lo scopo di rallentare il transito sulla zona pericolosa",
+              "asset": "assets/cqc/topic03/s28_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q02",
+              "id": 300199,
+              "card": "qc300199.webp",
+              "answer": true,
+              "italian": "In un incidente stradale senza feriti si deve cercare di non intralciare la circolazione",
+              "asset": "assets/cqc/topic03/s28_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q03",
+              "id": 300200,
+              "card": "qc300200.webp",
+              "answer": true,
+              "italian": "In caso di incidente, i conducenti dei veicoli coinvolti devono cercare di mantenere la calma",
+              "asset": "assets/cqc/topic03/s28_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q04",
+              "id": 300201,
+              "card": "qc300201.webp",
+              "answer": true,
+              "italian": "La segnalazione di pericolo può consistere nella collocazione del segnale di veicolo fermo",
+              "asset": "assets/cqc/topic03/s28_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q05",
+              "id": 300202,
+              "card": "qc300202.webp",
+              "answer": true,
+              "italian": "Se non si riesce a liberare la carreggiata dal veicolo incidentato, bisogna chiamare il soccorso stradale",
+              "asset": "assets/cqc/topic03/s28_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q06",
+              "id": 300203,
+              "card": "qc300203.webp",
+              "answer": true,
+              "italian": "La segnalazione di pericolo tramite il segnale di veicolo fermo si rivolge ai conducenti che sopraggiungono sul luogo dell’incidente",
+              "asset": "assets/cqc/topic03/s28_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q07",
+              "id": 300204,
+              "card": "qc300204.webp",
+              "answer": false,
+              "italian": "In caso di incidente stradale è vietato scendere dal veicolo prima che sopraggiunga la polizia",
+              "asset": "assets/cqc/topic03/s28_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q08",
+              "id": 300205,
+              "card": "qc300205.webp",
+              "answer": false,
+              "italian": "In un incidente, se si sono versate sostanze viscide, è opportuno spargerle su tutta la sede stradale",
+              "asset": "assets/cqc/topic03/s28_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T03_S28_Q09",
+              "id": 300206,
+              "card": "qc300206.webp",
+              "answer": false,
+              "italian": "In caso di incidente stradale, è obbligatoria la presenza di un agente della polizia per compilare il modulo di constatazione amichevole di incidente",
+              "asset": "assets/cqc/topic03/s28_q09.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": 4,
+      "archive": "PRODRIVE_CQC_COMUNE_TOPIC04_COMPLETE.zip",
+      "archive_sha256": "4d849ead86c88798ea0a312fdd2ba1271a4e7a85f0a7621ee4ab1ba0d77d1a04",
+      "title": "Incidenti RCA",
+      "questionCount": 273,
+      "sheets": [
+        {
+          "number": 1,
+          "title": "Comportamento in caso di incidente (I)",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q01",
+              "id": 400001,
+              "card": "qc400001.webp",
+              "answer": true,
+              "italian": "Una delle cose da fare in situazioni di emergenza è di cercare di evitare che altri conducenti vengano coinvolti",
+              "asset": "assets/cqc/topic04/s01_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q02",
+              "id": 400002,
+              "card": "qc400002.webp",
+              "answer": true,
+              "italian": "In caso di incidente i conducenti dei veicoli coinvolti devono rilevare tutti gli elementi utili per ricostruirne la dinamica",
+              "asset": "assets/cqc/topic04/s01_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q03",
+              "id": 400003,
+              "card": "qc400003.webp",
+              "answer": true,
+              "italian": "In caso di incidente, i conducenti dei veicoli coinvolti devono constatare i danni dopo aver liberato la carreggiata",
+              "asset": "assets/cqc/topic04/s01_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q04",
+              "id": 400004,
+              "card": "qc400004.webp",
+              "answer": true,
+              "italian": "In caso di grosse perdite di materie pericolose occorre avvisare l’autorità fornendo tutte le indicazioni possibili sulla materia fuoriuscita",
+              "asset": "assets/cqc/topic04/s01_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q05",
+              "id": 400005,
+              "card": "qc400005.webp",
+              "answer": true,
+              "italian": "Negli incidenti stradali una situazione può essere di emergenza anche se non vi sono feriti",
+              "asset": "assets/cqc/topic04/s01_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q06",
+              "id": 400006,
+              "card": "qc400006.webp",
+              "answer": false,
+              "italian": "La segnalazione di pericolo tramite il segnale di veicolo fermo è vietata nelle ore diurne",
+              "asset": "assets/cqc/topic04/s01_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q07",
+              "id": 400007,
+              "card": "qc400007.webp",
+              "answer": false,
+              "italian": "In caso di incidente senza feriti è vietato ai conducenti di scendere dai veicoli fino all’arrivo del carro attrezzi",
+              "asset": "assets/cqc/topic04/s01_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q08",
+              "id": 400008,
+              "card": "qc400008.webp",
+              "answer": false,
+              "italian": "La segnalazione di pericolo tramite il segnale di veicolo fermo è inutile in caso di incidente stradale senza feriti",
+              "asset": "assets/cqc/topic04/s01_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q09",
+              "id": 400009,
+              "card": "qc400009.webp",
+              "answer": false,
+              "italian": "In caso di incidente i conducenti dei veicoli coinvolti devono prima compilare il modulo di constatazione amichevole di incidente e poi rimuovere i veicoli anche se intralciano il traffico",
+              "asset": "assets/cqc/topic04/s01_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S01_Q10",
+              "id": 400010,
+              "card": "qc400010.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale bisogna avvertire il proprio legale prima di qualsiasi altra azione",
+              "asset": "assets/cqc/topic04/s01_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Comportamento in caso di incidente (II)",
+          "count": 8,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q01",
+              "id": 400011,
+              "card": "qc400011.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale è necessario cercare di contenere i pericoli ambientali, potendolo fare in condizioni di sicurezza",
+              "asset": "assets/cqc/topic04/s02_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q02",
+              "id": 400012,
+              "card": "qc400012.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale il conducente deve verificare che non vi siano fumo o fiamme dai veicoli coinvolti",
+              "asset": "assets/cqc/topic04/s02_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q03",
+              "id": 400013,
+              "card": "qc400013.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale occorre segnalare il pericolo ai veicoli che sopraggiungono",
+              "asset": "assets/cqc/topic04/s02_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q04",
+              "id": 400014,
+              "card": "qc400014.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale bisogna avvertire il proprio assicuratore prima di qualsiasi altra azione",
+              "asset": "assets/cqc/topic04/s02_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q05",
+              "id": 400015,
+              "card": "qc400015.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale è sufficiente segnalare il pericolo con il clacson",
+              "asset": "assets/cqc/topic04/s02_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q06",
+              "id": 400016,
+              "card": "qc400016.webp",
+              "answer": false,
+              "italian": "In caso di situazioni di emergenza, se si è in autostrada, è sufficiente attendere il passaggio del primo veicolo di servizio o di polizia stradale",
+              "asset": "assets/cqc/topic04/s02_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q07",
+              "id": 400017,
+              "card": "qc400017.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale si deve chiamare l’ambulanza, anche se non ci sono feriti",
+              "asset": "assets/cqc/topic04/s02_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S02_Q08",
+              "id": 400018,
+              "card": "qc400018.webp",
+              "answer": false,
+              "italian": "In caso di incidente stradale, la prima cosa da fare è allontanarsi per recarsi dai Carabinieri",
+              "asset": "assets/cqc/topic04/s02_q08.webp"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Comportamento in caso di incidente (III)",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S03_Q01",
+              "id": 400019,
+              "card": "qc400019.webp",
+              "answer": true,
+              "italian": "Nel caso di infortunio o malore è opportuno richiedere l’intervento di un medico o di una autoambulanza",
+              "asset": "assets/cqc/topic04/s03_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S03_Q02",
+              "id": 400020,
+              "card": "qc400020.webp",
+              "answer": true,
+              "italian": "Nel caso di infortunio o malore si deve cercare di mantenere la calma",
+              "asset": "assets/cqc/topic04/s03_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S03_Q03",
+              "id": 400021,
+              "card": "qc400021.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale bisogna proteggere un ferito che non si può spostare dalla carreggiata",
+              "asset": "assets/cqc/topic04/s03_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S03_Q04",
+              "id": 400022,
+              "card": "qc400022.webp",
+              "answer": false,
+              "italian": "Una situazione è considerata di emergenza solo quando l’incidente stradale ha provocato più di due feriti",
+              "asset": "assets/cqc/topic04/s03_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S03_Q05",
+              "id": 400023,
+              "card": "qc400023.webp",
+              "answer": false,
+              "italian": "In situazioni di emergenza, nel caso di elevato valore del veicolo o della merce trasportata, il conducente può occuparsi prima delle cose e dopo dei feriti",
+              "asset": "assets/cqc/topic04/s03_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Documenti da esibire in caso di incidente (I)",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q01",
+              "id": 400024,
+              "card": "qc400024.webp",
+              "answer": true,
+              "italian": "In caso di incidente occorre sempre fornire le proprie generalità agli altri conducenti coinvolti",
+              "asset": "assets/cqc/topic04/s04_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q02",
+              "id": 400025,
+              "card": "qc400025.webp",
+              "answer": true,
+              "italian": "Quando si verifica un incidente stradale deve essere esibita, tra l’altro, la patente di guida, per l’identificazione del conducente",
+              "asset": "assets/cqc/topic04/s04_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q03",
+              "id": 400026,
+              "card": "qc400026.webp",
+              "answer": true,
+              "italian": "In caso di incidente senza feriti, i conducenti devono annotare nome della compagnia assicurativa e numero dell’assicurazione degli altri conducenti coinvolti",
+              "asset": "assets/cqc/topic04/s04_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q04",
+              "id": 400027,
+              "card": "qc400027.webp",
+              "answer": true,
+              "italian": "In caso di incidente senza feriti, i conducenti devono prendere nota degli estremi di patente, veicolo e assicurazione dell’altro conducente coinvolto",
+              "asset": "assets/cqc/topic04/s04_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q05",
+              "id": 400028,
+              "card": "qc400028.webp",
+              "answer": true,
+              "italian": "In caso di incidente senza feriti, i conducenti coinvolti devono annotare numero di patente con data e luogo di rilascio",
+              "asset": "assets/cqc/topic04/s04_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q06",
+              "id": 400029,
+              "card": "qc400029.webp",
+              "answer": false,
+              "italian": "In ogni incidente stradale senza feriti è obbligatorio compilare il modulo di constatazione amichevole di incidente",
+              "asset": "assets/cqc/topic04/s04_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q07",
+              "id": 400030,
+              "card": "qc400030.webp",
+              "answer": false,
+              "italian": "Quando si verifica un incidente stradale deve essere esibito, tra gli altri, il certificato di proprietà",
+              "asset": "assets/cqc/topic04/s04_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q08",
+              "id": 400031,
+              "card": "qc400031.webp",
+              "answer": false,
+              "italian": "Quando si verifica un incidente stradale deve essere esibita, tra gli altri, l’attestazione di pagamento del bollo",
+              "asset": "assets/cqc/topic04/s04_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S04_Q09",
+              "id": 400032,
+              "card": "qc400032.webp",
+              "answer": false,
+              "italian": "In caso di incidente senza feriti, i conducenti devono annotare la data di prima immatricolazione del veicolo indicando giorno, mese e anno",
+              "asset": "assets/cqc/topic04/s04_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Documenti da esibire in caso di incidente (II)",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S05_Q01",
+              "id": 400033,
+              "card": "qc400033.webp",
+              "answer": true,
+              "italian": "Quando si verifica un incidente stradale deve essere esibito, tra gli altri, il certificato di assicurazione",
+              "asset": "assets/cqc/topic04/s05_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S05_Q02",
+              "id": 400034,
+              "card": "qc400034.webp",
+              "answer": true,
+              "italian": "Quando si verifica un incidente stradale deve essere esibita, tra l’altro, la carta di circolazione, per identificare l’intestatario del veicolo",
+              "asset": "assets/cqc/topic04/s05_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S05_Q03",
+              "id": 400035,
+              "card": "qc400035.webp",
+              "answer": true,
+              "italian": "Quando si verifica un incidente stradale devono essere esibiti, tra gli altri, la patente e la carta di circolazione, per identificare, rispettivamente, il conducente e l’intestatario del veicolo",
+              "asset": "assets/cqc/topic04/s05_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S05_Q04",
+              "id": 400036,
+              "card": "qc400036.webp",
+              "answer": false,
+              "italian": "Quando si verifica un incidente stradale deve essere esibito, tra gli altri, il libretto di uso e manutenzione del veicolo",
+              "asset": "assets/cqc/topic04/s05_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S05_Q05",
+              "id": 400037,
+              "card": "qc400037.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale bisogna fornire le proprie generalità al conducente dell’altro veicolo coinvolto solo in presenza delle forze dell’ordine",
+              "asset": "assets/cqc/topic04/s05_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Convenzione di indennizzo diretto",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q01",
+              "id": 400038,
+              "card": "qc400038.webp",
+              "answer": true,
+              "italian": "La Convenzione indennizzo diretto (CID) può essere attivata quando i veicoli sono regolarmente immatricolati e assicurati",
+              "asset": "assets/cqc/topic04/s06_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q02",
+              "id": 400039,
+              "card": "qc400039.webp",
+              "answer": true,
+              "italian": "Per compilare correttamente il modulo CID (constatazione amichevole di incidente) è necessario riportare i numeri di polizza delle assicurazioni",
+              "asset": "assets/cqc/topic04/s06_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q03",
+              "id": 400040,
+              "card": "qc400040.webp",
+              "answer": true,
+              "italian": "Per compilare correttamente il modulo CID (Convenzione indennizzo diretto) è necessario riportare il nome delle rispettive compagnie di assicurazione",
+              "asset": "assets/cqc/topic04/s06_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q04",
+              "id": 400041,
+              "card": "qc400041.webp",
+              "answer": true,
+              "italian": "La Convenzione indennizzo diretto (CID) può essere attivata nel caso di un sinistro con soli due veicoli coinvolti",
+              "asset": "assets/cqc/topic04/s06_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q05",
+              "id": 400042,
+              "card": "qc400042.webp",
+              "answer": true,
+              "italian": "Per compilare correttamente il modulo CID (Convenzione indennizzo diretto) è necessario riportare i nomi dei conducenti, se diversi dagli assicurati",
+              "asset": "assets/cqc/topic04/s06_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q06",
+              "id": 400043,
+              "card": "qc400043.webp",
+              "answer": false,
+              "italian": "Per compilare il modulo di constatazione amichevole di incidente correttamente, è necessario riportare il codice fiscale di tutte le persone coinvolte e che hanno assistito all’incidente",
+              "asset": "assets/cqc/topic04/s06_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q07",
+              "id": 400044,
+              "card": "qc400044.webp",
+              "answer": false,
+              "italian": "Le firme apposte sul modulo di constatazione amichevole di incidente devono essere autenticate dagli agenti del traffico",
+              "asset": "assets/cqc/topic04/s06_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q08",
+              "id": 400045,
+              "card": "qc400045.webp",
+              "answer": false,
+              "italian": "Per compilare il modulo di constatazione amichevole di incidente correttamente, è necessario riportare i dati della licenza comunitaria",
+              "asset": "assets/cqc/topic04/s06_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q09",
+              "id": 400046,
+              "card": "qc400046.webp",
+              "answer": false,
+              "italian": "In caso di incidente senza feriti, i conducenti non devono compilare il modulo di constatazione amichevole di incidente solamente se uno dei veicoli coinvolti è dotato di rilevatore satellitare",
+              "asset": "assets/cqc/topic04/s06_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S06_Q10",
+              "id": 400047,
+              "card": "qc400047.webp",
+              "answer": false,
+              "italian": "Sul modulo di constatazione amichevole di incidente non devono essere riportate le generalità di eventuali testimoni",
+              "asset": "assets/cqc/topic04/s06_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Convenzione di indennizzo diretto",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q01",
+              "id": 400048,
+              "card": "qc400048.webp",
+              "answer": true,
+              "italian": "Per compilare correttamente il modulo CID (Convenzione indennizzo diretto) è necessario riportare una descrizione accurata dell’incidente",
+              "asset": "assets/cqc/topic04/s07_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q02",
+              "id": 400049,
+              "card": "qc400049.webp",
+              "answer": true,
+              "italian": "In caso di incidente senza feriti in Italia, se è coinvolto un veicolo immatricolato in Stato non UE, i conducenti devono annotare anche il numero della carta verde, le generalità del conducente e del proprietario del mezzo",
+              "asset": "assets/cqc/topic04/s07_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q03",
+              "id": 400050,
+              "card": "qc400050.webp",
+              "answer": true,
+              "italian": "Per compilare correttamente il modulo CID (Convenzione indennizzo diretto) è necessario riportare i nomi degli assicurati",
+              "asset": "assets/cqc/topic04/s07_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q04",
+              "id": 400051,
+              "card": "qc400051.webp",
+              "answer": true,
+              "italian": "In caso di incidente senza feriti, i conducenti devono compilare il modulo di constatazione amichevole di incidente e, se possibile, farla sottoscrivere dalla controparte",
+              "asset": "assets/cqc/topic04/s07_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q05",
+              "id": 400052,
+              "card": "qc400052.webp",
+              "answer": false,
+              "italian": "La Convenzione indennizzo diretto (CID) può essere attivata se non sono coinvolti motocicli",
+              "asset": "assets/cqc/topic04/s07_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q06",
+              "id": 400053,
+              "card": "qc400053.webp",
+              "answer": false,
+              "italian": "La Convenzione indennizzo diretto (CID) può essere attivata se non sono coinvolti autobus",
+              "asset": "assets/cqc/topic04/s07_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q07",
+              "id": 400054,
+              "card": "qc400054.webp",
+              "answer": false,
+              "italian": "Per compilare il modulo di constatazione amichevole di incidente correttamente, è necessario riportare gli estremi della carta di qualificazione del conducente",
+              "asset": "assets/cqc/topic04/s07_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q08",
+              "id": 400055,
+              "card": "qc400055.webp",
+              "answer": false,
+              "italian": "Per compilare il modulo di constatazione amichevole correttamente, è necessario riportare il numero della tessera sanitaria dei conducenti dei veicoli coinvolti",
+              "asset": "assets/cqc/topic04/s07_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q09",
+              "id": 400056,
+              "card": "qc400056.webp",
+              "answer": false,
+              "italian": "In caso di incidente senza feriti, il modulo di constatazione amichevole di incidente deve essere sottoscritto dagli agenti di polizia municipale",
+              "asset": "assets/cqc/topic04/s07_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S07_Q10",
+              "id": 400057,
+              "card": "qc400057.webp",
+              "answer": false,
+              "italian": "Per compilare il modulo di constatazione amichevole di incidente correttamente, è necessario riportare i dati della carta tachigrafica",
+              "asset": "assets/cqc/topic04/s07_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Assicurazione RCA",
+          "count": 8,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q01",
+              "id": 400058,
+              "card": "qc400058.webp",
+              "answer": true,
+              "italian": "Il contratto di assicurazione per la responsabilità civile copre la responsabilità per danni causati a terzi",
+              "asset": "assets/cqc/topic04/s08_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q02",
+              "id": 400059,
+              "card": "qc400059.webp",
+              "answer": true,
+              "italian": "Il contratto di assicurazione per la responsabilità civile è stipulato tra la compagnia di assicurazione e l’assicurato",
+              "asset": "assets/cqc/topic04/s08_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q03",
+              "id": 400060,
+              "card": "qc400060.webp",
+              "answer": true,
+              "italian": "Il Codice delle assicurazioni private prevede il risarcimento da parte della propria compagnia assicuratrice con risarcimento diretto",
+              "asset": "assets/cqc/topic04/s08_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q04",
+              "id": 400061,
+              "card": "qc400061.webp",
+              "answer": true,
+              "italian": "Il Codice delle assicurazioni private prevede il risarcimento da parte dell’assicurazione della controparte con azione diretta",
+              "asset": "assets/cqc/topic04/s08_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q05",
+              "id": 400062,
+              "card": "qc400062.webp",
+              "answer": true,
+              "italian": "In un incidente i passeggeri trasportati possono fare da testimoni per mezzo di una dichiarazione scritta",
+              "asset": "assets/cqc/topic04/s08_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q06",
+              "id": 400063,
+              "card": "qc400063.webp",
+              "answer": false,
+              "italian": "La mancanza di copertura assicurativa RCA (responsabilità civile automobilistica) non comporta alcuna sanzione",
+              "asset": "assets/cqc/topic04/s08_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q07",
+              "id": 400064,
+              "card": "qc400064.webp",
+              "answer": false,
+              "italian": "I danni per atti vandalici sono risarcibili dall’assicurazione RCA (responsabilità civile automobilistica)",
+              "asset": "assets/cqc/topic04/s08_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S08_Q08",
+              "id": 400065,
+              "card": "qc400065.webp",
+              "answer": false,
+              "italian": "Il furto del veicolo è risarcibile dall’assicurazione RCA (responsabilità civile automobilistica)",
+              "asset": "assets/cqc/topic04/s08_q08.webp"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Assicurazione RCA",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S09_Q01",
+              "id": 400066,
+              "card": "qc400066.webp",
+              "answer": true,
+              "italian": "La mancanza di copertura assicurativa (RCA) comporta una sanzione a carico del proprietario e dell’utilizzatore del veicolo",
+              "asset": "assets/cqc/topic04/s09_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S09_Q02",
+              "id": 400067,
+              "card": "qc400067.webp",
+              "answer": true,
+              "italian": "I danni derivanti alle cose dall’incidente stradale sono risarcibili dall’assicurazione RCA (responsabilità civile automobilistica)",
+              "asset": "assets/cqc/topic04/s09_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S09_Q03",
+              "id": 400068,
+              "card": "qc400068.webp",
+              "answer": false,
+              "italian": "Il furto del carico del veicolo è risarcibile dall’assicurazione RCA (responsabilità civile automobilistica)",
+              "asset": "assets/cqc/topic04/s09_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S09_Q04",
+              "id": 400069,
+              "card": "qc400069.webp",
+              "answer": false,
+              "italian": "I costi di manutenzione ordinaria del veicolo sono risarcibili dall’assicurazione RCA (responsabilità civile automobilistica)",
+              "asset": "assets/cqc/topic04/s09_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S09_Q05",
+              "id": 400070,
+              "card": "qc400070.webp",
+              "answer": false,
+              "italian": "Le spese di giudizio connesse all’incidente stradale sono risarcibili dall’assicurazione RCA (responsabilità civile automobilistica)",
+              "asset": "assets/cqc/topic04/s09_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Assicurazione RCA - risarcimento",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q01",
+              "id": 400071,
+              "card": "qc400071.webp",
+              "answer": true,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente si libera dall’obbligo del risarcimento rimborsando direttamente il danneggiato",
+              "asset": "assets/cqc/topic04/s10_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q02",
+              "id": 400072,
+              "card": "qc400072.webp",
+              "answer": true,
+              "italian": "I soggetti non trasportati che subiscono un danno dalla circolazione del veicolo sono risarcibili dall’assicurazione RCA (responsabilità civile automobilistica)",
+              "asset": "assets/cqc/topic04/s10_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q03",
+              "id": 400073,
+              "card": "qc400073.webp",
+              "answer": true,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente ha una responsabilità civile verso il danneggiato",
+              "asset": "assets/cqc/topic04/s10_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q04",
+              "id": 400074,
+              "card": "qc400074.webp",
+              "answer": true,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente si può fare assistere da un consulente d’infortunistica stradale",
+              "asset": "assets/cqc/topic04/s10_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q05",
+              "id": 400075,
+              "card": "qc400075.webp",
+              "answer": true,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente può risarcire il danneggiato attraverso l’assicurazione RCA (responsabilità civile automobilistica) obbligatoria per legge",
+              "asset": "assets/cqc/topic04/s10_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q06",
+              "id": 400076,
+              "card": "qc400076.webp",
+              "answer": false,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente si deve fare assistere da un consulente di investimenti",
+              "asset": "assets/cqc/topic04/s10_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q07",
+              "id": 400077,
+              "card": "qc400077.webp",
+              "answer": false,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente non è responsabile verso i conducenti danneggiati",
+              "asset": "assets/cqc/topic04/s10_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q08",
+              "id": 400078,
+              "card": "qc400078.webp",
+              "answer": false,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente non è responsabile verso i terzi trasportati",
+              "asset": "assets/cqc/topic04/s10_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q09",
+              "id": 400079,
+              "card": "qc400079.webp",
+              "answer": false,
+              "italian": "Il conducente che provoca danni solo materiali in un incidente non è responsabile verso i verso i pedoni danneggiati",
+              "asset": "assets/cqc/topic04/s10_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S10_Q10",
+              "id": 400080,
+              "card": "qc400080.webp",
+              "answer": false,
+              "italian": "Il Codice delle assicurazioni private prevede il risarcimento esclusivamente a seguito di sentenza passata in giudicato",
+              "asset": "assets/cqc/topic04/s10_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Rapine e aggressioni",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S11_Q01",
+              "id": 400081,
+              "card": "qc400081.webp",
+              "answer": true,
+              "italian": "Nel settore dell’autotrasporto sono frequenti i furti di veicoli e di merci",
+              "asset": "assets/cqc/topic04/s11_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S11_Q02",
+              "id": 400082,
+              "card": "qc400082.webp",
+              "answer": true,
+              "italian": "In caso di aggressioni, furti, rapine occorre chiamare le forze dell’ordine",
+              "asset": "assets/cqc/topic04/s11_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S11_Q03",
+              "id": 400083,
+              "card": "qc400083.webp",
+              "answer": true,
+              "italian": "Nel settore dell’autotrasporto, le rapine sono più frequenti nelle aree poco frequentate e illuminate",
+              "asset": "assets/cqc/topic04/s11_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S11_Q04",
+              "id": 400084,
+              "card": "qc400084.webp",
+              "answer": true,
+              "italian": "Nel settore dell’autotrasporto sono frequenti le rapine a danno del conducente",
+              "asset": "assets/cqc/topic04/s11_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S11_Q05",
+              "id": 400085,
+              "card": "qc400085.webp",
+              "answer": false,
+              "italian": "Nel settore dell’autotrasporto sono frequenti i sequestri dei viaggiatori",
+              "asset": "assets/cqc/topic04/s11_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S11_Q06",
+              "id": 400086,
+              "card": "qc400086.webp",
+              "answer": false,
+              "italian": "Nel settore dell’autotrasporto le rapine sono più frequenti durante le soste nelle aree custodite",
+              "asset": "assets/cqc/topic04/s11_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S11_Q07",
+              "id": 400087,
+              "card": "qc400087.webp",
+              "answer": false,
+              "italian": "Nel settore dell’autotrasporto le rapine più frequenti sono finalizzate a sottrarre il motore dal veicolo lasciato in sosta",
+              "asset": "assets/cqc/topic04/s11_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Prevenzione di aggressioni, furti e rapine",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q01",
+              "id": 400088,
+              "card": "qc400088.webp",
+              "answer": true,
+              "italian": "Per prevenire le aggressioni è opportuno evitare, se possibile, di transitare in aree isolate",
+              "asset": "assets/cqc/topic04/s12_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q02",
+              "id": 400089,
+              "card": "qc400089.webp",
+              "answer": true,
+              "italian": "Per prevenire le aggressioni è bene programmare un itinerario opportunamente studiato",
+              "asset": "assets/cqc/topic04/s12_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q03",
+              "id": 400090,
+              "card": "qc400090.webp",
+              "answer": true,
+              "italian": "Per prevenire le aggressioni è opportuno parcheggiare in aree custodite",
+              "asset": "assets/cqc/topic04/s12_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q04",
+              "id": 400091,
+              "card": "qc400091.webp",
+              "answer": true,
+              "italian": "Per prevenire le aggressioni è opportuno parcheggiare in luoghi ben illuminati",
+              "asset": "assets/cqc/topic04/s12_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q05",
+              "id": 400092,
+              "card": "qc400092.webp",
+              "answer": true,
+              "italian": "Per prevenire le aggressioni è bene conoscere l’ubicazione dei luoghi malsicuri dell’itinerario",
+              "asset": "assets/cqc/topic04/s12_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q06",
+              "id": 400093,
+              "card": "qc400093.webp",
+              "answer": true,
+              "italian": "Per ridurre i furti dei veicoli è opportuno dotarli di antifurto",
+              "asset": "assets/cqc/topic04/s12_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q07",
+              "id": 400094,
+              "card": "qc400094.webp",
+              "answer": false,
+              "italian": "Per prevenire le aggressioni è opportuno parcheggiare il veicolo in luoghi isolati",
+              "asset": "assets/cqc/topic04/s12_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q08",
+              "id": 400095,
+              "card": "qc400095.webp",
+              "answer": false,
+              "italian": "Per prevenire aggressioni o rapine è legittimo esporre armi da fuoco sul cruscotto del veicolo",
+              "asset": "assets/cqc/topic04/s12_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S12_Q09",
+              "id": 400096,
+              "card": "qc400096.webp",
+              "answer": false,
+              "italian": "Per prevenire le aggressioni è consentito superare i limiti di velocità quando si transita in aree a rischio",
+              "asset": "assets/cqc/topic04/s12_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Prevenzione di aggressioni, furti e rapine",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q01",
+              "id": 400097,
+              "card": "qc400097.webp",
+              "answer": true,
+              "italian": "Per ridurre il rischio di furto dei veicoli e delle merci è opportuno parcheggiare il veicolo in luoghi non isolati",
+              "asset": "assets/cqc/topic04/s13_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q02",
+              "id": 400098,
+              "card": "qc400098.webp",
+              "answer": true,
+              "italian": "Per ridurre il rischio di rapina ai danni di un conducente, è opportuno sostare in luoghi non isolati",
+              "asset": "assets/cqc/topic04/s13_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q03",
+              "id": 400099,
+              "card": "qc400099.webp",
+              "answer": true,
+              "italian": "Per evitare i furti di veicoli è opportuno togliere sempre la chiave di avviamento",
+              "asset": "assets/cqc/topic04/s13_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q04",
+              "id": 400100,
+              "card": "qc400100.webp",
+              "answer": true,
+              "italian": "Per ridurre il rischio di furti del carico del veicolo è opportuno accertarsi della chiusura del vano di carico",
+              "asset": "assets/cqc/topic04/s13_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q05",
+              "id": 400101,
+              "card": "qc400101.webp",
+              "answer": false,
+              "italian": "In caso di furti o rapine è consentito in ogni caso usare le armi per difendere il carico",
+              "asset": "assets/cqc/topic04/s13_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q06",
+              "id": 400102,
+              "card": "qc400102.webp",
+              "answer": false,
+              "italian": "Per ridurre il rischio di rapine ai conducenti è consentito non rispettare i tempi di guida e di riposo per arrivare a destinazione prima possibile",
+              "asset": "assets/cqc/topic04/s13_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q07",
+              "id": 400103,
+              "card": "qc400103.webp",
+              "answer": false,
+              "italian": "Per ridurre il rischio di rapine ai conducenti occorre sostare in aree isolate o poco illuminate per passare inosservati",
+              "asset": "assets/cqc/topic04/s13_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q08",
+              "id": 400104,
+              "card": "qc400104.webp",
+              "answer": false,
+              "italian": "I cunei fermaruote costituiscono un valido sistema antifurto del veicolo",
+              "asset": "assets/cqc/topic04/s13_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q09",
+              "id": 400105,
+              "card": "qc400105.webp",
+              "answer": false,
+              "italian": "Per evitare i furti del carico è necessario lasciare il veicolo in sosta con il freno a mano inserito",
+              "asset": "assets/cqc/topic04/s13_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S13_Q10",
+              "id": 400106,
+              "card": "qc400106.webp",
+              "answer": false,
+              "italian": "Per evitare i furti di veicoli e del carico è opportuno sostare in luoghi poco frequentati mantenendo attivata la segnalazione luminosa del veicolo (indicatori di direzione lampeggianti simultaneamente)",
+              "asset": "assets/cqc/topic04/s13_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Comportamento del conducente in caso di aggressioni, furti e rapine",
+          "count": 6,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S14_Q01",
+              "id": 400107,
+              "card": "qc400107.webp",
+              "answer": true,
+              "italian": "Il conducente non deve reagire a comportamenti aggressivi per non mettere a rischio l'integrità fisica dei passeggeri",
+              "asset": "assets/cqc/topic04/s14_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S14_Q02",
+              "id": 400108,
+              "card": "qc400108.webp",
+              "answer": true,
+              "italian": "Il conducente non deve reagire con violenza alle aggressioni verbali",
+              "asset": "assets/cqc/topic04/s14_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S14_Q03",
+              "id": 400109,
+              "card": "qc400109.webp",
+              "answer": true,
+              "italian": "In caso di aggressioni, furti, rapine occorre fornire alle forze dell’ordine tutti i particolari rilevanti",
+              "asset": "assets/cqc/topic04/s14_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S14_Q04",
+              "id": 400110,
+              "card": "qc400110.webp",
+              "answer": false,
+              "italian": "In caso di aggressioni, furti, rapine si può presentare denuncia o alla compagnia di assicurazione o, in alternativa, alle forze dell’ordine",
+              "asset": "assets/cqc/topic04/s14_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S14_Q05",
+              "id": 400111,
+              "card": "qc400111.webp",
+              "answer": false,
+              "italian": "In caso di aggressioni, furti, rapine bisogna reagire ai malviventi se sono armati",
+              "asset": "assets/cqc/topic04/s14_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S14_Q06",
+              "id": 400112,
+              "card": "qc400112.webp",
+              "answer": false,
+              "italian": "In caso di aggressioni, furti, rapine occorre non far intervenire le forze dell’ordine per non peggiorare la situazione",
+              "asset": "assets/cqc/topic04/s14_q06.webp"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Condotta in caso di infortunio o malore",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q01",
+              "id": 400113,
+              "card": "qc400113.webp",
+              "answer": true,
+              "italian": "È sempre necessario soccorrere un infortunato della strada",
+              "asset": "assets/cqc/topic04/s15_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q02",
+              "id": 400114,
+              "card": "qc400114.webp",
+              "answer": true,
+              "italian": "L’unica eccezione all’obbligo di soccorrere un infortunato è costituita dalle cause di forza maggiore",
+              "asset": "assets/cqc/topic04/s15_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q03",
+              "id": 400115,
+              "card": "qc400115.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale il conducente deve prima di tutto assicurarsi della propria incolumità",
+              "asset": "assets/cqc/topic04/s15_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q04",
+              "id": 400116,
+              "card": "qc400116.webp",
+              "answer": true,
+              "italian": "Nel caso di infortunio o malore non si debbono somministrare bevande al soggetto in stato di incoscienza",
+              "asset": "assets/cqc/topic04/s15_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q05",
+              "id": 400117,
+              "card": "qc400117.webp",
+              "answer": true,
+              "italian": "In caso di incidente, non bisogna spostare il ferito a meno che la posizione non sia pericolosa per la sua incolumità",
+              "asset": "assets/cqc/topic04/s15_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q06",
+              "id": 400118,
+              "card": "qc400118.webp",
+              "answer": false,
+              "italian": "Il conducente deve prestare il soccorso solo ai passeggeri infortunati del proprio autoveicolo",
+              "asset": "assets/cqc/topic04/s15_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q07",
+              "id": 400119,
+              "card": "qc400119.webp",
+              "answer": false,
+              "italian": "Può fornire il primo soccorso a un infortunato solo chi abbia frequentato un corso da soccorritore e abbia superato il relativo esame",
+              "asset": "assets/cqc/topic04/s15_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q08",
+              "id": 400120,
+              "card": "qc400120.webp",
+              "answer": false,
+              "italian": "Nel caso di infortunio si deve stringere l’arto fratturato con un laccio emostatico",
+              "asset": "assets/cqc/topic04/s15_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S15_Q09",
+              "id": 400121,
+              "card": "qc400121.webp",
+              "answer": false,
+              "italian": "Nel caso di infortunio o malore si deve somministrare all’infortunato qualunque tipo di farmaco",
+              "asset": "assets/cqc/topic04/s15_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Condotta in caso di infortunio o malore",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q01",
+              "id": 400122,
+              "card": "qc400122.webp",
+              "answer": true,
+              "italian": "Il primo soccorso è l’aiuto immediato ed urgente prestato all’infortunato",
+              "asset": "assets/cqc/topic04/s16_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q02",
+              "id": 400123,
+              "card": "qc400123.webp",
+              "answer": true,
+              "italian": "Il primo soccorso deve comunque evitare di causare peggioramenti all’infortunato",
+              "asset": "assets/cqc/topic04/s16_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q03",
+              "id": 400124,
+              "card": "qc400124.webp",
+              "answer": true,
+              "italian": "Il primo soccorso è l’attuare semplici ed immediate misure sanitarie nei riguardi di una persona infortunata",
+              "asset": "assets/cqc/topic04/s16_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q04",
+              "id": 400125,
+              "card": "qc400125.webp",
+              "answer": true,
+              "italian": "Il primo soccorso è l’aiuto che chiunque può prestare all’infortunato, con molte precauzioni, per non peggiorarne lo stato",
+              "asset": "assets/cqc/topic04/s16_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q05",
+              "id": 400126,
+              "card": "qc400126.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale bisogna somministrare alcool agli infortunati in stato di shock",
+              "asset": "assets/cqc/topic04/s16_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q06",
+              "id": 400127,
+              "card": "qc400127.webp",
+              "answer": false,
+              "italian": "Nel caso di infortunio o malore bisogna somministrare bevande alcoliche agli infortunati",
+              "asset": "assets/cqc/topic04/s16_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q07",
+              "id": 400128,
+              "card": "qc400128.webp",
+              "answer": false,
+              "italian": "Nel caso di incidente stradale si deve rimuovere subito l’infortunato dalla strada indipendentemente dalle lesioni che presenta",
+              "asset": "assets/cqc/topic04/s16_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q08",
+              "id": 400129,
+              "card": "qc400129.webp",
+              "answer": false,
+              "italian": "Il primo soccorso inizia con la richiesta di documenti all’infortunato",
+              "asset": "assets/cqc/topic04/s16_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q09",
+              "id": 400130,
+              "card": "qc400130.webp",
+              "answer": false,
+              "italian": "Il primo soccorso non è un obbligo giuridico",
+              "asset": "assets/cqc/topic04/s16_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S16_Q10",
+              "id": 400131,
+              "card": "qc400131.webp",
+              "answer": false,
+              "italian": "Per prestare il primo soccorso è necessario il consenso scritto dell’infortunato",
+              "asset": "assets/cqc/topic04/s16_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Condotta in caso di infortunio o malore",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q01",
+              "id": 400132,
+              "card": "qc400132.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale non bisogna spostare i feriti che non sono in grado di muoversi, a meno che non siano in grave e imminente pericolo",
+              "asset": "assets/cqc/topic04/s17_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q02",
+              "id": 400133,
+              "card": "qc400133.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale bisogna attendere il personale sanitario per lo spostamento dei feriti a meno che non siano in grave ed imminente pericolo",
+              "asset": "assets/cqc/topic04/s17_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q03",
+              "id": 400134,
+              "card": "qc400134.webp",
+              "answer": true,
+              "italian": "Nel primo soccorso, tra i controlli prioritari vi è quello delle funzioni vitali dell’infortunato",
+              "asset": "assets/cqc/topic04/s17_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q04",
+              "id": 400135,
+              "card": "qc400135.webp",
+              "answer": true,
+              "italian": "Il primo soccorso è l’aiuto che chiunque può prestare alla persona infortunata",
+              "asset": "assets/cqc/topic04/s17_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q05",
+              "id": 400136,
+              "card": "qc400136.webp",
+              "answer": true,
+              "italian": "Nel caso di incidente stradale si deve prestare soccorso ai feriti",
+              "asset": "assets/cqc/topic04/s17_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q06",
+              "id": 400137,
+              "card": "qc400137.webp",
+              "answer": true,
+              "italian": "Nel caso di infortunio o malore si deve restare ad assistere l’infortunato, tranquillizzandolo e rassicurandolo",
+              "asset": "assets/cqc/topic04/s17_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q07",
+              "id": 400138,
+              "card": "qc400138.webp",
+              "answer": false,
+              "italian": "In caso di incidente, si ha l’obbligo di spostare il ferito che lo richiede perentoriamente",
+              "asset": "assets/cqc/topic04/s17_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q08",
+              "id": 400139,
+              "card": "qc400139.webp",
+              "answer": false,
+              "italian": "In caso di incidente, non bisogna in nessun caso spostare il ferito, prima dell’arrivo delle forze dell’ordine",
+              "asset": "assets/cqc/topic04/s17_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q09",
+              "id": 400140,
+              "card": "qc400140.webp",
+              "answer": false,
+              "italian": "In caso di incidente, lo stato di ebbrezza dell’infortunato comporta il divieto di spostarlo",
+              "asset": "assets/cqc/topic04/s17_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S17_Q10",
+              "id": 400141,
+              "card": "qc400141.webp",
+              "answer": false,
+              "italian": "Il primo soccorso deve essere prestato solo da operatori sanitari",
+              "asset": "assets/cqc/topic04/s17_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Primo soccorso ad un infortunato cosciente",
+          "count": 8,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q01",
+              "id": 400142,
+              "card": "qc400142.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è cosciente mantiene tutte le funzioni vitali primarie",
+              "asset": "assets/cqc/topic04/s18_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q02",
+              "id": 400143,
+              "card": "qc400143.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è cosciente risponde alle domande",
+              "asset": "assets/cqc/topic04/s18_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q03",
+              "id": 400144,
+              "card": "qc400144.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è cosciente ha delle reazioni a sollecitazioni verbali",
+              "asset": "assets/cqc/topic04/s18_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q04",
+              "id": 400145,
+              "card": "qc400145.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è cosciente il suo cuore batte e può respirare",
+              "asset": "assets/cqc/topic04/s18_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q05",
+              "id": 400146,
+              "card": "qc400146.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è cosciente è esclusa la presenza di lesioni interne",
+              "asset": "assets/cqc/topic04/s18_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q06",
+              "id": 400147,
+              "card": "qc400147.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è cosciente ci si deve accertare che muova in maniera coordinata gli arti",
+              "asset": "assets/cqc/topic04/s18_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q07",
+              "id": 400148,
+              "card": "qc400148.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è cosciente, il soccorritore può anche abbandonare il luogo dell’incidente",
+              "asset": "assets/cqc/topic04/s18_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S18_Q08",
+              "id": 400149,
+              "card": "qc400149.webp",
+              "answer": false,
+              "italian": "Per accertarsi se l’infortunato è cosciente bisogna verificare che ricordi a memoria la targa del suo veicolo",
+              "asset": "assets/cqc/topic04/s18_q08.webp"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Primo soccorso ad un infortunato incosciente",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q01",
+              "id": 400150,
+              "card": "qc400150.webp",
+              "answer": true,
+              "italian": "Chi presta soccorso ad un infortunato incosciente deve immediatamente accertare se respira",
+              "asset": "assets/cqc/topic04/s19_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q02",
+              "id": 400151,
+              "card": "qc400151.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è incosciente bisogna far intervenire quanto prima l’ambulanza telefonando al 118",
+              "asset": "assets/cqc/topic04/s19_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q03",
+              "id": 400152,
+              "card": "qc400152.webp",
+              "answer": true,
+              "italian": "Chi presta soccorso all’infortunato incosciente deve immediatamente verificare se il cuore batte",
+              "asset": "assets/cqc/topic04/s19_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q04",
+              "id": 400153,
+              "card": "qc400153.webp",
+              "answer": false,
+              "italian": "Bisogna togliere immediatamente il casco al conducente di motociclo che ha perso i sensi in seguito all’incidente",
+              "asset": "assets/cqc/topic04/s19_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q05",
+              "id": 400154,
+              "card": "qc400154.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è incosciente, bisogna coprirgli il volto con un panno pulito",
+              "asset": "assets/cqc/topic04/s19_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q06",
+              "id": 400155,
+              "card": "qc400155.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è incosciente, bisogna capire se riesce a muovere gli arti inferiori",
+              "asset": "assets/cqc/topic04/s19_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q07",
+              "id": 400156,
+              "card": "qc400156.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è incosciente, il primo intervento di soccorso consiste nello spostarlo",
+              "asset": "assets/cqc/topic04/s19_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q08",
+              "id": 400157,
+              "card": "qc400157.webp",
+              "answer": false,
+              "italian": "Nel caso in cui l’infortunato riprenda conoscenza, viene meno la necessità di chiamare il 118",
+              "asset": "assets/cqc/topic04/s19_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S19_Q09",
+              "id": 400158,
+              "card": "qc400158.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è incosciente, bisogna immobilizzarlo anche con l’uso di bastoni rigidi",
+              "asset": "assets/cqc/topic04/s19_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Primo soccorso ad un infortunato che non respira",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q01",
+              "id": 400159,
+              "card": "qc400159.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è incosciente e non respira, bisogna liberare il naso e la bocca da eventuali ostruzioni",
+              "asset": "assets/cqc/topic04/s20_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q02",
+              "id": 400160,
+              "card": "qc400160.webp",
+              "answer": true,
+              "italian": "Nel primo soccorso, tra i controlli prioritari vi è quello delle vie aeree, del respiro e del battito cardiaco",
+              "asset": "assets/cqc/topic04/s20_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q03",
+              "id": 400161,
+              "card": "qc400161.webp",
+              "answer": true,
+              "italian": "La respirazione artificiale è necessaria se l’infortunato non respira più autonomamente",
+              "asset": "assets/cqc/topic04/s20_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q04",
+              "id": 400162,
+              "card": "qc400162.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è incosciente e non respira, bisogna attuare la respirazione artificiale",
+              "asset": "assets/cqc/topic04/s20_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q05",
+              "id": 400163,
+              "card": "qc400163.webp",
+              "answer": true,
+              "italian": "Per valutare se l’infortunato respira il soccorritore deve porre la mano sul suo torace per vedere se si solleva e si abbassa",
+              "asset": "assets/cqc/topic04/s20_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q06",
+              "id": 400164,
+              "card": "qc400164.webp",
+              "answer": false,
+              "italian": "Se l’infortunato non respira, bisogna buttargli acqua fresca sul viso",
+              "asset": "assets/cqc/topic04/s20_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q07",
+              "id": 400165,
+              "card": "qc400165.webp",
+              "answer": false,
+              "italian": "Per valutare se l’infortunato respira il soccorritore deve guardare il torace per vedere se è illeso",
+              "asset": "assets/cqc/topic04/s20_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q08",
+              "id": 400166,
+              "card": "qc400166.webp",
+              "answer": false,
+              "italian": "Se l’infortunato non respira, bisogna somministrargli aria compressa se disponibile",
+              "asset": "assets/cqc/topic04/s20_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S20_Q09",
+              "id": 400167,
+              "card": "qc400167.webp",
+              "answer": false,
+              "italian": "La respirazione artificiale serve per stimolare meccanicamente tutto il corpo",
+              "asset": "assets/cqc/topic04/s20_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "title": "Primo soccorso ad un infortunato che non respira",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q01",
+              "id": 400168,
+              "card": "qc400168.webp",
+              "answer": true,
+              "italian": "Per valutare se l’infortunato respira il soccorritore deve porre la mano sotto il suo naso per sentire il respiro sulla propria pelle",
+              "asset": "assets/cqc/topic04/s21_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q02",
+              "id": 400169,
+              "card": "qc400169.webp",
+              "answer": true,
+              "italian": "Per valutare se l’infortunato respira si deve guardare il torace per vedere se si solleva e si abbassa",
+              "asset": "assets/cqc/topic04/s21_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q03",
+              "id": 400170,
+              "card": "qc400170.webp",
+              "answer": true,
+              "italian": "Se l’infortunato non respira, bisogna porlo in posizione supina mantenendo il suo collo in estensione",
+              "asset": "assets/cqc/topic04/s21_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q04",
+              "id": 400171,
+              "card": "qc400171.webp",
+              "answer": true,
+              "italian": "Se l’infortunato non respira, bisogna liberarlo da tutto ciò che potrebbe ostacolare il respiro (ad esempio cravatta, cintura)",
+              "asset": "assets/cqc/topic04/s21_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q05",
+              "id": 400172,
+              "card": "qc400172.webp",
+              "answer": true,
+              "italian": "La respirazione artificiale consiste nel fare delle insufflazioni",
+              "asset": "assets/cqc/topic04/s21_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q06",
+              "id": 400173,
+              "card": "qc400173.webp",
+              "answer": true,
+              "italian": "La respirazione artificiale deve essere effettuata il più tempestivamente possibile se l’infortunato non respira più autonomamente",
+              "asset": "assets/cqc/topic04/s21_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q07",
+              "id": 400174,
+              "card": "qc400174.webp",
+              "answer": false,
+              "italian": "Per valutare se l’infortunato respira occorre seguire un corso di pronto soccorso",
+              "asset": "assets/cqc/topic04/s21_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q08",
+              "id": 400175,
+              "card": "qc400175.webp",
+              "answer": false,
+              "italian": "Se l’infortunato non respira, bisogna rianimarlo scuotendolo violentemente",
+              "asset": "assets/cqc/topic04/s21_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q09",
+              "id": 400176,
+              "card": "qc400176.webp",
+              "answer": false,
+              "italian": "Se l’infortunato non respira, bisogna cercare di rimetterlo in piedi",
+              "asset": "assets/cqc/topic04/s21_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S21_Q10",
+              "id": 400177,
+              "card": "qc400177.webp",
+              "answer": false,
+              "italian": "La respirazione artificiale serve per introdurre anidride carbonica nell’infortunato",
+              "asset": "assets/cqc/topic04/s21_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "title": "Primo soccorso ad un infortunato che non respira",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q01",
+              "id": 400178,
+              "card": "qc400178.webp",
+              "answer": true,
+              "italian": "La respirazione artificiale serve ad inalare ossigeno nei polmoni dell’infortunato",
+              "asset": "assets/cqc/topic04/s22_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q02",
+              "id": 400179,
+              "card": "qc400179.webp",
+              "answer": true,
+              "italian": "La respirazione artificiale consiste nell’inspirare e poi espirare nella bocca dell’infortunato",
+              "asset": "assets/cqc/topic04/s22_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q03",
+              "id": 400180,
+              "card": "qc400180.webp",
+              "answer": true,
+              "italian": "Se l’infortunato non respira, bisogna aprirgli la bocca per controllare se la lingua o un oggetto estraneo ostacolano le vie respiratorie",
+              "asset": "assets/cqc/topic04/s22_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q04",
+              "id": 400181,
+              "card": "qc400181.webp",
+              "answer": true,
+              "italian": "Se l’infortunato non respira, bisogna portargli la testa all’indietro per facilitare il passaggio dell’aria",
+              "asset": "assets/cqc/topic04/s22_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q05",
+              "id": 400182,
+              "card": "qc400182.webp",
+              "answer": true,
+              "italian": "Per valutare se l’infortunato respira bisogna ascoltare il rumore prodotto dall’aria che passa dalla gola e esce dalla bocca e dal naso",
+              "asset": "assets/cqc/topic04/s22_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q06",
+              "id": 400183,
+              "card": "qc400183.webp",
+              "answer": false,
+              "italian": "Nel primo soccorso, la respirazione viene facilitata facendo bere all’infortunato",
+              "asset": "assets/cqc/topic04/s22_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q07",
+              "id": 400184,
+              "card": "qc400184.webp",
+              "answer": false,
+              "italian": "La respirazione artificiale si pratica con l’uso di elettrodi",
+              "asset": "assets/cqc/topic04/s22_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q08",
+              "id": 400185,
+              "card": "qc400185.webp",
+              "answer": false,
+              "italian": "Per valutare se l’infortunato respira è necessario aspettare l’intervento di un professionista",
+              "asset": "assets/cqc/topic04/s22_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S22_Q09",
+              "id": 400186,
+              "card": "qc400186.webp",
+              "answer": false,
+              "italian": "Se l’infortunato non respira, bisogna sollevargli le gambe",
+              "asset": "assets/cqc/topic04/s22_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Posizione laterale di sicurezza",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S23_Q01",
+              "id": 400187,
+              "card": "qc400187.webp",
+              "answer": true,
+              "italian": "La posizione laterale di sicurezza facilita la respirazione e la fuoriuscita di eventuali liquidi presenti in bocca",
+              "asset": "assets/cqc/topic04/s23_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S23_Q02",
+              "id": 400188,
+              "card": "qc400188.webp",
+              "answer": true,
+              "italian": "La posizione laterale di sicurezza è la posizione più appropriata per un infortunato incosciente che respira",
+              "asset": "assets/cqc/topic04/s23_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S23_Q03",
+              "id": 400189,
+              "card": "qc400189.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è incosciente ma respira è necessario porlo nella posizione laterale di sicurezza",
+              "asset": "assets/cqc/topic04/s23_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S23_Q04",
+              "id": 400190,
+              "card": "qc400190.webp",
+              "answer": false,
+              "italian": "La posizione laterale di sicurezza accelera il battito cardiaco",
+              "asset": "assets/cqc/topic04/s23_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S23_Q05",
+              "id": 400191,
+              "card": "qc400191.webp",
+              "answer": false,
+              "italian": "La posizione laterale di sicurezza funziona come stimolante in caso di shock",
+              "asset": "assets/cqc/topic04/s23_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "title": "Primo soccorso ad un infortunato in arresto cardiaco",
+          "count": 11,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q01",
+              "id": 400192,
+              "card": "qc400192.webp",
+              "answer": true,
+              "italian": "Per verificare la presenza di circolo sanguigno, possono essere accertate le pulsazioni della carotide",
+              "asset": "assets/cqc/topic04/s24_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q02",
+              "id": 400193,
+              "card": "qc400193.webp",
+              "answer": true,
+              "italian": "Il massaggio cardiaco effettuato nel primo soccorso, laddove consentito, può essere alternato alla respirazione artificiale",
+              "asset": "assets/cqc/topic04/s24_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q03",
+              "id": 400194,
+              "card": "qc400194.webp",
+              "answer": true,
+              "italian": "Il massaggio cardiaco effettuato nel primo soccorso consiste in una serie di compressioni dello sterno",
+              "asset": "assets/cqc/topic04/s24_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q04",
+              "id": 400195,
+              "card": "qc400195.webp",
+              "answer": true,
+              "italian": "Per verificare la presenza di circolo, si possono verificare le pulsazioni della carotide mantenendo il collo in estensione",
+              "asset": "assets/cqc/topic04/s24_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q05",
+              "id": 400196,
+              "card": "qc400196.webp",
+              "answer": true,
+              "italian": "Il massaggio cardiaco effettuato nel primo soccorso stimola la circolazione sanguigna",
+              "asset": "assets/cqc/topic04/s24_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q06",
+              "id": 400197,
+              "card": "qc400197.webp",
+              "answer": false,
+              "italian": "Il massaggio cardiaco effettuato nel primo soccorso consiste nel fare delle insufflazioni",
+              "asset": "assets/cqc/topic04/s24_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q07",
+              "id": 400198,
+              "card": "qc400198.webp",
+              "answer": false,
+              "italian": "Il massaggio cardiaco effettuato nel primo soccorso è una procedura da effettuarsi in qualsiasi situazione di emergenza",
+              "asset": "assets/cqc/topic04/s24_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q08",
+              "id": 400199,
+              "card": "qc400199.webp",
+              "answer": false,
+              "italian": "Per accertare se il cuore dell’infortunato batte, occorre pungere un dito per verificare se il sangue esce ritmicamente",
+              "asset": "assets/cqc/topic04/s24_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q09",
+              "id": 400200,
+              "card": "qc400200.webp",
+              "answer": false,
+              "italian": "Per accertare se il cuore dell’infortunato batte, occorre osservare i capillari dell’occhio",
+              "asset": "assets/cqc/topic04/s24_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q10",
+              "id": 400201,
+              "card": "qc400201.webp",
+              "answer": false,
+              "italian": "Il massaggio cardiaco effettuato nel primo soccorso consiste in una serie di compressioni della carotide",
+              "asset": "assets/cqc/topic04/s24_q10.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S24_Q11",
+              "id": 400202,
+              "card": "qc400202.webp",
+              "answer": false,
+              "italian": "Il massaggio cardiaco deve essere evitato sui soggetti ipertesi",
+              "asset": "assets/cqc/topic04/s24_q11.webp"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "title": "Primo soccorso ad un infortunato in stato di shock",
+          "count": 12,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q01",
+              "id": 400203,
+              "card": "qc400203.webp",
+              "answer": true,
+              "italian": "Un infortunato è in stato di shock quando il sangue arriva poco al cervello e al cuore",
+              "asset": "assets/cqc/topic04/s25_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q02",
+              "id": 400204,
+              "card": "qc400204.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è in stato di shock occorre porlo supino a terra e alzargli le gambe",
+              "asset": "assets/cqc/topic04/s25_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q03",
+              "id": 400205,
+              "card": "qc400205.webp",
+              "answer": true,
+              "italian": "Un’abbondante perdita di sangue può provocare lo stato di shock",
+              "asset": "assets/cqc/topic04/s25_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q04",
+              "id": 400206,
+              "card": "qc400206.webp",
+              "answer": true,
+              "italian": "Un sintomo dello stato di shock è la condizione di confusione mentale",
+              "asset": "assets/cqc/topic04/s25_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q05",
+              "id": 400207,
+              "card": "qc400207.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è in stato di shock presenta battiti del cuore deboli ma frequenti",
+              "asset": "assets/cqc/topic04/s25_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q06",
+              "id": 400208,
+              "card": "qc400208.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è in stato di shock occorre tamponare la fronte con bendaggi di acqua fredda",
+              "asset": "assets/cqc/topic04/s25_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q07",
+              "id": 400209,
+              "card": "qc400209.webp",
+              "answer": true,
+              "italian": "Un infortunato è in stato di shock quando c’è una caduta della pressione arteriosa",
+              "asset": "assets/cqc/topic04/s25_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q08",
+              "id": 400210,
+              "card": "qc400210.webp",
+              "answer": true,
+              "italian": "Se l’infortunato è in stato di shock è pallido, presenta brividi e manifesta sudorazione fredda",
+              "asset": "assets/cqc/topic04/s25_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q09",
+              "id": 400211,
+              "card": "qc400211.webp",
+              "answer": false,
+              "italian": "Un infortunato è in stato di shock quando ha un marcato rossore del viso",
+              "asset": "assets/cqc/topic04/s25_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q10",
+              "id": 400212,
+              "card": "qc400212.webp",
+              "answer": false,
+              "italian": "Un infortunato è in stato di shock quando ha riportato abrasioni superficiali",
+              "asset": "assets/cqc/topic04/s25_q10.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q11",
+              "id": 400213,
+              "card": "qc400213.webp",
+              "answer": false,
+              "italian": "Se l’infortunato è in stato di shock occorre somministrargli bevande alcoliche",
+              "asset": "assets/cqc/topic04/s25_q11.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S25_Q12",
+              "id": 400214,
+              "card": "qc400214.webp",
+              "answer": false,
+              "italian": "Un infortunato è in stato di shock quando urla in continuazione",
+              "asset": "assets/cqc/topic04/s25_q12.webp"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "title": "Primo soccorso ad un infortunato con trauma cranico",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S26_Q01",
+              "id": 400215,
+              "card": "qc400215.webp",
+              "answer": true,
+              "italian": "In presenza di infortunato con trauma cranico occorre tener conto che possono essere presenti lesioni molto gravi con danni cerebrali",
+              "asset": "assets/cqc/topic04/s26_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S26_Q02",
+              "id": 400216,
+              "card": "qc400216.webp",
+              "answer": true,
+              "italian": "In caso di trauma cranico, il soccorritore deve chiamare l’ambulanza anche se l’infortunato non lo ritiene necessario",
+              "asset": "assets/cqc/topic04/s26_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S26_Q03",
+              "id": 400217,
+              "card": "qc400217.webp",
+              "answer": false,
+              "italian": "È utile somministrare bevande alcoliche ad un infortunato con trauma cranico",
+              "asset": "assets/cqc/topic04/s26_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S26_Q04",
+              "id": 400218,
+              "card": "qc400218.webp",
+              "answer": false,
+              "italian": "Nel caso di infortunio con frattura della base cranica si deve tamponare l’emorragia dall’orecchio",
+              "asset": "assets/cqc/topic04/s26_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S26_Q05",
+              "id": 400219,
+              "card": "qc400219.webp",
+              "answer": false,
+              "italian": "L’ infortunato con trauma cranico si soccorre sdraiandolo sulla schiena con le gambe alzate",
+              "asset": "assets/cqc/topic04/s26_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "title": "Emorragia esterna arteriosa e venosa",
+          "count": 10,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q01",
+              "id": 400220,
+              "card": "qc400220.webp",
+              "answer": true,
+              "italian": "Se la vittima di un incidente presenta una ferita sanguinante occorre tener conto del rischio di infezione",
+              "asset": "assets/cqc/topic04/s27_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q02",
+              "id": 400221,
+              "card": "qc400221.webp",
+              "answer": true,
+              "italian": "Se la vittima di un incidente stradale presenta una ferita sanguinante bisogna intervenire con materiale quanto più possibile pulita",
+              "asset": "assets/cqc/topic04/s27_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q03",
+              "id": 400222,
+              "card": "qc400222.webp",
+              "answer": true,
+              "italian": "È opportuno che il soccorritore si protegga dal contatto con il sangue dell’infortunato utilizzando guanti o altri mezzi",
+              "asset": "assets/cqc/topic04/s27_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q04",
+              "id": 400223,
+              "card": "qc400223.webp",
+              "answer": true,
+              "italian": "Se la vittima di un incidente presenta una abbondante emorragia bisogna chiamare al più presto l’ambulanza",
+              "asset": "assets/cqc/topic04/s27_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q05",
+              "id": 400224,
+              "card": "qc400224.webp",
+              "answer": true,
+              "italian": "Se la ferita ha tracce di terra, occorre lavarla con acqua",
+              "asset": "assets/cqc/topic04/s27_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q06",
+              "id": 400225,
+              "card": "qc400225.webp",
+              "answer": false,
+              "italian": "Se la vittima di un incidente stradale presenta una ferita sanguinante bisogna evitare infezioni usando insetticidi",
+              "asset": "assets/cqc/topic04/s27_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q07",
+              "id": 400226,
+              "card": "qc400226.webp",
+              "answer": false,
+              "italian": "Se la vittima di un incidente stradale presenta una ferita sanguinante bisogna evitare che il sangue sporchi la strada",
+              "asset": "assets/cqc/topic04/s27_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q08",
+              "id": 400227,
+              "card": "qc400227.webp",
+              "answer": false,
+              "italian": "Nel caso di emorragia esterna bisogna evitare qualsiasi intervento",
+              "asset": "assets/cqc/topic04/s27_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q09",
+              "id": 400228,
+              "card": "qc400228.webp",
+              "answer": false,
+              "italian": "Se la vittima di un incidente stradale presenta una ferita sanguinante non bisogna intervenire se l’infortunato è in stato di ebbrezza",
+              "asset": "assets/cqc/topic04/s27_q09.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S27_Q10",
+              "id": 400229,
+              "card": "qc400229.webp",
+              "answer": false,
+              "italian": "Se la vittima di un incidente stradale presenta una ferita sanguinante bisogna allargare la ferita per fare uscire il pus",
+              "asset": "assets/cqc/topic04/s27_q10.webp"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "title": "Emorragia esterna arteriosa",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q01",
+              "id": 400230,
+              "card": "qc400230.webp",
+              "answer": true,
+              "italian": "Cinture o cravatte sono utilizzabili come laccio emostatico da porre a monte della ferita per ridurre una emorragia arteriosa",
+              "asset": "assets/cqc/topic04/s28_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q02",
+              "id": 400231,
+              "card": "qc400231.webp",
+              "answer": true,
+              "italian": "Nel caso di una emorragia esterna arteriosa Si determina il rischio di una rapida morte per dissanguamento",
+              "asset": "assets/cqc/topic04/s28_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q03",
+              "id": 400232,
+              "card": "qc400232.webp",
+              "answer": true,
+              "italian": "L’emorragia esterna arteriosa è caratterizzata dal fatto che il sangue esce zampillando a schizzi intermittenti",
+              "asset": "assets/cqc/topic04/s28_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q04",
+              "id": 400233,
+              "card": "qc400233.webp",
+              "answer": true,
+              "italian": "Nel caso di una emorragia esterna arteriosa occorre comprimere con forza l’arteria principale interessata",
+              "asset": "assets/cqc/topic04/s28_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q05",
+              "id": 400234,
+              "card": "qc400234.webp",
+              "answer": true,
+              "italian": "Nel caso di una emorragia esterna arteriosa bisogna arrestare la fuoriuscita del sangue il prima possibile",
+              "asset": "assets/cqc/topic04/s28_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q06",
+              "id": 400235,
+              "card": "qc400235.webp",
+              "answer": false,
+              "italian": "L’emorragia esterna arteriosa, pur se abbondante, non comporta pericolo di vita",
+              "asset": "assets/cqc/topic04/s28_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q07",
+              "id": 400236,
+              "card": "qc400236.webp",
+              "answer": false,
+              "italian": "Nel caso di una emorragia esterna arteriosa bisogna lasciare defluire tutto il sangue",
+              "asset": "assets/cqc/topic04/s28_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q08",
+              "id": 400237,
+              "card": "qc400237.webp",
+              "answer": false,
+              "italian": "Per arrestare un’emorragia esterna arteriosa è sufficiente un cerotto",
+              "asset": "assets/cqc/topic04/s28_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S28_Q09",
+              "id": 400238,
+              "card": "qc400238.webp",
+              "answer": false,
+              "italian": "Nel caso di emorragia arteriosa il sangue fluisce con continuità",
+              "asset": "assets/cqc/topic04/s28_q09.webp"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "title": "Emorragia esterna venosa",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S29_Q01",
+              "id": 400239,
+              "card": "qc400239.webp",
+              "answer": true,
+              "italian": "Per ridurre una emorragia esterna venosa, è utile tamponare a pressione la ferita con materiale possibilmente sterile",
+              "asset": "assets/cqc/topic04/s29_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S29_Q02",
+              "id": 400240,
+              "card": "qc400240.webp",
+              "answer": true,
+              "italian": "L’emorragia esterna venosa è caratterizzata dal fatto che il sangue esce senza zampillare",
+              "asset": "assets/cqc/topic04/s29_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S29_Q03",
+              "id": 400241,
+              "card": "qc400241.webp",
+              "answer": false,
+              "italian": "Nel caso di emorragia esterna venosa il soccorritore deve astenersi da qualsiasi intervento di primo soccorso, limitandosi a chiamare l’ambulanza",
+              "asset": "assets/cqc/topic04/s29_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S29_Q04",
+              "id": 400242,
+              "card": "qc400242.webp",
+              "answer": false,
+              "italian": "L’emorragia esterna venosa comporta il rischio di soffocamento",
+              "asset": "assets/cqc/topic04/s29_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S29_Q05",
+              "id": 400243,
+              "card": "qc400243.webp",
+              "answer": false,
+              "italian": "Nel caso di emorragia esterna venosa, bisogna immediatamente anestetizzare l’infortunato",
+              "asset": "assets/cqc/topic04/s29_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S29_Q06",
+              "id": 400244,
+              "card": "qc400244.webp",
+              "answer": false,
+              "italian": "Nel caso di emorragia venosa il sangue esce zampillando",
+              "asset": "assets/cqc/topic04/s29_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S29_Q07",
+              "id": 400245,
+              "card": "qc400245.webp",
+              "answer": false,
+              "italian": "Per ridurre una emorragia esterna venosa sono utili impacchi di acqua fredda o ghiaccio",
+              "asset": "assets/cqc/topic04/s29_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "title": "fratture",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S30_Q01",
+              "id": 400246,
+              "card": "qc400246.webp",
+              "answer": true,
+              "italian": "Le fratture sono lesioni delle ossa e possono essere composte o scomposte",
+              "asset": "assets/cqc/topic04/s30_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S30_Q02",
+              "id": 400247,
+              "card": "qc400247.webp",
+              "answer": true,
+              "italian": "In presenza di frattura non esposta di un arto, bisogna impedire la mobilità dell’arto infortunato",
+              "asset": "assets/cqc/topic04/s30_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S30_Q03",
+              "id": 400248,
+              "card": "qc400248.webp",
+              "answer": true,
+              "italian": "In caso di incidente, non bisogna spostare il ferito se si sospettano lesioni alla colonna vertebrale",
+              "asset": "assets/cqc/topic04/s30_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S30_Q04",
+              "id": 400249,
+              "card": "qc400249.webp",
+              "answer": false,
+              "italian": "Le fratture sono emorragie interne",
+              "asset": "assets/cqc/topic04/s30_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S30_Q05",
+              "id": 400250,
+              "card": "qc400250.webp",
+              "answer": false,
+              "italian": "Nel caso di frattura l’infortunato non deve essere coperto",
+              "asset": "assets/cqc/topic04/s30_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S30_Q06",
+              "id": 400251,
+              "card": "qc400251.webp",
+              "answer": false,
+              "italian": "Solo le fratture esposte richiedono l’intervento del medico",
+              "asset": "assets/cqc/topic04/s30_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S30_Q07",
+              "id": 400252,
+              "card": "qc400252.webp",
+              "answer": false,
+              "italian": "Se la vittima presenta fratture non esposte di un arto non bisogna fare niente, limitarsi solo a spostare l’infortunato",
+              "asset": "assets/cqc/topic04/s30_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "title": "fratture",
+          "count": 5,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S31_Q01",
+              "id": 400253,
+              "card": "qc400253.webp",
+              "answer": true,
+              "italian": "Se la vittima presenta fratture di un arto si può tentare di immobilizzare l’articolazione con mezzi di fortuna",
+              "asset": "assets/cqc/topic04/s31_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S31_Q02",
+              "id": 400254,
+              "card": "qc400254.webp",
+              "answer": true,
+              "italian": "Le fratture devono essere coperte con panni sterili, solo se esposte",
+              "asset": "assets/cqc/topic04/s31_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S31_Q03",
+              "id": 400255,
+              "card": "qc400255.webp",
+              "answer": false,
+              "italian": "Se la vittima presenta fratture ad un arto, bisogna somministrarle bevande alcoliche",
+              "asset": "assets/cqc/topic04/s31_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S31_Q04",
+              "id": 400256,
+              "card": "qc400256.webp",
+              "answer": false,
+              "italian": "Se la vittima presenta fratture ad un arto bisogna misurarle immediatamente la temperatura corporea",
+              "asset": "assets/cqc/topic04/s31_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S31_Q05",
+              "id": 400257,
+              "card": "qc400257.webp",
+              "answer": false,
+              "italian": "Le fratture vanno sempre immobilizzate",
+              "asset": "assets/cqc/topic04/s31_q05.webp"
+            }
+          ]
+        },
+        {
+          "number": 32,
+          "title": "Traumi e ferite al torace",
+          "count": 7,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S32_Q01",
+              "id": 400258,
+              "card": "qc400258.webp",
+              "answer": true,
+              "italian": "In caso di frattura delle costole l’infortunato deve essere tenuto in posizione semiseduta se è cosciente",
+              "asset": "assets/cqc/topic04/s32_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S32_Q02",
+              "id": 400259,
+              "card": "qc400259.webp",
+              "answer": true,
+              "italian": "In caso di frattura delle costole bisogna evitare il più possibile che l’infortunato si muova",
+              "asset": "assets/cqc/topic04/s32_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S32_Q03",
+              "id": 400260,
+              "card": "qc400260.webp",
+              "answer": true,
+              "italian": "In caso di frattura delle costole la vittima proverà dolore nella respirazione",
+              "asset": "assets/cqc/topic04/s32_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S32_Q04",
+              "id": 400261,
+              "card": "qc400261.webp",
+              "answer": false,
+              "italian": "In caso di frattura delle costole, ove non ci siano lesioni alla schiena, bisogna spostare la vittima",
+              "asset": "assets/cqc/topic04/s32_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S32_Q05",
+              "id": 400262,
+              "card": "qc400262.webp",
+              "answer": false,
+              "italian": "In caso di frattura delle costole, se la vittima non respira, bisogna astenersi dall’intervenire",
+              "asset": "assets/cqc/topic04/s32_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S32_Q06",
+              "id": 400263,
+              "card": "qc400263.webp",
+              "answer": false,
+              "italian": "In caso di frattura delle costole bisogna indurre l’infortunato a parlare o a tossire",
+              "asset": "assets/cqc/topic04/s32_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S32_Q07",
+              "id": 400264,
+              "card": "qc400264.webp",
+              "answer": false,
+              "italian": "In caso di frattura delle costole è necessario mettere la vittima in posizione laterale di sicurezza",
+              "asset": "assets/cqc/topic04/s32_q07.webp"
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "title": "Corpo estraneo in un occhio",
+          "count": 9,
+          "records": [
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q01",
+              "id": 400265,
+              "card": "qc400265.webp",
+              "answer": true,
+              "italian": "Se la vittima presenta un corpo estraneo in un occhio bisogna coprirlo ed aspettare l’intervento dello specialista",
+              "asset": "assets/cqc/topic04/s33_q01.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q02",
+              "id": 400266,
+              "card": "qc400266.webp",
+              "answer": true,
+              "italian": "Se la vittima presenta un corpo estraneo in un occhio bisogna coprirlo con materiale possibilmente sterile",
+              "asset": "assets/cqc/topic04/s33_q02.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q03",
+              "id": 400267,
+              "card": "qc400267.webp",
+              "answer": true,
+              "italian": "Se la vittima presenta un corpo estraneo in un occhio è opportuno che la vittima non si tocchi l’occhio ferito",
+              "asset": "assets/cqc/topic04/s33_q03.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q04",
+              "id": 400268,
+              "card": "qc400268.webp",
+              "answer": true,
+              "italian": "Chi effettua il primo soccorso non deve rimuovere il corpo estraneo dall’occhio dell’infortunato",
+              "asset": "assets/cqc/topic04/s33_q04.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q05",
+              "id": 400269,
+              "card": "qc400269.webp",
+              "answer": true,
+              "italian": "Nel caso di infortunio, se nella ferita è penetrato un corpo estraneo bisogna evitare di rimuoverlo",
+              "asset": "assets/cqc/topic04/s33_q05.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q06",
+              "id": 400270,
+              "card": "qc400270.webp",
+              "answer": false,
+              "italian": "Se la vittima presenta un corpo estraneo in un occhio chi effettua il primo soccorso deve rimuovere il corpo estraneo",
+              "asset": "assets/cqc/topic04/s33_q06.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q07",
+              "id": 400271,
+              "card": "qc400271.webp",
+              "answer": false,
+              "italian": "Se la vittima presenta un corpo estraneo in un occhio bisogna togliere il corpo estraneo anche con mezzi di fortuna",
+              "asset": "assets/cqc/topic04/s33_q07.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q08",
+              "id": 400272,
+              "card": "qc400272.webp",
+              "answer": false,
+              "italian": "Se la vittima presenta un corpo estraneo in un occhio bisogna fare prendere aria all’occhio",
+              "asset": "assets/cqc/topic04/s33_q08.webp"
+            },
+            {
+              "sourceId": "CQC_COMUNE_T04_S33_Q09",
+              "id": 400273,
+              "card": "qc400273.webp",
+              "answer": false,
+              "italian": "Se la vittima presenta un corpo estraneo in un occhio bisogna versare acqua nell’occhio",
+              "asset": "assets/cqc/topic04/s33_q09.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "topic": 6,
+      "reason": "Provisional paraphrases, 20 of target 84; original selection and sheet order unverified"
+    },
+    {
+      "topic": 7,
+      "reason": "Provisional paraphrases, 20 of target 196; original selection and sheet order unverified"
+    },
+    {
+      "topic": 8,
+      "reason": "149 Italian extracted statements, only 22 draft bilingual translations/explanations, 0 images; legal review pending"
+    }
+  ],
+  "verified": "479 website records equal archived records in position, answer, all 3 question texts, explanations and examples. All 479 archived WebPs decoded, unique and matched accepted review hashes. Four boundary web assets matched corresponding original bytes; other web assets not individually re-fetched."
+}
