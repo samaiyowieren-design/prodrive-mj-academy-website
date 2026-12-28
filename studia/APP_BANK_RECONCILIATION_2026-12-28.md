@@ -65,3 +65,8 @@ Staged pages: `studia/C-flow-preview.html` and `studia/D-flow-preview.html`. Mai
 - Validated all 457 locally prepared WebP payloads, unique names, question-reference/ID/pack mappings, and presence of all 67 new pack files on staging. Verified first and last remote pack blob hashes against local bytes. Re-ran actual branch bank and reconciliation scripts with the new mapping; both preview inline scripts parse successfully.
 - C/CE: 3,201 records, 26 question-figure gaps, 82 answer-card gaps; D/DE: 2,968 records, zero question-figure gaps, 127 answer-card gaps. These are counts relative to the 19 November app source, not a certification of the latest installed build. No live deployment or multi-device classroom test.
 - Original asset provenance, hashes and pack mapping: `APP_ORIGINAL_ASSET_RECOVERY_BATCH3_2026-12-28.json`.
+
+## C/CE Topic 3 panel fix recovery
+- Connected four exact V1 schematic PNGs recovered from the saved 13 November `PRODRIVE_Missing_Panels_CCE_Topic03_Audit_Fix.zip`; the original CSV lists 11 specific questions. All eleven Italian statements, native asset references and original PNG contents were checked. No answers, IDs or question text were altered.
+- Re-ran actual staged data scripts: 3,201 C/CE records, **15** remaining question-figure gaps (all V2), 82 answer-card gaps; D/DE unchanged at 2,968 records, zero question-figure gaps, 127 answer-card gaps. The V2 panels were not substituted or guessed. HTML inline scripts parse successfully. Main remains unchanged.
+- Provenance: `APP_ORIGINAL_PANEL_V1_RECOVERY_2026-12-28.json`.
