@@ -52,3 +52,10 @@ Staged pages: `studia/C-flow-preview.html` and `studia/D-flow-preview.html`. Mai
 - All 157 WebP payloads were decoded/format-checked and their card pack/index mappings tested. All 22 pack files were confirmed in the staging branch. The sheet picker no longer loads answer-card thumbnails before the quiz.
 - Re-ran saved branch data scripts: C/CE 3,201 unique records, 26 figure and 611 answer-card gaps; D/DE 2,968 unique records, no figure gaps and 394 answer-card gaps. Original official-ID reconciliation is still outstanding for app-only IDs. No live publishing or multi-device classroom test.
 - Next: visually screen and restore remaining native C/CE cards, resolve D/DE-only card assets, recover exact C/CE panel images, and obtain complete CQC app source.
+
+## Asset recovery batch 2
+- Screened 358 archived candidates and restored 250 C/CE and 89 D/DE after-answer cards; deferred 5 C/CE and 14 D/DE cards for incorrect/mixed/unclear vehicle content. Original artwork converted to responsive WebP without cropping.
+- Validated all 339 payload formats, distinct card names and question-reference/ID/pack mappings. Confirmed all 43 new pack files on staging; executed the saved preview data scripts and checked inline-script syntax.
+- C/CE: 3,201 unique records, 26 question-figure gaps, 361 answer-card gaps. D/DE: 2,968 unique records, 0 figure gaps, 305 answer-card gaps. Topic counts and three-language bank content unchanged. App-only identifiers remain provisional.
+- The screening verifies the depicted vehicle class; it is not a full editorial check of every diagram or text label. CQC full source and the 26 C/CE missing panel originals remain outstanding. No live classroom browser or multi-device test; main unchanged.
+- Detailed source references, hashes and pack manifest: `APP_ORIGINAL_ASSET_RECOVERY_BATCH2_2026-12-28.json`.
