@@ -402,3 +402,10 @@ html.night #topicChoiceBar{color:#f5f7ff}
 html.night #topicChoiceBar button{color:#fff;background:#102b4d;border-color:#8ba0be}
 html.night #topicChoiceBar [data-topic-clear]{background:transparent;border-color:transparent}
 @media(max-width:610px){#topicChoiceBar{margin:0 0 12px;gap:7px}#topicChoiceBar strong{font-size:14px}#topicChoiceBar>div{gap:4px}#topicChoiceBar button{padding:5px 8px;min-height:36px;font-size:12px}.topicCheck{top:3px;right:3px}}
+
+/* Approved selection mark: centered over the existing V/F circle, including neutral exam selections. */
+.vPick[aria-pressed=true] span::before,.vPick[aria-pressed=true] span::after{content:"";position:absolute;left:50%;top:50%;width:102%;height:13%;min-height:4px;background:#082652;pointer-events:none;transform:translate(-50%,-50%) rotate(45deg);border-radius:1px}
+.vPick[aria-pressed=true] span::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.vPick.vCorrect i{background:#63dd78;color:#125a24;box-shadow:inset 0 0 0 2px #128033}
+.vPick.vIncorrect i{background:#ff8588;color:#8e2030;box-shadow:inset 0 0 0 2px #bd2739}
+.vPick.vCorrect[aria-pressed=true] span,.vPick.vIncorrect[aria-pressed=true] span{color:inherit}
