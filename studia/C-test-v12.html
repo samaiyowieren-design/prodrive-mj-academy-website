@@ -474,13 +474,13 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 .pPick:disabled{opacity:1}
 .examMode .actions{display:flex;justify-content:flex-end;gap:12px}
 .examMode .actions button{min-width:105px}
-</style><link rel="stylesheet" href="vf/test-v12/quiz.css?v=15"></head>
+</style><link rel="stylesheet" href="vf/test-v12/quiz.css?v=16"></head>
 <body><header class="top"><div class="wrap head"><a class="brand" href="#home" data-act="home"><img alt="PRODRIVE M&amp;J ACADEMY official logo" class="logo" id="logo"/><div><strong>PRODRIVE <em>M&amp;J</em> ACADEMY</strong><small>ITALIA · AULA TEST V12</small></div></a>
 <div id="courseSwitch"></div><nav id="siteNav"></nav><div class="tools"><label class="language"><span id="globe"></span><select aria-label="Language" id="lang"><option value="it">Italiano</option><option value="en">English</option><option value="pcm">Pidgin</option></select><span id="down"></span></label>
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-C.js"></script><script src="vf/test-v12/quiz.js?v=15"></script><script src="vf/test-v12/call.js?v=12"></script><script src="vf/test-v12/room.js?v=12"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-C.js"></script><script src="vf/test-v12/quiz.js?v=16"></script><script src="vf/test-v12/call.js?v=12"></script><script src="vf/test-v12/room.js?v=12"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -611,7 +611,16 @@ let state,course,byId,BANK,current='',page='home',saved=true,teaching=false,real
 const session=()=>state.sessions[current], getQ=()=>byId.get(session().ids[session().i]),licence=()=>course==='C'?'C/CE':'D/DE';
 const code=()=>'prodrive.preview.v12.'+course;
 const num=n=>n.toLocaleString(langs[state.lang]==='it'?'it-IT':'en-GB');
+let quizLanguageBefore=null;
+const translationsDisabled=()=>!student&&!window.studyRoom?.active&&(page==='quiz'||page==='result')&&session()?.italianOnly===true;
+function syncQuizLanguage(){
+ if(translationsDisabled()){
+  if(quizLanguageBefore===null)quizLanguageBefore=state.lang;
+  state.lang=0;
+ }else if(quizLanguageBefore!==null){state.lang=quizLanguageBefore;quizLanguageBefore=null}
+}
 function loadCourse(c,language){
+ quizLanguageBefore=null;
  course=c;BANK=BUNDLE.bank[c];byId=new Map(BANK.flatMap((rows,t)=>rows.map(q=>[q.id,{...q,t}])));
  state={lang:language??BUNDLE.lang??0,log:{},sessions:{},last:null};saved=true;
  try{
@@ -627,11 +636,12 @@ function loadCourse(c,language){
  fillBook();if(student)page=current?(session().finished?'result':'quiz'):'welcome';
  save()
 }
-function save(){try{const local=window.studyRoom?.personal?.(state)||state;localStorage.setItem(code(),JSON.stringify(local));localStorage.setItem('prodrive.preview.v12.language',langs[local.lang]);if(page==='quiz')localStorage.setItem('prodrive.preview.v12.recent',course)}catch{saved=false}}
+function save(){try{let local=window.studyRoom?.personal?.(state)||state;if(quizLanguageBefore!==null&&!window.studyRoom?.active)local={...local,lang:quizLanguageBefore};localStorage.setItem(code(),JSON.stringify(local));localStorage.setItem('prodrive.preview.v12.language',langs[local.lang]);if(page==='quiz')localStorage.setItem('prodrive.preview.v12.recent',course)}catch{saved=false}}
 const cue=()=>session()?.exam&&!session().finished;
 // An active exam can reveal answers immediately without stopping its timer.
-const delayed=()=>cue()&&session().instant!==true;
-const answerLocked=(s,i)=>s.finished||(chosen(s,i)&&!(s.exam&&!s.finished&&s.instant!==true));
+const correctionDeferred=s=>!!s&&!s.finished&&(s.exam?s.instant!==true:s.practiceInstant===false&&!window.studyRoom?.active);
+const delayed=()=>correctionDeferred(session());
+const answerLocked=(s,i)=>s.finished||(chosen(s,i)&&!correctionDeferred(s));
 const count=s=>Object.keys(s.answers).length;
 const chosen=(s,i)=>Object.prototype.hasOwnProperty.call(s.answers,i);
 function cover(t){
@@ -774,6 +784,7 @@ function phoneHelp(){
 }
 
 function render(top=true){
+ syncQuizLanguage();$('#lang').disabled=translationsDisabled();
  stopAudio();clearInk();closeZoomIfNeeded();
  document.documentElement.lang=langs[state.lang];$('#lang').value=langs[state.lang];
  document.body.className=(student?'student ':'')+(teaching?'teaching ':'')+page+' course'+course;
@@ -799,17 +810,44 @@ function choose(t){
  }
  openDialog('<h2>'+title(t)+'</h2><p>'+w('pick')+' · '+qs.length+' '+w('questions')+'</p><div class="sets">'+out+'</div>')
 }
-function begin(key,ids,replace=false,exam=false,minutes=0,instant=false){
+function quizOptions(onChoose){
+ const heading=tr('Vuoi la correzione istantanea durante il test?|Do you want instant correction during the test?|You wan see correction as you dey answer?');
+ const translation=tr('Disabilita traduzioni|Disable translations|Off translations');
+ openDialog('<h2>'+esc(heading)+'</h2><label class="quizOptionSwitch"><span>'+esc(translation)+'</span><input id="quizItalianOnly" type="checkbox" role="switch"><span class="quizToggle" aria-hidden="true"></span></label><div class="quizOptionActions"><button type="button" class="quizModeNo" data-quiz-mode="no">'+tr('No|No|No')+'</button><button type="button" class="quizModeYes" data-quiz-mode="yes">'+tr('Sì|Yes|Yes')+'</button></div>','quizOptions');
+ for(const b of pop.querySelectorAll('[data-quiz-mode]'))b.onclick=()=>{
+  const italianOnly=!!pop.querySelector('#quizItalianOnly')?.checked,instant=b.dataset.quizMode==='yes';
+  pop.close();onChoose(instant,italianOnly)
+ }
+}
+function startPractice(key,ids,replace=false,at=null,scope=null){
+ const options={at,scope};
+ if(!replace&&state.sessions[key]||student||teaching||window.studyRoom?.active)return begin(key,ids,replace,false,0,false,options);
+ quizOptions((instant,italianOnly)=>begin(key,ids,replace,false,0,false,{...options,practiceInstant:instant,italianOnly}))
+}
+function restartQuiz(){
+ const s=session(),key=current,ids=s.ids.slice();
+ if(student)return studentStart();
+ if(window.studyRoom?.active||teaching)return begin(key,ids,true,s.exam,s.minutes,s.instant);
+ if(s.exam)return quizOptions((instant,italianOnly)=>begin(key,ids,true,true,s.minutes,instant,{italianOnly}));
+ startPractice(key,ids,true,null,s.topicScope)
+}
+function begin(key,ids,replace=false,exam=false,minutes=0,instant=false,options={}){
  if(page==='home')homeScroll=window.scrollY;
  if(pop.open)pop.close();current=key;review=false;
- if(replace||!state.sessions[key])state.sessions[key]={ids,answers:{},i:0,exam,instant:exam&&instant===true,minutes,deadline:minutes?Date.now()+minutes*60000:0,finished:false};
- state.last=key;hidden=false;page=session().finished?'result':'quiz';save();render();tick()
+ if(replace||!state.sessions[key]){
+  state.sessions[key]={ids,answers:{},i:0,exam,instant:exam&&instant===true,minutes,deadline:minutes?Date.now()+minutes*60000:0,finished:false};
+  if(typeof options.practiceInstant==='boolean')session().practiceInstant=options.practiceInstant;
+  if(options.italianOnly===true)session().italianOnly=true;
+  if(Array.isArray(options.scope))session().topicScope=options.scope.slice();
+ }
+ if(Number.isInteger(options.at))session().i=Math.max(0,Math.min(session().ids.length-1,options.at));
+ state.last=key;hidden=false;review=session().finished&&Number.isInteger(options.at);page=session().finished&&!review?'result':'quiz';save();render();tick()
 }
-function startSet(t,i=0){begin(t+'-'+i,setIds(t,i))}
+function startSet(t,i=0,at=null){startPractice(t+'-'+i,setIds(t,i),false,at)}
 function enterTopic(t){
  const hit=BANK[t].findIndex(q=>String(q.id)===query.trim());
  if(hit>=0){
-  startSet(t,Math.floor(hit/40));review=session().finished;page='quiz';move(hit%40);return
+  startSet(t,Math.floor(hit/40),hit%40);return
  }
  const k=Object.keys(state.sessions).reverse().find(k=>k.startsWith(t+'-')&&!state.sessions[k].finished);
  if(k)begin(k);else if(BANK[t].some(q=>q.id in state.log))choose(t);else startSet(t)
@@ -819,18 +857,18 @@ function sample(rows){
  for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
  return ids.slice(0,40)
 }
-function mixed(){if(window.studyUI?.repeatTopics?.())return;begin('mix',sample([...byId.values()]),true)}
+function mixed(){if(window.studyUI?.repeatTopics?.())return;startPractice('mix',sample([...byId.values()]),true)}
 function startExam(fresh=false){
  const live=state.sessions.exam;
  if(!fresh&&live&&!live.finished){
   openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+tr('Hai un esame in corso.|You have an unfinished exam.|You get exam wey never finish.')+'</p><div class="actions">'+btn('resumeExam',w('same'),'gold')+btn('freshExam',w('againExam'),'outline')+'</div>');
   return;
  }
- openDialog('<h2>'+tr('Vuoi la correzione istantanea durante il test?|Do you want instant correction during the test?|You wan see correction as you dey answer?')+'</h2><p>'+tr('SÌ: verde per le risposte corrette, rosso per gli errori. Non puoi cambiare una risposta. NO: puoi cambiare risposta e vedere gli errori solo dopo la consegna.|YES: correct answers turn green and mistakes turn red immediately. Answers cannot be changed. NO: change answers freely and see corrections only after submission.|YES: correct answer go green, wrong answer go red at once. You no fit change am. NO: change answer and see correction after you submit.')+'</p><div class="actions">'+btn('examModeNo',tr('NO|NO|NO'),'outline')+btn('examModeYes',tr('SÌ|YES|YES'),'gold')+'</div>','examMode');
+ quizOptions(examDuration);
 }
-let pendingInstant=false;
-function examDuration(instant){
- pendingInstant=instant;
+let pendingInstant=false,pendingItalianOnly=false;
+function examDuration(instant,italianOnly=false){
+ pendingInstant=instant;pendingItalianOnly=italianOnly;
  if(pop.open)pop.close();
  openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+tr('Scegli la durata di esercitazione.|Choose your practice time limit.|Choose how long you wan practise.')+'</p><div class="actions">'+btn('timed',w('timed'),'gold')+btn('free',w('free'),'outline')+'</div>');
 }
@@ -969,7 +1007,7 @@ function answer(v){
  const s=session(),q=getQ(),i=s.i;
  if(window.studyRoom?.follow||answerLocked(s,i)||v===null&&(s.exam||student||!teaching))return;
  if(cue()&&s.deadline&&!remaining(s))return finish(true);
- s.answers[i]=v;if(!s.exam&&v!==null)state.log[q.id]=v;
+ s.answers[i]=v;if(!s.exam&&!delayed()&&v!==null)state.log[q.id]=v;
  hidden=false;save();
  if(delayed()&&i<s.ids.length-1)return move(i+1);
  render(false);
@@ -993,7 +1031,7 @@ function askSubmit(){
 }
 function finish(timeout){
  const s=session();if(pop.open)pop.close();
- if(s.exam)s.ids.forEach((id,j)=>{if(chosen(s,j))state.log[id]=s.answers[j]});
+ if(s.exam||s.practiceInstant===false)s.ids.forEach((id,j)=>{if(chosen(s,j))state.log[id]=s.answers[j]});
  s.finished=true;s.timeout=timeout;page='result';save();render()
 }
 function mistakes(){const s=session();return s.ids.filter((id,j)=>s.answers[j]!==byId.get(id).a)}
@@ -1317,7 +1355,7 @@ function resumeOrStart(){
  const t=BANK.findIndex(qs=>qs.some(q=>!(q.id in state.log)));
  if(t<0)return mixed();
  const i=BANK[t].findIndex(q=>!(q.id in state.log));
- startSet(t,Math.floor(i/SIZE));if(!session().finished)move(i%SIZE)
+ startSet(t,Math.floor(i/SIZE),i%SIZE)
 }
 document.addEventListener('click',e=>{
  if(e.target===pop){const r=pop.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)pop.close();return}
@@ -1333,7 +1371,7 @@ document.addEventListener('click',e=>{
  case 'contrast':state.night=!state.night;save();{const offset=$('.pScroll').scrollTop;render(false);$('.pScroll').scrollTop=offset}break;
  case 'phoneSubmit':pop.close();askSubmit();break;
  case 'phoneHelp':phoneHelp();break;
- case 'phoneLang':pop.close();state.lang=+i;save();render();break;
+ case 'phoneLang':if(translationsDisabled())break;pop.close();state.lang=+i;save();render();break;
  case 'phoneVoice':pop.close();voiceDialog();break;
  case 'phonePhoto':pop.close();zoom();break;
  case 'phoneTopic':pop.close();choose(getQ().t);break;
@@ -1346,15 +1384,15 @@ document.addEventListener('click',e=>{
  case 'start':resumeOrStart();break;case 'studentStart':studentStart();break;
  case 'open':enterTopic(+t);break;case 'choose':choose(+t);break;case 'set':startSet(+t,+i);break;
  case 'mix':mixed();break;case 'clear':filter='all';query='';home();break;
- case 'exam':startExam();break;case 'freshExam':pop.close();startExam(true);break;case 'resumeExam':begin('exam');break;case 'examModeYes':case 'examModeNo':examDuration(act==='examModeYes');break;case 'timed':case 'free':begin('exam',sample([...byId.values()]),true,true,act==='timed'?40:0,pendingInstant);break;
+ case 'exam':startExam();break;case 'freshExam':pop.close();startExam(true);break;case 'resumeExam':begin('exam');break;case 'timed':case 'free':begin('exam',sample([...byId.values()]),true,true,act==='timed'?40:0,pendingInstant,{italianOnly:pendingItalianOnly});break;
  case 'submit':askSubmit();break;case 'finish':finish(false);break;
  case 'yes':case 'no':answer(act==='yes');break;case 'reveal':answer(null);break;
  case 'jump':move(+i);break;case 'next':advance();break;case 'prev':move(session().i-1);break;
  case 'review':review=true;page='quiz';move(+i);break;
- case 'again':begin('retry',mistakes(),true);break;
- case 'errors':begin('retry',sample(stats([...byId.values()]).bad),true);break;
+ case 'again':startPractice('retry',mistakes(),true);break;
+ case 'errors':startPractice('retry',sample(stats([...byId.values()]).bad),true);break;
  case 'more':{const [a,b]=current.split('-');startSet(+a,+b+1)}break;
- case 'restart':if(student)studentStart();else begin(current,session().ids,true,session().exam,session().minutes,session().instant);break;
+ case 'restart':restartQuiz();break;
  case 'teach':toggleTeaching();break;case 'toggle':hidden=!hidden;render(false);break;
  case 'close':pop.close();break;case 'zoom':zoom();break;
  case 'load':$('#upload').click();break;case 'remove':{const id=getQ().id;URL.revokeObjectURL(custom.get(id));custom.delete(id);render(false)}break;
@@ -1374,7 +1412,7 @@ document.addEventListener('keydown',e=>{
  if(k==='v'||k==='f')answer(k==='v');
  if(k==='arrowright')advance();if(k==='arrowleft')move(session().i-1);if(k==='z')zoom()
 });
-$('#lang').onchange=e=>{e.target.blur?.();state.lang=langs.indexOf(e.target.value);save();render(false)};
+$('#lang').onchange=e=>{e.target.blur?.();if(translationsDisabled()){e.target.value='it';return}state.lang=langs.indexOf(e.target.value);save();render(false)};
 $('#logo').src=art('logo.jpg');$('#globe').innerHTML=ic('globe');$('#down').innerHTML=ic('down');
 let initial=BUNDLE.course||'C';
 
