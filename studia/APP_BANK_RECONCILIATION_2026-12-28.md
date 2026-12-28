@@ -6,14 +6,14 @@ Source: user-provided `PRODRIVE_CURRENT_SOURCE.zip` (19 November 2026), alongsid
 
 | Course | Previous website records | App-source records | Exact-position text/answer matched original IDs | Provisional app-source IDs | Original question figures pending | Per-question answer artwork pending |
 |---|---:|---:|---:|---:|---:|---:|
-| Patente C/CE | 2571 | 3201 | 2511 | 690 | 91 | 690 |
-| Patente D/DE | 2496 | 2968 | 2496 | 472 | 43 | 472 |
+| Patente C/CE | 2571 | 3201 | 2511 | 690 | 26 | 611 |
+| Patente D/DE | 2496 | 2968 | 2496 | 472 | 0 | 394 |
 | Patente B | 7020 | 7020 | verified in prior reconciliation | 0 | not recertified | not recertified |
 
-The C/CE count includes 630 new references and 60 wording variants at existing references in topics 9 and 10; these variants use separate provisional IDs and the original records remain in the base bank. All original matching IDs and cards are preserved. Added records retain the native three-language text, answer and source explanations/examples. D/DE Topic 13 feedback transformations are copied from the application source. Existing figures are linked only if they match the native source asset and are unambiguous. Original exact-source figure files and question-specific answer artwork are not included in the extracted ZIP: no substitute photo or fabricated figure was assigned. Missing question figures display a neutral pending marker and answering is disabled; random and exam selection excludes those records. The staged bank retains the true total. Do not treat staging as a complete exam bank.
+The C/CE count includes 630 new references and 60 wording variants at existing references in topics 9 and 10; these variants use separate provisional IDs and the original records remain in the base bank. All original matching IDs and cards are preserved. Added records retain the native three-language text, answer and source explanations/examples. D/DE Topic 13 feedback transformations are copied from the application source. Existing figures are linked only if they match the native source asset and are unambiguous. Original figure files and answer artwork were not in the November code ZIP. The four user-supplied ASSETS_PART_01–04.zip archives (31 October 2026) were subsequently recovered; 108 missing figure references and 157 visually screened after-answer card references were restored from those archives. No fabricated figure was assigned. The source files are traceable in APP_ORIGINAL_ASSET_RECOVERY_2026-12-28.json; large web images are responsively re-encoded without cropping. Missing question figures display a neutral pending marker and answering is disabled; random and exam selection excludes those records. The staged bank retains the true total. Do not treat staging as a complete exam bank.
 
 ## Named sheets
-C/CE 363 and D/DE 340 sheet entries, using original native sheet counts/titles. The source's topic 2 declares 41 sheets totaling 207 even though the bank has 212 records. Five last records are retained in a visibly unassigned review sheet, rather than discarded. This is a source grouping defect; a complete semantic audit of topic 2 sheet boundaries is still required. Sheet titles are original Italian titles, not newly translated guesses. App-source counts verified per topic:
+C/CE 362 and D/DE 339 sheet entries, using original native sheet titles and counts. The source's topic 2 declares 41 sheets totaling 207, but its original question comments explicitly place 13 questions in Scheda 29 (8 + 5 remaining), not 8. This explains the missing five. Corrected Scheda 29 to 13; all 212 questions now belong to the 41 named sheets. C/CE and D/DE Topic 2 have identical Italian question text and answers in native order. Sheet titles are original Italian titles, not newly translated guesses. App-source counts verified per topic:
 
 | topic | C/CE | D/DE |
 |---:|---:|---:|
@@ -36,7 +36,7 @@ C/CE 363 and D/DE 340 sheet entries, using original native sheet counts/titles. 
 | 17 | 76 | — |
 
 ## CQC blocking issue
-The saved website currently has only partial CQC data: Comune 479; Merci 81; Persone 146; combined 560/625. The provided app source does not contain complete CQC banks. The current installed app counts must not be guessed. Obtain current CQC app source or the full exported CQC banks including answers, topic/sheet assignments and figures.
+The saved website currently has only partial CQC data: Comune 479; Merci 81; Persone 146; combined 560/625. The provided app source does not contain complete CQC banks. The older `PRODRIVE_Add_Patente_B_And_CQC.zip` was also inspected and explicitly contains category entries only (coming-soon pages, no CQC quiz content). The current installed app counts must not be guessed. Obtain current CQC app source or the full exported CQC banks including answers, topic/sheet assignments and figures.
 
 ## Verification
 - Executed the saved branch's JS data scripts with the original web banks and the patch application. Verified 3,201 and 2,968 distinct numeric IDs, exact topic totals, complete 3-language text/explanation/example arrays, sheet-count reconciliation, and resolution of every linked existing figure.
@@ -45,3 +45,10 @@ The saved website currently has only partial CQC data: Comune 479; Merci 81; Per
 - Official identifiers for provisional IDs, missing original artwork, current app source verification, and CQC reconciling must be completed before production deployment.
 
 Staged pages: `studia/C-flow-preview.html` and `studia/D-flow-preview.html`. Main and Aruba live website are unchanged.
+
+## Asset recovery continuation
+- Restored 65 C/CE and 43 D/DE original question-figure links; 26 C/CE reference images remain unavailable, all relating to the later missing-panel assets absent from the archives.
+- Restored 79 C/CE and 78 D/DE after-answer cards for topics 1–2. A visual contact-sheet screening deferred 9 C/CE and 11 D/DE cards depicting an incorrect or unclear vehicle class. This is not a full verification of every written label or translation in each original image.
+- All 157 WebP payloads were decoded/format-checked and their card pack/index mappings tested. All 22 pack files were confirmed in the staging branch. The sheet picker no longer loads answer-card thumbnails before the quiz.
+- Re-ran saved branch data scripts: C/CE 3,201 unique records, 26 figure and 611 answer-card gaps; D/DE 2,968 unique records, no figure gaps and 394 answer-card gaps. Original official-ID reconciliation is still outstanding for app-only IDs. No live publishing or multi-device classroom test.
+- Next: visually screen and restore remaining native C/CE cards, resolve D/DE-only card assets, recover exact C/CE panel images, and obtain complete CQC app source.
