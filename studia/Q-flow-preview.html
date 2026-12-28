@@ -487,7 +487,7 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script src="vf/quiz-flow-preview.js?v=1"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=1"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script src="vf/cqc-native-sheets-apply.js"></script><script>if(!window.PRODRIVE_CQC_ARCHIVE_READY){document.documentElement.style.visibility="hidden";setTimeout(()=>{document.documentElement.style.visibility="visible";document.body.textContent="Anteprima CQC non disponibile: archivio incompleto.";},0);throw Error("CQC archive mismatch");}</script><script src="vf/quiz-flow-preview.js?v=3"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=3"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -552,6 +552,7 @@ const words={
 };
 
 const tr=s=>s.split('|')[state.lang], w=k=>tr(words[k]||(String(k).startsWith('flow_')?words.practice:String(k)+'|'+String(k)+'|'+String(k))), title=t=>tr(BUNDLE.titles[t]);
+const nativeTopicNumber=t=>BUNDLE.nativeTopicNumbers[t];
 const esc=s=>String(s).split('&').join('&amp;').split('<').join('&lt;').split('>').join('&gt;').split('"').join('&quot;');
 const vf=v=>state.lang===0?(v?'Vero':'Falso'):(v?'True':'False');
 const topicPic=t=>art('topic_'+pad(t+1)+'.webp');
@@ -578,9 +579,9 @@ function cards(){
  let n=0;
  $('#cards').innerHTML=BANK.map((qs,t)=>{
  const {count,status}=stats(qs);
- if(filter!=='all'&&filter!==status||!(pad(t+1)+' '+BUNDLE.titles[t]+' '+title(t)+' '+qs.map(q=>q.id).join(' ')).toLowerCase().includes(query.trim().toLowerCase()))return '';
+ if(filter!=='all'&&filter!==status||!(pad(nativeTopicNumber(t))+' '+BUNDLE.titles[t]+' '+title(t)+' '+qs.map(q=>q.id).join(' ')).toLowerCase().includes(query.trim().toLowerCase()))return '';
  n++;
- return btn('open',`<div class="thumb">${cover(t)}<b>${pad(t+1)}</b></div><div class="copy"><strong>${title(t)}</strong><div class="sub">${count?count+' / ':''}${qs.length} ${w('questions')}${status==='done'?ic('check'):''}</div>${count?bar(count,qs.length):''}<span class="arr">${ic('next')}</span></div>`,'tile','data-t="'+t+'"')
+ return btn('open',`<div class="thumb">${cover(t)}<b>${pad(nativeTopicNumber(t))}</b></div><div class="copy"><strong>${title(t)}</strong><div class="sub">${count?count+' / ':''}${qs.length} ${w('questions')}${status==='done'?ic('check'):''}</div>${count?bar(count,qs.length):''}<span class="arr">${ic('next')}</span></div>`,'tile','data-t="'+t+'"')
  }).join('')||'<div class="empty">'+w('empty')+btn('clear',w('clear'),'outline')+'</div>';
  $('#count').textContent=n;window.studyUI?.topicPicker?.()
 }
@@ -631,7 +632,10 @@ function loadCourse(c,language){
  try{
   const prev=JSON.parse(localStorage.getItem(code()));
   if(prev&&prev.log&&prev.sessions&&langs[prev.lang]){
-   for(const [k,s] of Object.entries(prev.sessions))if(!s.ids?.every(id=>byId.has(id))||!s.ids.length||s.i>=s.ids.length)delete prev.sessions[k];
+   for(const [k,s] of Object.entries(prev.sessions)){
+    if(!s.ids?.every(id=>byId.has(id))||!s.ids.length||s.i>=s.ids.length)delete prev.sessions[k];
+    else if(oldSheetMismatch(k,s)){(prev.legacySheetSessions??={})[k]=s;delete prev.sessions[k];}
+   }
    state=prev
   }
   if(language!=null)state.lang=language;
@@ -649,12 +653,7 @@ const delayed=()=>correctionDeferred(session());
 const answerLocked=(s,i)=>s.finished||(chosen(s,i)&&!correctionDeferred(s));
 const count=s=>Object.keys(s.answers).length;
 const chosen=(s,i)=>Object.prototype.hasOwnProperty.call(s.answers,i);
-function cover(t){
-  const src=BUNDLE.covers[t];
-  if(course==='B'&&!src)return '<div class="scene car"></div>';
-  if(course==='B')return picture(art(src),'','roadSign');
-  return picture(src.startsWith('qc')?'collection/'+src:src,'');
- }
+function cover(t){return picture(art('logo.jpg'),'PRODRIVE M&J ACADEMY','roadSign');}
 
 function navigateCourse(c){if(c!==course)return;
  if(student||course===c)return;
@@ -788,7 +787,7 @@ function phoneHelp(){
  (state.lang?'<details><summary>'+w('flip')+'</summary><p lang="it">'+esc(q.q[0])+'</p></details>':'')+
  btn('phoneVoice',ic('sound')+voiceTitle(),'outline')+
  (canShow()&&q.card?btn('phonePhoto',ic('pic')+w('card'),'outline'):'')+
- btn('phoneTopic',ic('book')+pad(q.t+1)+' · '+esc(title(q.t)),'outline')+
+ btn('phoneTopic',ic('book')+pad(nativeTopicNumber(q.t))+' · '+esc(title(q.t)),'outline')+
  '<a href="index.html">'+tr('Torna all’area studenti|Return to student area|Go back to student area')+'</a>','pMenu')
 }
 
@@ -810,13 +809,24 @@ function render(top=true){
 function welcome(){
  root.innerHTML='<section class="box outcome"><div class="eyebrow">'+w('student')+'</div><h1>'+licence()+'</h1><h2>'+esc(BUNDLE.caption)+'</h2><p>'+BUNDLE.ids.length+' '+w('questions')+' · '+w(BUNDLE.exam?'examFormat':'practiceFormat')+'</p><div class="actions">'+btn('studentStart',ic('play')+w('ready'),'gold')+'</div></section>'
 }
-function setIds(t,i){const rows=BANK[t];return Array.from({length:SIZE},(_,j)=>rows[(i*SIZE+j)%rows.length].id)}
+function setIds(t,i){
+ const sheets=BUNDLE.nativeSheets[t],rows=BANK[t];if(!sheets?.[i])return [];
+ const start=sheets.slice(0,i).reduce((n,[x])=>n+x,0);return rows.slice(start,start+sheets[i][0]).map(q=>q.id);
+}
+function nativeSheetPosition(t,index){
+ let at=index;for(let i=0;i<BUNDLE.nativeSheets[t].length;i++){const n=BUNDLE.nativeSheets[t][i][0];if(at<n)return [i,at];at-=n;}
+ return [0,0];
+}
+function oldSheetMismatch(key,session){
+ const m=/^(\d+)-(\d+)$/.exec(key);if(!m)return false;
+ const ids=setIds(+m[1],+m[2]);return !ids.length||ids.length!==session.ids.length||ids.some((id,i)=>id!==session.ids[i]);
+}
 function choose(t){
  if((page==='home'||page==='progress')&&window.studyFlow?.openTopic(t))return;
  const qs=BANK[t];let out='';
- for(let i=0;i<Math.ceil(qs.length/SIZE);i++){
-  const s=state.sessions[t+'-'+i];
-  out+=btn('set','<strong>'+w('set')+' '+pad(1+i)+'</strong><span>'+(s?count(s):0)+' / 40 '+(s?.finished?ic('check'):'')+'</span>','set','data-t="'+t+'" data-i="'+i+'"')
+ for(let i=0;i<BUNDLE.nativeSheets[t].length;i++){
+  const s=state.sessions[t+'-'+i], [total,label]=BUNDLE.nativeSheets[t][i];
+  out+=btn('set','<strong>'+w('set')+' '+pad(1+i)+' · '+esc(label)+'</strong><span>'+(s?count(s):0)+' / '+total+' '+(s?.finished?ic('check'):'')+'</span>','set','data-t="'+t+'" data-i="'+i+'"')
  }
  openDialog('<h2>'+title(t)+'</h2><p>'+w('pick')+' · '+qs.length+' '+w('questions')+'</p><div class="sets">'+out+'</div>')
 }
@@ -854,12 +864,12 @@ function begin(key,ids,replace=false,exam=false,minutes=0,instant=false,options=
  if(Number.isInteger(options.at))session().i=Math.max(0,Math.min(session().ids.length-1,options.at));
  state.last=key;hidden=false;review=session().finished&&Number.isInteger(options.at);page=session().finished&&!review?'result':'quiz';save();render();tick()
 }
-function startSet(t,i=0,at=null){startPractice(t+'-'+i,setIds(t,i),false,at)}
+function startSet(t,i=0,at=null){const ids=setIds(t,i);if(!ids.length)return;const key=t+'-'+i;startPractice(key,ids,!!state.sessions[key]&&oldSheetMismatch(key,state.sessions[key]),at)}
 function enterTopic(t){
  if(window.studyFlow?.openTopic(t))return;
  const hit=BANK[t].findIndex(q=>String(q.id)===query.trim());
  if(hit>=0){
-  startSet(t,Math.floor(hit/40),hit%40);return
+  const [sheet,at]=nativeSheetPosition(t,hit);startSet(t,sheet,at);return
  }
  const k=Object.keys(state.sessions).reverse().find(k=>k.startsWith(t+'-')&&!state.sessions[k].finished);
  if(k)begin(k);else if(BANK[t].some(q=>q.id in state.log))choose(t);else startSet(t)
@@ -907,7 +917,7 @@ function heading(){
  const s=session(),q=getQ(),set=current.split('-');
  let nav=student?'<b>'+licence()+'</b>':btn('home',ic('back')+w('topics'),'plain');
  let right=student?'<b>'+w('student')+'</b>':set.length===2?btn('choose',w('set')+' '+pad(+set[1]+1)+ic('down'),'outline compact','data-t="'+q.t+'"'):'<b>'+w(current)+'</b>';
- return '<div class="line crumb">'+nav+'<span>/</span><strong>'+pad(q.t+1)+' · '+title(q.t)+'</strong>'+right+'</div>'
+ return '<div class="line crumb">'+nav+'<span>/</span><strong>'+pad(nativeTopicNumber(q.t))+' · '+title(q.t)+'</strong>'+right+'</div>'
 }
 const pending=new Map(),cache=new Map();
 function acceptCards(id,values){
@@ -993,7 +1003,7 @@ function quiz(){
  const toolbar=student?'':classroomInk.toolbar();
  const speakingBtn=btn('speak',ic('sound')+w('read'),'plain','id="read"')+btn('voice',voiceTitle(),'plain voiceBtn');
  const reveal=teaching&&!student&&!locked&&!s.exam?btn('reveal',w('showKey'),'outline compact'):'';
- const repeat=s.ids.indexOf(q.id)<s.i||(!student&&current.includes('-')&&Number(current.split('-')[1])*40+i>=BANK[q.t].length);
+ const repeat=s.ids.indexOf(q.id)<s.i;
  const verdict=show?'<div class="status '+(good?'ok':ans==null?'':'bad')+'"><b>'+w(!answered?'skipped':ans===null?'reveal':good?'good':'wrong')+'</b> · '+w('label')+' <strong>'+vf(q.a)+'</strong></div>':'';
  const toggle=locked?btn('toggle',w(hidden?'showKey':'hideAll'),'plain'):'';
  const fig=show&&(q.card||custom.has(q.id))?'<aside><button data-act="zoom" class="visual" aria-label="'+w('zoom')+'"><img class="contain" alt="'+w('card')+'" id="answerCard"><span>'+ic('zoom')+'</span></button><div class="line legend">'+btn('zoom',ic('zoom')+w('zoom'),'plain')+(student?'':btn(custom.has(q.id)?'remove':'load',ic('pic')+w(custom.has(q.id)?'remove':'load'),'plain'))+'</div><input id="upload" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden></aside>':'';
@@ -1049,7 +1059,7 @@ function finish(timeout){
 }
 function mistakes(){const s=session();return s.ids.filter((id,j)=>s.answers[j]!==byId.get(id).a)}
 function results(){
- const s=session(),bad=mistakes(),[t,i]=current.split('-'),more=i!==undefined&&(+i+1)*40<BANK[t].length;
+ const s=session(),bad=mistakes(),[t,i]=current.split('-'),more=i!==undefined&&!!BUNDLE.nativeSheets[t]&&(+i+1)<BUNDLE.nativeSheets[t].length;
  const summary=s.ids.map((id,j)=>btn('review','<b>'+ (j+1)+'</b><span>'+esc(byId.get(id).q[state.lang])+'</span><strong>'+(s.answers[j]==null?'—':vf(s.answers[j]))+'</strong>'+ic('next'),'report '+(s.answers[j]===byId.get(id).a?'ok':'bad'),'data-i="'+j+'"')).join('');
  root.innerHTML=heading()+`<section class="box outcome"><div class="eyebrow">${w(s.timeout?'timeout':'finish')}</div><h1>${s.ids.length-bad.length} / ${s.ids.length}</h1><p>${w('score')} · ${w('skipped')} ${s.ids.length-Object.values(s.answers).filter(a=>typeof a==='boolean').length}</p>
  <div class="actions">${bad.length?btn('again',ic('retry')+w('again')+' ('+bad.length+')','gold'):''}
@@ -1369,7 +1379,7 @@ function resumeOrStart(){
  const t=BANK.findIndex(qs=>qs.some(q=>!(q.id in state.log)));
  if(t<0)return mixed();
  const i=BANK[t].findIndex(q=>!(q.id in state.log));
- startSet(t,Math.floor(i/SIZE),i%SIZE)
+ const [sheet,at]=nativeSheetPosition(t,i);startSet(t,sheet,at)
 }
 document.addEventListener('click',e=>{
  if(e.target===pop){const r=pop.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)pop.close();return}
