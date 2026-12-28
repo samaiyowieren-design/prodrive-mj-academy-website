@@ -431,3 +431,22 @@ html.night #topicChoiceBar [data-topic-clear]{background:transparent;border-colo
 .vPick.vCorrect i{background:#63dd78;color:#125a24;box-shadow:inset 0 0 0 2px #128033}
 .vPick.vIncorrect i{background:#ff8588;color:#8e2030;box-shadow:inset 0 0 0 2px #bd2739}
 .vPick.vCorrect[aria-pressed=true] span,.vPick.vIncorrect[aria-pressed=true] span{color:inherit}
+
+/* PRODRIVE quiz mode dialog and faint diagonal app-style watermark. */
+.vSheet{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='228' height='82'%3E%3Cg fill='%23091b3a' fill-opacity='.066' font-family='Arial,sans-serif' font-size='8' font-weight='700' transform='rotate(-18 114 41)'%3E%3Ctext x='-14' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='102' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='5' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='123' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3C/g%3E%3C/svg%3E");background-size:380px 137px;background-repeat:repeat}
+.vNight .vSheet{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='228' height='82'%3E%3Cg fill='%23ffffff' fill-opacity='.066' font-family='Arial,sans-serif' font-size='8' font-weight='700' transform='rotate(-18 114 41)'%3E%3Ctext x='-14' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='102' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='5' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='123' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3C/g%3E%3C/svg%3E");background-size:380px 137px;background-repeat:repeat}
+.vFlags button:disabled{opacity:.42;cursor:default}
+dialog.quizOptions,.vfOn dialog.quizOptions{box-sizing:border-box;width:min(88vw,440px);max-width:440px;padding:34px 26px 26px;background:#f3f2f6;color:#17233a;border:0;border-radius:26px;box-shadow:0 12px 48px #0005;font-family:Arial,sans-serif}
+dialog.quizOptions::backdrop{background:rgba(0,0,0,.52)}
+dialog.quizOptions h2,.vfOn dialog.quizOptions h2{font-size:clamp(23px,5.7vw,29px);line-height:1.35;font-weight:600;letter-spacing:-.02em;margin:4px 12px 28px 0;padding-right:10px;color:#17233a}
+dialog.quizOptions .close{top:8px;right:9px;color:#17375e;background:transparent;min-width:32px;min-height:32px;padding:5px}
+.quizOptionSwitch{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;font-size:clamp(16px,4.4vw,20px);padding:10px 0 22px;position:relative}
+.quizOptionSwitch input{position:absolute;right:0;width:58px;height:34px;opacity:0;cursor:pointer}
+.quizToggle{display:inline-flex;flex:0 0 55px;height:32px;border:2px solid #7d858e;background:#e4e6e9;border-radius:40px;position:relative;pointer-events:none;transition:background .15s}
+.quizToggle:before{content:"";position:absolute;left:4px;top:3px;width:22px;height:22px;border-radius:50%;background:#7d858e;transition:transform .15s}
+.quizOptionSwitch input:checked+.quizToggle{background:#0d315c;border-color:#d9aa36}.quizOptionSwitch input:checked+.quizToggle:before{background:white;transform:translateX(23px)}
+.quizOptionSwitch input:focus-visible+.quizToggle{outline:3px solid #c09b2c;outline-offset:3px}
+.quizOptionActions{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:8px}
+.quizOptionActions button{font:600 16px Arial,sans-serif;min-height:46px;min-width:80px;padding:12px 20px;border:0;border-radius:28px;cursor:pointer}
+.quizOptionActions .quizModeNo{background:transparent;color:#143965}.quizOptionActions .quizModeYes{background:#143965;color:white}
+.quizOptionActions button:focus-visible{outline:3px solid #d5ab30;outline-offset:2px}
