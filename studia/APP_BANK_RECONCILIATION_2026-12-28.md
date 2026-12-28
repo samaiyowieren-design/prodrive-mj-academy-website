@@ -70,3 +70,8 @@ Staged pages: `studia/C-flow-preview.html` and `studia/D-flow-preview.html`. Mai
 - Connected four exact V1 schematic PNGs recovered from the saved 13 November `PRODRIVE_Missing_Panels_CCE_Topic03_Audit_Fix.zip`; the original CSV lists 11 specific questions. All eleven Italian statements, native asset references and original PNG contents were checked. No answers, IDs or question text were altered.
 - Re-ran actual staged data scripts: 3,201 C/CE records, **15** remaining question-figure gaps (all V2), 82 answer-card gaps; D/DE unchanged at 2,968 records, zero question-figure gaps, 127 answer-card gaps. The V2 panels were not substituted or guessed. HTML inline scripts parse successfully. Main remains unchanged.
 - Provenance: `APP_ORIGINAL_PANEL_V1_RECOVERY_2026-12-28.json`.
+
+## Equivalent C/CE original website card recovery
+- Reviewed 58 candidate existing website cards for C/CE Topics 9 and 10. Restored 53 where the archived question wording was semantically equivalent, the V/F answer matched, the visible card showed the same topic/reference and answer, and no incompatible vehicle or clear illustration mismatch was observed. Deferred five candidates with an unclear/non-lorry towing vehicle or insufficient visible hose count. These are existing artwork links, not newly generated cards; some earlier cards use the same underlying component photo.
+- Re-ran actual branch data scripts: 3,201 unique C/CE records, 15 question-figure gaps, **29** answer-card gaps. D/DE remains 2,968 records, zero question-figure gaps and 127 answer-card gaps. No changes to question wording or answers, no live publishing.
+- Provenance and review decisions: `APP_EQUIVALENT_CARD_REUSE_2026-12-28.json`.
