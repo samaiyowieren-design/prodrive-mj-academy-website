@@ -487,7 +487,7 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-B.js"></script><script src="vf/b-data.js"></script><script src="vf/quiz-flow-preview.js?v=1"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=1"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-B.js"></script><script src="vf/prodrive-b-source-1.js"></script><script src="vf/prodrive-b-source-2.js"></script><script src="vf/prodrive-b-text-1.js"></script><script src="vf/prodrive-b-text-2.js"></script><script src="vf/prodrive-b-text-3.js"></script><script src="vf/prodrive-b-text-4.js"></script><script src="vf/prodrive-b-text-5.js"></script><script src="vf/app-b-checkpoint170-apply.js"></script><script>if(!window.PRODRIVE_B_ARCHIVE_READY){document.documentElement.style.visibility="hidden";setTimeout(()=>{document.documentElement.style.visibility="visible";document.body.textContent="Anteprima Patente B non disponibile: archivio incompleto.";},0);throw Error("Patente B archive mismatch");}</script><script src="vf/b-data.js"></script><script src="vf/quiz-flow-preview.js?v=3"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=3"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -810,13 +810,13 @@ function render(top=true){
 function welcome(){
  root.innerHTML='<section class="box outcome"><div class="eyebrow">'+w('student')+'</div><h1>'+licence()+'</h1><h2>'+esc(BUNDLE.caption)+'</h2><p>'+BUNDLE.ids.length+' '+w('questions')+' · '+w(BUNDLE.exam?'examFormat':'practiceFormat')+'</p><div class="actions">'+btn('studentStart',ic('play')+w('ready'),'gold')+'</div></section>'
 }
-function setIds(t,i){const rows=BANK[t];return Array.from({length:SIZE},(_,j)=>rows[(i*SIZE+j)%rows.length].id)}
+function setIds(t,i){const rows=BANK[t];return rows.slice(i*SIZE,(i+1)*SIZE).map(q=>q.id)}
 function choose(t){
  if((page==='home'||page==='progress')&&window.studyFlow?.openTopic(t))return;
  const qs=BANK[t];let out='';
  for(let i=0;i<Math.ceil(qs.length/SIZE);i++){
   const s=state.sessions[t+'-'+i];
-  out+=btn('set','<strong>'+w('set')+' '+pad(1+i)+'</strong><span>'+(s?count(s):0)+' / 40 '+(s?.finished?ic('check'):'')+'</span>','set','data-t="'+t+'" data-i="'+i+'"')
+  out+=btn('set','<strong>'+w('set')+' '+pad(1+i)+'</strong><span>'+(s?count(s):0)+' / '+setIds(t,i).length+' '+(s?.finished?ic('check'):'')+'</span>','set','data-t="'+t+'" data-i="'+i+'"')
  }
  openDialog('<h2>'+title(t)+'</h2><p>'+w('pick')+' · '+qs.length+' '+w('questions')+'</p><div class="sets">'+out+'</div>')
 }
@@ -854,7 +854,7 @@ function begin(key,ids,replace=false,exam=false,minutes=0,instant=false,options=
  if(Number.isInteger(options.at))session().i=Math.max(0,Math.min(session().ids.length-1,options.at));
  state.last=key;hidden=false;review=session().finished&&Number.isInteger(options.at);page=session().finished&&!review?'result':'quiz';save();render();tick()
 }
-function startSet(t,i=0,at=null){startPractice(t+'-'+i,setIds(t,i),false,at)}
+function startSet(t,i=0,at=null){const key=t+'-'+i,ids=setIds(t,i);if(!ids.length)return;const old=state.sessions[key];startPractice(key,ids,!!old&&(old.ids.length!==ids.length||old.ids.some((id,j)=>id!==ids[j])),at)}
 function enterTopic(t){
  if(window.studyFlow?.openTopic(t))return;
  const hit=BANK[t].findIndex(q=>String(q.id)===query.trim());
