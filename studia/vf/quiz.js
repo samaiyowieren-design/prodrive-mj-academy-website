@@ -10,7 +10,7 @@ function ribbons(){
    '<path fill="#fff" d="M0 0h110v56H0z"/><path fill="#cd1032" d="M50 0h10v56H50z M0 20C42 37 63 -1 110 16v9C63 8 42 46 0 29z"/>':
    '<path fill="'+(i===0?'#00954e':'#008859')+'" d="M0 0h110v56H0z"/><path fill="white" d="M39 0h34l-8 56H31z"/>'+(i===0?'<path fill="#e91029" d="M73 0h40v56H65z"/>':'');
  const curve='M2 5C35 29 73 -11 108 7L97 18L105 33C68 12 33 55 2 32L13 20Z';
- return '<button data-act="phoneLang" data-i="'+i+'" aria-pressed="'+(i===state.lang)+'"><svg aria-hidden="true" viewBox="0 0 110 46" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="flow'+i+'"><path d="'+curve+'"/></clipPath><linearGradient id="silk'+i+'" x1="0%" y1="50%" x2="100%" y2="62%">'+
+ return '<button data-act="phoneLang" data-i="'+i+'" aria-pressed="'+(i===state.lang)+'" '+(translationsDisabled()&&i!==0?'disabled':'')+'><svg aria-hidden="true" viewBox="0 0 110 46" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="flow'+i+'"><path d="'+curve+'"/></clipPath><linearGradient id="silk'+i+'" x1="0%" y1="50%" x2="100%" y2="62%">'+
  '<stop offset="0" stop-color="#000" stop-opacity=".33"/><stop offset=".23" stop-color="#fff" stop-opacity=".36"/><stop offset=".43" stop-color="#000" stop-opacity=".11"/><stop offset=".62" stop-color="#000" stop-opacity=".22"/><stop offset=".81" stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#000" stop-opacity=".27"/></linearGradient></defs>'+
  '<g clip-path="url(#flow'+i+')">'+cloth+'<path d="M0 0h110v50H0z" fill="url(#silk'+i+')"/><path d="'+curve+'" stroke="#ffffff70" stroke-width="1.2" fill="none"/></g></svg><span>'+['Italiano','English','Pidgin English'][i]+'</span></button>'
  }).join('')+'</div>';
@@ -58,8 +58,7 @@ function ribbons(){
   const rest=sample(pool.filter(q=>!chosen.has(q.id))).slice(0,Math.max(0,limit-first.length));
   const ids=sample([...first,...rest].map(id=>({id})));
   if(!ids.length)return false;
-  begin('selectedTopics',ids,true);
-  session().topicScope=topics;save();
+  startPractice('selectedTopics',ids,true,null,topics);
   return true
  }
  function repeatTopics(){
@@ -385,6 +384,7 @@ function ribbons(){
   setupPhotoZoom()
  }
  function language(){
+  if(translationsDisabled())return;
   openDialog('<h2>'+tr('Lingua|Language|Language')+'</h2><div class="vLangs">'+tg.map((name,i)=>btn('phoneLang',name,state.lang===i?'gold':'outline','data-i="'+i+'" aria-pressed="'+(i===state.lang)+'"')).join('')+'</div><p>'+esc(getQ().q[0])+'</p>'+btn('phoneVoice',ic('sound')+voiceTitle(),'outline'),'vLang')
  }
  document.addEventListener('click',e=>{
@@ -429,16 +429,16 @@ function ribbons(){
   const sign=q.sign?sButton('sign',w('sign'),picture(art(q.sign),w('sign'))+ic('zoom'),'vSign'):''
   const note=state.lang&&q.q[0]===q.q[state.lang]?'<small class="vOriginal">Italiano · '+tr('Testo originale|Original wording|Original question')+'</small>':''
   const help=tr('Aiuto|Help|Help')
-  const tray='<div id="vTray" hidden>'+sButton('vLight',w('explain'),ic('bulb'))+sButton('vTopic',w('topics')+' · '+title(q.t),iconList)+sButton('vLang',tr('Lingua|Language|Language'),iconLang)+'</div>'
+  const tray='<div id="vTray" hidden>'+sButton('vLight',w('explain'),ic('bulb'))+sButton('vTopic',w('topics')+' · '+title(q.t),iconList)+(translationsDisabled()?'':sButton('vLang',tr('Lingua|Language|Language'),iconLang))+'</div>'
   const actions=sButton('vHelp',help,ic('grid'),'','id="vHelp" aria-expanded="false" aria-controls="vTray" '+(delayed()?'hidden':''))+sButton('speak',w('read'),ic('sound'),'vSpeaker','id="read"')
   const timer=cue()&&s.deadline?'<b id="clock">'+clock(s)+'</b>':''
-  const next=cue()&&i===n-1?'submit':'next'
+  const next=(cue()||delayed())&&i===n-1?'submit':'next'
   const titleBar=s.exam?w('exam'):current==='mix'?w('mix'):w('practice')
   const liveBtn=live||cue()||s.finished?'':sButton('vShare',tr('Studia insieme|Study together|Study together'),ic('share'),'vInvite')
   const prevRoom=$('#vRoom')
   root.innerHTML=`<section translate="no" class="vStudio ${live?'vConnected':''} ${state.night?'vNight':''} ${s.exam?'vExam':''} ${delayed()?'vDelayed':''}">
    <div class="vBrand"><a href="../index.html"><img src="assets/logo.jpg" alt="">PRODRIVE M&amp;J ACADEMY</a>${ribbons()}</div><div class="vLine">${sButton(live?'vReturn':'home',live?follow?tr('Esci|Leave|Comot'):tr('Torna alla videochiamata|Return to video call|Go back to video call'):w('topics'),ic('back'))}<b>${esc(licence())}</b><span>${esc(title(q.t))}</span>
-    <div class="vToolsRow">${timer}${cue()?btn('submit',w('submit'),'vSubmit'):''}${liveBtn}${starBtn(q.id)}${sButton('vDark',tr('Contrasto|Contrast|Contrast'),'◐')}${sButton('vPen',w('pen'),ic('pen'),'','aria-pressed="'+pen+'"')}</div>
+    <div class="vToolsRow">${timer}${cue()||delayed()?btn('submit',w('submit'),'vSubmit'):''}${liveBtn}${starBtn(q.id)}${sButton('vDark',tr('Contrasto|Contrast|Contrast'),'◐')}${sButton('vPen',w('pen'),ic('pen'),'','aria-pressed="'+pen+'"')}</div>
    </div>
    <div id="vTools" ${pen?'':'hidden'}>${classroomInk.toolbar()}</div>
    <div class="vSpace"><div class="vWork">
