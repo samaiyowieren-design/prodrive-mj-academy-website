@@ -1,0 +1,679 @@
+{
+  "source_archive": "PRODRIVE_PATENTE_B_RECOVERY_170_PARTIAL_74IMG_INCREMENTAL_PATCH.zip",
+  "archive_sha256": "c842243117138c010cf9d5f0c3690809a26b9bf300a51f4fc1749c6cfc9b6b21",
+  "source_records": 7020,
+  "complete_translated_illustrated_records_in_archive_manifest": 5594,
+  "physically_verified_current_images": 74,
+  "source_parts": 2,
+  "translation_parts": 5,
+  "source_figure_entries": 3919,
+  "image_map": {
+    "24648": {
+      "name": "app-recovered-b-24648.webp",
+      "pack": 95500,
+      "original_asset": "images/24648.jpg",
+      "original_sha256": "fa04419cde213d36768fe7c1b9aa48f02f3ea2ee0954856c64cca0feb697157b",
+      "web_sha256": "313dab4d39da83bffa23f3d9d409e015f8fa516a1cf41b3c803d9f0a74524c67",
+      "question": "Il punteggio sulla patente diminuisce quando si commette una qualunque infrazione al codice della strada",
+      "answer": false
+    },
+    "24649": {
+      "name": "app-recovered-b-24649.webp",
+      "pack": 95500,
+      "original_asset": "images/24649.jpg",
+      "original_sha256": "872d0ff065afb80d1e7069907a64086aa55e32c4ca2def40c895ed0ae8d29115",
+      "web_sha256": "663fa384997cdb299dfa57b63bd3f2384d0b95f5565a7ca4a26ff57fb1cef492",
+      "question": "Il punteggio sulla patente diminuisce esclusivamente quando si commette un'infrazione al codice della strada che comporta la sospensione o il ritiro della patente",
+      "answer": false
+    },
+    "24650": {
+      "name": "app-recovered-b-24650.webp",
+      "pack": 95500,
+      "original_asset": "images/24650.jpg",
+      "original_sha256": "b20b704fa302f79df5ecdcf8f417a37f2e33b24ab2af877e958c0b986a5d5acc",
+      "web_sha256": "a8233c541d7f1b92dc503e0313fcb9a4b2cc1e6425ac828b0a8d456872a91bf1",
+      "question": "Le violazioni che comportano decurtazione di punti, commesse entro i primi tre anni dal rilascio della prima patente, sono sanzionate con il triplo dei punti previsti",
+      "answer": false
+    },
+    "24651": {
+      "name": "app-recovered-b-24651.webp",
+      "pack": 95500,
+      "original_asset": "images/24651.jpg",
+      "original_sha256": "4145bee4a4c710813716f165f5b03c49e3aa4767b0bf0172432a36b5cb9b4d49",
+      "web_sha256": "e5cc79dda1fbe8779ad8a4958bbc66a5786dac60ec289d92e6e6cd6ba484469c",
+      "question": "La frequenza di apposito corso e il superamento di uno specifico esame consentono al titolare di patente A o B di recuperare 9 punti, arrivando al massimo a 30 punti",
+      "answer": false
+    },
+    "24652": {
+      "name": "app-recovered-b-24652.webp",
+      "pack": 95500,
+      "original_asset": "images/24652.jpg",
+      "original_sha256": "9c77c2fc806b40bd1a7b01460bc2449257942b9b8f473a2308d53caffb3b2394",
+      "web_sha256": "429c46677d478d659ed7993609843b4187f6dce9cc7d050b81247b7b2e097be5",
+      "question": "Se si commettono contemporaneamente più violazioni che comportano perdita di punti sulla patente, possono essere decurtati al massimo 10 punti, salvo che si tratti di infrazioni che comportano la revoca della patente",
+      "answer": false
+    },
+    "24653": {
+      "name": "app-recovered-b-24653.webp",
+      "pack": 95500,
+      "original_asset": "images/24653.jpg",
+      "original_sha256": "e13ff8892e766f19ecbeb3e632811db07b56435622feb5fccdf8b6e9623bad5d",
+      "web_sha256": "1933a10ef81d3a5f7ebb91e2e6ebf84cf40ade5e53aa10bc01abe6bfb8727ec0",
+      "question": "Se per due anni non commette infrazioni che comportano perdita di punti, il conducente che abbia meno di 20 punti entra in possesso di 30 punti",
+      "answer": false
+    },
+    "24655": {
+      "name": "app-recovered-b-24655.webp",
+      "pack": 95500,
+      "original_asset": "images/24655.jpg",
+      "original_sha256": "0accb6e4ddf5443910204cac92b3752834e8510212d666f075711f858fbe6c2d",
+      "web_sha256": "e4b2265c476855e411ac20a43c8137bf6cb0109128ea2b9f9993ffc83b980d2f",
+      "question": "Il superamento dei limiti di velocità di oltre 10 km/h durante la guida comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24656": {
+      "name": "app-recovered-b-24656.webp",
+      "pack": 95501,
+      "original_asset": "images/24656.jpg",
+      "original_sha256": "15ac56be7bba930e897db5ee517a2dca242ae617385d95b29880e462549c8184",
+      "web_sha256": "fa03b541c87bd943a1115908db540b3b8a8a85f1d1d8322b08ed56a8188e6e5c",
+      "question": "Il mancato rispetto di alcune norme relative alla manovra di sorpasso comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24657": {
+      "name": "app-recovered-b-24657.webp",
+      "pack": 95501,
+      "original_asset": "images/24657.jpg",
+      "original_sha256": "0f9e33da30842f23dae532b9bd882cf91fbeb2efa28d19fd93c2becd502efe1c",
+      "web_sha256": "cebe1daf84546dad3e3e33efb5efce50bc09755c7cf35a48c6a1a304c40b2018",
+      "question": "L'uso di telefono cellulare senza auricolare o viva voce durante la guida comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24658": {
+      "name": "app-recovered-b-24658.webp",
+      "pack": 95501,
+      "original_asset": "images/24658.jpg",
+      "original_sha256": "76f522a8e3e30e0fff30ea73f3de64cf25aa3544d6d89c3848fbbc15c8df889e",
+      "web_sha256": "ae26bda09192e01261ae175fd6ff2cf347a3eec8f1d86b8c1bef1dff174c9fe3",
+      "question": "Circolare senza casco durante la guida quando previsto, o con casco mal allacciato, comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24659": {
+      "name": "app-recovered-b-24659.webp",
+      "pack": 95501,
+      "original_asset": "images/24659.jpg",
+      "original_sha256": "3139da72f65ebfb06de5cb001cb4c324e72ed18785d97165ad3dc4c9f4195826",
+      "web_sha256": "1649756e3711fa841ffa906f1625a708976cdb1dd6c4ddb76f2e5db06dc9dc12",
+      "question": "Il mancato rispetto della distanza di sicurezza da cui sia derivato un incidente, comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24660": {
+      "name": "app-recovered-b-24660.webp",
+      "pack": 95501,
+      "original_asset": "images/24660.jpg",
+      "original_sha256": "ddca16c8b7a69738757dc2b345dc4cd4958e31148754d8f346df4c4eb561e818",
+      "web_sha256": "a591c52b124445208233eb9886cafb70bac56b6bb98def4ddf5e73625a9a79b0",
+      "question": "Il mancato utilizzo o l'uso improprio delle luci durante la guida, comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24661": {
+      "name": "app-recovered-b-24661.webp",
+      "pack": 95501,
+      "original_asset": "images/24661.jpg",
+      "original_sha256": "420623e933c8827782cf9e7240feb661d3c108d062012c9972335a962219d768",
+      "web_sha256": "8aeb278eb0f8163059b2069888bd945519e0d4b5a4b14f5d0661f588c6f2269a",
+      "question": "Il trasporto in sovraccarico o in sovrannumero durante la guida, comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24662": {
+      "name": "app-recovered-b-24662.webp",
+      "pack": 95502,
+      "original_asset": "images/24662.jpg",
+      "original_sha256": "848c2d7eec078768ca99c80e04308668aa16d84357734fbec90430748eeff9a5",
+      "web_sha256": "3def9299850cde3617c0de57879bd6fa6c042819e2dfe8d4ce6eb63d52f0e0ca",
+      "question": "L'omesso uso di lenti durante la guida, se prescritte, comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24663": {
+      "name": "app-recovered-b-24663.webp",
+      "pack": 95502,
+      "original_asset": "images/24663.jpg",
+      "original_sha256": "e87a941ca6f70722c0c73f6ae6a1c9699c8a11d4f33c3cbd67f0f68e0cca8b8d",
+      "web_sha256": "334b931a94d07f7070179921008c550ff00c703c86e3d78fd95a959bf96c8e7f",
+      "question": "Circolare sulla corsia di emergenza in autostrada, al di fuori dei casi previsti, comporta una perdita di punti sulla patente",
+      "answer": true
+    },
+    "24665": {
+      "name": "app-recovered-b-24665.webp",
+      "pack": 95502,
+      "original_asset": "images/24665.jpg",
+      "original_sha256": "570f2f04bceb7ab93bddf67bec4370b92c8dbcde4e520febcbb5cf62bf7708bb",
+      "web_sha256": "9ab07aa39adeff28a6078d9e454d4627f6e68ff47e5cc5159168025d02290cb8",
+      "question": "Gareggiare in velocità su piste private, avendo meno di 24 anni e la sola patente B, comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24666": {
+      "name": "app-recovered-b-24666.webp",
+      "pack": 95502,
+      "original_asset": "images/24666.jpg",
+      "original_sha256": "7140c8fb667bea6b669d436c526204fef14919d4cdfba677b42e91346dcebd22",
+      "web_sha256": "96c17eb485ecf0800bd61bef19b0d70f8ed1ee4af26c51a9485a12d576300743",
+      "question": "Lasciare in sosta l'auto davanti a un passo carrabile comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24668": {
+      "name": "app-recovered-b-24668.webp",
+      "pack": 95502,
+      "original_asset": "images/24668.jpg",
+      "original_sha256": "54b74d2d34e6e58aae083a46100bea2316a3693f106d4d32212d207a4cd86bc9",
+      "web_sha256": "3a32c9ff40de27acb260bbb85aee3f95f4d039bdb64ff65fb2acdf54d39b0962",
+      "question": "Circolare senza avere con sé la carta di circolazione del veicolo di cui si è alla guida comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24669": {
+      "name": "app-recovered-b-24669.webp",
+      "pack": 95502,
+      "original_asset": "images/24669.jpg",
+      "original_sha256": "bffb1c7c1dfece5a8b557e635908d35eb60e29c36f31cce72d5f00da1e24a153",
+      "web_sha256": "822924315cca298ba715233df87e9f3870ece60e4f636d8092b9a63c57ea30c7",
+      "question": "Guidare senza avere con sé il certificato di proprietà del veicolo di cui si è alla guida comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24670": {
+      "name": "app-recovered-b-24670.webp",
+      "pack": 95503,
+      "original_asset": "images/24670.jpg",
+      "original_sha256": "1785835617a73bc8e13fe74552ae9f2c87165b88f7bf19d8611f3e04a8b1d343",
+      "web_sha256": "a996b9d0b96b8e81f79b47bc493196b40e7e3119d843497d995a38501bb632fe",
+      "question": "Guidare un veicolo di altro proprietario senza autorizzazione della Motorizzazione Civile comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24671": {
+      "name": "app-recovered-b-24671.webp",
+      "pack": 95503,
+      "original_asset": "images/24671.jpg",
+      "original_sha256": "86c88b9b3abdc2d4a8f65b6af02c822e81809ffcae7365ef947f4ac2e0e4fce4",
+      "web_sha256": "fa9e31914ba3757e2538a399193e6499d69a5e82596b474d8c9c2e3da5a43a52",
+      "question": "La perdita di punti sulla patente per infrazione al codice della strada è raddoppiata se effettuata alla guida di motociclo di potenza superiore a 35 kW",
+      "answer": false
+    },
+    "24672": {
+      "name": "app-recovered-b-24672.webp",
+      "pack": 95503,
+      "original_asset": "images/24672.jpg",
+      "original_sha256": "33563c4589b3667c914100bdba3d778cae662119002c993f15fb8d25f4f088df",
+      "web_sha256": "e3c066ecf87f6238250cdde29c1efa191b034c295f9542b5f888f1f80afac451",
+      "question": "La perdita di punti sulla patente per infrazione al codice della strada è raddoppiata se effettuata alla guida di autovettura di potenza superiore a 115 kW",
+      "answer": false
+    },
+    "24673": {
+      "name": "app-recovered-b-24673.webp",
+      "pack": 95503,
+      "original_asset": "images/24673.jpg",
+      "original_sha256": "cad7d2e619049444523472391db6b51bcbd92a9ca97d0f0f8491e668fa8a54da",
+      "web_sha256": "4a51c4f3b279bf7f9956b96bbe01d931bce674703307dfba5b9bbb59d6071fd5",
+      "question": "Circolare con un'autovettura dotata di otto posti compreso il conducente con patente di categoria C comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24674": {
+      "name": "app-recovered-b-24674.webp",
+      "pack": 95503,
+      "original_asset": "images/24674.jpg",
+      "original_sha256": "69091087fdf0aebe39f25d7c3fc35a5b86b386fa89c62f4bb4910632a5e9d5f2",
+      "web_sha256": "b50be714dc3ba05fd32d32db71c0c7039b3f789d26036def806711609a70035b",
+      "question": "Circolare con un'autovettura su autostrada o su strada extraurbana principale avendo conseguito la patente di categoria B da meno di sei mesi comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24675": {
+      "name": "app-recovered-b-24675.webp",
+      "pack": 95504,
+      "original_asset": "images/24675.jpg",
+      "original_sha256": "c1499a451042a38bd1247978698b0b8ee47830b64ff86b140de730c95342c97a",
+      "web_sha256": "fbcce17ec718966c0fa3fb383a431d0c2b421d0d43b267ff5f0159c8946e227d",
+      "question": "Circolare, in un giorno festivo, con un autocarro carico, di massa complessiva a pieno carico inferiore a 3,5 tonnellate, comporta una perdita di punti sulla patente",
+      "answer": false
+    },
+    "24677": {
+      "name": "app-recovered-b-24677.webp",
+      "pack": 95504,
+      "original_asset": "images/24677.jpg",
+      "original_sha256": "9685a845bc9a06cdb07e773c4224b46040d69a4f3b2b45b7863f1f6960349c8f",
+      "web_sha256": "fce9acc694b85feb971bebeec72fd0df37028c66f3fd68bff5eb48f02936b844",
+      "question": "La patente di guida è confermata se il titolare della stessa è ancora in possesso dei requisiti fisici e psichici prescritti",
+      "answer": true
+    },
+    "24678": {
+      "name": "app-recovered-b-24678.webp",
+      "pack": 95504,
+      "original_asset": "images/24678.jpg",
+      "original_sha256": "4c499a333cf85d97deacbad17545d9e0eb0546317c959b696122f39472bae59e",
+      "web_sha256": "a88baa046a4d060dcfc3c0640cb907f02686a9144c456c1949aa8467f0df3991",
+      "question": "La patente di guida è confermata a seguito di esito favorevole dell'apposito accertamento sanitario eseguito da medico autorizzato",
+      "answer": true
+    },
+    "24679": {
+      "name": "app-recovered-b-24679.webp",
+      "pack": 95504,
+      "original_asset": "images/24679.jpg",
+      "original_sha256": "c3f8f72c5962b1f5894356e6b0812a82f30a413a95421011a6b623d0eb573d74",
+      "web_sha256": "91822ad6eeb04c89a98ec711f7f349757bee1ebc1583abf40aebda114c661ab7",
+      "question": "La patente di guida è confermata dal Ministero delle infrastrutture e dei trasporti a seguito di accertamento di idoneità psicofisica svolto da un medico autorizzato",
+      "answer": true
+    },
+    "24680": {
+      "name": "app-recovered-b-24680.webp",
+      "pack": 95504,
+      "original_asset": "images/24680.jpg",
+      "original_sha256": "abaf15b76f10b2ea137ca6efebbd8c3bf202931a7c204d32007efcd94cd95fa6",
+      "web_sha256": "1b7c890c6200be32734dad61725528a859f257542e2f41b1f09ba0fa7ff23e88",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, ha validità di dieci anni se rilasciata o confermata a chi non ha superato i 50 anni di età",
+      "answer": true
+    },
+    "24681": {
+      "name": "app-recovered-b-24681.webp",
+      "pack": 95504,
+      "original_asset": "images/24681.jpg",
+      "original_sha256": "91318e62270e4fceca2a2511497ce513f12eb31bfeed6659d964d511a277ed08",
+      "web_sha256": "9c46445a66b19aafd91351dc59de70d15692781c17ea20f4c0b9e7845ae4a4c0",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, ha validità di cinque anni se rilasciata o confermata a chi ha una età compresa fra i 50 e i 70 anni",
+      "answer": true
+    },
+    "24682": {
+      "name": "app-recovered-b-24682.webp",
+      "pack": 95504,
+      "original_asset": "images/24682.jpg",
+      "original_sha256": "1bde6f3cdf0a40bab389a6f0da9668b7b6e2975b9da9b971619ecd8c38b52862",
+      "web_sha256": "3926ec03032929cd2c03dad1303661e5786402e3cf34c73d9bb11f4946615bcd",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, ha validità di tre anni se rilasciata o confermata a chi ha una età compresa fra i 70 e gli 80 anni",
+      "answer": true
+    },
+    "24683": {
+      "name": "app-recovered-b-24683.webp",
+      "pack": 95505,
+      "original_asset": "images/24683.jpg",
+      "original_sha256": "8a192c7bf862616823451cdbddcad2da91ee15a5fe2eb0cad8153b377e95ba62",
+      "web_sha256": "10cd8088b114e8b9c844a1f720de4500beaabe2fd572c8e644f86e3b25b29401",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, ha validità di due anni se rilasciata o confermata a chi ha superato gli 80 anni di età",
+      "answer": true
+    },
+    "24684": {
+      "name": "app-recovered-b-24684.webp",
+      "pack": 95505,
+      "original_asset": "images/24684.jpg",
+      "original_sha256": "f5c58c15592b21cf9fe6094a036f9d7f2549c8728072d487c6b8936c3f6a07a5",
+      "web_sha256": "88bd3df5d43084516a2dba4cad024dadfaca8c771dd439cc341c72c3a0878f84",
+      "question": "La patente di guida di categoria BE, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, ha validità di dieci anni se rilasciata o confermata a chi non ha superato i 50 anni di età",
+      "answer": true
+    },
+    "24685": {
+      "name": "app-recovered-b-24685.webp",
+      "pack": 95505,
+      "original_asset": "images/24685.jpg",
+      "original_sha256": "8fedb07203ee5d7f79f2187a86052f8fd2896ebaff34bd6f5d9a846357d5afa2",
+      "web_sha256": "2e627cf3846664f02df6e20db004d411c49d1a49b392a80fbe17c789c0cdffb6",
+      "question": "La patente di guida di categoria A, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, ha validità di dieci anni se rilasciata o confermata a chi non ha superato i 50 anni di età",
+      "answer": true
+    },
+    "24686": {
+      "name": "app-recovered-b-24686.webp",
+      "pack": 95505,
+      "original_asset": "images/24686.jpg",
+      "original_sha256": "604ec13527cf61bb56fd37990400c6d655a23bacb840d9796ff7fb6c0c56af05",
+      "web_sha256": "0f8f6ce7c96098f892715f1af923500264118b8d6209e41480a51cce62e5538d",
+      "question": "La patente di guida di categoria B SPECIALE (BS), salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, ha validità di cinque anni se rilasciata o confermata a chi non ha superato i 70 anni di età",
+      "answer": true
+    },
+    "24687": {
+      "name": "app-recovered-b-24687.webp",
+      "pack": 95505,
+      "original_asset": "images/24687.jpg",
+      "original_sha256": "5d1511e51cd93b0ade84fab497fed2a4f92087ff4bbd1071fd07224d401ba47b",
+      "web_sha256": "2b14d5f69900cd4ce3cff9042bd913171bb6c3f7ee495dd6380621fb307ca8e6",
+      "question": "La patente di guida di categoria B è confermata dal Prefetto a seguito di visita di accertamento dei requisiti morali",
+      "answer": false
+    },
+    "24688": {
+      "name": "app-recovered-b-24688.webp",
+      "pack": 95505,
+      "original_asset": "images/24688.jpg",
+      "original_sha256": "7dd9bf41a48d24b6c604eca3e410d133666b4abf86fe251a823693e68e78cf84",
+      "web_sha256": "e9aae9bf6481ca7c7b6c5ebcf6ba13ed25727eee8a9188ba17e1a601bd0ec6d9",
+      "question": "Con la patente di guida scaduta di validità è possibile comunque continuare a guidare per un tempo massimo di tre giorni",
+      "answer": false
+    },
+    "24690": {
+      "name": "app-recovered-b-24690.webp",
+      "pack": 95505,
+      "original_asset": "images/24690.jpg",
+      "original_sha256": "5cd7bae6170930edc25e3b436d5f7748aed50431a02720fb9ac4e66dbf31cf1d",
+      "web_sha256": "4e7e0e0a1c295d5799e41bb32950103592272a067132096eae55f22362789e6d",
+      "question": "Il titolare abilitato a condurre veicoli conducibili con patente della categoria A e della categoria B, per confermarne la validità, deve sostenere due specifiche visite mediche, ognuna abilitante alla singola categoria",
+      "answer": false
+    },
+    "24691": {
+      "name": "app-recovered-b-24691.webp",
+      "pack": 95506,
+      "original_asset": "images/24691.jpg",
+      "original_sha256": "a907043c3d0b41e0300eb0677312ca27a0eae341b5118603629537c07d45485d",
+      "web_sha256": "8c636bc5bbad99fdb60d53cc6203180a94c6249ed32e01f9afcea4530453f809",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, vale otto anni se rilasciata o confermata a chi ha una età compresa fra i 50 e i 70 anni",
+      "answer": false
+    },
+    "24692": {
+      "name": "app-recovered-b-24692.webp",
+      "pack": 95506,
+      "original_asset": "images/24692.jpg",
+      "original_sha256": "e5c7a4c2148af2398f86a426eb438b5a1b0906cf32f0384d1aaefb08da16118d",
+      "web_sha256": "07e2c6fc1e77dd368aefcbdb3b9842390656656e7e18dd75bdc08d4a7f22dccc",
+      "question": "La patente di guida di categoria BE, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, vale cinque anni se rilasciata o confermata a chi non ha superato i 50 anni di età",
+      "answer": false
+    },
+    "24693": {
+      "name": "app-recovered-b-24693.webp",
+      "pack": 95506,
+      "original_asset": "images/24693.jpg",
+      "original_sha256": "0db789a5874e48d0cc563f4507771c366cc8e1326eff361bc22f42a00e650786",
+      "web_sha256": "c22f0e98bb37cec5dab1f9be218cb5bcd7c1b82d6a21e5f8d825667587cc4810",
+      "question": "La patente di guida di categoria B, non può essere rinnovata a chi ha superato gli 80 anni di età",
+      "answer": false
+    },
+    "24694": {
+      "name": "app-recovered-b-24694.webp",
+      "pack": 95506,
+      "original_asset": "images/24694.jpg",
+      "original_sha256": "718d91e8079f1300a13121e3f00bb65bf583c5b83f46a27b67e293bdd9b621ba",
+      "web_sha256": "7ca79ab6329f68ecce0d94d6c88bec336cba15720eeacd2689d63b16ece6ccd5",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, vale cinque anni se rilasciata o confermata a chi non ha superato i 50 anni di età",
+      "answer": false
+    },
+    "24695": {
+      "name": "app-recovered-b-24695.webp",
+      "pack": 95506,
+      "original_asset": "images/24695.jpg",
+      "original_sha256": "89ea409e4338a8fef0ddb715349d0a4af0165eefc2d5c8f123f667435f81716d",
+      "web_sha256": "2cfbccec5d9b2c98be8e0e3f9ca8e01d81b7009db9bee139c3d4f27ab9cd4743",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso o salvo allineamento alla data del compleanno del titolare, vale dieci anni in ogni caso di rilascio o di conferma",
+      "answer": false
+    },
+    "24696": {
+      "name": "app-recovered-b-24696.webp",
+      "pack": 95506,
+      "original_asset": "images/24696.jpg",
+      "original_sha256": "cc254fc75267789a8c27f875528b9eb4b6ae728532f7fc7a71cefdad9da62859",
+      "web_sha256": "829f0e6bce09c9bf8a6c30d71b5211a5b5c7f69c00076ecfb44ddbf6b1cbebf6",
+      "question": "La patente di guida di categoria B, salvo diversa limitazione riportata sul documento stesso, non ha scadenza di validità fino al compimento dei 50 anni di età",
+      "answer": false
+    },
+    "24697": {
+      "name": "app-recovered-b-24697.webp",
+      "pack": 95507,
+      "original_asset": "images/24697.jpg",
+      "original_sha256": "6f19c3c7bb31097d7f91d6d0036513109f6e695f5c15eb8c51ea94fe8c315411",
+      "web_sha256": "2ac62428cc3a58e6b4dcb6e54c0f8e5ca1ed16f5695abbd68c0d4ca5313143b2",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere ristrettezza della strada",
+      "answer": true
+    },
+    "24698": {
+      "name": "app-recovered-b-24698.webp",
+      "pack": 95507,
+      "original_asset": "images/24698.jpg",
+      "original_sha256": "369d83fb541396993a7c48aa8babe4ef84a5854f7f778312aa993738358a4567",
+      "web_sha256": "6ec418c6a3eac273befc4a5e124abe5dba73318a5c5f5f5325e54aaee1009f3c",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere mancata segnalazione degli incroci",
+      "answer": true
+    },
+    "24699": {
+      "name": "app-recovered-b-24699.webp",
+      "pack": 95507,
+      "original_asset": "images/24699.jpg",
+      "original_sha256": "29bcec561ea666a9d42f6585bdc7a27447aedf71fbb4748f2a509e2ed25f0525",
+      "web_sha256": "3919f1685640fa44bb58758e6fce2df6952f0574a169135ced5171dec3fe1c7c",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere mancanza di segnaletica orizzontale",
+      "answer": true
+    },
+    "24700": {
+      "name": "app-recovered-b-24700.webp",
+      "pack": 95508,
+      "original_asset": "images/24700.jpg",
+      "original_sha256": "f8bf64d47abd4ad723c3b6c46088f19158e6763b189e005b71babf0694f6b156",
+      "web_sha256": "5e7c5478feac9652289f299026550d47bea10762aa2ed572ef7d4fe21e6484b2",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere fondo stradale deformato",
+      "answer": true
+    },
+    "24701": {
+      "name": "app-recovered-b-24701.webp",
+      "pack": 95508,
+      "original_asset": "images/24701.jpg",
+      "original_sha256": "f22bf23727a534f32b5b9b26a88c54a930f8000b008217947d37b61e00ea588f",
+      "web_sha256": "bca4e0fda4862fb74e83885d233ea99623933e336a514af801c17780f68a2db6",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere fondo stradale scivoloso",
+      "answer": true
+    },
+    "24702": {
+      "name": "app-recovered-b-24702.webp",
+      "pack": 95508,
+      "original_asset": "images/24702.jpg",
+      "original_sha256": "46f16aa7a98678dcb6fe43e1f1ebb8099838bab4ea3f064d003d3b552a41f509",
+      "web_sha256": "25a0d4de76ee49124ec1ed7e334d882c1ed7d25a5377bbae578ee0a79798b226",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere presenza di strettoie non segnalate",
+      "answer": true
+    },
+    "24703": {
+      "name": "app-recovered-b-24703.webp",
+      "pack": 95508,
+      "original_asset": "images/24703.jpg",
+      "original_sha256": "1aa2c74c7eafe2e7d01fb3f6b58bd58ee7a4a251cc554c1097461d497ccb827d",
+      "web_sha256": "6a2401b13211cb7b1040bcc34f014d8fc746b0aed3f75e0ed947862acdde0c9d",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere strada suddivisa in carreggiate",
+      "answer": false
+    },
+    "24704": {
+      "name": "app-recovered-b-24704.webp",
+      "pack": 95509,
+      "original_asset": "images/24704.jpg",
+      "original_sha256": "3199dd553402c5181791e37484342acc50ae39823023a50a228190e42b2da531",
+      "web_sha256": "6bb5cb5f5232800ee59b3a479b0a3879d8f5eb73ce8f486453dc9deea17448f9",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere strada suddivisa in corsie",
+      "answer": false
+    },
+    "24705": {
+      "name": "app-recovered-b-24705.webp",
+      "pack": 95509,
+      "original_asset": "images/24705.jpg",
+      "original_sha256": "5491850b0b935f4b29622c9522055343edcc81daedf5f3588aee5c9806dd37a6",
+      "web_sha256": "822f6c3f369efda8860797b0e0e5ecb9642236ec603180add2b6c267b4b72b42",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere carreggiata a senso unico di circolazione",
+      "answer": false
+    },
+    "24706": {
+      "name": "app-recovered-b-24706.webp",
+      "pack": 95509,
+      "original_asset": "images/24706.jpg",
+      "original_sha256": "6f49385f8051b4b4e5641b7a04850292534a6ce7e9df8420b9bc5b145dfca8c2",
+      "web_sha256": "b61d25b31d1f2de8a7a0ce166f8c155badb9fe1fa2d79d2e2341c958440ed63e",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere strada a percorso pianeggiante",
+      "answer": false
+    },
+    "24707": {
+      "name": "app-recovered-b-24707.webp",
+      "pack": 95509,
+      "original_asset": "images/24707.jpg",
+      "original_sha256": "50918c0d43ae3221704dc9204e5683356f2cb9b84c1ac4c34020bfd0095ab891",
+      "web_sha256": "a746d8bebdbf24446a7a7b1f57fcc04069f29dbe0aff2e69b0f906ad953069e0",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere presenza di barriere laterali ad assorbimento d'urto (guardrails)",
+      "answer": false
+    },
+    "24708": {
+      "name": "app-recovered-b-24708.webp",
+      "pack": 95510,
+      "original_asset": "images/24708.jpg",
+      "original_sha256": "947fb08abdacce569b84ee452139cc28483ff0eaa510bbdb8e41ed3b9c36a41a",
+      "web_sha256": "6238dc3adc7eae507e385d00cb2afe68f3e7873e4977094094fefdf1fb670b05",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere regolamentazione semaforica",
+      "answer": false
+    },
+    "24709": {
+      "name": "app-recovered-b-24709.webp",
+      "pack": 95510,
+      "original_asset": "images/24709.jpg",
+      "original_sha256": "9c8ba6737c70f76e21e4ee0fc591a0920150828d316664749462144caaa52017",
+      "web_sha256": "0b7c78ff98b86ec1451d4e5345f9ec1498479f2b183f92be4cf7690a9e23f9e2",
+      "question": "Causa probabile di incidenti dovuti alla struttura della strada può essere mancanza di curve pericolose",
+      "answer": false
+    },
+    "24710": {
+      "name": "app-recovered-b-24710.webp",
+      "pack": 95510,
+      "original_asset": "images/24710.jpg",
+      "original_sha256": "00ca4ea6bbb5dc30e3ae07df1967b9c161a0eaf2787932027b3d681525023199",
+      "web_sha256": "82b02a8bd3329a73a03eb6fe14ba37032938e1810f875db4066f971b15be18ef",
+      "question": "In caso di pioggia occorre ridurre la velocità",
+      "answer": true
+    },
+    "24711": {
+      "name": "app-recovered-b-24711.webp",
+      "pack": 95510,
+      "original_asset": "images/24711.jpg",
+      "original_sha256": "b92f85401de361c9e5c9d6535f1f27fc278873f492c7051b6ca26a0f1e8e1112",
+      "web_sha256": "8f5b7cabb21f5f988873cae17b94965e17c3594390e476b2a686860e9f428035",
+      "question": "In caso di pioggia occorre tenere in funzione i tergicristalli",
+      "answer": true
+    },
+    "24712": {
+      "name": "app-recovered-b-24712.webp",
+      "pack": 95511,
+      "original_asset": "images/24712.jpg",
+      "original_sha256": "d83e8395b7e8b73e30a6da384562428ca7d5aaf328f817e57060fac9b59f6355",
+      "web_sha256": "a094db2ce762d22aeaf71138624a50dc20ac86d60c04de0b0625c48ee9679791",
+      "question": "In caso di pioggia occorre aumentare la distanza di sicurezza",
+      "answer": true
+    },
+    "24713": {
+      "name": "app-recovered-b-24713.webp",
+      "pack": 95511,
+      "original_asset": "images/24713.jpg",
+      "original_sha256": "e4f80fedd6fe65ad30a420bca4b24442ccf9fe0cc79bb85c5caaa8ee8aa500b8",
+      "web_sha256": "3aa53e61fb3f5a506bae4da7925af77ce3682bb4e541906fc6a463bd6eee01d7",
+      "question": "In caso di pioggia occorre evitare l'appannamento dei vetri",
+      "answer": true
+    },
+    "24714": {
+      "name": "app-recovered-b-24714.webp",
+      "pack": 95511,
+      "original_asset": "images/24714.jpg",
+      "original_sha256": "2c8b2e3997e830c06f1dad9f3b8b0462947a684de569d28a2beae7ac377b39eb",
+      "web_sha256": "02692e6d2129c92c452040d4ef3a9b36ac56c2283c7148f544f994dd18719c7b",
+      "question": "In caso di pioggia occorre manovrare con prudenza lo sterzo",
+      "answer": true
+    },
+    "24715": {
+      "name": "app-recovered-b-24715.webp",
+      "pack": 95511,
+      "original_asset": "images/24715.jpg",
+      "original_sha256": "ef6a5de5d56adeb16f51217538cd44f785e47f6c60b6008c1f6a02ed07bec4b8",
+      "web_sha256": "f614ea01f34ba963a9df33e9e6479dae1a994c5055d50984cfda44666f6c71b8",
+      "question": "In caso di pioggia occorre passare velocemente sulle pozzanghere per evitare di rimanere impantanati",
+      "answer": false
+    },
+    "24716": {
+      "name": "app-recovered-b-24716.webp",
+      "pack": 95512,
+      "original_asset": "images/24716.jpg",
+      "original_sha256": "4c24bd39148657b22729ece9b6ce00e13f2aa2aa4a2feaf12f21872c77ca0221",
+      "web_sha256": "f51234b86eebf5f2ebb5fefa0e5519accc0810bc587557e80082d6d199457d2a",
+      "question": "In caso di pioggia occorre coprire il radiatore con l'apposita mascherina",
+      "answer": false
+    },
+    "24717": {
+      "name": "app-recovered-b-24717.webp",
+      "pack": 95512,
+      "original_asset": "images/24717.jpg",
+      "original_sha256": "88908cafd19c7265f9445cfdcbff5858f455cbaf6b654ab4c1399bd3c7a9f4ad",
+      "web_sha256": "e80ee289f6849a28611dd2b748fdfea1db475de8d1ead70ae610b98aeea23fff",
+      "question": "In caso di pioggia occorre frenare energicamente",
+      "answer": false
+    },
+    "24718": {
+      "name": "app-recovered-b-24718.webp",
+      "pack": 95512,
+      "original_asset": "images/24718.jpg",
+      "original_sha256": "8c32ac048412a35b4ac5099cf55cbe2fa01f93e9bd295c933d9419e1c4f53452",
+      "web_sha256": "bb1d74643948769b38a3b4893a91e8271c49667b3d8663811ea823020120e4a0",
+      "question": "In caso di pioggia occorre utilizzare, durante la marcia, la segnalazione luminosa di pericolo (quattro frecce lampeggianti simultaneamente)",
+      "answer": false
+    },
+    "24719": {
+      "name": "app-recovered-b-24719.webp",
+      "pack": 95512,
+      "original_asset": "images/24719.jpg",
+      "original_sha256": "e9e92d34117ad5366539c06b8409f163507fb4a5ebdd0179eb5a63592004f09f",
+      "web_sha256": "c961a5797ea909e541eab3b7cb34c5ab0132e28c199e77603151ad1cd647aa1a",
+      "question": "In caso di pioggia occorre procedere, di norma, con il pedale della frizione abbassato",
+      "answer": false
+    },
+    "24720": {
+      "name": "app-recovered-b-24720.webp",
+      "pack": 95512,
+      "original_asset": "images/24720.jpg",
+      "original_sha256": "85e0de854a082d70dc7b4091102852cf1431cf4718f95328330bc2e36ffc3028",
+      "web_sha256": "67ab14d63b5bba6e5ec06bfc6e9557890cc76b28c1ac23f3cf93ea688dd16bfd",
+      "question": "Il fenomeno dell'aquaplaning fa scivolare le ruote sullo strato di acqua",
+      "answer": true
+    },
+    "24721": {
+      "name": "app-recovered-b-24721.webp",
+      "pack": 95512,
+      "original_asset": "images/24721.jpg",
+      "original_sha256": "50741de71ac2be1f9a3ddbee6460508a9655f271d5b3d4262a74c075c83d2c86",
+      "web_sha256": "7d8f733814e5659e472cb30d9a7dc3a684a64bb582269cdf5924886a9a2ca0fb",
+      "question": "Il fenomeno dell'aquaplaning inizia a velocità più bassa se il pneumatico è molto consumato",
+      "answer": true
+    },
+    "24722": {
+      "name": "app-recovered-b-24722.webp",
+      "pack": 95513,
+      "original_asset": "images/24722.jpg",
+      "original_sha256": "ea3d2b74d2645cf218121dddd34a953f4ecabb5c20712b00abbff8f4639cbc54",
+      "web_sha256": "50e2ea10509499556bab5e7ac7e6177425ff852d6b2562ec9102a07f5040f231",
+      "question": "Il fenomeno dell'aquaplaning si verifica più facilmente nei veicoli più leggeri",
+      "answer": true
+    },
+    "24723": {
+      "name": "app-recovered-b-24723.webp",
+      "pack": 95513,
+      "original_asset": "images/24723.jpg",
+      "original_sha256": "4d3d296ac02bb0163ca31f9844a3c20043129eded8d29eabc5af52a48da4f8cd",
+      "web_sha256": "9701a11f53e161ba4c2fdedd37f05f0e188addd4bb7234632fd4896aefd30908",
+      "question": "Il fenomeno dell'aquaplaning si verifica più facilmente a bassa velocità",
+      "answer": false
+    },
+    "24724": {
+      "name": "app-recovered-b-24724.webp",
+      "pack": 95513,
+      "original_asset": "images/24724.jpg",
+      "original_sha256": "ca00cc900c6eef25266daedc25d5e6ba36554e8ef25b99432547749953254631",
+      "web_sha256": "a68cd1fab8bac4ab897633eeadea8794ddd188e0d750d7c10351092228d4dc7d",
+      "question": "Il fenomeno dell'aquaplaning riduce lo sbandamento del veicolo",
+      "answer": false
+    },
+    "24725": {
+      "name": "app-recovered-b-24725.webp",
+      "pack": 95513,
+      "original_asset": "images/24725.jpg",
+      "original_sha256": "c0362e1704cc790a56695cfcd7e2589def0d9a91abdb3850349433dbdd0702eb",
+      "web_sha256": "f1615316abcf5514c55b0889bbbededa7da1cfdd684405238be87689ce042082",
+      "question": "Il fenomeno dell'aquaplaning aumenta nelle carreggiate a forte pendenza laterale",
+      "answer": false
+    },
+    "24726": {
+      "name": "app-recovered-b-24726.webp",
+      "pack": 95513,
+      "original_asset": "images/24726.jpg",
+      "original_sha256": "f096342bb21dc8091795ad7b71073e62b547fade298004ec7842294542de0814",
+      "web_sha256": "e81379e3f12b84c2ab8c1906167d9481c40668692c1dfc4578fe9bd39422f672",
+      "question": "Il fenomeno dell'aquaplaning aumenta l'aderenza sul fondo stradale",
+      "answer": false
+    }
+  },
+  "note": "Historical images 5520 are referenced by the latest cumulative manifest, but not contained in this incremental ZIP. Not linked until actual asset bytes match latest reviewed hash."
+}
