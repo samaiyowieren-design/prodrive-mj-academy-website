@@ -372,11 +372,12 @@ function ribbons(){
  function explain(){
   if(delayed())return toast(w('examFormat')+' · '+w('edit'))
   if(following()&&liveView()?.kind!=='why')return
-  if(!canShow())return toast(w('answerFirst'))
+  const showAnswer=canShow()
   const q=getQ(),lang=state.lang,has=q.card||q.sign,e=q.e[lang]||q.e[0],x=q.x?.[lang]
   const note=tr('Scheda illustrata non ancora disponibile.|Illustration not yet available.|Picture never ready yet.')
   const photo=has?'<div id="vPhoto"><div id="vZoomControls" hidden><button type="button" id="vZoomMinus" aria-label="'+tr('Riduci zoom|Zoom out|Reduce zoom')+'">−</button><input id="vZoomRange" type="range" min="100" max="400" step="1" value="100" aria-label="'+tr('Livello zoom|Zoom level|Zoom level')+'"><output id="vZoomValue">100%</output><button type="button" id="vZoomPlus" aria-label="'+tr('Aumenta zoom|Zoom in|Increase zoom')+'">+</button><button type="button" id="vZoomFit">'+tr('Adatta|Fit|Fit')+'</button><button type="button" id="vZoomClose" aria-label="'+tr('Chiudi zoom|Close zoom|Close zoom')+'">×</button></div><div id="vZoom" data-zoom="100" tabindex="0" aria-label="'+w('zoom')+'"><img id="vCard" alt="'+w(q.card?'card':'sign')+'"></div><button type="button" id="vZoomOpen" aria-label="'+w('zoom')+'">'+ic('zoom')+' '+w('zoom')+'</button></div>':''
-  openDialog('<h2>'+w('explain')+'</h2><strong>'+w('label')+' · '+vf(q.a)+'</strong>'+ (e?'<p>'+esc(e)+'</p>'+btn('whyRead',ic('sound')+w('read'),'outline','id="whyRead"'):'')+(x?'<details><summary>'+w('example')+'</summary>'+esc(x)+'</details>':'')+photo+'<p id="vMissing">'+(!q.card?note:'')+'</p>','vExplain')
+  const explanation=showAnswer?'<strong>'+w('label')+' · '+vf(q.a)+'</strong>'+(e?'<p>'+esc(e)+'</p>'+btn('whyRead',ic('sound')+w('read'),'outline','id="whyRead"'):'')+(x?'<details><summary>'+w('example')+'</summary>'+esc(x)+'</details>':''):''
+  openDialog('<h2>'+w(showAnswer?'explain':'card')+'</h2>'+photo+explanation+'<p id="vMissing">'+(!q.card?note:'')+'</p>','vExplain')
   if(!has)return
   const img=$('#vCard')
   const fallback=()=>{if(img!==$('#vCard'))return;img.onerror=null;$('#vMissing').textContent=note;if(q.sign)img.src=art(q.sign);else $('#vPhoto').hidden=true}
@@ -414,7 +415,7 @@ function ribbons(){
  function renderQuiz(){
   const view=liveView(),own=session()
   const s=view?{...own,answers:view.answers}:own
-  const q=getQ(),i=s.i,n=s.ids.length,ans=s.answers[i],answered=chosen(s,i),good=q.a===ans,locked=answerLocked(s,i),show=canShow(),live=turn()
+  const q=getQ(),i=s.i,n=s.ids.length,ans=s.answers[i],locked=answerLocked(s,i),show=canShow(),live=turn()
   const follow=live&&studyRoom.follow
   const chooseBtn=v=>{
    const selected=ans===v;
@@ -428,7 +429,6 @@ function ribbons(){
   }).join('')
   const sign=q.sign?sButton('sign',w('sign'),picture(art(q.sign),w('sign'))+ic('zoom'),'vSign'):''
   const note=state.lang&&q.q[0]===q.q[state.lang]?'<small class="vOriginal">Italiano · '+tr('Testo originale|Original wording|Original question')+'</small>':''
-  const notice=show?'<button class="vFeedback '+(good?'vOK':'vBad')+'" data-act="vLight">'+ic(good?'check':'x')+' '+w(!answered?'skipped':good?'good':'wrong')+' · '+vf(q.a)+' '+ic('bulb')+' '+w('explain')+'</button>':''
   const help=tr('Aiuto|Help|Help')
   const tray='<div id="vTray" hidden>'+sButton('vLight',w('explain'),ic('bulb'))+sButton('vTopic',w('topics')+' · '+title(q.t),iconList)+sButton('vLang',tr('Lingua|Language|Language'),iconLang)+'</div>'
   const actions=sButton('vHelp',help,ic('grid'),'','id="vHelp" aria-expanded="false" aria-controls="vTray" '+(delayed()?'hidden':''))+sButton('speak',w('read'),ic('sound'),'vSpeaker','id="read"')
@@ -446,7 +446,7 @@ function ribbons(){
    <div class="vSheet"><div class="vRow"><button id="vLess" aria-label="−10">‹</button><button id="vRange"></button><button id="vMore" aria-label="+10">›</button></div>
    <div id="vNumbers">${numbers}</div><div class="vTrack"><div id="vThumb"></div></div>
    <div class="vFocus">${sign}<div><h2 aria-live="polite">${current==='keywords'?focusText(q):esc(q.q[state.lang])}</h2>${note}</div></div>
-   <div class="vStatus">${notice||''}${saved?'':'<small>'+w('noStore')+'</small>'}</div></div>
+   <div class="vStatus">${saved?'':'<small>'+w('noStore')+'</small>'}</div></div>
    ${academyAd()}
    <div class="vDock"><div class="vLeft">${tray}${actions}</div><div class="vChoices">${chooseBtn(true)}${chooseBtn(false)}${nav('prev',w('previous'),'back',!i||follow)}${nav(next,w(next==='submit'?'submit':!cue()&&count(s)===n?'result':'next'),'arrow',follow)}</div></div>
    </div></div></section>`
