@@ -372,6 +372,7 @@ function ribbons(){
   if(delayed())return toast(w('examFormat')+' · '+w('edit'))
   if(following()&&liveView()?.kind!=='why')return
   const showAnswer=canShow()
+  if(!showAnswer){toast(tr('L’illustrazione della spiegazione sarà disponibile dopo la risposta.|The explanation illustration will be available after answering.|Explanation picture go show after you answer.'));return}
   const q=getQ(),lang=state.lang,has=q.card||q.sign,e=q.e[lang]||q.e[0],x=q.x?.[lang]
   const note=tr('Scheda illustrata non ancora disponibile.|Illustration not yet available.|Picture never ready yet.')
   const photo=has?'<div id="vPhoto"><div id="vZoomControls" hidden><button type="button" id="vZoomMinus" aria-label="'+tr('Riduci zoom|Zoom out|Reduce zoom')+'">−</button><input id="vZoomRange" type="range" min="100" max="400" step="1" value="100" aria-label="'+tr('Livello zoom|Zoom level|Zoom level')+'"><output id="vZoomValue">100%</output><button type="button" id="vZoomPlus" aria-label="'+tr('Aumenta zoom|Zoom in|Increase zoom')+'">+</button><button type="button" id="vZoomFit">'+tr('Adatta|Fit|Fit')+'</button><button type="button" id="vZoomClose" aria-label="'+tr('Chiudi zoom|Close zoom|Close zoom')+'">×</button></div><div id="vZoom" data-zoom="100" tabindex="0" aria-label="'+w('zoom')+'"><img id="vCard" alt="'+w(q.card?'card':'sign')+'"></div><button type="button" id="vZoomOpen" aria-label="'+w('zoom')+'">'+ic('zoom')+' '+w('zoom')+'</button></div>':''
@@ -427,7 +428,7 @@ function ribbons(){
    const status=chosen(s,j)?delayed()?'vDone':s.answers[j]===byId.get(id).a?'vRight':'vWrong':s.finished?'vWrong':''
    return btn('jump','<span>'+(j+1)+'</span>',status,'data-i="'+j+'" '+(i===j?'aria-current="step"':'')+(follow?' disabled':''))
   }).join('')
-  const sign=q.sign?sButton('sign',w('sign'),picture(art(q.sign),w('sign'))+ic('zoom'),'vSign'):''
+  const sign=q.sign&&(!q.qaTeachingFigure||show)?sButton('sign',w('sign'),picture(art(q.sign),w('sign'))+ic('zoom'),'vSign'):''
   const note=state.lang&&q.q[0]===q.q[state.lang]?'<small class="vOriginal">Italiano · '+tr('Testo originale|Original wording|Original question')+'</small>':''
   const help=tr('Aiuto|Help|Help')
   const tray='<div id="vTray" hidden>'+sButton('vLight',w('explain'),ic('bulb'))+sButton('vTopic',w('topics')+' · '+title(q.t),iconList)+(translationsDisabled()?'':sButton('vLang',tr('Lingua|Language|Language'),iconLang))+'</div>'
