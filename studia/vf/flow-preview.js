@@ -53,8 +53,8 @@ window.studyFlow=(()=>{
    return '<div class="flowStats"><span>'+lab('Corrette','Correct')+'<b class="flowGood">'+s.correct+'</b></span><span>'+lab('Errori','Mistakes')+'<b class="flowBad">'+s.bad.length+'</b></span><span>'+lab('Non risposte','Unanswered')+'<b>'+(g.rows.length-s.count)+'</b></span><span>'+lab('Totale','Total')+'<b>'+g.rows.length+'</b></span></div><div class="flowBar"><span style="width:'+Math.round(100*s.count/g.rows.length)+'%"></span></div>'
  }
  function card(g){
-   const first=g.rows.find(q=>q.card)||g.rows[0], q=byId.get(first.id);
-   return '<article class="flowGroup"><button type="button" class="flowGroupOpen" data-flow="sheet" data-key="'+g.key+'"><div class="flowGroupImage">'+cover(g.t)+(q.card?'<img class="flowSheetPhoto" alt="" data-flow-photo="'+q.id+'" loading="lazy" hidden>':'')+'</div><h3>'+esc(name(g))+' · '+esc(title(g.t))+'</h3><p>'+lab('Domande','Questions')+' '+(g.start+1)+'–'+(g.start+g.rows.length)+'</p></button><label class="flowCheck"><input type="checkbox" data-flow-check="'+g.key+'" '+(selected.has(g.key)?'checked':'')+' aria-label="'+esc(where(g))+'"></label><div class="flowProgress">'+statsHTML(g)+'</div></article>'
+   // Only the topic cover is shown before the student answers.
+   return '<article class="flowGroup"><button type="button" class="flowGroupOpen" data-flow="sheet" data-key="'+g.key+'"><div class="flowGroupImage">'+cover(g.t)+'</div><h3>'+esc(name(g))+' · '+esc(title(g.t))+'</h3><p>'+lab('Domande','Questions')+' '+(g.start+1)+'–'+(g.start+g.rows.length)+'</p></button><label class="flowCheck"><input type="checkbox" data-flow-check="'+g.key+'" '+(selected.has(g.key)?'checked':'')+' aria-label="'+esc(where(g))+'"></label><div class="flowProgress">'+statsHTML(g)+'</div></article>'
  }
  function updateSelection(){
    const n=selected.size, count=activeGroups().reduce((a,g)=>a+g.rows.length,0);
