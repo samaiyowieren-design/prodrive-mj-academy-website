@@ -59,3 +59,9 @@ Staged pages: `studia/C-flow-preview.html` and `studia/D-flow-preview.html`. Mai
 - C/CE: 3,201 unique records, 26 question-figure gaps, 361 answer-card gaps. D/DE: 2,968 unique records, 0 figure gaps, 305 answer-card gaps. Topic counts and three-language bank content unchanged. App-only identifiers remain provisional.
 - The screening verifies the depicted vehicle class; it is not a full editorial check of every diagram or text label. CQC full source and the 26 C/CE missing panel originals remain outstanding. No live classroom browser or multi-device test; main unchanged.
 - Detailed source references, hashes and pack manifest: `APP_ORIGINAL_ASSET_RECOVERY_BATCH2_2026-12-28.json`.
+
+## Asset recovery batch 3
+- Connected 457 restored after-answer cards from the original app asset archives (279 C/CE and 178 D/DE, topics 12, 14 and 15). The prior visual screening deferred 1 C/CE and 102 D/DE candidates for incorrect/mixed/unclear vehicle content; no deferred card was linked.
+- Validated all 457 locally prepared WebP payloads, unique names, question-reference/ID/pack mappings, and presence of all 67 new pack files on staging. Verified first and last remote pack blob hashes against local bytes. Re-ran actual branch bank and reconciliation scripts with the new mapping; both preview inline scripts parse successfully.
+- C/CE: 3,201 records, 26 question-figure gaps, 82 answer-card gaps; D/DE: 2,968 records, zero question-figure gaps, 127 answer-card gaps. These are counts relative to the 19 November app source, not a certification of the latest installed build. No live deployment or multi-device classroom test.
+- Original asset provenance, hashes and pack mapping: `APP_ORIGINAL_ASSET_RECOVERY_BATCH3_2026-12-28.json`.
