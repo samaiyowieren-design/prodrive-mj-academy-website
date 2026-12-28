@@ -43,7 +43,7 @@ function ribbons(){
    const t=Number(wrapper.dataset.topic),on=selected.has(t),check=wrapper.querySelector('.topicCheck');
    wrapper.classList.toggle('topicChecked',on);
    check.setAttribute('aria-checked',String(on));
-   check.setAttribute('aria-label',tr(on?'Deseleziona argomento|Deselect topic|Unmark topic':'Seleziona argomento|Select topic|Mark topic')+' '+pad(t+1)+' · '+title(t));
+   check.setAttribute('aria-label',tr(on?'Deseleziona argomento|Deselect topic|Unmark topic':'Seleziona argomento|Select topic|Mark topic')+' '+pad(BUNDLE.nativeTopicNumbers?.[t]??(t+1))+' · '+title(t));
    check.querySelector('span').textContent=on?'✓':''
   }
  }
