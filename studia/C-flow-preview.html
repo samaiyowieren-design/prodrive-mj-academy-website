@@ -480,7 +480,7 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <aside class="wrap" role="status" style="margin:12px auto;padding:10px 14px;border:1px solid #d5bd79;border-radius:10px;background:#fff8df;color:#483b1c;font-size:13px;font-weight:600">ANTEPRIMA DI VERIFICA · 3201 domande dall'app. 26 figure e 361 schede-immagine da completare. Non usare per esami reali.</aside><main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-C.js"></script><script src="vf/app-bank-c-part1.js"></script><script src="vf/app-bank-c-part2.js"></script><script src="vf/app-bank-c-part3.js"></script><script src="vf/app-bank-c-part4.js"></script><script src="vf/app-bank-c-part5.js"></script><script src="vf/app-bank-c-part6.js"></script><script src="vf/app-bank-apply.js"></script><script src="vf/app-original-figures-1.js"></script><script src="vf/app-original-figures-2.js"></script><script src="vf/app-original-figures-3.js"></script><script src="vf/app-original-figures-apply.js"></script><script src="vf/app-original-panel-v1-apply.js"></script><script src="vf/app-original-cards-apply.js"></script><script src="vf/app-original-cards-batch2-apply.js"></script><script src="vf/app-original-cards-batch3-apply.js"></script><script src="vf/app-equivalent-cards-apply.js"></script><script src="vf/app-alternate-cards-apply.js"></script><script>if(!window.PRODRIVE_APP_QA||!window.PRODRIVE_ORIGINAL_FIGURES_READY||!window.PRODRIVE_APP_PANEL_V1_READY||!window.PRODRIVE_ORIGINAL_CARDS_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH2_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH3_READY||!window.PRODRIVE_EQUIVALENT_CARDS_READY||!window.PRODRIVE_ALTERNATE_CARDS_READY){document.documentElement.style.visibility="hidden";setTimeout(()=>{document.documentElement.style.visibility="visible";document.body.textContent="Anteprima non disponibile: archivio di verifica incompleto.";},0);throw Error("Incomplete app question bank");}</script><script src="vf/quiz-flow-preview.js?v=1"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=3"></script><script id="runtime">'use strict';
+<canvas id="ink" hidden></canvas><script src="bank-C.js"></script><script src="vf/app-bank-c-part1.js"></script><script src="vf/app-bank-c-part2.js"></script><script src="vf/app-bank-c-part3.js"></script><script src="vf/app-bank-c-part4.js"></script><script src="vf/app-bank-c-part5.js"></script><script src="vf/app-bank-c-part6.js"></script><script src="vf/app-bank-apply.js"></script><script src="vf/app-original-figures-1.js"></script><script src="vf/app-original-figures-2.js"></script><script src="vf/app-original-figures-3.js"></script><script src="vf/app-original-figures-apply.js"></script><script src="vf/app-original-panel-v1-apply.js"></script><script src="vf/app-original-panel-v2-apply.js"></script><script src="vf/app-original-cards-apply.js"></script><script src="vf/app-original-cards-batch2-apply.js"></script><script src="vf/app-original-cards-batch3-apply.js"></script><script src="vf/app-equivalent-cards-apply.js"></script><script src="vf/app-alternate-cards-apply.js"></script><script>if(!window.PRODRIVE_APP_QA||!window.PRODRIVE_ORIGINAL_FIGURES_READY||!window.PRODRIVE_APP_PANEL_V1_READY||!window.PRODRIVE_APP_PANEL_V2_READY||!window.PRODRIVE_ORIGINAL_CARDS_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH2_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH3_READY||!window.PRODRIVE_EQUIVALENT_CARDS_READY||!window.PRODRIVE_ALTERNATE_CARDS_READY){document.documentElement.style.visibility="hidden";setTimeout(()=>{document.documentElement.style.visibility="visible";document.body.textContent="Anteprima non disponibile: archivio di verifica incompleto.";},0);throw Error("Incomplete app question bank");}</script><script src="vf/quiz-flow-preview.js?v=2"></script><script src="vf/call.js?v=10"></script><script src="vf/room.js?v=10"></script><script src="vf/flow-preview.js?v=3"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -730,7 +730,7 @@ function phoneQuiz(){
  }
  const timer=activeExam&&s.deadline?'<button type="button" data-act="submit" title="'+w('submit')+'" class="pClock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 5v7l5 3"/></svg><b id="clock">'+clock(s)+'</b></button>':'';
  const nav='<div class="pRanges">'+ranges+'</div><div class="pNumbers">'+dots+'</div>'+timer;
- const sign=q.sign?btn('sign',picture(art(q.sign),w('sign'))+ic('zoom'),'pSign','aria-label="'+w('sign')+'"'):'';
+ const sign=q.sign&&(!q.qaTeachingFigure||show)?btn('sign',picture(art(q.sign),w('sign'))+ic('zoom'),'pSign','aria-label="'+w('sign')+'"'):'';
  const feedback=show?`<article class="pReview" id="phoneFeedback"><div role="status" class="pVerdict ${correct?'rightKey':'wrongKey'}">${ic(correct?'check':'x')}<b>${ans==null?w('skipped'):correct?w('good'):w('wrong')}</b> · ${w('label')} ${vf(q.a)}</div>
 ${q.e[state.lang]?` <div class="pExplain"><b>${w('explain')}</b>${btn('whyRead',ic('sound')+w('read'),'pWhy','id="whyRead"')}</div>
  <p>${esc(q.e[state.lang])}</p>`:''}
@@ -875,7 +875,7 @@ function examDuration(instant,italianOnly=false){
  openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+tr('Scegli la durata di esercitazione.|Choose your practice time limit.|Choose how long you wan practise.')+'</p><div class="actions">'+btn('timed',w('timed'),'gold')+btn('free',w('free'),'outline')+'</div>');
 }
 function signPractice(){
- const signs=[...byId.values()].filter(q=>q.sign);
+ const signs=[...byId.values()].filter(q=>q.sign&&!q.qaTeachingFigure);
  if(!signs.length){openDialog('<h2>'+tr('Cartelli|Road signs|Road signs')+'</h2><p>'+tr('Non ci sono immagini di cartelli in questo archivio. Apri gli argomenti per ripassare la teoria.|This question bank has no road-sign pictures. Open Topics to review theory.|Road-sign pictures no dey for this bank. Open Topics to revise theory.')+'</p><div class="actions">'+btn('close',w('close'),'gold')+'</div>');return}
  begin('signs',sample(signs),true);
 }
@@ -978,7 +978,7 @@ function quiz(){
  const complete=count(s)===s.ids.length,locked=answerLocked(s,i),show=canShow();
  const pick=v=>btn(v?'yes':'no',vf(v)+'<kbd aria-hidden="true">'+(v?'V':'F')+'</kbd>','answer examChoice '+(ans===v?(delayed()?'neutralPick':v===q.a?'correctPick':'wrongPick'):show&&v===q.a?'correctOutline':'neutral'),'aria-pressed="'+(ans===v)+'" '+(locked?'disabled':''));
  const dots=s.ids.map((id,j)=>btn('jump',String(j+1),'dot '+(j===i?'now ':'')+(chosen(s,j)?delayed()?'marked':s.answers[j]===null?'revealed':s.answers[j]===byId.get(id).a?'right':'miss':s.finished?'miss':''),'data-i="'+j+'" '+(j===i?'aria-current="step"':''))).join('');
- const sign=q.sign?btn('sign',picture(art(q.sign),w('sign'))+ic('zoom'),'figure','aria-label="'+w('sign')+'"'):'';
+ const sign=q.sign&&(!q.qaTeachingFigure||show)?btn('sign',picture(art(q.sign),w('sign'))+ic('zoom'),'figure','aria-label="'+w('sign')+'"'):'';
  const toolbar=student?'':classroomInk.toolbar();
  const speakingBtn=btn('speak',ic('sound')+w('read'),'plain','id="read"')+btn('voice',voiceTitle(),'plain voiceBtn');
  const reveal=teaching&&!student&&!locked&&!s.exam?btn('reveal',w('showKey'),'outline compact'):'';
@@ -1188,10 +1188,10 @@ function closeZoomIfNeeded(){if(pop.open&&pop.className==='lightbox')pop.close()
 async function zoom(signOnly=false,view=null){
  if(page!=='quiz'||window.studyRoom?.follow&&(!view||view!==studyRoom.view||view.kind!==(signOnly?'sign':'photo')))return;
  const q=getQ(),sign=signOnly||!canShow()||!q.card;
- if(sign&&!q.sign)return;
+ if(sign&&(!q.sign||(q.qaTeachingFigure&&!canShow())))return;
  try{
   const src=sign?art(q.sign):await visiblePic(q);
-  if(page==='quiz'&&getQ()===q&&!pop.open&&(sign||canShow())&&(!view||studyRoom.view?.kind===view.kind))openDialog(picture(src,w(sign?'sign':'card'),sign?'sign':'contain'),'lightbox')
+  if(page==='quiz'&&getQ()===q&&!pop.open&&((sign&&!q.qaTeachingFigure)||canShow())&&(!view||studyRoom.view?.kind===view.kind))openDialog(picture(src,w(sign?'sign':'card'),sign?'sign':'contain'),'lightbox')
  }catch{toast(w('packError'))}
 }
 // The canvas covers the question, explanations and illustration only.
