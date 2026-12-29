@@ -435,7 +435,7 @@ root.addEventListener('click',event=>{
   render();qs('[data-lang='+language+']').focus({preventScroll:true});return
  }
  const k=b.dataset.act;
- if(k==='teacher')return panel(t(teacher),'<p>'+t('Area riservata al docente. Per avviare la lezione, apri lo Studio sul portatile con START-CLASS.cmd.|Instructor access only. Open Studio on the teaching laptop using START-CLASS.cmd.|Na teacher only. Open Studio for laptop with START-CLASS.cmd.')+'</p>');
+ if(k==='teacher')return panel(t(teacher),'<p>'+t('Dashboard del docente e storico locale delle lezioni. L’accesso con account sarà aggiunto in seguito.|Teacher dashboard and local class history. Account sign-in will be added later.|Teacher dashboard and local class history. Account sign-in go come later.')+'</p><p><a class="gold" href="'+site+'studia/classroom-dashboard.html?mode=teacher&lang='+language+'">'+t('Apri dashboard|Open dashboard|Open dashboard')+' →</a></p>');
  if(k==='home')return scrollTo(0,0);
  if(k==='close')return qs('#panel').close();
  if(k==='pause')return toggle(!paused);
