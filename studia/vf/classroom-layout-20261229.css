@@ -105,3 +105,12 @@
 .vConnected .vChoices .vArrow svg{width:24px;height:24px;flex:none}
 .vConnected .vChoices .rNavLabel{font-size:13px;line-height:1.15;display:inline;color:inherit;background:none}
 @media(max-width:520px){.vConnected .vChoices .vArrow{gap:4px;padding:5px 7px;min-width:65px}.vConnected .vChoices .vArrow svg{width:19px;height:19px}.vConnected .vChoices .rNavLabel{font-size:12px}}
+
+/* While recording, keep the teacher's own quiz answer controls available,
+   without displaying individual student responses or private email information. */
+html.rRecording #vRoom.rHost #rLearning:not([hidden]){display:block!important}
+html.rRecording #vRoom.rHost #rLearning h3,
+html.rRecording #vRoom.rHost #rPollState,
+html.rRecording #vRoom.rHost #rPollResults,
+html.rRecording #vRoom.rHost #rLearning .rLearningActions,
+html.rRecording #vRoom.rHost #rHomeworkForm{display:none!important}
