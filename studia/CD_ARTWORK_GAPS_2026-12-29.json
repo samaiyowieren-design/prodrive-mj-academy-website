@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "source": "Reconciled app patch record references, minus original, alternate, equivalent, topic-archive and new reviewed card mappings. Missing explanation artwork only; all original figures recovered per release.",
   "counts": {
-    "C": 14,
-    "D": 109
+    "C": 12,
+    "D": 103
   },
   "requirement": "Unique appropriate labeled photorealistic explanations, C/CE trucks or accurate technical detail; D/DE buses or accurate technical detail. Do not mark as recovered until visual and question review.",
   "recovered": [
@@ -136,6 +136,110 @@
       "pack": 95709,
       "sha256": "7ab759af1888b0c8851b92506ce5fcc72e582d0d901dfc668e79f064a64be704",
       "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "10.37",
+      "id": 91010037,
+      "card": "",
+      "q": "Un rimorchio con freno ad inerzia non può superare 3.500 chilogrammi di massa complessiva.",
+      "a": true,
+      "e": "La frase è vera. I freni del rimorchio devono intervenire in modo coordinato e sicuro; le condotte pneumatiche e il freno di soccorso non devono essere confusi.",
+      "course": "C",
+      "name": "prodrive-new-C-10-37.webp",
+      "pack": 95710,
+      "sha256": "c7c0f3de2bd97813d895b0b75fd6ecce965e2ece415d94338bfae2ed89cbe51f",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "10.115",
+      "id": 91010115,
+      "card": "",
+      "q": "Il servoautodistributore non è in genere presente sui rimorchi di massa limitata.",
+      "a": true,
+      "e": "La frase è vera. I rimorchi leggeri possono usare freni ad inerzia; la massa, il tipo di comando e le procedure di aggancio determinano il funzionamento corretto.",
+      "course": "C",
+      "name": "prodrive-new-C-10-115.webp",
+      "pack": 95711,
+      "sha256": "dbcf77acca3634d6012a6329f06b0391dc6a5cddccff8e7a9844f648a70ca850",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.48",
+      "id": 92012048,
+      "card": "assets/topics/topic12_question_048.webp",
+      "q": "L'olio esausto deve essere conferito a un soggetto appartenente a uno specifico consorzio.",
+      "a": true,
+      "e": "La frase è vera. L'olio esausto va raccolto in un contenitore idoneo e affidato a un punto o operatore autorizzato. Bruciarlo o versarlo in fognatura, anche diluito, inquina e non è un corretto smaltimento.",
+      "course": "D",
+      "name": "prodrive-new-D-12-48.webp",
+      "pack": 95712,
+      "sha256": "3c7c542afbbfa1b31a655a6f5fc0eeafb4b3e5cfb66a4d384526c0d7373f5dc5",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "14.46",
+      "id": 92014046,
+      "card": "assets/topics/topic14_explanation_046.webp",
+      "q": "Sugli autoveicoli dotati di frenatura pneumatica, occorre controllare che la pressione nei serbatoi principali non scenda sotto il valore minimo previsto dal costruttore.",
+      "a": true,
+      "e": "Vero. Prima di partire si attende che la pressione raggiunga il valore prescritto dal costruttore e si controllano gli indicatori di entrambe le sezioni. La spia rossa avverte della pressione insufficiente.",
+      "course": "D",
+      "name": "prodrive-new-D-14-46.webp",
+      "pack": 95713,
+      "sha256": "d5b39758b5a1ee2a92297cbe012bb50209dc0c7cd992054751b51fe916fd3698",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.68",
+      "id": 92012068,
+      "card": "assets/topics/topic12_question_068.webp",
+      "q": "Il controllo del livello dell'olio può essere effettuato solo se la parte anteriore del veicolo è più alta del retrotreno.",
+      "a": false,
+      "e": "La frase è falsa. Misurare sul piano, con motore spento e dopo l'attesa prevista dal manuale per il ritorno dell'olio in coppa. Estrarre, pulire e reinserire l'asta prima della lettura; non misurare con motore acceso o veicolo inclinato.",
+      "course": "D",
+      "name": "prodrive-new-D-12-68.webp",
+      "pack": 95714,
+      "sha256": "e6c6898ef3a396c31c8fa99423f253781d455f72a4e3ec2a8181fa78d954665b",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.158",
+      "id": 92012158,
+      "card": "assets/topics/topic12_question_158.webp",
+      "q": "Se la temperatura del liquido di raffreddamento si alza troppo, è necessario introdurre subito del ghiaccio nel vaso di espansione.",
+      "a": false,
+      "e": "La frase è falsa. A caldo il circuito è in pressione: aprire il tappo può liberare liquido bollente e vapore. Fermarsi in sicurezza e lasciare raffreddare; non aggiungere ghiaccio né versare acqua fredda sul motore caldo.",
+      "course": "D",
+      "name": "prodrive-new-D-12-158.webp",
+      "pack": 95715,
+      "sha256": "3b29ba196c4603404630dff08a3be8be67412e3236cfd5c3cbf2acdfed7da1a2",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.66",
+      "id": 92012066,
+      "card": "assets/topics/topic12_question_066.webp",
+      "q": "È necessario controllare il livello dell'olio tramite l'asta graduata dopo aver lasciato il motore acceso per almeno 15 minuti.",
+      "a": false,
+      "e": "La frase è falsa. Misurare sul piano, con motore spento e dopo l'attesa prevista dal manuale per il ritorno dell'olio in coppa. Estrarre, pulire e reinserire l'asta prima della lettura; non misurare con motore acceso o veicolo inclinato.",
+      "course": "D",
+      "name": "prodrive-new-D-12-66.webp",
+      "pack": 95716,
+      "sha256": "844a4ca7abe7f3748074eba7b81999135dfc1cd540f31efb6ccdf9a84a14e6ee",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.132",
+      "id": 92012132,
+      "card": "assets/topics/topic12_question_132.webp",
+      "q": "Il ventilatore dell'impianto di raffreddamento viene attivato dal conducente mediante un interruttore che si trova in cabina.",
+      "a": false,
+      "e": "La frase è falsa. Il ventilatore aumenta il flusso d'aria attraverso il radiatore ed è comandato secondo la temperatura e la logica del veicolo. Può servire anche in marcia; non esistono i divieti generali di velocità, freddo o discesa indicati nelle frasi false.",
+      "course": "D",
+      "name": "prodrive-new-D-12-132.webp",
+      "pack": 95717,
+      "sha256": "e17f8b8a378e687947537b32079910d880459e64d8d56e6a5567bd2f10ed3a5e",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
     }
   ],
   "gaps": {
@@ -213,14 +317,6 @@
         "e": "La frase è vera. In curva, in frenata e in accelerazione il liquido si sposta per inerzia. I diaframmi ne limitano il movimento; una cisterna parzialmente piena può essere instabile."
       },
       {
-        "ref": "10.37",
-        "id": 91010037,
-        "card": "",
-        "q": "Un rimorchio con freno ad inerzia non può superare 3.500 chilogrammi di massa complessiva.",
-        "a": true,
-        "e": "La frase è vera. I freni del rimorchio devono intervenire in modo coordinato e sicuro; le condotte pneumatiche e il freno di soccorso non devono essere confusi."
-      },
-      {
         "ref": "10.69",
         "id": 91010069,
         "card": "",
@@ -233,14 +329,6 @@
         "id": 91010113,
         "card": "",
         "q": "Il sistema frenante di un rimorchio fino a 3,5 t può essere ad inerzia e di tipo idraulico.",
-        "a": true,
-        "e": "La frase è vera. I rimorchi leggeri possono usare freni ad inerzia; la massa, il tipo di comando e le procedure di aggancio determinano il funzionamento corretto."
-      },
-      {
-        "ref": "10.115",
-        "id": 91010115,
-        "card": "",
-        "q": "Il servoautodistributore non è in genere presente sui rimorchi di massa limitata.",
         "a": true,
         "e": "La frase è vera. I rimorchi leggeri possono usare freni ad inerzia; la massa, il tipo di comando e le procedure di aggancio determinano il funzionamento corretto."
       },
@@ -351,30 +439,6 @@
         "e": "Falso. Il gancio a sfera è tipico dei rimorchi leggeri, non dei rimorchi oltre 3,5 t indicati dalla frase. Per i rimorchi pesanti si usano i dispositivi di traino previsti per quella categoria."
       },
       {
-        "ref": "12.48",
-        "id": 92012048,
-        "card": "assets/topics/topic12_question_048.webp",
-        "q": "L'olio esausto deve essere conferito a un soggetto appartenente a uno specifico consorzio.",
-        "a": true,
-        "e": "La frase è vera. L'olio esausto va raccolto in un contenitore idoneo e affidato a un punto o operatore autorizzato. Bruciarlo o versarlo in fognatura, anche diluito, inquina e non è un corretto smaltimento."
-      },
-      {
-        "ref": "12.66",
-        "id": 92012066,
-        "card": "assets/topics/topic12_question_066.webp",
-        "q": "È necessario controllare il livello dell'olio tramite l'asta graduata dopo aver lasciato il motore acceso per almeno 15 minuti.",
-        "a": false,
-        "e": "La frase è falsa. Misurare sul piano, con motore spento e dopo l'attesa prevista dal manuale per il ritorno dell'olio in coppa. Estrarre, pulire e reinserire l'asta prima della lettura; non misurare con motore acceso o veicolo inclinato."
-      },
-      {
-        "ref": "12.68",
-        "id": 92012068,
-        "card": "assets/topics/topic12_question_068.webp",
-        "q": "Il controllo del livello dell'olio può essere effettuato solo se la parte anteriore del veicolo è più alta del retrotreno.",
-        "a": false,
-        "e": "La frase è falsa. Misurare sul piano, con motore spento e dopo l'attesa prevista dal manuale per il ritorno dell'olio in coppa. Estrarre, pulire e reinserire l'asta prima della lettura; non misurare con motore acceso o veicolo inclinato."
-      },
-      {
         "ref": "12.80",
         "id": 92012080,
         "card": "assets/topics/topic12_question_080.webp",
@@ -399,14 +463,6 @@
         "e": "La frase è falsa. Esistono motori raffreddati ad aria e a liquido. Nei grandi autocarri moderni è normalmente usato un circuito a liquido con pompa e radiatore."
       },
       {
-        "ref": "12.132",
-        "id": 92012132,
-        "card": "assets/topics/topic12_question_132.webp",
-        "q": "Il ventilatore dell'impianto di raffreddamento viene attivato dal conducente mediante un interruttore che si trova in cabina.",
-        "a": false,
-        "e": "La frase è falsa. Il ventilatore aumenta il flusso d'aria attraverso il radiatore ed è comandato secondo la temperatura e la logica del veicolo. Può servire anche in marcia; non esistono i divieti generali di velocità, freddo o discesa indicati nelle frasi false."
-      },
-      {
         "ref": "12.155",
         "id": 92012155,
         "card": "assets/topics/topic12_question_155.webp",
@@ -421,14 +477,6 @@
         "q": "Se la temperatura del liquido di raffreddamento si alza troppo, l'unica soluzione efficace è circolare a non più di 40 km/h.",
         "a": false,
         "e": "La frase è falsa. Il surriscaldamento può dipendere da poco liquido, radiatore, termostato, pompa o ventilatore. Non è sempre colpa della guida: cofano socchiuso, 40 km/h o controllo dei giochi della frizione non sono una riparazione del circuito."
-      },
-      {
-        "ref": "12.158",
-        "id": 92012158,
-        "card": "assets/topics/topic12_question_158.webp",
-        "q": "Se la temperatura del liquido di raffreddamento si alza troppo, è necessario introdurre subito del ghiaccio nel vaso di espansione.",
-        "a": false,
-        "e": "La frase è falsa. A caldo il circuito è in pressione: aprire il tappo può liberare liquido bollente e vapore. Fermarsi in sicurezza e lasciare raffreddare; non aggiungere ghiaccio né versare acqua fredda sul motore caldo."
       },
       {
         "ref": "14.4",
@@ -517,14 +565,6 @@
         "q": "Sugli autoveicoli dotati di frenatura pneumatica, la condotta automatica del freno non e mai in pressione",
         "a": false,
         "e": "Falso. La condotta di alimentazione resta in pressione per alimentare il sistema. La condotta di comando moderabile riceve la pressione di comando durante la frenata, non sempre."
-      },
-      {
-        "ref": "14.46",
-        "id": 92014046,
-        "card": "assets/topics/topic14_explanation_046.webp",
-        "q": "Sugli autoveicoli dotati di frenatura pneumatica, occorre controllare che la pressione nei serbatoi principali non scenda sotto il valore minimo previsto dal costruttore.",
-        "a": true,
-        "e": "Vero. Prima di partire si attende che la pressione raggiunga il valore prescritto dal costruttore e si controllano gli indicatori di entrambe le sezioni. La spia rossa avverte della pressione insufficiente."
       },
       {
         "ref": "14.50",
