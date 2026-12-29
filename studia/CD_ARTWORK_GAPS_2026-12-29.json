@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "source": "Reconciled app patch record references, minus original, alternate, equivalent, topic-archive and new reviewed card mappings. Missing explanation artwork only; all original figures recovered per release.",
   "counts": {
-    "C": 16,
-    "D": 115
+    "C": 14,
+    "D": 109
   },
   "requirement": "Unique appropriate labeled photorealistic explanations, C/CE trucks or accurate technical detail; D/DE buses or accurate technical detail. Do not mark as recovered until visual and question review.",
   "recovered": [
@@ -32,6 +32,110 @@
       "pack": 95701,
       "sha256": "9bde6a281f2e7550f8b66e5c1091510dcd788c9e8160152b3d53862de4422aa9",
       "source": "Generated original educational illustration, photographed-style. Visually inspected course vehicle, label, and match to saved question."
+    },
+    {
+      "ref": "9.27",
+      "id": 91009027,
+      "card": "",
+      "q": "La forma di una cisterna non ha influenza sulla stabilità del veicolo in curva.",
+      "a": false,
+      "e": "La frase è falsa. In curva, in frenata e in accelerazione il liquido si sposta per inerzia. I diaframmi ne limitano il movimento; una cisterna parzialmente piena può essere instabile.",
+      "course": "C",
+      "name": "prodrive-new-C-9-27.webp",
+      "pack": 95702,
+      "sha256": "8d69c41f472a15fee8d6c93951c5c082679437db88032ed402992563f209b503",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "10.112",
+      "id": 91010112,
+      "card": "",
+      "q": "Un rimorchio fino a 3,5 t di massa viene generalmente frenato con un impianto che sfrutta l'inerzia del rimorchio.",
+      "a": true,
+      "e": "La frase è vera. I rimorchi leggeri possono usare freni ad inerzia; la massa, il tipo di comando e le procedure di aggancio determinano il funzionamento corretto.",
+      "course": "C",
+      "name": "prodrive-new-C-10-112.webp",
+      "pack": 95703,
+      "sha256": "585bcccb976b3c76c205f72c20d36751c62e8e49a1192fb9bf55337aca751cd8",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "9.69",
+      "id": 92009069,
+      "card": "assets/topics/dde_topic9/beltcheck.webp",
+      "q": "È opportuno che il conducente verifichi periodicamente l'efficienza delle cinture di sicurezza presenti sul veicolo.",
+      "a": true,
+      "e": "Vero. Il conducente deve controllare periodicamente lo stato e l’efficienza delle cinture. Una cintura presente ma con aggancio o nastro danneggiato non assicura la protezione prevista.",
+      "course": "D",
+      "name": "prodrive-new-D-9-69.webp",
+      "pack": 95704,
+      "sha256": "6bf2a776436f26aa476d78feb0219f444828e75bd5040f12a6fbe89ab1505d00",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.43",
+      "id": 92012043,
+      "card": "assets/topics/topic12_question_043.webp",
+      "q": "Tra una sostituzione e l'altra del lubrificante, il livello va controllato regolarmente e rabboccato in caso di necessità.",
+      "a": true,
+      "e": "La frase è vera. Tra i cambi è possibile rabboccare con olio conforme, se il livello è basso. Aggiungerlo poco alla volta e ricontrollare, senza superare il massimo.",
+      "course": "D",
+      "name": "prodrive-new-D-12-43.webp",
+      "pack": 95705,
+      "sha256": "1357fb82a8090d950c40f4fbff146b60e88581c08bdef7a8e2f0a5718fd22bc6",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.51",
+      "id": 92012051,
+      "card": "assets/topics/topic12_question_051.webp",
+      "q": "È buona regola scaricare periodicamente l'olio dal motore, filtrarlo con un panno pulito e rimetterlo nella coppa.",
+      "a": false,
+      "e": "La frase è falsa. Un panno non elimina contaminanti fini, prodotti di ossidazione o additivi esauriti. L'olio degradato deve essere sostituito, non semplicemente filtrato e rimesso nel motore.",
+      "course": "D",
+      "name": "prodrive-new-D-12-51.webp",
+      "pack": 95706,
+      "sha256": "df89000779350037e4edb0c2333cff05757942d9ba2595687e90e544b715493c",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.65",
+      "id": 92012065,
+      "card": "assets/topics/topic12_question_065.webp",
+      "q": "Il controllo del livello dell'olio motore va fatto con il veicolo in piano.",
+      "a": true,
+      "e": "La frase è vera. Misurare sul piano, con motore spento e dopo l'attesa prevista dal manuale per il ritorno dell'olio in coppa. Estrarre, pulire e reinserire l'asta prima della lettura; non misurare con motore acceso o veicolo inclinato.",
+      "course": "D",
+      "name": "prodrive-new-D-12-65.webp",
+      "pack": 95707,
+      "sha256": "3956f691ead432bbd7b3a4f9ee6a2e22d6b6f7398d37b0b04f33b784ca26b76a",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "14.75",
+      "id": 92014075,
+      "card": "assets/topics/topic14_explanation_075.webp",
+      "q": "freni a disco vengono impiegati soltanto sulle autovetture",
+      "a": false,
+      "e": "Falso. I freni a disco sono impiegati anche sui veicoli industriali. Le aperture dei dischi autoventilanti aiutano a disperdere calore, senza un divieto legato alla massa superiore a 3,5 tonnellate.",
+      "course": "D",
+      "name": "prodrive-new-D-14-75.webp",
+      "pack": 95708,
+      "sha256": "e9e64c3f577d3ef0f10d33b4c37f28c04e33cb3794bd352e03464390e2bb39dc",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "14.44",
+      "id": 92014044,
+      "card": "assets/topics/topic14_explanation_044.webp",
+      "q": "Sugli autoveicoli dotati di frenatura pneumatica, all'interno dei serbatoi dell'aria può depositarsi una certa quantità d'acqua per condensazione.",
+      "a": true,
+      "e": "Vero. L’umidità può condensare nei serbatoi. L’acqua non migliora la frenatura: va eliminata con lo spurgo previsto, perché favorisce corrosione e gelo.",
+      "course": "D",
+      "name": "prodrive-new-D-14-44.webp",
+      "pack": 95709,
+      "sha256": "7ab759af1888b0c8851b92506ce5fcc72e582d0d901dfc668e79f064a64be704",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
     }
   ],
   "gaps": {
@@ -109,14 +213,6 @@
         "e": "La frase è vera. In curva, in frenata e in accelerazione il liquido si sposta per inerzia. I diaframmi ne limitano il movimento; una cisterna parzialmente piena può essere instabile."
       },
       {
-        "ref": "9.27",
-        "id": 91009027,
-        "card": "",
-        "q": "La forma di una cisterna non ha influenza sulla stabilità del veicolo in curva.",
-        "a": false,
-        "e": "La frase è falsa. In curva, in frenata e in accelerazione il liquido si sposta per inerzia. I diaframmi ne limitano il movimento; una cisterna parzialmente piena può essere instabile."
-      },
-      {
         "ref": "10.37",
         "id": 91010037,
         "card": "",
@@ -131,14 +227,6 @@
         "q": "Al servodistributore a triplo comando sono collegati cinque tubi.",
         "a": true,
         "e": "La frase è vera. Il servodistributore a triplo comando gestisce le funzioni di servizio, soccorso e stazionamento del rimorchio secondo il circuito pneumatico."
-      },
-      {
-        "ref": "10.112",
-        "id": 91010112,
-        "card": "",
-        "q": "Un rimorchio fino a 3,5 t di massa viene generalmente frenato con un impianto che sfrutta l'inerzia del rimorchio.",
-        "a": true,
-        "e": "La frase è vera. I rimorchi leggeri possono usare freni ad inerzia; la massa, il tipo di comando e le procedure di aggancio determinano il funzionamento corretto."
       },
       {
         "ref": "10.113",
@@ -255,14 +343,6 @@
         "e": "Falso. Durante la marcia le cinture presenti devono essere utilizzate nei casi previsti: questo comprende normalmente conducenti di autocarri, anche sotto 3,5 t e in città, e conducenti e passeggeri degli autobus interregionali. La sola categoria M3 non dà un’esenzione; per gli autobus senza posti in piedi il quesito riguarda gli occupanti sopra 3 anni."
       },
       {
-        "ref": "9.69",
-        "id": 92009069,
-        "card": "assets/topics/dde_topic9/beltcheck.webp",
-        "q": "È opportuno che il conducente verifichi periodicamente l'efficienza delle cinture di sicurezza presenti sul veicolo.",
-        "a": true,
-        "e": "Vero. Il conducente deve controllare periodicamente lo stato e l’efficienza delle cinture. Una cintura presente ma con aggancio o nastro danneggiato non assicura la protezione prevista."
-      },
-      {
         "ref": "10.13",
         "id": 92010013,
         "card": "assets/topics/d_topic10_heavy_explanation_013.webp",
@@ -271,36 +351,12 @@
         "e": "Falso. Il gancio a sfera è tipico dei rimorchi leggeri, non dei rimorchi oltre 3,5 t indicati dalla frase. Per i rimorchi pesanti si usano i dispositivi di traino previsti per quella categoria."
       },
       {
-        "ref": "12.43",
-        "id": 92012043,
-        "card": "assets/topics/topic12_question_043.webp",
-        "q": "Tra una sostituzione e l'altra del lubrificante, il livello va controllato regolarmente e rabboccato in caso di necessità.",
-        "a": true,
-        "e": "La frase è vera. Tra i cambi è possibile rabboccare con olio conforme, se il livello è basso. Aggiungerlo poco alla volta e ricontrollare, senza superare il massimo."
-      },
-      {
         "ref": "12.48",
         "id": 92012048,
         "card": "assets/topics/topic12_question_048.webp",
         "q": "L'olio esausto deve essere conferito a un soggetto appartenente a uno specifico consorzio.",
         "a": true,
         "e": "La frase è vera. L'olio esausto va raccolto in un contenitore idoneo e affidato a un punto o operatore autorizzato. Bruciarlo o versarlo in fognatura, anche diluito, inquina e non è un corretto smaltimento."
-      },
-      {
-        "ref": "12.51",
-        "id": 92012051,
-        "card": "assets/topics/topic12_question_051.webp",
-        "q": "È buona regola scaricare periodicamente l'olio dal motore, filtrarlo con un panno pulito e rimetterlo nella coppa.",
-        "a": false,
-        "e": "La frase è falsa. Un panno non elimina contaminanti fini, prodotti di ossidazione o additivi esauriti. L'olio degradato deve essere sostituito, non semplicemente filtrato e rimesso nel motore."
-      },
-      {
-        "ref": "12.65",
-        "id": 92012065,
-        "card": "assets/topics/topic12_question_065.webp",
-        "q": "Il controllo del livello dell'olio motore va fatto con il veicolo in piano.",
-        "a": true,
-        "e": "La frase è vera. Misurare sul piano, con motore spento e dopo l'attesa prevista dal manuale per il ritorno dell'olio in coppa. Estrarre, pulire e reinserire l'asta prima della lettura; non misurare con motore acceso o veicolo inclinato."
       },
       {
         "ref": "12.66",
@@ -463,14 +519,6 @@
         "e": "Falso. La condotta di alimentazione resta in pressione per alimentare il sistema. La condotta di comando moderabile riceve la pressione di comando durante la frenata, non sempre."
       },
       {
-        "ref": "14.44",
-        "id": 92014044,
-        "card": "assets/topics/topic14_explanation_044.webp",
-        "q": "Sugli autoveicoli dotati di frenatura pneumatica, all'interno dei serbatoi dell'aria può depositarsi una certa quantità d'acqua per condensazione.",
-        "a": true,
-        "e": "Vero. L’umidità può condensare nei serbatoi. L’acqua non migliora la frenatura: va eliminata con lo spurgo previsto, perché favorisce corrosione e gelo."
-      },
-      {
         "ref": "14.46",
         "id": 92014046,
         "card": "assets/topics/topic14_explanation_046.webp",
@@ -565,14 +613,6 @@
         "q": "Sugli autoveicoli dotati di frenatura pneumoidraulica, all'avviamento può essere necessario un breve tempo perché il compressore ricarichi i serbatoi dell'aria fino alla pressione minima di esercizio.",
         "a": true,
         "e": "Vero. Prima di partire si attende che la pressione raggiunga il valore prescritto dal costruttore e si controllano gli indicatori di entrambe le sezioni. La spia rossa avverte della pressione insufficiente."
-      },
-      {
-        "ref": "14.75",
-        "id": 92014075,
-        "card": "assets/topics/topic14_explanation_075.webp",
-        "q": "freni a disco vengono impiegati soltanto sulle autovetture",
-        "a": false,
-        "e": "Falso. I freni a disco sono impiegati anche sui veicoli industriali. Le aperture dei dischi autoventilanti aiutano a disperdere calore, senza un divieto legato alla massa superiore a 3,5 tonnellate."
       },
       {
         "ref": "14.76",
