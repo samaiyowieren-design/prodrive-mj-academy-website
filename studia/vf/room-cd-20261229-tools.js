@@ -62,11 +62,11 @@ window.studyRoom=(()=>{
  }
  const groupEnded=()=>tr('La lezione è terminata|The class has ended|Class don finish')
  const notAvailable=()=>tr('Lezione non disponibile|Class unavailable|Class no dey available')
- function departure(token,ended=false,unavailable=false){
+ function departure(token,ended=false,unavailable=false,removed=false){
   if(pop.open)pop.close()
   render(false)
   document.body.classList.add('rDeparted')
-  root.innerHTML='<section id="rDeparture" class="rDeparture" translate="no"><img src="assets/logo.jpg" alt="PRODRIVE M&amp;J ACADEMY"><h1>'+esc(ended?groupEnded():unavailable?notAvailable():tr('Hai lasciato la lezione|You left the class|You don comot from class'))+'</h1><p>'+esc(ended?tr('Questo link è scaduto. Chiedi un nuovo invito per la prossima lezione.|This invitation has expired. Ask for a new link for the next class.|This link don expire. Ask for new link for next class.'):unavailable?tr('La lezione potrebbe essere terminata o il docente non è connesso. Riprova solo se è ancora in corso.|The class may have ended or the host may be offline. Try again if it is still running.|Class fit don finish or host no dey online. Try again if e still dey run.'):tr('Puoi rientrare senza una nuova approvazione finché la lezione è in corso.|You can rejoin without another approval while the class is running.|You fit enter again without new approval while class dey go on.'))+'</p>'+(!ended?'<button id="rRejoin" class="gold">'+esc(unavailable?tr('Riprova|Try again|Try again'):tr('Rientra nella lezione|Rejoin class|Enter class again'))+'</button>':'')+'<button id="rBackStudy" class="outline">'+tr('Torna allo studio|Back to study|Go back to study')+'</button></section>'
+  root.innerHTML='<section id="rDeparture" class="rDeparture" translate="no"><img src="assets/logo.jpg" alt="PRODRIVE M&amp;J ACADEMY"><h1>'+esc(removed?tr('Sei stato rimosso dalla lezione|You were removed from the class|Teacher remove you from class'):ended?groupEnded():unavailable?notAvailable():tr('Hai lasciato la lezione|You left the class|You don comot from class'))+'</h1><p>'+esc(removed?tr('Non puoi rientrare con questo accesso. Contatta il docente per una nuova autorizzazione.|You cannot rejoin with this access. Contact the teacher for new teacher approval.|You no fit enter with this access. Contact teacher make e approve you again.'):ended?tr('Questo link è scaduto. Chiedi un nuovo invito per la prossima lezione.|This invitation has expired. Ask for a new link for the next class.|This link don expire. Ask for new link for next class.'):unavailable?tr('La lezione potrebbe essere terminata o il docente non è connesso. Riprova solo se è ancora in corso.|The class may have ended or the host may be offline. Try again if it is still running.|Class fit don finish or host no dey online. Try again if e still dey run.'):tr('Puoi rientrare senza una nuova approvazione finché la lezione è in corso.|You can rejoin without another approval while the class is running.|You fit enter again without new approval while class dey go on.'))+'</p>'+(!ended?'<button id="rRejoin" class="gold">'+esc(unavailable?tr('Riprova|Try again|Try again'):tr('Rientra nella lezione|Rejoin class|Enter class again'))+'</button>':'')+'<button id="rBackStudy" class="outline">'+tr('Torna allo studio|Back to study|Go back to study')+'</button></section>'
   if($('#rRejoin'))$('#rRejoin').onclick=()=>{
    if(room?.parked){resumeOnce={token:room.token,name:room.name,identity:room.identity};stop()}
    document.body.classList.remove('rDeparted')
@@ -81,11 +81,11 @@ window.studyRoom=(()=>{
   }
   window.scrollTo(0,0)
  }
- function endGuest(r){
+ function endGuest(r,removed=false){
   if(room!==r)return
   const token=r.token;markEnded(token);stop()
   history.replaceState(null,'',location.pathname+'?action=together#join='+token)
-  departure(token,true)
+  departure(token,true,false,removed)
  }
  function unavailableGuest(r){
   if(room!==r)return
@@ -417,7 +417,7 @@ window.studyRoom=(()=>{
    return direct(r,p,{type:'waiting'})
   }
   r.last=Date.now();r.direct=p;r.hostSeen=true;clearTimeout(r.joinLimit)
-  if(m.type==='closed')return endGuest(r)
+  if(m.type==='closed')return endGuest(r,m.reason==='removed')
   if(r.parked||r.leaving)return
   if(m.type==='private'){if(r.started&&tools.privateAllowed(r,p.id,m))message(r,p.id,m.text,'private');return}
   if(m.type==='handReset'){if(r.started&&p.id===r.lead){r.raised=false;manage(r)}return}
