@@ -87,3 +87,36 @@ body.quiz .vPick[aria-pressed=true] i:after{font-size:clamp(45px,10vw,76px)}
 #vRoom button.avMediaAsk{background:#1a4771;color:#fff;border-color:#8daec5}
 #avMediaRequest{display:grid;gap:6px;margin:6px 0}
 @media(max-width:480px){#avModeration strong,#avMediaRequest span{flex-basis:100%}#vRoom #avModeration button,#vRoom #avMediaRequest button{flex:1 1 110px}}
+
+/* Classroom tools and compact mobile controls */
+#rClassTools,#rRecordControls,.rManageRow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:5px 0}
+#rClassTools button,#rRecordControls button,#rManage button{min-height:44px!important;font-size:13px;font-weight:650}
+#rClassTools button[aria-pressed=true]{background:#ffdf79;color:#062043}
+#rRecordControls label{display:flex;gap:5px;align-items:center;font-size:13px;color:#fff}
+#rRecordControls input{width:18px;height:18px;accent-color:#ffc547}
+#rRecordingNotice{font-size:13px;font-weight:700;color:#ffc9c9;margin:5px 0}
+#rNotice{font-size:13px;color:#ffdd85;overflow-wrap:anywhere}
+#rNotice:empty{display:none}
+#rManage{padding:9px 0;border-top:1px solid #618eb0;margin-top:8px}
+#rHands{display:flex;gap:5px;flex-wrap:wrap}
+#rHands:empty{display:none}
+#rHands button{background:#ffdf79;color:#062043}
+#rStudentSelect,#rAudience{min-width:0;border:1px solid #8daec5;border-radius:8px;background:#fff;color:#10294a;padding:8px;font-size:14px;min-height:40px}
+#rStudentSelect{flex:1}
+#rChat{display:grid;grid-template-columns:minmax(90px,130px) minmax(0,1fr) auto;gap:5px}
+#rChat input{min-width:0;width:100%}
+#rLog .rPrivate{border-left:3px solid #e6ba58;padding-left:8px}
+#rLog .rPrivate small{color:#ffdf79}
+#vRoom.rHideFaces #avFaces,#vRoom.rHideFaces.avQuizMode #avStage{display:none!important}
+#vRoom.rHideFaces #avDisplay{grid-template-columns:minmax(0,1fr)}
+html.rRecording #avFaces,html.rRecording #rDetail,html.rRecording #rArrival,html.rRecording #rNotice,html.rRecording #avPending,html.rRecording #avPermission,html.rRecording #avMediaRequest,html.rRecording #avMsg{display:none!important}
+html.rRecording #vRoom.avQuizMode #avStage{display:none!important}
+html.rRecording #avDisplay{grid-template-columns:minmax(0,1fr)}
+@media(max-width:640px){
+ #rClassTools,#rRecordControls{gap:4px;margin:3px 0}
+ #rClassTools button,#rRecordControls button{flex:1;min-width:84px;min-height:39px!important;padding:4px 6px;font-size:12px}
+ #rManage .rManageRow>button{flex:1 1 105px}
+ #rChat{grid-template-columns:minmax(0,1fr) auto}
+ #rAudience{grid-column:1/-1;width:100%}
+ #rChat input{font-size:16px}
+}
