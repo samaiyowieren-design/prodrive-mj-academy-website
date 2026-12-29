@@ -372,7 +372,7 @@ function ribbons(){
   if(delayed())return toast(w('examFormat')+' · '+w('edit'))
   if(following()&&liveView()?.kind!=='why')return
   const showAnswer=canShow()
-  if(!showAnswer){toast(tr('L’illustrazione della spiegazione sarà disponibile dopo la risposta.|The explanation illustration will be available after answering.|Explanation picture go show after you answer.'));return}
+  // In guided practice show the image on demand; keep text correction gated by the answer.
   const q=getQ(),lang=state.lang,has=q.card||q.sign,e=q.e[lang]||q.e[0],x=q.x?.[lang]
   const note=tr('Scheda illustrata non ancora disponibile.|Illustration not yet available.|Picture never ready yet.')
   const photo=has?'<div id="vPhoto"><div id="vZoomControls" hidden><button type="button" id="vZoomMinus" aria-label="'+tr('Riduci zoom|Zoom out|Reduce zoom')+'">−</button><input id="vZoomRange" type="range" min="100" max="400" step="1" value="100" aria-label="'+tr('Livello zoom|Zoom level|Zoom level')+'"><output id="vZoomValue">100%</output><button type="button" id="vZoomPlus" aria-label="'+tr('Aumenta zoom|Zoom in|Increase zoom')+'">+</button><button type="button" id="vZoomFit">'+tr('Adatta|Fit|Fit')+'</button><button type="button" id="vZoomClose" aria-label="'+tr('Chiudi zoom|Close zoom|Close zoom')+'">×</button></div><div id="vZoom" data-zoom="100" tabindex="0" aria-label="'+w('zoom')+'"><img id="vCard" alt="'+w(q.card?'card':'sign')+'"></div><button type="button" id="vZoomOpen" aria-label="'+w('zoom')+'">'+ic('zoom')+' '+w('zoom')+'</button></div>':''
