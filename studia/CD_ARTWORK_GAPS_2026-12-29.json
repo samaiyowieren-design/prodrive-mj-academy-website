@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "source": "Reconciled app patch record references, minus original, alternate, equivalent, topic-archive and new reviewed card mappings. Missing explanation artwork only; all original figures recovered per release.",
   "counts": {
-    "C": 12,
-    "D": 103
+    "C": 10,
+    "D": 97
   },
   "requirement": "Unique appropriate labeled photorealistic explanations, C/CE trucks or accurate technical detail; D/DE buses or accurate technical detail. Do not mark as recovered until visual and question review.",
   "recovered": [
@@ -240,6 +240,110 @@
       "pack": 95717,
       "sha256": "e17f8b8a378e687947537b32079910d880459e64d8d56e6a5567bd2f10ed3a5e",
       "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "10.69",
+      "id": 91010069,
+      "card": "",
+      "q": "Al servodistributore a triplo comando sono collegati cinque tubi.",
+      "a": true,
+      "e": "La frase è vera. Il servodistributore a triplo comando gestisce le funzioni di servizio, soccorso e stazionamento del rimorchio secondo il circuito pneumatico.",
+      "course": "C",
+      "name": "prodrive-new-C-10-69.webp",
+      "pack": 95718,
+      "sha256": "283c1b97661726eafde416828d541904571f1aacedb55f6d4a0cbf2e20798ed4",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.156",
+      "id": 92012156,
+      "card": "assets/topics/topic12_question_156.webp",
+      "q": "Se la temperatura del liquido di raffreddamento si alza troppo, l'unica soluzione efficace è circolare a non più di 40 km/h.",
+      "a": false,
+      "e": "La frase è falsa. Il surriscaldamento può dipendere da poco liquido, radiatore, termostato, pompa o ventilatore. Non è sempre colpa della guida: cofano socchiuso, 40 km/h o controllo dei giochi della frizione non sono una riparazione del circuito.",
+      "course": "D",
+      "name": "prodrive-new-D-12-156.webp",
+      "pack": 95719,
+      "sha256": "f0ce1a9507e5f5ac70670c356c1b96c993bd49bc56f57d3781b1f2e4e480d2d7",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "14.10",
+      "id": 92014010,
+      "card": "assets/topics/topic14_explanation_010.webp",
+      "q": "Sui veicoli a tre assi, la frenatura è ripartita tra l'asse anteriore e uno dei due assi posteriori.",
+      "a": false,
+      "e": "Falso. Il freno di servizio agisce su tutte le ruote: in un veicolo a tre assi partecipano alla frenatura anche entrambi gli assi posteriori.",
+      "course": "D",
+      "name": "prodrive-new-D-14-10.webp",
+      "pack": 95720,
+      "sha256": "56d07b7486afcf3fa9327d01b4b8ef290b6543dd5212995f2f33fb1ddb5c91cd",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.80",
+      "id": 92012080,
+      "card": "assets/topics/topic12_question_080.webp",
+      "q": "Se si accende la spia della lubrificazione, bisogna cambiare l'olio entro cinquemila chilometri.",
+      "a": false,
+      "e": "La frase è falsa. Una spia rossa di pressione accesa durante la marcia richiede di fermarsi in sicurezza e spegnere il motore secondo il manuale. Continuare per migliaia di chilometri può causare gravi danni.",
+      "course": "D",
+      "name": "prodrive-new-D-12-80.webp",
+      "pack": 95721,
+      "sha256": "e391d370fec733637a8be9167f1f06f1b801b8628df430c5b18d9bcba328eee0",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "14.17",
+      "id": 92014017,
+      "card": "assets/topics/topic14_explanation_017.webp",
+      "q": "La frenatura di soccorso viene normalmente realizzata usando a fondo il freno di stazionamento.",
+      "a": false,
+      "e": "Falso. Moderabile significa che l’intensità può essere dosata progressivamente. Il soccorso richiede un comando controllabile; applicare bruscamente a fondo il freno di stazionamento non equivale a una frenata di soccorso dosata.",
+      "course": "D",
+      "name": "prodrive-new-D-14-17.webp",
+      "pack": 95722,
+      "sha256": "214d909cf6122728075a7904005d984c7c69a43eb6a54fc0ee87bf06453a4f57",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "12.155",
+      "id": 92012155,
+      "card": "assets/topics/topic12_question_155.webp",
+      "q": "Se la temperatura del liquido di raffreddamento si alza troppo, la soluzione più efficace è circolare con il cofano motore socchiuso.",
+      "a": false,
+      "e": "La frase è falsa. Il surriscaldamento può dipendere da poco liquido, radiatore, termostato, pompa o ventilatore. Non è sempre colpa della guida: cofano socchiuso, 40 km/h o controllo dei giochi della frizione non sono una riparazione del circuito.",
+      "course": "D",
+      "name": "prodrive-new-D-12-155.webp",
+      "pack": 95723,
+      "sha256": "30b0c81f9c95216adc93991eb119d31960e0f5be4d59313a03e194f796f10e6d",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "10.113",
+      "id": 91010113,
+      "card": "",
+      "q": "Il sistema frenante di un rimorchio fino a 3,5 t può essere ad inerzia e di tipo idraulico.",
+      "a": true,
+      "e": "La frase è vera. I rimorchi leggeri possono usare freni ad inerzia; la massa, il tipo di comando e le procedure di aggancio determinano il funzionamento corretto.",
+      "course": "C",
+      "name": "prodrive-new-C-10-113.webp",
+      "pack": 95724,
+      "sha256": "50455cd74cfd78d20aedc99ab4ed464ecc283e714176c18e976d83fc90fffb5f",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
+    },
+    {
+      "ref": "14.9",
+      "id": 92014009,
+      "card": "assets/topics/topic14_explanation_009.webp",
+      "q": "I freni dei veicoli con massa complessiva a pieno carico superiore a 7,5 tonnellate sono raffreddati ad acqua.",
+      "a": false,
+      "e": "Falso. La massa superiore a 7,5 tonnellate non impone freni raffreddati ad acqua o a liquido. Gli elementi frenanti disperdono normalmente calore nell’aria.",
+      "course": "D",
+      "name": "prodrive-new-D-14-9.webp",
+      "pack": 95725,
+      "sha256": "d29105cdf39ab14482a16bbe36fb357046a6cba25ba2886bc6298920e6a70084",
+      "source": "Generated original photographic-style educational illustration. Visually inspected course vehicle or applicable technical component, Italian labels and match to saved question."
     }
   ],
   "gaps": {
@@ -315,22 +419,6 @@
         "q": "Imboccando una forte salita, il liquido contenuto in una cisterna tende a spostarsi all'indietro, spingendo il veicolo nella direzione di marcia.",
         "a": true,
         "e": "La frase è vera. In curva, in frenata e in accelerazione il liquido si sposta per inerzia. I diaframmi ne limitano il movimento; una cisterna parzialmente piena può essere instabile."
-      },
-      {
-        "ref": "10.69",
-        "id": 91010069,
-        "card": "",
-        "q": "Al servodistributore a triplo comando sono collegati cinque tubi.",
-        "a": true,
-        "e": "La frase è vera. Il servodistributore a triplo comando gestisce le funzioni di servizio, soccorso e stazionamento del rimorchio secondo il circuito pneumatico."
-      },
-      {
-        "ref": "10.113",
-        "id": 91010113,
-        "card": "",
-        "q": "Il sistema frenante di un rimorchio fino a 3,5 t può essere ad inerzia e di tipo idraulico.",
-        "a": true,
-        "e": "La frase è vera. I rimorchi leggeri possono usare freni ad inerzia; la massa, il tipo di comando e le procedure di aggancio determinano il funzionamento corretto."
       },
       {
         "ref": "14.58",
@@ -439,14 +527,6 @@
         "e": "Falso. Il gancio a sfera è tipico dei rimorchi leggeri, non dei rimorchi oltre 3,5 t indicati dalla frase. Per i rimorchi pesanti si usano i dispositivi di traino previsti per quella categoria."
       },
       {
-        "ref": "12.80",
-        "id": 92012080,
-        "card": "assets/topics/topic12_question_080.webp",
-        "q": "Se si accende la spia della lubrificazione, bisogna cambiare l'olio entro cinquemila chilometri.",
-        "a": false,
-        "e": "La frase è falsa. Una spia rossa di pressione accesa durante la marcia richiede di fermarsi in sicurezza e spegnere il motore secondo il manuale. Continuare per migliaia di chilometri può causare gravi danni."
-      },
-      {
         "ref": "12.121",
         "id": 92012121,
         "card": "assets/topics/topic12_question_121.webp",
@@ -463,22 +543,6 @@
         "e": "La frase è falsa. Esistono motori raffreddati ad aria e a liquido. Nei grandi autocarri moderni è normalmente usato un circuito a liquido con pompa e radiatore."
       },
       {
-        "ref": "12.155",
-        "id": 92012155,
-        "card": "assets/topics/topic12_question_155.webp",
-        "q": "Se la temperatura del liquido di raffreddamento si alza troppo, la soluzione più efficace è circolare con il cofano motore socchiuso.",
-        "a": false,
-        "e": "La frase è falsa. Il surriscaldamento può dipendere da poco liquido, radiatore, termostato, pompa o ventilatore. Non è sempre colpa della guida: cofano socchiuso, 40 km/h o controllo dei giochi della frizione non sono una riparazione del circuito."
-      },
-      {
-        "ref": "12.156",
-        "id": 92012156,
-        "card": "assets/topics/topic12_question_156.webp",
-        "q": "Se la temperatura del liquido di raffreddamento si alza troppo, l'unica soluzione efficace è circolare a non più di 40 km/h.",
-        "a": false,
-        "e": "La frase è falsa. Il surriscaldamento può dipendere da poco liquido, radiatore, termostato, pompa o ventilatore. Non è sempre colpa della guida: cofano socchiuso, 40 km/h o controllo dei giochi della frizione non sono una riparazione del circuito."
-      },
-      {
         "ref": "14.4",
         "id": 92014004,
         "card": "assets/topics/topic14_explanation_004.webp",
@@ -493,30 +557,6 @@
         "q": "La massima forza frenante applicabile all'autoveicolo e pari a meta del suo peso aderente",
         "a": false,
         "e": "Falso. La forza frenante utilizzabile è limitata dall’aderenza tra pneumatici e strada e dal peso che grava sulle ruote. Il quesito usa il peso aderente come riferimento, non la sua metà."
-      },
-      {
-        "ref": "14.9",
-        "id": 92014009,
-        "card": "assets/topics/topic14_explanation_009.webp",
-        "q": "I freni dei veicoli con massa complessiva a pieno carico superiore a 7,5 tonnellate sono raffreddati ad acqua.",
-        "a": false,
-        "e": "Falso. La massa superiore a 7,5 tonnellate non impone freni raffreddati ad acqua o a liquido. Gli elementi frenanti disperdono normalmente calore nell’aria."
-      },
-      {
-        "ref": "14.10",
-        "id": 92014010,
-        "card": "assets/topics/topic14_explanation_010.webp",
-        "q": "Sui veicoli a tre assi, la frenatura è ripartita tra l'asse anteriore e uno dei due assi posteriori.",
-        "a": false,
-        "e": "Falso. Il freno di servizio agisce su tutte le ruote: in un veicolo a tre assi partecipano alla frenatura anche entrambi gli assi posteriori."
-      },
-      {
-        "ref": "14.17",
-        "id": 92014017,
-        "card": "assets/topics/topic14_explanation_017.webp",
-        "q": "La frenatura di soccorso viene normalmente realizzata usando a fondo il freno di stazionamento.",
-        "a": false,
-        "e": "Falso. Moderabile significa che l’intensità può essere dosata progressivamente. Il soccorso richiede un comando controllabile; applicare bruscamente a fondo il freno di stazionamento non equivale a una frenata di soccorso dosata."
       },
       {
         "ref": "14.23",
