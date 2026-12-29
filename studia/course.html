@@ -69,13 +69,14 @@ dialog button{background:#e5e8e8}dialog p{line-height:1.5}
 'use strict';
 const params=new URLSearchParams(location.search);
 const courses={
- B:['Patente B','car','car'], C:['Patente C / CE','truck','hero'], D:['Patente D / DE','bus','bus'],
+ C:['Patente C / CE','truck','hero'], D:['Patente D / DE','bus','bus'],
  Q:['CQC Comune','cqc','cqc'], M:['CQC Merci','truck','truck'], P:['CQC Persone','bus','bus'],
  QM:['CQC Comune + Merci','truck','truck'], QP:['CQC Comune + Persone','bus','bus']
 };
 const valid=['it','en','pcm'],course=Object.hasOwn(courses,params.get('course'))?params.get('course'):'C', from=params.get('from')==='students'?'students':'home';
 let saved;try{saved=localStorage.getItem('prodrive.solo.1.language')}catch{}
 let lang=[params.get('lang'),saved,'it'].find(l=>valid.includes(l));
+if(params.get('course')==='B')location.replace('index.html?lang='+lang);
 const $=id=>document.getElementById(id);
 const tr=s=>s.split('|')[valid.indexOf(lang)]??s.split('|')[0];
 const art=n=>'course-art/'+n+'.webp';
@@ -114,7 +115,7 @@ function render(){
  hero.replaceChildren();
  if(course==='C'){
   hero.classList.add('truck');hero.style.backgroundImage='url("'+art('hero')+'")';
- }else{hero.classList.add('covers');hero.style.backgroundImage='';if(course==='D'){hero.className='hero-photo';hero.style.backgroundImage='url("v3/coach.webp")'}else if(course==='B'){}else if(course==='Q'){hero.classList.add('cover-q')}else if(course==='M'||course==='QM'){hero.classList.add('cover-m')}else{hero.classList.add('cover-p')}if(course==='QM'||course==='QP'){const dual=document.createElement('span');dual.className='dual';hero.append(dual)}}
+ }else{hero.classList.add('covers');hero.style.backgroundImage='';if(course==='D'){hero.className='hero-photo';hero.style.backgroundImage='url("v3/coach.webp")'}else if(course==='Q'){hero.classList.add('cover-q')}else if(course==='M'||course==='QM'){hero.classList.add('cover-m')}else{hero.classList.add('cover-p')}if(course==='QM'||course==='QP'){const dual=document.createElement('span');dual.className='dual';hero.append(dual)}}
  $('theory').textContent=tr('Solo formazione teorica|Theory training only|Na theory training only');
  const tiles=$('tiles');tiles.replaceChildren();
  for(const [action,img,title] of actions){
