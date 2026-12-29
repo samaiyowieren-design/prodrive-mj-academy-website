@@ -1,0 +1,10 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.join(__dirname,'..','studia'),script=fs.readFileSync(path.join(root,'vf','app-generated-cards-20261229-apply.js'),'utf8');
+const specs=[{"course":"C","ref":"16.120","id":91016120,"a":false,"q":"È inutile sostituire le spazzole del tergicristallo danneggiate se nella giornata in cui si dovrà viaggiare le previsioni meteorologiche non prevedono precipitazioni","name":"prodrive-new-C-16-120.webp","pack":95700,"sha256":"59aaea73ecd209f25629963fb1a2566bcc1bf8bfeb499bfd7d25c5d431911aba"},{"course":"D","ref":"15.183","id":92015183,"a":false,"q":"Gli organi di sospensione possono essere sovraccaricati, ma non oltre il 20%.","name":"prodrive-new-D-15-183.webp","pack":95701,"sha256":"9bde6a281f2e7550f8b66e5c1091510dcd788c9e8160152b3d53862de4422aa9"}];
+for(const spec of specs){test('new '+spec.course+' explanation artwork links only to its exact question and valid WebP',()=>{
+ const q={ref:spec.ref,id:spec.id,a:spec.a,q:[spec.q],qaMissingCard:true},qa={missingCards:1,recoveredCards:0},ctx={BUNDLE:{course:spec.course,bank:{[spec.course]:[[q]]},index:{}},window:{PRODRIVE_APP_QA:qa,PRODRIVE_TOPIC_ARCHIVE_CARDS_READY:true}};
+ vm.runInNewContext(script,ctx);assert.equal(q.card,spec.name);assert.equal(q.qaMissingCard,false);assert.equal(qa.missingCards,0);assert.equal(ctx.BUNDLE.index[spec.name],spec.pack);
+ let data;vm.runInNewContext(fs.readFileSync(path.join(root,'cards','p'+spec.pack+'.js'),'utf8'),{acceptCards:(pack,images)=>{assert.equal(pack,spec.pack);data=images[spec.name]}});
+ assert.match(data,/^data:image\/webp;base64,/);const bytes=Buffer.from(data.split(',')[1],'base64');assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),spec.sha256);
+ q.qaMissingCard=true;q.id++;ctx.BUNDLE.index={};assert.throws(()=>vm.runInNewContext(script,ctx),/Generated card match failed/);
+})}

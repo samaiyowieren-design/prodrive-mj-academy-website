@@ -1,11 +1,39 @@
 {
   "date": "2026-12-29",
-  "source": "Reconciled app patch record references, minus original, alternate, equivalent and topic-archive reviewed card mappings. Missing explanation artwork only; all original figures recovered per release.",
+  "source": "Reconciled app patch record references, minus original, alternate, equivalent, topic-archive and new reviewed card mappings. Missing explanation artwork only; all original figures recovered per release.",
   "counts": {
-    "C": 17,
-    "D": 116
+    "C": 16,
+    "D": 115
   },
   "requirement": "Unique appropriate labeled photorealistic explanations, C/CE trucks or accurate technical detail; D/DE buses or accurate technical detail. Do not mark as recovered until visual and question review.",
+  "recovered": [
+    {
+      "ref": "16.120",
+      "id": 91016120,
+      "card": "assets/topics/topic16_explanation_120.webp",
+      "q": "È inutile sostituire le spazzole del tergicristallo danneggiate se nella giornata in cui si dovrà viaggiare le previsioni meteorologiche non prevedono precipitazioni",
+      "a": false,
+      "e": "La frase è falsa. Le spazzole devono essere efficienti indipendentemente dalle previsioni. Spruzzi, sporco e cambiamenti del tempo possono richiedere la pulizia del parabrezza durante qualunque viaggio.",
+      "course": "C",
+      "name": "prodrive-new-C-16-120.webp",
+      "pack": 95700,
+      "sha256": "59aaea73ecd209f25629963fb1a2566bcc1bf8bfeb499bfd7d25c5d431911aba",
+      "source": "Generated original educational illustration, photographed-style. Visually inspected course vehicle, label, and match to saved question."
+    },
+    {
+      "ref": "15.183",
+      "id": 92015183,
+      "card": "assets/topics/topic15_explanation_183.webp",
+      "q": "Gli organi di sospensione possono essere sovraccaricati, ma non oltre il 20%.",
+      "a": false,
+      "e": "La frase è falsa. Le sospensioni non devono essere sovraccaricate: non esiste una tolleranza generale del 20%. Un carico mal distribuito concentra gli sforzi e può danneggiarle.",
+      "course": "D",
+      "name": "prodrive-new-D-15-183.webp",
+      "pack": 95701,
+      "sha256": "9bde6a281f2e7550f8b66e5c1091510dcd788c9e8160152b3d53862de4422aa9",
+      "source": "Generated original educational illustration, photographed-style. Visually inspected course vehicle, label, and match to saved question."
+    }
+  ],
   "gaps": {
     "C": [
       {
@@ -135,14 +163,6 @@
         "q": "Gli impianti di frenatura pneumoidraulici non possono essere utilizzati sui veicoli per il trasporto di persone per motivi di sicurezza.",
         "a": false,
         "e": "Falso. Nel sistema pneumoidraulico un circuito pneumatico aziona un convertitore che mette in pressione il liquido idraulico. Aria e liquido operano in circuiti distinti."
-      },
-      {
-        "ref": "16.120",
-        "id": 91016120,
-        "card": "assets/topics/topic16_explanation_120.webp",
-        "q": "È inutile sostituire le spazzole del tergicristallo danneggiate se nella giornata in cui si dovrà viaggiare le previsioni meteorologiche non prevedono precipitazioni",
-        "a": false,
-        "e": "La frase è falsa. Le spazzole devono essere efficienti indipendentemente dalle previsioni. Spruzzi, sporco e cambiamenti del tempo possono richiedere la pulizia del parabrezza durante qualunque viaggio."
       }
     ],
     "D": [
@@ -1057,14 +1077,6 @@
         "q": "L'effetto del sovrasterzo può causare il testacoda.",
         "a": true,
         "e": "La frase è vera. Il sovrasterzo fa curvare il veicolo più del richiesto: il retrotreno può perdere aderenza e ruotare, fino al testacoda. Non va corretto accelerando con decisione."
-      },
-      {
-        "ref": "15.183",
-        "id": 92015183,
-        "card": "assets/topics/topic15_explanation_183.webp",
-        "q": "Gli organi di sospensione possono essere sovraccaricati, ma non oltre il 20%.",
-        "a": false,
-        "e": "La frase è falsa. Le sospensioni non devono essere sovraccaricate: non esiste una tolleranza generale del 20%. Un carico mal distribuito concentra gli sforzi e può danneggiarle."
       },
       {
         "ref": "16.14",
