@@ -481,7 +481,7 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
 <canvas id="ink" hidden></canvas><script src="bank-D.js"></script><script src="vf/app-bank-d-part1.js"></script><script src="vf/app-bank-d-part2.js"></script><script src="vf/app-bank-d-part3.js"></script><script src="vf/app-bank-d-part4.js"></script><script src="vf/app-bank-apply.js"></script><script src="vf/app-original-figures-1.js"></script><script src="vf/app-original-figures-2.js"></script><script src="vf/app-original-figures-3.js"></script><script src="vf/app-original-figures-apply.js"></script><script src="vf/app-original-cards-apply.js"></script><script src="vf/app-original-cards-batch2-apply.js"></script><script src="vf/app-original-cards-batch3-apply.js"></script><script src="vf/app-alternate-cards-apply.js"></script>
-<script src="vf/app-topic-archive-cards-apply.js"></script><script src="vf/app-generated-cards-20261229-apply.js?v=4"></script><script>if(!window.PRODRIVE_APP_QA||!window.PRODRIVE_ORIGINAL_FIGURES_READY||!window.PRODRIVE_ORIGINAL_CARDS_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH2_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH3_READY||!window.PRODRIVE_ALTERNATE_CARDS_READY||!window.PRODRIVE_TOPIC_ARCHIVE_CARDS_READY){document.documentElement.style.visibility="hidden";setTimeout(()=>{document.documentElement.style.visibility="visible";document.body.textContent="Anteprima non disponibile: archivio di verifica incompleto.";},0);throw Error("Incomplete app question bank");}</script><script src="vf/quiz-flow-cd-20261229-layout.js?v=1"></script><script src="vf/turn-relay-20261229.js?v=1"></script><script src="vf/call-cd-20261229-layout.js?v=1"></script><script src="vf/classroom-tools-20261229.js?v=1"></script>
+<script src="vf/app-topic-archive-cards-apply.js"></script><script src="vf/app-generated-cards-20261229-apply.js?v=4"></script><script>if(!window.PRODRIVE_APP_QA||!window.PRODRIVE_ORIGINAL_FIGURES_READY||!window.PRODRIVE_ORIGINAL_CARDS_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH2_READY||!window.PRODRIVE_ORIGINAL_CARDS_BATCH3_READY||!window.PRODRIVE_ALTERNATE_CARDS_READY||!window.PRODRIVE_TOPIC_ARCHIVE_CARDS_READY){document.documentElement.style.visibility="hidden";setTimeout(()=>{document.documentElement.style.visibility="visible";document.body.textContent="Anteprima non disponibile: archivio di verifica incompleto.";},0);throw Error("Incomplete app question bank");}</script><script src="vf/quiz-flow-cd-20261229-layout.js?v=2"></script><script src="vf/turn-relay-20261229.js?v=1"></script><script src="vf/call-cd-20261229-layout.js?v=1"></script><script src="vf/classroom-tools-20261229.js?v=1"></script>
 <script src="vf/learning-tools-20261229.js?v=1"></script>
 <script src="vf/room-cd-20261229-layout.js?v=1"></script><script src="vf/flow-cd-20261228.js?v=1"></script><script id="runtime">'use strict';
 
@@ -1162,7 +1162,7 @@ function speak(id='read'){
  if(state.lang===2&&!voice.lang.toLowerCase().startsWith('pcm')&&id!=='preview')toast(w('voiceAlt'));
  const sample=tr('Benvenuti in aula. Oggi studiamo insieme i segnali stradali.|Welcome to class. Today we will study road signs together.|Welcome to class. Today we go learn about road signs together.');
  const msg=id==='preview'?sample:getQ()[id==='whyRead'?'e':'q'][state.lang];
- const parts=[msg],token=playToken,rate=voicePref().rate;
+ const parts=speechParts(msg),token=playToken,rate=voicePref().rate;
  activeRead=id;speaking=true;if(id!=='preview')window.studyRoom?.read(id,rate);window.studyRoom?.changed();$('#'+id).innerHTML=ic('sound')+(id==='read'&&window.studyUI?'':w('stop'));
  const fail=()=>{
   if(playToken!==token)return;
@@ -1175,8 +1175,8 @@ function speak(id='read'){
   if(!parts.length){endRead();return}
   try{
    const a=utterance=new window.SpeechSynthesisUtterance(parts.shift());
-   if(!voice.automatic)a.voice=voice;a.lang=voice.lang;if(rate!==1)a.rate=rate;
-   a.onend=()=>{if(token!==playToken||utterance!==a)return;utterance=null;if(parts.length)pauseID=setTimeout(next,85);else endRead()};
+   if(!voice.automatic)a.voice=voice;a.lang=voice.lang;a.rate=rate;a.pitch=1;
+   a.onend=()=>{if(token!==playToken||utterance!==a)return;utterance=null;if(parts.length)pauseID=setTimeout(next,65);else endRead()};
    a.onerror=()=>{if(utterance===a)fail()};
    engine.speak(a)
   }catch{fail()}
