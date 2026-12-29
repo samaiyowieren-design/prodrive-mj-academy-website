@@ -76,3 +76,14 @@ body.flowSheets .top nav,body.flowStudy .top nav{display:none}
 body.quiz .vSign svg{display:none!important}
 body.quiz .vPick[aria-pressed=true] i:after{font-size:clamp(45px,10vw,76px)}
 @media(max-width:720px){body.home:not(.teaching):not(.student) .cards{gap:10px}body.flowSheets #app,body.flowStudy #app{width:94%;padding-top:8px}.flowGroups{grid-template-columns:1fr}.flowGroupImage{aspect-ratio:1.77}.flowStudyInfo,.flowQuestion,.flowAttempts{padding:13px}.flowDock{bottom:8px}}
+
+/* Teacher controls use the encrypted classroom channel. */
+#avModeration{display:grid;gap:8px}
+#avModeration .avModerationRow,#avMediaRequest>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px;border:1px solid #618eb0;border-radius:10px;background:#163e61;color:#fff;min-width:0}
+#avModeration strong,#avMediaRequest span{flex:1 1 125px;min-width:0;overflow-wrap:anywhere;font-size:14px}
+#avModeration small{color:#d9e7f2;font-size:12px}
+#vRoom #avModeration button,#vRoom #avMediaRequest button{min-height:44px;font-size:13px;font-weight:650;flex:0 1 auto}
+#vRoom button.avMediaOff{background:#a72b3d;color:#fff;border-color:#de727c}
+#vRoom button.avMediaAsk{background:#1a4771;color:#fff;border-color:#8daec5}
+#avMediaRequest{display:grid;gap:6px;margin:6px 0}
+@media(max-width:480px){#avModeration strong,#avMediaRequest span{flex-basis:100%}#vRoom #avModeration button,#vRoom #avMediaRequest button{flex:1 1 110px}}
