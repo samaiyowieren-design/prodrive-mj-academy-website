@@ -56,5 +56,5 @@
  }
  function render(){if(tab==='overview')overview();else if(tab==='homework')homework();else schedule()}
  $('lang').onchange=()=>{lang=$('lang').value;history.replaceState(null,'',href(mode));header();render()};
- window.addEventListener('storage',()=>render());header();render();
+ window.addEventListener('storage',e=>{if(!L.storageAffects(mode,tab,e.key))return;if(mode==='teacher'&&tab==='schedule'&&$('schTitle')?.value.trim())return;render()});header();render();
 })();

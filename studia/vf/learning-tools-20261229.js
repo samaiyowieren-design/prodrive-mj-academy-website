@@ -43,6 +43,7 @@
  function read(storage,key){try{const x=JSON.parse(storage.getItem(key));return Array.isArray(x)?x:[]}catch{return []}}
  function write(storage,key,rows){try{storage.setItem(key,JSON.stringify(rows));return true}catch{return false}}
  function upsert(storage,key,item,limit=50){const rows=read(storage,key).filter(x=>x&&x.id!==item.id);rows.unshift(item);return write(storage,key,rows.slice(0,limit));}
- const api={QuizBook,assignment,homeworkHref,scheduleEntry,sortSchedule,performanceCSV,keys,read,write,upsert};
+ function storageAffects(mode,tab,key){if(tab==='overview')return mode==='teacher'&&key===keys.reports;if(tab==='homework')return key===(mode==='teacher'?keys.assignments:keys.homework);if(tab==='schedule')return key===(mode==='teacher'?keys.schedule:keys.studentSchedule);return false;}
+ const api={storageAffects,QuizBook,assignment,homeworkHref,scheduleEntry,sortSchedule,performanceCSV,keys,read,write,upsert};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ProdriveLearning=api;
 })(typeof window==='undefined'?globalThis:window);

@@ -36,3 +36,12 @@ test('local report CSV does not execute spreadsheet formulas and preserves per-t
  const csv=L.performanceCSV([{name:'=Name, A',correct:1,total:2,topics:[{name:'Brakes',seen:2,wrong:1}]}]);
  assert.match(csv,/"'=Name, A"/);assert.match(csv,/"Brakes","2","1"/);
 });
+test('dashboard ignores unrelated classroom writes while editing timetable',()=>{
+ assert.equal(L.storageAffects('teacher','schedule',L.keys.assignments),false);
+ assert.equal(L.storageAffects('teacher','schedule',L.keys.reports),false);
+ assert.equal(L.storageAffects('teacher','schedule',L.keys.schedule),true);
+ assert.equal(L.storageAffects('student','homework',L.keys.homework),true);
+ assert.equal(L.storageAffects('teacher','overview',L.keys.reports),true);
+ assert.equal(L.storageAffects('student','schedule',L.keys.studentSchedule),true);
+ assert.equal(L.storageAffects('teacher','schedule',null),false);
+});
