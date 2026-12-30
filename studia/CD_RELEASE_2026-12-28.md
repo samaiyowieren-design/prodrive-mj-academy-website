@@ -1,5 +1,0 @@
-# PRODRIVE C/CE and D/DE release
-
-Only the C/CE and D/DE updates are included. Data from the saved app-source archives: C/CE 3,201 unique records (17 topics, 89 in Topic 1); D/DE 2,968 unique records (16 topics, 89 in Topic 1). Zero unresolved original question figures. 17 C/CE and 116 D/DE explanation-artwork gaps remain. Source is the saved app archive, not a verification of the currently installed app or updated ministerial list. Data scripts and inline JavaScript syntax checked.
-
-New and updated navigation uses C-flow-preview.html and D-flow-preview.html; these preserve their separate app-bank progress storage. Original C.html and D.html remain unchanged for older saved sessions and invitations. New live-room links use the same course version as host. Actual multi-device classroom/camera/audio tests remain necessary before relying on them for lessons. The course-specific artwork packs 95600–95603 use the loader's cards/ path. The other courses and their shared preview code remain at the prior main version. Rollback base: a9172a523a871b74f2805723e0d8f8c06481ea15.
