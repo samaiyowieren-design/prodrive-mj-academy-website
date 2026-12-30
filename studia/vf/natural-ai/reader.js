@@ -115,15 +115,16 @@
   }
   function tryRecording(j){
    if(job!==j)return;
-   if(!AudioClass||!j.hash||missing.has(j.hash)){local(j);return}
+   if(!AudioClass||!j.hash){local(j);return}
    // Prepared clips are ordinary MP3s. No model, worker, or PCM synthesis is needed.
    const hosted=(root.PRODRIVE_PREPARED_AUDIO||[]).includes(j.hash);
-   const url=hosted&&!j.remoteTried?new URL('recordings/'+j.hash+'.mp3',script).href:remoteBase+j.hash+'.mp3';
+   const retry=missing.has(j.hash)?'?retry='+Date.now():'';
+   const url=hosted&&!j.remoteTried?new URL('recordings/'+j.hash+'.mp3'+retry,script).href:remoteBase+j.hash+'.mp3'+retry;
    let a;
    try{a=new AudioClass();j.media=a;a.preload='auto';a.playbackRate=j.rate;a.preservesPitch=true;a.src=url}catch{local(j);return}
    let began=false;
    const fallback=()=>{if(job!==j||j.media!==a)return;if(hosted&&!j.remoteTried){disposeMedia(j);j.remoteTried=true;tryRecording(j);return}if(a.error?.code===4)missing.add(j.hash);local(j)};
-   a.onplaying=()=>{if(job!==j||j.media!==a)return;clearTimeout(j.timeout);if(!began){began=true;j.o.onStart?.()}arm(j,Math.max(30000,(Number.isFinite(a.duration)?a.duration:30)*1000/j.rate+15000),'playback-timeout')};
+   a.onplaying=()=>{if(job!==j||j.media!==a)return;clearTimeout(j.timeout);missing.delete(j.hash);if(!began){began=true;j.o.onStart?.()}arm(j,Math.max(30000,(Number.isFinite(a.duration)?a.duration:30)*1000/j.rate+15000),'playback-timeout')};
    a.onended=()=>{if(job===j&&j.media===a)finish(j)};
    a.onerror=fallback;
    j.o.onProgress?.('recording');
