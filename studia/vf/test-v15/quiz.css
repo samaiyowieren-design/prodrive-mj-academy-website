@@ -1,0 +1,582 @@
+body.vfOn,.phone body.vfOn{background:#031630;color:white;overflow:auto}
+.vfOn #foot,.vfOn [hidden],.vfOn .top{display:none!important}
+body.vfOn #app,.phone body.vfOn #app{width:100%;max-width:none;padding:0;min-height:0;height:auto;margin:0}
+.vStudio{max-width:1550px;margin:auto;padding:0 1.5vw 10px;background:linear-gradient(130deg,#0f385f,#02142a);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.vStudio button{touch-action:manipulation;cursor:pointer;min-width:0}
+.vLine,.vToolsRow,.vRow,.vStatus,.vDock,.vLeft,#vTray,.vFocus,.vLangs,.vBrand,.vFlags,.vBrand a{display:flex;align-items:center}
+.vLine{padding:5px 0;min-height:50px}
+.vLine>b{font-size:clamp(16px,1.55vw,24px);color:#ffdc75;white-space:nowrap;margin:0 14px 0 5px}
+.vLine>span{font-size:17px;font-weight:bold;flex:1;min-width:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vLine button{width:42px;height:40px;border:none;color:white;border-radius:9px;font-size:23px}
+.vLine button:hover,.vLine button[aria-pressed=true],.vLine .vSubmit{background:#ffd667;color:#062043}
+.vLine .vSubmit{font-size:14px;width:auto;padding:0 9px;margin:0 6px}
+.vLine .revStar{color:#ffda61}
+.vToolsRow{margin-left:auto}
+.vLine svg{height:23px;width:23px}
+#vTools{padding:3px 0 7px;text-align:center}
+#classPens{background:white;color:#0b2856}
+.vSpace{flex:auto;display:flex;align-items:stretch}
+.vWork{min-width:0;flex:1;display:flex;flex-direction:column;background:#062141;border:1px solid #6faccf;border-radius:15px;overflow:hidden}
+.vSheet{background:#fff;flex:1;display:flex;flex-direction:column;padding:0 3% 6px;color:#0a1d36;border-radius:12px}
+.vRow{justify-content:space-between}
+.vRow button{height:39px;font-size:17px}
+#vLess,#vMore{width:42px;font:700 29px/1 Arial}
+.vRow button:disabled,.vArrow:disabled{opacity:.52}
+#vNumbers{display:flex;overflow:auto hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:pan-x pinch-zoom;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#vNumbers::-webkit-scrollbar{display:none}
+#vNumbers button{flex:0 0 10%;height:clamp(38px,4.2vw,57px);font-size:clamp(14px,1.7vw,23px);cursor:inherit;min-width:0;scroll-snap-align:start}
+#vNumbers button span{display:grid;place-items:center;width:calc(100% - 5px);height:89%;border:1.6px solid #b6c4d7;border-radius:7px}
+#vNumbers button.vRight span{background:#078042;color:white;border-color:#037239}
+#vNumbers button.vDone span{background:#e8bc4e;color:#0a1d36;border-color:#aa7c17}
+#vNumbers .vWrong span{background:#bb2944;color:white;border-color:#c53552}
+#vNumbers [aria-current=step] span{border:3px solid #f3b300;box-shadow:0 0 0 1px #ffdb66}
+#vNumbers.vDrag{cursor:grabbing;scroll-snap-type:none}
+.vTrack{margin:5px 2px 0;height:4px;background:#dce7f1;border-radius:6px;overflow:hidden}
+#vThumb{background:#dc9a00;height:100%}
+.vFocus{flex:auto;position:relative;justify-content:center;text-align:center;min-height:145px;padding:12px 0}
+.vFocus #ink{inset:0;width:100%;height:100%;z-index:5}
+.vFocus h2{color:inherit;font:800 clamp(24px,2.52vw,38px)/1.23 Arial,sans-serif;letter-spacing:-.025em;text-decoration:underline;text-underline-offset:.12em;text-decoration-thickness:.07em;margin:0 auto;max-width:31em;overflow-wrap:anywhere}
+.vSign{position:relative;flex:none;width:24%;margin:0 3% 0 0}
+.vSign img{max-width:100%;max-height:24vh;object-fit:contain;background:white}
+.vSign svg{position:absolute;bottom:0;right:0;background:#082043;color:white;width:27px;height:27px;padding:4px;border-radius:50%}
+.vOriginal{display:block;color:#a05404;margin-top:8px}
+.vStatus{justify-content:center;min-height:35px;font-weight:bold}
+.vStatus small{font-size:14px}
+.vFeedback{border-radius:7px;padding:6px 12px;color:#0b672f;background:#e0f9e9}
+.vFeedback svg{margin:0 5px}
+.vBad{color:#a11636;background:#ffedf1}
+.vNight .vSheet{background:#111b26;color:#f8fbff}
+.vNight .vOriginal{color:#ffd457}
+.vWork .academyAd{height:clamp(58px,9vh,89px);border:1.5px solid #f4cb59;border-radius:10px;margin:5px 0 0;grid-template-columns:30% 1fr auto;padding:0}
+.vWork .adVehicle{height:100%;display:block}
+.vWork .adWords{position:static;display:block;padding:0 10px}
+.vWork .adWords small{display:none}
+.vWork .adWords strong{display:block;font-size:clamp(13px,1.45vw,22px)}
+.vDock{background:linear-gradient(160deg,#103f74,#031a38);padding:10px 0}
+.vLeft{position:relative;justify-content:center;width:42%;height:88px;border-right:1px solid #94b5dd}
+.vLeft>button{height:54px;width:54px;border:2px solid white;color:white;border-radius:13px;margin:0 12px;font-size:0}
+.vLeft svg{width:32px;height:32px}
+.vLeft #vHelp svg{fill:currentColor;stroke-width:.7}
+.vLeft #vHelp[aria-expanded=true]{background:#ffd559;color:#082043}
+#vTray{width:min(230px,98%);background:white;bottom:calc(50% + 37px);position:absolute;border-radius:10px;box-shadow:0 3px 14px #0005;color:#09274c;z-index:12;left:50%;transform:translateX(-50%)}
+#vTray:before{content:'';position:absolute;bottom:-6px;left:28%;background:white;width:13px;height:13px;transform:rotate(45deg)}
+#vTray button{width:33.33%;height:55px;z-index:1}
+#vTray button:hover{background:#fff1b7;border-radius:10px}
+#vTray button:first-child svg{fill:#ffce00}
+.vLeft .vSpeaker{border-radius:50%}
+.vChoices{display:grid;grid-template-columns:1fr 1fr;justify-items:center;width:58%;padding:0 10%;gap:8px}
+.vPick i,.vPick span,.vArrow{display:grid;place-items:center;background:white;color:#092855}
+.vPick i{width:clamp(54px,5vw,71px);height:clamp(54px,5vw,71px);font:normal clamp(30px,3vw,40px)/1 Arial;border-radius:5px}
+.vPick span{position:relative;border:2px solid currentColor;width:76%;height:76%;border-radius:50%;background:none}
+.vPick.vNeutral i{background:#e8bc4e;color:#0a1d36;box-shadow:inset 0 0 0 2px #aa7c17}
+.vPick.vCorrect i{background:#078042;color:#fff;box-shadow:inset 0 0 0 2px #037239}
+.vPick.vIncorrect i{background:#bf2635;color:#fff;box-shadow:inset 0 0 0 2px #9c182c}
+.vPick.vCorrectOutline i{box-shadow:inset 0 0 0 2px #078042}
+.vPick[aria-pressed=true] span{color:inherit;border-color:currentColor}
+.vPick.vCorrect[aria-pressed=true] span,.vPick.vIncorrect[aria-pressed=true] span{color:white}
+.vPick:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+.vStudio.vDelayed #vHelp{display:none!important}
+.vFocus mark.term,.vFocus mark.number{background:#fff0a8;color:#112039;border-radius:4px;padding:0 2px}
+.vChoices .vArrow{width:46px;height:46px;border-radius:50%}
+.vArrow svg{width:29px;height:29px;stroke-width:2.6}
+.vChoices button:enabled:hover{box-shadow:0 0 0 3px #ffd65b}
+.vfOn dialog{padding:26px;color:#092547;max-height:90vh;overflow:auto;background:white}
+.vfOn dialog.lightbox{padding:0}
+.vfOn dialog.vExplain{width:min(96vw,790px);font-size:18px}
+.vfOn dialog.vLarge{width:98vw;max-width:98vw}
+#vZoom{display:block;margin:10px auto 0;width:100%;overflow:auto}
+#vZoom img{width:100%;max-width:100%;display:block}
+
+#vZoom span{display:block;padding-top:6px}
+.vLangs{flex-wrap:wrap}
+.vLangs button{margin:4px}
+.vBrand{justify-content:space-between;min-height:58px;border-bottom:1px solid #74a8ca}
+.vBrand a{font-size:clamp(15px,2vw,29px);font-weight:900;color:#ffda6c;text-decoration:none}
+.vBrand img{height:clamp(40px,4.4vw,70px);border-radius:50%;margin:4px 12px 4px 0}
+.vFlags button{flex-direction:column;font-size:clamp(12px,1.16vw,18px);margin:0 1.6vw;gap:0;line-height:1.3}
+.vFlags svg{width:clamp(45px,5vw,80px);height:auto}
+.vFlags button[aria-pressed=true]{color:#ffdb59;border-bottom:3px solid}
+@media(max-width:760px){
+.vStudio{padding:0 7px 6px}
+.vBrand{min-height:48px}
+.vBrand a{font-size:12px;max-width:43%;line-height:1.15}
+.vBrand img{height:36px;margin-right:5px}
+.vFlags button{margin:0 4px;font-size:11px}
+.vLine>span{display:none}.vLine{min-height:43px;padding:3px 0}
+.vLine>b{font-size:clamp(12px,3.8vw,16px);white-space:normal;margin:0 3px;line-height:1.14}
+.vLine button{width:34px;height:37px}.vLine .vSubmit{font-size:12px;padding:0 4px;margin:0 2px}
+.vLine #clock{font-size:13px}
+.vSheet{padding:0 8px 4px}
+.vRow button{height:36px;font-size:16px}
+#vNumbers button span{width:calc(100% - 3px);border-radius:5px}
+.vFocus{flex-direction:column;min-height:135px}
+.vFocus h2{font-size:clamp(18px,5.25vw,25px)}
+.vStatus small,.vFeedback{font-size:13px}
+.vFeedback{padding:5px 4px;gap:2px}
+.vSign{width:auto;margin:0 0 10px 0}.vSign img{max-height:17vh;max-width:64vw}
+.vWork .academyAd{grid-template-columns:1fr auto;position:relative;height:clamp(60px,10vh,84px)}
+.vWork .academyAd .adWords{position:absolute;top:3px;left:0;padding:0 4px;max-width:65%;background:#031b3dc9}
+.vWork .academyAd .adVehicle{background-size:cover;background-position:center}
+.vWork .adWords strong{font-size:10px;line-height:1.24}
+.vWork .academyAd a{margin:0 7px;min-height:39px;font-size:13px;padding:0 7px}
+.vWork .academyAd svg{width:19px;height:19px}
+.vLeft{width:47%;height:90px}
+.vLeft>button{width:46px;height:46px;margin:0 6px}
+.vChoices{padding:0 3%;width:53%}
+.vChoices .vArrow{width:44px;height:44px}
+#vTray{bottom:calc(50% + 34px);max-width:96%}
+#vTray button{height:46px}
+#vTray svg{width:25px;height:25px}
+.vfOn dialog{padding:20px 14px}
+.vfOn dialog h2{padding-right:34px}
+}
+#vRoom{width:clamp(265px,24vw,355px);margin-left:10px;border:1px solid #6091b8;border-radius:15px;background:#0c3053;color:#fff;align-self:flex-start;overflow:hidden}
+#rCount{cursor:pointer;font-size:17px;font-weight:bold;padding:13px;color:#ffdc75}
+#rCount.rUnread:after{content:' •';color:#62f689}
+#rBody{padding:0 12px 12px}
+#rList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#rList span{padding:8px 6px;border-radius:7px;background:#1a4771;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+#rPages,.rButtons,#rChat,#rJoin,.rLink{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+#vRoom button{min-height:37px;border:1px solid #8daec5;border-radius:9px;color:white;font-size:15px;padding:4px 10px}
+#vRoom #rShare,#vRoom #rInvite{background:#ffdf79;color:#062043;font-weight:700}
+#rShare,#rVideo{width:100%;margin-top:7px}
+#rExit{background:#821c30}
+#rChat input,#rJoin input,.rLink input{box-sizing:border-box;min-width:0;flex:1;background:white;color:#0b2947;border:1px solid #aebdd0;border-radius:8px;padding:9px 7px;font:16px Arial;margin-right:6px}
+#rStatus{font-size:14px;color:#ffdf79}
+#rLog{max-height:24vh;overflow:auto;overflow-wrap:anywhere;font-size:15px}
+#rLog p{margin:5px 0}
+#rLog b{color:#ffdc75}
+.rModal hr{border:0;border-top:1px solid #afbdd3;margin:18px 0}
+.rModal .rLink,#rJoin{flex-wrap:wrap;justify-content:flex-start}
+#rJoin label,.rLink input{width:100%;display:block;flex-basis:100%}
+#rJoin input{width:100%;margin:6px 0}
+.rModal button.gold,.rModal a{border-radius:8px;font-size:16px;margin-right:8px;padding:10px 12px;margin-top:7px;min-height:40px}
+.rModal a{background:#087843;color:white;text-decoration:none}
+@media(max-width:899px){
+.vConnected .vSpace{flex-direction:column}
+#vRoom{width:100%;order:-1;margin:0 0 5px}
+#rCount{font-size:15px;padding:8px 12px}
+}
+.rModal{width:min(94vw,480px)}
+.rModal #rJoin button,.rModal #rReady{width:100%;margin:12px 0 0;min-height:46px;font-weight:800}
+#rJoin input{min-height:46px}
+.rModal #rInfo,.rNet{background:#fff5da;border-left:4px solid #e6aa22;color:#082747;padding:10px 12px;font-size:16px;line-height:1.35;border-radius:8px}
+.rModal #rInfo:empty,.rNet:empty,#rAlert:empty{display:none}
+.rModal summary{cursor:pointer;line-height:1.35;font-weight:650;padding:8px 0}
+.rModal .rLink input{margin:0;font:14px/1.4 system-ui;padding:9px}
+.rModal .rLink a,.rModal .rLink button{min-height:45px;display:grid;place-items:center;flex:1;margin:8px 2px 0;padding:7px;white-space:nowrap;font-weight:700}
+.rModal .rLink a{color:white;background:#067841}
+.rModal .rHint{font-size:15px;line-height:1.45;margin:10px 0}
+#rAlert{position:fixed;top:max(9px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(94vw,440px);padding:14px;border:2px solid #f8cb55;border-radius:16px;box-shadow:0 12px 45px #01142680;background:#0a2b50;color:white;z-index:99999;max-height:68vh;overflow-y:auto;overscroll-behavior:contain}
+#rAlert h3{margin:0 0 4px;color:#ffdd75;font:bold 16px/1.3 system-ui}
+#rAlert .rPerson{padding:10px 0 2px}
+#rAlert .rPerson+.rPerson{margin-top:8px;border-top:1px solid #557397}
+#rAlert strong{display:block;color:white;overflow-wrap:anywhere;font:bold 20px/1.3 system-ui}
+#rAlert .rChoice{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+#rAlert button{min-height:46px;font:700 16px/1.3 system-ui;border-radius:10px;padding:8px;background:#752436;border:1px solid #faacba;color:#fff}
+#rAlert button.rYes{background:#88edb0;color:#063721;border:1px solid #88edb0}
+#rAlert button:disabled{opacity:.55}
+#vRoom .rTop{display:flex;align-items:center;padding:6px;justify-content:space-between}
+#vRoom .rTop button{min-height:39px;font-size:14px;display:flex;align-items:center}
+#vRoom .rTop #rInvite{padding:4px 11px;background:#ffda6f;color:#10243e}
+#vRoom .rTop button svg{width:17px;margin-right:5px}
+#vRoom .rTop b{font:700 14px/1.3 system-ui;color:#b1ffca;padding-left:4px}
+#rNet{margin:6px}
+#rRoomClose{display:block;width:100%;margin:8px 0 0}
+#pop #rAlert{position:sticky;top:0;width:100%;margin:0 auto 12px;left:auto;transform:none;max-height:48vh}
+#pop #rAlert button{min-width:0;margin:0}
+#pop:has(#rAlert) .close{z-index:100000}
+#rRoomClose[hidden],#rPractice[hidden],#rInvite[hidden]{display:none!important}
+#pop #rAlert h3{padding-right:34px}
+#pop #rAlert~.close{z-index:100000}
+#pop:has(#rAlert) .close{top:23px;right:23px;background:#0a2b50;border:1px solid #6f9fc0}
+#rAlert h3,#rAlert strong,#rAlert button{font-family:Arial,sans-serif}
+#rAlert{box-shadow:0 6px 17px #0114263b}
+#rReady{margin-top:5px}
+.rModal #rJoin button:disabled{opacity:.68}
+
+#vNumbers.vFollowing{overflow:hidden;touch-action:pan-y pinch-zoom;scroll-snap-type:none;cursor:default}
+.vFollowing button:disabled,.vConnected .vPick:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+.vConnected .vPick[aria-pressed=true] span{-webkit-text-fill-color:currentColor}
+#vRoom .rTop b{overflow-wrap:anywhere}
+
+.vReviewGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}
+.vReviewGrid button{min-height:44px;background:#087442;color:white;font-size:18px;border-radius:8px;opacity:1}
+.vReviewGrid .miss{background:#a3213c}
+
+/* The host drives the lesson. Keep shared answers and signs at full contrast. */
+.vViewer .vStudio button:disabled,.vViewer dialog button:disabled,.vViewer dialog summary{cursor:default}
+.vViewer .vSign:disabled,.vViewer #vZoom:disabled,.vViewer .vFeedback:disabled{opacity:1;color:inherit}
+.vViewer .vFeedback.vOK:disabled{color:#075c31}
+.vViewer .vFeedback.vBad:disabled{color:#891d35}
+.vViewer .vSign svg,.vViewer #vZoom span{display:none}
+.vViewer .vSign,.vViewer #vZoom,.vViewer dialog img,.vViewer .lightbox{
+ touch-action:pan-y;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+.vViewer .vSign img,.vViewer dialog img{-webkit-user-drag:none;pointer-events:none}
+.vViewer #vZoom{overflow:hidden}
+.vViewer .vLeft>button:disabled,.vViewer .vToolsRow button:disabled,.vViewer #whyRead{opacity:.55}
+.vViewer .vLeft #vHelp[aria-expanded=true]{opacity:1}
+.vViewer dialog.lightbox img{max-height:calc(90vh - 74px)}
+.vViewer dialog :focus:not(:focus-visible){outline:none}
+#rReading{display:block;color:#ffdc75;font-size:14px;padding:0 10px 6px}
+
+/* Class controls stay above the lesson, including on narrow screens. */
+.vStatus:empty,.vStudio.vCalling .vSpace,.vCalling .vLine,.vCalling #vTools,#vRoom [hidden]{display:none!important}
+#vRoom{display:contents;overflow:visible}
+#avPin,#rDetail,#avStage,#avMsg,#avRetry{background:#0b2d50;border:1px solid #618eb0;border-radius:14px;color:#f5fbff;margin:4px 0;min-width:0}
+#avPin{position:sticky;top:0;top:env(safe-area-inset-top,0px);z-index:60;box-shadow:0 3px 12px #00132b33}
+#avPending #rAlert{position:static;transform:none;width:auto;margin:0 6px 6px;padding:7px 10px;max-height:30vh;overflow:auto;background:#10395c}
+#avPending #rAlert .rPerson{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:3px 0}
+#avPending #rAlert .rChoice{margin:0;gap:5px}
+#avPending #rAlert button{min-height:42px;padding:6px;font-size:14px;background:#a5283c}
+#avPending #rAlert button.rYes{background:#86f0b4;color:#003d28}
+#avPending #rAlert strong{font-size:16px;flex:1}
+#vRoom .rTop b:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#76e5a5;margin-right:6px}
+#avActions,#avHeading,#avModes,#avPages,#avBar,#avConsent,#avSound,#avActions button,#avModes button,#avBar button{display:flex;align-items:center;justify-content:center;gap:8px}
+#avActions,#avHeading,#avConsent{justify-content:space-between;padding:6px 9px;border-top:1px solid #426688}
+#avActions,#avModes,#avConsent,#avHeading{flex-wrap:wrap}
+#avSound,#avHeading{color:#ffdc7f;font-size:15px;font-weight:700}
+#avConsent,#avMsg{font-size:14px;line-height:1.35}
+#avConsent span{flex:1;min-width:155px}
+#avMsg:empty{display:none}
+#avMsg{padding:10px;color:#ffdd85}
+#vRoom svg{width:21px;height:21px;flex:none}
+#vRoom button.avGold,#vRoom #avBar button[aria-pressed=true],#vRoom #avQuick[aria-pressed=true]{color:#0a2442;background:linear-gradient(125deg,#ffe8a0,#ffc547);border-color:#ffe4a0;font-weight:750}
+#vRoom button.avRed{color:white;background:#c73243;border-color:#ee6675}
+#vRoom button:focus-visible{outline:3px solid #6cc4ff}
+#vRoom button:disabled{opacity:.5}
+#avStage{padding:8px}
+#avHeading{border:0}
+#avGrid,#avDisplay{display:grid;gap:8px;min-width:0}
+#avDisplay{grid-template-columns:100%;margin:8px auto}
+#avFaces{min-width:0}
+#avGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#avGrid>div,#avSharePane{position:relative;background:linear-gradient(145deg,#113e67,#041629);overflow:hidden;border:1px solid #4275a2;border-radius:12px;display:grid;place-items:center}
+#avGrid>div{height:clamp(115px,26vh,360px)}
+#avGrid video,#avCast{position:absolute;width:100%;height:100%;object-fit:cover;inset:0;top:0;left:0}
+#avGrid i{font:700 28px system-ui;color:#ffda78;background:#23507c;border-radius:50%;padding:6px;text-align:center;min-width:50px}
+#avGrid span,#avGrid b{position:absolute;bottom:5px;left:5px;background:#021933d9;padding:4px 8px;border-radius:8px;color:white;font:600 14px system-ui;max-width:95%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#avGrid b{bottom:auto;left:auto;top:5px;right:5px;display:flex;padding:5px}
+#avGrid b svg{width:16px;height:16px}
+#avSharePane{height:58vh;background:#021327}
+#avCast{object-fit:contain}
+#avSharePane span{position:relative}
+#avModes,#avBar,#avPages{margin:10px auto 4px}
+#vRoom #avBar button{height:48px;width:48px;border-radius:50%;background:#16446f}
+#vRoom #avBar #avEnd{background:#c73243;width:62px;border-radius:25px}
+#vRoom #avModes button,#vRoom #avJoin,#vRoom #avDiscuss{min-height:43px}
+#avBar{gap:clamp(5px,2vw,20px)}
+#rBody{max-width:820px;margin:auto}
+@media(min-width:900px){
+ #avDisplay.avSharing{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+ .avSharing #avGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .avSharing #avGrid>div{height:18vh}
+}
+@media(max-width:899px){
+ #avGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #avGrid>div{height:clamp(110px,17vh,220px)}
+ #avSharePane{height:38vh}
+ #avActions,#avSound,#avModes{gap:4px}
+ #avActions{padding:5px}
+ #avSound,#vRoom #avActions button,#vRoom #avModes button{font-size:13px}
+ #vRoom #avModes button,#vRoom #avActions button{padding:5px 7px;gap:4px}
+ #avActions svg,#avModes svg{width:17px;height:17px}
+}
+@media(max-width:380px){#avSound svg,#avModes svg{display:none}}
+
+
+/* Small video strip while the teacher presents the quiz. Class controls stay available. */
+#vRoom.avQuizMode #avHeading,#vRoom.avQuizMode #avModes{display:none!important}
+#vRoom.avQuizMode #avStage{padding:5px;background:#0b2d50}
+#vRoom.avQuizMode #avDisplay{margin:0}
+#vRoom.avQuizMode #avGrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+#vRoom.avQuizMode #avGrid>div{height:clamp(62px,10vh,110px)}
+#vRoom.avQuizMode #avGrid span{font-size:10px;padding:2px 3px}
+#vRoom.avQuizMode #avGrid i{font-size:18px;min-width:32px}
+#vRoom.avQuizMode #avGrid b{padding:2px} #vRoom.avQuizMode #avGrid b svg{width:12px;height:12px}
+#vRoom.avQuizMode #avPages{margin:3px 0}
+@media(max-width:600px){#vRoom.avQuizMode #avGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Call lobby and in-class status */
+.rModal [hidden]{display:none!important}
+#rMake,#rSendInvite{display:flex;align-items:center;justify-content:center;gap:8px}
+#rMake{width:100%;font-weight:750}
+#rMake svg{width:20px;height:20px}
+#rPreLink{width:100%;margin-bottom:12px}
+#rPreLink small{display:block;color:#26476d}
+#rBefore{display:flex;width:100%;gap:6px;flex-wrap:wrap}
+#rBefore div{flex:auto;text-align:center;padding:9px 5px;background:#102e51;color:white;border-radius:10px;font-size:14px}
+#rBefore span{color:#ff9797}
+.rModal #rJoin .rLink button{width:auto;margin:8px 2px 0}
+.rModal #rJoin .rLink{display:flex;gap:3px}
+#rJoin .rLink input{min-height:36px;margin:0}
+#rOnly{font-size:15px}
+#avWelcome{padding:10px 12px 14px;border-bottom:1px solid #39638c}
+#avWelcome strong{font-size:21px;color:#ffdc7f}
+#avWelcome p{margin:6px 0 12px;line-height:1.35;font-size:15px}
+#vRoom #rSendInvite{min-height:44px;padding:8px 14px;border-radius:22px}
+#vRoom #rClock{font:700 14px system-ui;font-variant-numeric:tabular-nums;background:#124c4e;color:#b1ffda;border:1px solid #308174;border-radius:22px;padding:5px 10px}
+#vRoom .rTop{gap:7px}
+#vRoom .rTop b{flex:1;overflow-wrap:anywhere;font-size:14px}
+#vRoom .rTop b:before{display:none}
+#rClock:before{content:'';width:7px;height:7px;border-radius:50%;background:#7fffc1;margin-right:5px}
+#rArrival:not(:empty){border-radius:8px;margin:4px 8px;padding:8px 11px;background:#d3ffee;color:#073a31;font-weight:650;overflow-wrap:anywhere}
+#avGrid small{position:absolute;left:4px;top:5px;background:#05203fc9;padding:3px 6px;border-radius:6px;font-size:11px;color:#ffdf80}
+#avGrid>div:only-child{grid-column:1/-1}
+#vRoom.avQuizMode #avGrid>div:only-child{grid-column:auto}
+#vRoom.avQuizMode #avGrid small{display:none}
+#vRoom #avQuickCam[aria-pressed=true]{background:#ffdf79;color:#05203f}
+@media(min-width:900px){#avGrid>div:only-child{height:32vh}#vRoom.avQuizMode #avGrid>div:only-child{height:90px}}
+@media(max-width:370px){#vRoom .rTop #rInvite{padding:5px}#vRoom .rTop b{font-size:13px}}
+
+#avSharePane span:not(:empty){background:#021933dc;border-radius:8px;padding:5px 9px;align-self:end;margin-bottom:8px}
+#vRoom #avBar button+button,#vRoom #avModes button+button,#rSendInvite svg,#rMake svg{margin-left:3px}
+#vRoom #avModes button svg,#rSendInvite svg,#rMake svg{margin-right:4px}
+#vRoom .rTop b,#avHeading,#avWelcome,#vRoom #rClock{font-family:Arial,sans-serif}
+#rJoin button:disabled{opacity:.55}
+#rJoin .rLink button{font-size:14px}
+#rJoin .rLink a{font-size:14px}
+
+#avPermission{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px;background:#163e61;border:1px solid #dcb653;border-radius:12px;margin:6px 0;color:#fff}
+#avPermission span{flex:1;min-width:120px;font-weight:650;font-size:14px}
+#vRoom #rLeaveQuick,#vRoom #avQuickLeave{background:#a72b3d;color:#fff;border-color:#dc6d73;font-weight:700}
+#vRoom #avQuickShare:disabled,#vRoom #avShare:disabled{opacity:.55}
+#vRoom #avPermission[hidden],#vRoom #avQuiz[hidden]{display:none!important}
+
+/* Fit-first, continuously adjustable explanation illustration. */
+.vfOn dialog.vExplain.vLarge{width:min(98vw,1080px);max-width:98vw;padding:clamp(12px,3vw,26px)}
+#vPhoto{margin-top:12px;min-width:0}
+#vZoom{width:100%;margin:0;overflow:auto;overscroll-behavior:contain;cursor:zoom-in}
+#vZoom img{display:block;width:100%;height:auto;max-width:100%;user-select:none;-webkit-user-drag:none}
+.vLarge #vZoom{height:clamp(180px,52dvh,560px);touch-action:none;cursor:grab;background:#e8edf3;border-radius:8px;display:block}
+.vLarge #vZoom:active{cursor:grabbing}
+.vLarge #vZoom img{max-width:none;min-height:0;object-fit:contain;pointer-events:none}
+#vZoomOpen{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;background:none;color:#0b2949;font-weight:700;border:0;padding:12px}
+#vZoomOpen svg{width:22px;height:22px}
+#vZoomControls{display:flex;align-items:center;gap:5px;flex-wrap:wrap;background:#f2f5f8;padding:8px;border:1px solid #d5deea;border-radius:8px;margin-bottom:8px;font-size:14px;color:#0b2949}
+#vZoomControls button{flex:none;padding:6px 9px;min-width:36px;min-height:38px;background:white;border:1px solid #bdc9d6;border-radius:7px;color:#0b2949;font-weight:700}
+#vZoomRange{flex:1;min-width:60px;width:90px;accent-color:#0b3562}
+#vZoomValue{font-variant-numeric:tabular-nums;min-width:42px}
+#vZoomControls[hidden],#vZoomOpen[hidden],.vViewer #vZoomOpen,.vViewer #vZoomControls{display:none!important}
+.vViewer #vZoom{overflow:hidden;touch-action:pan-y;cursor:default}
+.vViewer .vLarge #vZoom{touch-action:pan-y}
+@media(max-width:430px){#vZoomControls{gap:4px;padding:5px}#vZoomControls button{min-width:32px;padding:6px 7px}#vZoomRange{min-width:45px}}
+/* Red hang-up button stays at the bottom of lesson and explanation views. */
+.vConnected:not(.vCalling) .vSpace{padding-bottom:62px}
+body.rDeparted{background:#061b36!important;color:white}
+body.rDeparted .top,body.rDeparted #foot{display:none!important}
+body.rDeparted #app{width:100%;max-width:none;min-height:100dvh;margin:0;padding:20px;display:grid;place-items:center}
+.rDeparture{width:min(100%,460px);display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 22px;background:#0d2f51;border:1px solid #41648a;border-radius:22px;color:white}
+.rDeparture img{width:94px;height:94px;object-fit:cover;border-radius:50%;margin-bottom:20px}
+.rDeparture h1{font-size:clamp(23px,6vw,32px);line-height:1.2;margin:0 0 14px;color:white}
+.rDeparture p{font-size:16px;line-height:1.55;color:#d9e8f7;margin:0 0 24px}
+.rDeparture button{width:100%;min-height:48px;margin:6px 0;border-radius:10px;font-weight:700}
+.rDeparture .gold{background:#ffd264;color:#092644}
+.rDeparture .outline{color:white;border-color:#7a96b6;background:transparent}
+
+/* One persistent classroom control dock, separate from the shared content. */
+#vRoom #avBar{position:fixed;top:auto;bottom:0;left:0;right:0;margin:0;padding:9px 10px 10px;padding-bottom:max(10px,env(safe-area-inset-bottom,0px));z-index:210;display:flex;justify-content:center;align-items:center;background:#081d37f5;border-top:1px solid #57789a;box-shadow:0 -4px 18px #0004}
+#vRoom #avBar button{flex:none;min-height:44px}
+#vRoom #avBar #avRetry{width:auto;border-radius:20px;font-size:12px;padding:0 10px}
+#vRoom #avBar button[aria-pressed=true]{background:#ffdf79;color:#05203f}
+.vConnected{padding-bottom:82px}
+.vConnected:not(.vCalling) .vSpace{padding-bottom:22px}
+.vfOn dialog.avPresentation[open]{position:fixed;top:10px;left:0;right:0;bottom:82px;bottom:calc(82px + env(safe-area-inset-bottom,0px));margin:auto;z-index:200;max-height:calc(100vh - 106px);max-height:calc(100dvh - 106px - env(safe-area-inset-bottom));box-shadow:0 10px 38px #0007;overscroll-behavior:contain}
+body.avPresenting::before{content:'';position:fixed;top:0;bottom:0;left:0;right:0;z-index:190;background:#031025dc}
+#vRoom.avWatching #avSharePane{height:clamp(200px,56dvh,780px)}
+#vRoom.avWatching #avCast{object-fit:contain;pointer-events:none}
+#vRoom.avWatching #avHeading{padding-bottom:2px}
+#avGrid small:not([hidden]){position:absolute;top:6px;left:5px;max-width:70%;color:#ffe2a0;background:#091d36e8;padding:4px 7px;border-radius:6px;font-size:11px}
+@media(max-width:380px){#vRoom #avBar{gap:4px;padding-inline:5px}#vRoom #avBar button{width:42px;height:44px}#vRoom #avBar #avEnd{width:58px}}
+
+/* V12: a persistent local class clock and a reversible, local-only panel. */
+#rToolbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:61;display:flex;align-items:center;gap:8px;margin:4px 0;padding:4px 0;background:#0b2949}
+#vRoom #rClock{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:76px;min-height:42px;padding:5px 10px;font:700 14px/1 system-ui;font-variant-numeric:tabular-nums}
+#vRoom #rPanelToggle{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;min-height:42px;border:2px solid #ffdc75;border-radius:12px;background:#092441;color:#ffdc75;font-weight:750}
+#rPanelToggle .rChevron{font-size:25px;line-height:.75}
+#avPin{position:static;box-shadow:none}
+#avPending:empty{display:none}
+#vRoom.rPanelHidden #avPin,#vRoom.rPanelHidden #rDetail,#vRoom.rPanelHidden.avQuizMode #avStage{display:none!important}
+#vRoom #avBar #avEnd{width:auto;min-width:0;max-width:65%;padding:0 12px;gap:6px;border:1px solid #ff777d;border-radius:28px;background:#d12b39;color:white;font:700 13px/1.15 system-ui;white-space:nowrap}
+#vRoom #avBar #avEnd span{min-width:0}
+#vRoom #avBar #avRetry{position:absolute;bottom:calc(100% + 5px);right:10px;background:#ffdc75;color:#05203f;border-color:#ffdc75}
+#vRoom #avBar{gap:clamp(4px,1vw,12px)}
+#vRoom #avBar button+button{margin-left:0}
+@media(max-width:370px){#vRoom #avBar button{width:39px;height:44px;padding-inline:5px}#vRoom #avBar #avEnd{width:auto;padding-inline:8px;font-size:12px;gap:4px;max-width:128px;white-space:normal}#vRoom #avBar #avEnd svg{width:18px}}
+
+/* Selected-topic quiz: independent checkboxes leave the original cards tappable. */
+#topicChoiceBar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 12px;color:#0c2140}
+#topicChoiceBar strong{font-size:clamp(14px,2.1vw,17px);font-weight:750}
+#topicChoiceBar>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#topicChoiceBar button{border:1px solid #8797aa;border-radius:8px;padding:7px 10px;min-height:36px;font-size:13px;font-weight:650;background:#fff;color:#0f2c51;white-space:nowrap}
+#topicChoiceBar [data-topic-clear]{border-color:transparent;background:transparent;padding-inline:5px}
+#topicChoiceBar button:disabled{opacity:.42}
+.topicPickWrap{display:flex;flex-direction:column;position:relative;min-width:0;min-height:0}
+.topicPickWrap>.tile{width:100%;height:100%;flex:1}
+.topicPickWrap.topicChecked>.tile{border-color:#e3a719;box-shadow:0 0 0 2px #f7bd33}
+.topicPickWrap>.tile:not(:disabled):hover{transform:none}
+.topicCheck{position:absolute;z-index:2;right:9px;top:9px;width:44px;height:44px;border:0;border-radius:11px;background:transparent!important;display:grid;place-items:center;padding:0;touch-action:manipulation}
+.topicCheck>span{display:grid;place-items:center;width:34px;height:34px;background:#fff;border:2px solid #0a2749;border-radius:8px;box-shadow:0 1px 5px #06183266;color:#061832;font-size:26px;font-weight:900;line-height:1}
+.topicCheck[aria-checked="true"]>span{background:#ffbf36;border-color:#ffbf36}
+#topicChoiceDock{position:fixed;z-index:25;left:50%;transform:translateX(-50%);bottom:0;width:min(94%,640px);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));filter:drop-shadow(0 3px 12px #06183233)}
+#topicChoiceDock>button{display:flex;width:100%;min-height:52px;padding:12px 16px;border:1px solid #e8a924;border-radius:12px;background:#ffbf36;color:#061832;font-size:clamp(16px,2.5vw,19px);font-weight:800;text-align:center}
+body.home #app:has(#topicChoiceDock:not([hidden])){padding-bottom:90px}
+html.night #topicChoiceBar{color:#f5f7ff}
+html.night #topicChoiceBar button{color:#fff;background:#102b4d;border-color:#8ba0be}
+html.night #topicChoiceBar [data-topic-clear]{background:transparent;border-color:transparent}
+@media(max-width:610px){#topicChoiceBar{margin:0 0 12px;gap:7px}#topicChoiceBar strong{font-size:14px}#topicChoiceBar>div{gap:4px}#topicChoiceBar button{padding:5px 8px;min-height:36px;font-size:12px}.topicCheck{top:3px;right:3px}}
+
+/* Approved selection mark: centered over the existing V/F circle, including neutral exam selections. */
+.vPick[aria-pressed=true] span::before,.vPick[aria-pressed=true] span::after{content:"";position:absolute;left:50%;top:50%;width:102%;height:13%;min-height:4px;background:#082652;pointer-events:none;transform:translate(-50%,-50%) rotate(45deg);border-radius:1px}
+.vPick[aria-pressed=true] span::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.vPick.vCorrect i{background:#63dd78;color:#125a24;box-shadow:inset 0 0 0 2px #128033}
+.vPick.vIncorrect i{background:#ff8588;color:#8e2030;box-shadow:inset 0 0 0 2px #bd2739}
+.vPick.vCorrect[aria-pressed=true] span,.vPick.vIncorrect[aria-pressed=true] span{color:inherit}
+
+/* PRODRIVE quiz mode dialog and faint diagonal app-style watermark. */
+.vSheet{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='228' height='82'%3E%3Cg fill='%23091b3a' fill-opacity='.066' font-family='Arial,sans-serif' font-size='8' font-weight='700' transform='rotate(-18 114 41)'%3E%3Ctext x='-14' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='102' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='5' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='123' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3C/g%3E%3C/svg%3E");background-size:380px 137px;background-repeat:repeat}
+.vNight .vSheet{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='228' height='82'%3E%3Cg fill='%23ffffff' fill-opacity='.066' font-family='Arial,sans-serif' font-size='8' font-weight='700' transform='rotate(-18 114 41)'%3E%3Ctext x='-14' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='102' y='12'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='5' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3Ctext x='123' y='51'%3EPRODRIVE M%26amp%3BJ ACADEMY%3C/text%3E%3C/g%3E%3C/svg%3E");background-size:380px 137px;background-repeat:repeat}
+.vFlags button:disabled{opacity:.42;cursor:default}
+dialog.quizOptions,.vfOn dialog.quizOptions{box-sizing:border-box;width:min(88vw,440px);max-width:440px;padding:34px 26px 26px;background:#f3f2f6;color:#17233a;border:0;border-radius:26px;box-shadow:0 12px 48px #0005;font-family:Arial,sans-serif}
+dialog.quizOptions::backdrop{background:rgba(0,0,0,.52)}
+dialog.quizOptions h2,.vfOn dialog.quizOptions h2{font-size:clamp(23px,5.7vw,29px);line-height:1.35;font-weight:600;letter-spacing:-.02em;margin:4px 12px 28px 0;padding-right:10px;color:#17233a}
+dialog.quizOptions .close{top:8px;right:9px;color:#17375e;background:transparent;min-width:32px;min-height:32px;padding:5px}
+.quizOptionSwitch{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;font-size:clamp(16px,4.4vw,20px);padding:10px 0 22px;position:relative}
+.quizOptionSwitch input{position:absolute;right:0;width:58px;height:34px;opacity:0;cursor:pointer}
+.quizToggle{display:inline-flex;flex:0 0 55px;height:32px;border:2px solid #7d858e;background:#e4e6e9;border-radius:40px;position:relative;pointer-events:none;transition:background .15s}
+.quizToggle:before{content:"";position:absolute;left:4px;top:3px;width:22px;height:22px;border-radius:50%;background:#7d858e;transition:transform .15s}
+.quizOptionSwitch input:checked+.quizToggle{background:#0d315c;border-color:#d9aa36}.quizOptionSwitch input:checked+.quizToggle:before{background:white;transform:translateX(23px)}
+.quizOptionSwitch input:focus-visible+.quizToggle{outline:3px solid #c09b2c;outline-offset:3px}
+.quizOptionActions{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:8px}
+.quizOptionActions button{font:600 16px Arial,sans-serif;min-height:46px;min-width:80px;padding:12px 20px;border:0;border-radius:28px;cursor:pointer}
+.quizOptionActions .quizModeNo{background:transparent;color:#143965}.quizOptionActions .quizModeYes{background:#143965;color:white}
+.quizOptionActions button:focus-visible{outline:3px solid #d5ab30;outline-offset:2px}
+
+/* V13 interactive classroom: the shared exercise and student answers are separate. */
+.vConnected:not(.vCalling) #vRoom{display:block;width:auto;min-width:0;margin:0;align-self:start;border:0;background:transparent;overflow:visible}
+.vConnected:not(.vCalling) .vSpace{min-width:0}
+#rVotes{padding:12px;background:#0b2949;color:white;border:1px solid #dcb653;border-radius:14px;margin:6px 0}
+#rVotes h3{margin:0 0 7px;font-size:16px;color:#ffe08b;display:block}
+#rVoteStatus{font-size:13px;min-height:20px;color:#d9e7f8;margin-bottom:8px;overflow-wrap:anywhere}
+.rVoteChoices,.rVoteTotals{display:grid;grid-template-columns:1fr;gap:7px}
+#vRoom .rVoteTrue,#vRoom .rVoteFalse{display:flex;align-items:center;justify-content:center;min-height:47px;font-weight:800;font-size:19px;border-radius:9px;color:#fff}
+#vRoom .rVoteTrue{background:#08743c;border:1px solid #76e3a9}
+#vRoom .rVoteFalse{background:#a62132;border:1px solid #f59199}
+#vRoom .rVoteChoices button{width:100%;min-height:56px}
+#vRoom .rVoteChoices button[aria-pressed=true]{box-shadow:0 0 0 3px #ffd36d;outline:2px solid #fff;outline-offset:-5px}
+#vRoom .rVoteChoices button:disabled{opacity:.74}
+.rVoteTotals strong{margin-left:auto}
+.rVoteTotals>div{padding:6px 12px}
+.rVoteNames{margin-top:8px;max-height:190px;overflow:auto;overscroll-behavior:contain}
+.rVoteNames>div{display:flex;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px solid #385878;padding:6px 2px;font-size:14px}
+.rVoteNames span{overflow-wrap:anywhere;min-width:0}
+.rVoteNames b{background:#294968;border-radius:5px;min-width:27px;text-align:center;padding:3px}
+.rVoteNames .rVT{background:#08743c}.rVoteNames .rVF{background:#a62132}
+#rChatToast{position:fixed;bottom:calc(86px + env(safe-area-inset-bottom,0px));right:10px;z-index:211;width:min(320px,calc(100vw - 20px));padding:10px;background:#133e68;color:#fff;border:1px solid #f8cc6b;border-radius:10px;box-shadow:0 4px 12px #0005;font-size:14px;overflow-wrap:anywhere}
+#vRoom #avBar{gap:clamp(5px,1.3vw,16px);padding:7px 8px max(8px,env(safe-area-inset-bottom,0px))}
+#vRoom #avBar button:not(#avRetry),#vRoom #avBar #avEnd{display:flex;flex-direction:column;justify-content:center;gap:3px;width:clamp(51px,12vw,80px);height:57px;min-height:52px;padding:4px 3px;border-radius:12px;font:700 10px/1.1 system-ui;max-width:none;white-space:nowrap}
+#vRoom #avBar button span{font-size:clamp(9px,2.4vw,12px);max-width:100%;overflow:hidden;text-overflow:ellipsis}
+#vRoom #avBar button svg{width:23px;height:23px}
+#vRoom #avBar #avEnd{width:clamp(57px,13vw,90px)}
+#vRoom #avBar #avChat.rUnread{outline:2px solid #f8cf69;outline-offset:1px}
+.vConnected{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+@media(min-width:900px){
+ .vStudio.vConnected:not(.vCalling){display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,320px);grid-template-rows:auto auto auto minmax(400px,1fr);align-content:start;column-gap:12px}
+ .vConnected:not(.vCalling)>.vBrand,.vConnected:not(.vCalling)>.vLine,.vConnected:not(.vCalling)>#vTools{grid-column:1/-1}
+ .vConnected:not(.vCalling)>.vBrand{grid-row:1}.vConnected:not(.vCalling)>.vLine{grid-row:2}.vConnected:not(.vCalling)>#vTools{grid-row:3}
+ .vConnected:not(.vCalling)>#vRoom{grid-column:2;grid-row:4}
+ .vConnected:not(.vCalling)>.vSpace{grid-column:1;grid-row:4;align-self:stretch}
+ #vRoom.avQuizMode #avGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:899px){
+ .vConnected:not(.vCalling) #vRoom{width:100%;order:0}
+ .vConnected:not(.vCalling) .vSpace{order:0}
+ .vConnected:not(.vCalling) #rVotes{padding:8px 10px}
+ .rVoteChoices{grid-template-columns:1fr 1fr}.rVoteTotals{grid-template-columns:1fr 1fr}
+ .rVoteNames{max-height:106px}
+ #vRoom #avBar button:not(#avRetry),#vRoom #avBar #avEnd{width:clamp(50px,16vw,76px)}
+}
+@media(max-width:340px){#vRoom #avBar{gap:4px;padding-inline:4px}#vRoom #avBar button:not(#avRetry),#vRoom #avBar #avEnd{width:46px}}
+
+/* Phone student answers remain within reach while the teacher scrolls the quiz. */
+@media(max-width:899px){
+ body.vViewer .vConnected:not(.vCalling) #rVotes{position:fixed;left:7px;right:7px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:180;margin:0;box-shadow:0 -4px 20px #0006}
+ body.vViewer .vConnected:not(.vCalling){padding-bottom:calc(230px + env(safe-area-inset-bottom,0px))}
+ body.vViewer .vConnected:not(.vCalling) #rChatToast{bottom:calc(215px + env(safe-area-inset-bottom,0px))}
+}
+
+/* V14: the quiz is the main mobile surface, not the room metadata. */
+.rVoteDetails{margin-top:7px;min-width:0}
+.rVoteDetails summary{font:650 13px/1.35 system-ui;color:#ffe08b;cursor:pointer;padding:4px 2px}
+#vRoom #avBar #avPeople span{font-size:clamp(8px,2.1vw,10px);overflow:visible;text-overflow:clip}
+#avGrid video{object-fit:contain;background:#05182c}
+@media(max-width:899px){
+ .vStudio.vConnected:not(.vCalling){display:flex;flex-direction:column;justify-content:flex-start;gap:4px}
+ .vConnected:not(.vCalling)>#vRoom{display:contents}
+ .vConnected:not(.vCalling)>.vBrand{order:-60}
+ .vConnected:not(.vCalling)>.vLine{order:-59}
+ .vConnected:not(.vCalling)>#vTools{order:-58}
+ .vConnected:not(.vCalling) #rToolbar{position:relative;top:auto;order:-57;flex:0 0 auto;margin:0;padding:2px 0;gap:6px}
+ .vConnected:not(.vCalling) #avPending{order:-56}
+ .vConnected:not(.vCalling) #rVotes{order:-55;margin:0;padding:6px 8px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 6px}
+ .vConnected:not(.vCalling) #rVotes[hidden]{display:none!important}
+ .vConnected:not(.vCalling) #rVotes h3{margin:0;font-size:13px;line-height:1.2}
+ .vConnected:not(.vCalling) #rVoteStatus{font-size:11px;min-height:0;margin:0;text-align:right;line-height:1.2}
+ .vConnected:not(.vCalling) #rVoteBody{grid-column:1/-1}
+ .vConnected:not(.vCalling) .rVoteTotals{gap:5px}
+ .vConnected:not(.vCalling) #vRoom .rVoteTotals>div{font-size:15px;min-height:34px;padding:4px 7px}
+ .vConnected:not(.vCalling) .rVoteDetails{margin-top:1px}
+ .vConnected:not(.vCalling) .rVoteDetails summary{font-size:11px;padding:2px}
+ .vConnected:not(.vCalling) .rVoteNames{max-height:92px;margin-top:3px}
+ .vConnected:not(.vCalling)>.vSpace{order:-54;flex:0 0 auto;margin:0;padding-bottom:0}
+ .vConnected:not(.vCalling) .vWork{min-height:0}
+ .vConnected:not(.vCalling) .vFocus{min-height:clamp(115px,21dvh,175px);padding:8px 0}
+ .vConnected:not(.vCalling) #avStage{order:-53;margin:0}
+ .vConnected:not(.vCalling) #avPin{order:-52;position:static;margin:0}
+ .vConnected:not(.vCalling) #avMsg{order:-51;padding:7px 9px;margin:0;font-size:12px}
+ .vConnected:not(.vCalling) #rDetail{order:-50;margin:0}
+ .vConnected:not(.vCalling) #avPermission{order:-49}
+ .vConnected:not(.vCalling) #rToolbar #rClock,.vConnected:not(.vCalling) #rToolbar #rPanelToggle{min-height:34px;padding:4px 7px;font-size:12px}
+ .vConnected:not(.vCalling) #rToolbar #rClock{min-width:66px}
+ .vConnected:not(.vCalling) #rPanelToggle .rChevron{font-size:18px}
+ .vConnected:not(.vCalling) #vRoom.avQuizMode #avGrid>div{height:clamp(55px,9dvh,85px)}
+ .vConnected:not(.vCalling) #vRoom.rPanelHidden #avMsg{display:none!important}
+ /* The student vote remains independent and fixed just above call controls. */
+ body.vViewer .vConnected:not(.vCalling) #rVotes{bottom:calc(78px + env(safe-area-inset-bottom,0px));padding:7px 8px}
+ body.vViewer .vConnected:not(.vCalling) #rVoteStatus{text-align:right;font-size:11px}
+ body.vViewer .vConnected:not(.vCalling) #vRoom .rVoteChoices button{min-height:44px;font-size:17px}
+ body.vViewer .vConnected:not(.vCalling){padding-bottom:calc(186px + env(safe-area-inset-bottom,0px))}
+ body.vViewer .vConnected:not(.vCalling) #rChatToast{bottom:calc(164px + env(safe-area-inset-bottom,0px))}
+ .vStudio.vCalling #avGrid>div{height:clamp(125px,25dvh,235px)}
+}
+
+/* V15: keep the original two-column V/F and navigation dock. All ten
+   question slots retain equal widths so swipe and question jumps stay aligned. */
+#vNumbers button{height:clamp(47px,5.2vw,70px)}
+#vNumbers button span{height:76%;transition:height .14s ease,font-size .14s ease}
+#vNumbers button[aria-current=step] span{height:99%;font-size:clamp(21px,2.4vw,32px);font-weight:900;border:3px solid #e8ad00;box-shadow:inset 0 0 0 1px #ffda65}
+#vNumbers button.vDone span{background:#aeb8c3;color:#0b253d;border-color:#83909d}
+#vNumbers button.vDone[aria-current=step] span{border-color:#e8ad00}
+#vNumbers button.vRight span{background:#08783b;color:#fff}
+#vNumbers button.vWrong span{background:#bd2637;color:#fff}
+.vPick.vNeutral i{background:#b4bdc8;color:#102b48;box-shadow:inset 0 0 0 2px #8593a1}
+.vPick.vCorrect i{background:#08783b;color:#fff;box-shadow:inset 0 0 0 2px #05612f}
+.vPick.vIncorrect i{background:#bd2637;color:#fff;box-shadow:inset 0 0 0 2px #921d2b}
+.vPick.vCorrect span,.vPick.vIncorrect span{color:white}
+@media(prefers-reduced-motion:reduce){#vNumbers button span{transition:none}}
+/* Teacher decides when the existing student V/F buttons can be used. No
+   separate student answer panel. */
+#rVoteGate{background:#ffd667;color:#09243f;border:1px solid #ddb04d;border-radius:8px;font-size:15px;font-weight:800;min-height:40px;padding:6px 12px;width:100%;margin-bottom:6px}
+#rVoteGate:disabled{opacity:.55}
+#rVoteGate[aria-pressed=true]{background:#ffd667}
+#rVoteBody .rVoteDetailWrap[hidden]{display:none!important}
+body.vViewer #rVotes{display:none!important}
+.vStudio.vGuestWaiting .vPick{visibility:hidden}
+.vStudio.vGuestVoting .vPick:enabled:focus-visible{outline:3px solid #ffd66b;outline-offset:3px}
+#rGuestVoteStatus{color:#193c5f;font-size:14px;text-align:center;padding:3px 4px;line-height:1.25}
+.vNight #rGuestVoteStatus{color:#ffe08b}
+#avPending #rAlert .rPerson strong{overflow-wrap:anywhere;min-width:0}
+#rList span.rEmail{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:899px){
+ body.vViewer .vConnected:not(.vCalling){padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+ body.vViewer .vConnected:not(.vCalling) #rChatToast{bottom:calc(82px + env(safe-area-inset-bottom,0px))}
+}
