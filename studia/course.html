@@ -80,7 +80,7 @@ if(params.get('course')==='B')location.replace('index.html?lang='+lang);
 const $=id=>document.getElementById(id);
 const tr=s=>s.split('|')[valid.indexOf(lang)]??s.split('|')[0];
 const art=n=>'course-art/'+n+'.webp';
-const href=action=>course+(['C','D'].includes(course)?'-flow-preview':'')+'.html?lang='+lang+'&action='+action;
+const href=action=>course+(['C','D'].includes(course)?'-flow-preview':'')+'.html?lang='+lang+'&action='+action+'&voice=28';
 const siteHome=()=> '../index.html?lang='+lang;
 const label=courses[course][0];
 const actions=[

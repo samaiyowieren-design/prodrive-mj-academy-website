@@ -17,7 +17,9 @@
  function selected(n){return voices(n).find(v=>v.gender===prefs(n).gender)}
  function createReader(options={}){
   const Context=options.Context||root.AudioContext||root.webkitAudioContext,WorkerClass=options.WorkerClass||root.Worker;
-  let ctx,worker,job,pending,ready,seq=0;
+  let ctx,worker,job,pending,seq=0,plan=[];
+  // Bounded volatile look-ahead: only current/nearby questions, never saved to storage.
+  const ready=new Map(),failed=new Set(),MAX_READY=3;
   let used=false;try{used=localStorage.getItem('prodrive.natural.used.v1')==='1'||!!localStorage.getItem(storageKey)}catch{}
   function markUsed(){used=true;try{localStorage.setItem('prodrive.natural.used.v1','1')}catch{}}
   function unlock(){if(!Context)return Promise.reject(Error('AudioContext unavailable'));if(!ctx||ctx.state==='closed')ctx=new Context();return Promise.resolve(ctx.resume())}
@@ -29,15 +31,28 @@
   }
   function abort(j){if(!j)return;clearTimeout(j.timeout);if(j.source){j.source.onended=null;try{j.source.stop()}catch{}}if(j.waiting&&worker)try{worker.postMessage({type:'cancel',id:j.id})}catch{}}
   function stop(){const old=job;job=null;abort(old)}
-  function discardPrepared(){const old=pending;pending=null;ready=null;abort(old)}
+  function cancelPending(){const old=pending;pending=null;abort(old)}
+  function discardPrepared(){plan=[];cancelPending();ready.clear();failed.clear()}
   function active(j){return job===j||pending===j}
+  function remember(key,value){
+   ready.delete(key);ready.set(key,value);
+   while(ready.size>MAX_READY)ready.delete(ready.keys().next().value);
+  }
+  function pump(){
+   if(!used||!Context||!WorkerClass||job?.waiting||pending)return;
+   const q=plan.find(item=>item.key!==job?.key&&!ready.has(item.key)&&!failed.has(item.key));
+   if(!q)return;
+   const j=pending={...q,id:++seq,o:null,waiting:true,stage:'loading',timeout:0};
+   begin(j);
+  }
   function arm(j,ms,reason,kill=false){
    clearTimeout(j.timeout);
    j.timeout=setTimeout(()=>{if(!active(j))return;if(kill&&worker){try{worker.terminate()}catch{}worker=null;j.waiting=false}fail(j,reason)},ms)
   }
   function fail(j,message){
-   if(job===j){stop();j.o?.onError?.(String(message))}
-   else if(pending===j){pending=null;abort(j)}
+   if(job===j){failed.add(j.key);stop();j.o?.onError?.(String(message))}
+   else if(pending===j){failed.add(j.key);pending=null;abort(j)}
+   // Do not repeatedly auto-retry a failing model; an explicit speaker tap retries.
   }
   async function playPcm(j,value){
    if(job!==j)return;
@@ -46,23 +61,27 @@
     if(!(value.pcm instanceof Float32Array)||value.pcm.length<2400)throw Error('Empty generated audio');
     if(!ctx||ctx.state!=='running')await Promise.race([unlock(),new Promise(resolve=>setTimeout(resolve,2000))]);
     if(job!==j)return;if(ctx.state!=='running')throw Error('audio-locked');
+    // Schedule one complete buffer. Never wait for more synthesis during playback.
     const buf=ctx.createBuffer(1,value.pcm.length,value.rate);buf.copyToChannel(value.pcm,0);
     const source=j.source=ctx.createBufferSource();source.buffer=buf;source.connect(ctx.destination);
-    source.onended=()=>{if(job!==j)return;job=null;clearTimeout(j.timeout);j.o.onEnd?.()};
-    source.start();j.o.onStart?.();arm(j,Math.ceil(buf.duration*1000)+15000,'playback-timeout')
+    source.onended=()=>{if(job!==j)return;job=null;clearTimeout(j.timeout);j.o.onEnd?.();pump()};
+    source.start();j.o.onStart?.();arm(j,Math.ceil(buf.duration*1000)+15000,'playback-timeout');pump()
    }catch(e){fail(j,e.message||e)}
   }
   function getWorker(){
    if(worker)return worker;
-   worker=new WorkerClass(new URL('worker.js?v=26',script),{type:'module'});
+   worker=new WorkerClass(new URL('worker.js?v=28',script),{type:'module'});
+   const instance=worker;
    worker.onmessage=e=>{
+    if(worker!==instance)return;
     const d=e.data||{},j=job?.id===d.id?job:pending?.id===d.id?pending:null;if(!j)return;
     if(d.error){fail(j,d.error);return}
     if(d.stage){j.stage=d.stage;j.value=d.value;arm(j,d.stage==='generating'?150000:240000,d.stage==='generating'?'model-timeout':'model-loading-timeout',true);j.o?.onProgress?.(d.stage,d.value);return}
-    if(d.pcm){const value={pcm:d.pcm,rate:d.rate};j.waiting=false;clearTimeout(j.timeout);if(job===j){ready={key:j.key,value};void playPcm(j,value)}
-     else{pending=null;ready={key:j.key,value}}}
+    if(d.pcm){const value={pcm:d.pcm,rate:d.rate};j.waiting=false;clearTimeout(j.timeout);remember(j.key,value);
+     if(job===j)void playPcm(j,value);
+     else{pending=null;pump()}}
    };
-   worker.onerror=e=>{const j=job||pending;worker?.terminate();worker=null;if(j)fail(j,e.message||'Audio engine loading failed')};
+   worker.onerror=e=>{if(worker!==instance)return;const j=job?.waiting?job:pending;worker.terminate();worker=null;if(j)fail(j,e.message||'Audio engine loading failed')};
    return worker
   }
   function begin(j){
@@ -72,33 +91,34 @@
    }catch(e){fail(j,e.message||e);return false}
    return true
   }
-  // The actual displayed text is computed in volatile memory, never saved as an audio file.
-  function prepare(o){
-   if(!used||!Context||!WorkerClass||job)return false;
-   const q=request(o);if(!q.text)return false;
-   if(ready?.key===q.key||pending?.key===q.key)return true;
-   discardPrepared();
-   const j=pending={...q,id:++seq,o:null,waiting:true,stage:'loading',timeout:0};
-   return begin(j)
+  function prepareMany(items){
+   if(!used||!Context||!WorkerClass)return false;
+   const next=[];for(const o of items||[]){const q=request(o);if(q.text&&!next.some(x=>x.key===q.key))next.push(q);if(next.length>=MAX_READY)break}
+   plan=next;const retain=new Set(next.map(q=>q.key));if(job)retain.add(job.key);
+   for(const key of failed)if(!retain.has(key))failed.delete(key);
+   if(pending&&!retain.has(pending.key))cancelPending();
+   pump();return true
   }
+  function prepare(o){return prepareMany([o])}
   function play(o){
    stop();
    if(!Context||!WorkerClass){o.onError?.('Browser cannot run Natural AI audio');return false}
    const q=request(o);if(!q.text){o.onError?.('No text to read');return false}
-   markUsed();
+   markUsed();failed.delete(q.key);
    try{void unlock().catch(()=>{})}catch{}
    if(pending?.key===q.key){
     const j=job=pending;pending=null;j.o=o;o.onProgress?.(j.stage||'loading',j.value);return true
    }
-   if(ready?.key===q.key){
-    const value=ready.value;job={...q,id:++seq,o,waiting:false,source:null,timeout:0};
+   if(ready.has(q.key)){
+    const value=ready.get(q.key);remember(q.key,value);job={...q,id:++seq,o,waiting:false,source:null,timeout:0};
     void playPcm(job,value);return true
    }
-   discardPrepared();const j=job={...q,id:++seq,o,waiting:true,stage:'loading',source:null,timeout:0};
+   cancelPending();const j=job={...q,id:++seq,o,waiting:true,stage:'loading',source:null,timeout:0};
    return begin(j)
   }
-  return {play,prepare,discardPrepared,cancel:stop,unlock,get active(){return !!job}}
+  return {play,prepare,prepareMany,discardPrepared,cancel:stop,unlock,get active(){return !!job}}
  }
  const api={voices,selected,prefs,save,createReader,available:()=>!!(root.Worker&&(root.AudioContext||root.webkitAudioContext))};
  root.ProdriveNatural=api;root.prodriveReader=createReader();
 })(window);
+

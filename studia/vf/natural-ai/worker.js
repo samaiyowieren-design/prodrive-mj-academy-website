@@ -95,15 +95,26 @@ function ipaNormalize(raw,lang){
  else s=s.replace(/dʒ/gu,'ʤ').replace(/tʃ/gu,'ʧ').replace(/aɪ/gu,'I').replace(/aʊ/gu,'W').replace(/eɪ/gu,'A').replace(/əʊ/gu,'Q').replace(/ɔɪ/gu,'Y').replace(/r/gu,'ɹ').replace(/x|ç/gu,'k').replace(/ɬ/gu,'l').replace(/ɚ/gu,'əɹ');
  return s.replace(/\^/gu,'').replace(/ʲ/gu,'j').replace(/[\u0329\u032a\u0303]/gu,'').replace(/-/gu,'').replace(/\s+/gu,' ').trim()
 }
+// Common Nigerian Pidgin words with stable pronunciations. The rest uses English G2P.
+// These are pronunciation hints only; the displayed question and its words stay unchanged.
+const pidginIPA={wetin:'wɛtɪn',una:'una',dey:'deɪ',wey:'weɪ',dem:'dɛm',sabi:'sabi',pikin:'pikɪn',abi:'abi',na:'na',don:'dɔn'};
+function phonemize(raw,lang,langCode,engine){
+ if(!raw.trim())return raw;
+ const p=engine.phonemes(raw.trim(),{voice:langCode,ipa:true,tie:true,separator:'^'});
+ if(!p.trim()&&/[\p{L}\p{N}]/u.test(raw))throw Error('A word could not be pronounced');
+ return (/^\s/u.test(raw)?' ':'')+ipaNormalize(p,lang)+( /\s$/u.test(raw)?' ':'');
+}
 async function pronounce(text,lang,engine){
  const langCode=locale[lang];await engine.loadVoice(langCode);engine.setVoice(langCode);
  // Decimal points and commas between digits must stay with their numbers.
  const sections=text.split(/([;:!?…—“”"()]|(?<!\d)[.,]|[.,](?!\d))/u),out=[];
  for(const raw of sections){
   if(!raw.trim()||punctuation.test(raw)){out.push(raw);continue}
-  const p=engine.phonemes(raw.trim(),{voice:langCode,ipa:true,tie:true,separator:'^'});
-  if(!p.trim()&&/[\p{L}\p{N}]/u.test(raw))throw Error('A word could not be pronounced');
-  out.push((/^\s/u.test(raw)?' ':'')+ipaNormalize(p,lang)+( /\s$/u.test(raw)?' ':''));
+  if(lang==='pcm'){
+   // Keep all non-lexicon text in the English phonemizer, with original word boundaries.
+   const parts=raw.split(/(\b(?:wetin|una|dey|wey|dem|sabi|pikin|abi|na|don)\b)/giu);
+   out.push(parts.map(part=>pidginIPA[part.toLowerCase()]?ipaNormalize(pidginIPA[part.toLowerCase()],lang):phonemize(part,lang,langCode,engine)).join(''));
+  }else out.push(phonemize(raw,lang,langCode,engine));
  }
  return out.join('').replace(/\s+/gu,' ').trim()
 }
@@ -135,19 +146,50 @@ function splitAtWord(text,max=145){
  }
  if(rest)out.push(rest);return out
 }
+// Preserve normal phrasing, but cap only unusually long low-energy gaps in the
+// synthesized waveform. Never remove an audible word or normal punctuation pause.
+function compactSilence(pcm,rate=24000){
+ const win=Math.round(rate*.02),minRun=Math.round(rate*.8),edgeKeep=Math.round(rate*.10),middleKeep=Math.round(rate*.32);
+ const cuts=[];let start=-1;
+ function finish(end){
+  if(start<0)return;
+  const length=end-start,edge=start===0||end===pcm.length;
+  if((edge&&length>rate*.25)||(!edge&&length>=minRun)){
+   const keep=edge?edgeKeep:middleKeep;
+   if(length>keep){
+    if(start===0)cuts.push([0,end-keep]);
+    else if(end===pcm.length)cuts.push([start+keep,end]);
+    else{const spare=Math.floor(keep/2);cuts.push([start+spare,end-(keep-spare)])}
+   }
+  }start=-1;
+ }
+ for(let i=0;i<pcm.length;i+=win){
+  const end=Math.min(pcm.length,i+win);let peak=0,sum=0;
+  for(let n=i;n<end;n++){const v=pcm[n];peak=Math.max(peak,Math.abs(v));sum+=v*v}
+  const quiet=peak<.004&&Math.sqrt(sum/Math.max(1,end-i))<.0016;
+  if(quiet){if(start<0)start=i}else finish(i);
+ }
+ finish(pcm.length);
+ if(!cuts.length)return pcm;
+ const size=pcm.length-cuts.reduce((n,[x,y])=>n+y-x,0);
+ if(size<rate*.1)return pcm;
+ const out=new Float32Array(size);let from=0,pos=0;
+ for(const [x,y] of cuts){out.set(pcm.subarray(from,x),pos);pos+=x-from;from=y}
+ out.set(pcm.subarray(from),pos);return out
+}
 function validatedPCM(value,count,rate){
  const pcm=new Float32Array(value);let peak=0,sum=0;
  for(const n of pcm){if(!Number.isFinite(n))throw Error('Invalid AI waveform');peak=Math.max(peak,Math.abs(n));sum+=n*n}
  if(pcm.length<Math.max(2400,Math.floor(count*.022*24000/rate))||peak<.004||peak>5||Math.sqrt(sum/Math.max(1,pcm.length))<.001)throw Error('Incomplete AI waveform');
  if(peak>.96){const gain=.96/peak;for(let i=0;i<pcm.length;i++)pcm[i]*=gain}
- return pcm
+ return compactSilence(pcm)
 }
 async function synth(id,text,lang,rate,gender){
  if(!locale[lang])throw Error('Unsupported reading language');
  const tf=await load(id);if(latest!==id)return;
  const w=await weight(voiceFile[gender]);if(latest!==id)return;
  notify(id,'generating',tf.backend);
- const chunks=splitAtWord(spokenText(text,lang),tf.backend==='webgpu'?145:85);const clips=[];
+ const chunks=splitAtWord(spokenText(text,lang),tf.backend==='webgpu'?210:105);const clips=[];
  async function make(chunk){
   if(latest!==id)return;
   const phones=await pronounce(chunk,lang,tf.engine);const ids=tokensFor(phones,tf.vocab),count=ids.length;
@@ -168,7 +210,7 @@ async function synth(id,text,lang,rate,gender){
  }
  for(const chunk of chunks){if(latest!==id)return;await make(chunk)}
  if(latest!==id)return;if(!clips.length)throw Error('No speech generated');
- const gap=1440,len=clips.reduce((n,a)=>n+a.length,0)+gap*(clips.length-1),pcm=new Float32Array(len);let pos=0;
+ const gap=960,len=clips.reduce((n,a)=>n+a.length,0)+gap*(clips.length-1),pcm=new Float32Array(len);let pos=0;
  for(const clip of clips){pcm.set(clip,pos);pos+=clip.length+gap}
  postMessage({id,pcm,rate:24000},[pcm.buffer])
 }
@@ -180,3 +222,4 @@ self.onmessage=e=>{
  serial=serial.then(()=>{if(latest===id)return synth(id,text,lang,Math.max(.7,Math.min(1.2,Number(rate)||1)),gender==='female'?'female':'male')})
  .catch(err=>{if(latest===id)postMessage({id,error:String(err?.message||err).slice(0,240)})})
 };
+
