@@ -1,0 +1,37 @@
+name: Build complete PRODRIVE Natural AI audio cache
+on:
+  push:
+    branches: [natural-ai-audio-v23]
+    paths: ['bulk.py', '.github/workflows/natural-audio-bulk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prodrive-natural-audio-bulk
+  cancel-in-progress: false
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ['0','1','2','3','4','5','6','7','8','9','a','b','c','d','e','f']
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: natural-ai-audio-v23
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends espeak-ng ffmpeg
+          python -m pip install --disable-pip-version-check 'numpy<3' 'onnxruntime==1.22.1'
+      - run: |
+          git config user.name "PRODRIVE audio builder"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python bulk.py
+        env:
+          SHARD: ${{ matrix.shard }}
