@@ -1,30 +1,38 @@
-/* PRODRIVE buffered TTS: Kokoro-82M (Apache-2.0), Transformers.js and eSpeak-ng phonemizer.
- * Text is processed only in this worker; remote URLs are fixed model/dependency assets. */
+/* PRODRIVE live Natural AI: Nicola and Sara. Speech is generated on demand.
+ * Italian phoneme conversion follows Kokoro's language-specific eSpeak G2P.
+ * No generated question audio is fetched from or uploaded to a recording service. */
 const MODEL='onnx-community/Kokoro-82M-v1.0-ONNX';
 const BASE='https://huggingface.co/'+MODEL+'/resolve/main/voices/';
+const CONFIG='https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/config.json';
 const TRANSFORMERS='https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.1/dist/transformers.min.js';
 const SPELL='https://cdn.jsdelivr.net/npm/@spelling-creator/spellophone@0.2.1/dist/browser.js';
-const PHONEMIZER='https://cdn.jsdelivr.net/npm/phonemizer@1.2.1/dist/phonemizer.js';
-const configs={it:{male:'im_nicola',female:'if_sara',phonemes:'it'},en:{male:'im_nicola',female:'if_sara',phonemes:'en'},pcm:{male:'im_nicola',female:'if_sara',phonemes:'en'}};
-let spell=null;
-async function getSpell(){
- if(!spell)spell=import(SPELL).then(async m=>({m,engine:await m.createEspeak({cdn:'jsdelivr',languages:['en','it']})})).catch(e=>{spell=null;throw e});
+const locale={it:'it',en:'en-gb',pcm:'en-gb'};
+const voiceFile={male:'im_nicola',female:'if_sara'};
+let loaded,spell,vocabPromise;const weights=new Map();
+let latest=0,serial=Promise.resolve(),loadDetail={stage:'loading'};
+function notify(id,stage,value){if(latest===id)postMessage({id,stage,value})}
+function modelProgress(stage,value){loadDetail={stage,value};notify(latest,stage,value)}
+function getSpell(){
+ if(!spell)spell=import(SPELL).then(m=>m.createEspeak({cdn:'jsdelivr',languages:['en','it']})).catch(e=>{spell=null;throw e});
  return spell;
 }
-let loaded=null;const weights=new Map();
-async function load(progress){
+function getVocab(){
+ if(!vocabPromise)vocabPromise=fetch(CONFIG).then(async r=>{if(!r.ok)throw Error('AI vocabulary download failed');const cfg=await r.json();if(!cfg.vocab||!Number.isInteger(cfg.vocab[' ']))throw Error('Invalid AI vocabulary');return cfg.vocab}).catch(e=>{vocabPromise=null;throw e});
+ return vocabPromise;
+}
+async function load(id){
  if(!loaded)loaded=(async()=>{
-  progress('loading');
-  const [tf,phon]=await Promise.all([import(TRANSFORMERS),import(PHONEMIZER)]);
+  modelProgress('loading');
+  const tf=await import(TRANSFORMERS);
   tf.env.allowLocalModels=false;tf.env.useBrowserCache=true;
-  // GitHub Pages does not require cross-origin isolation; a single WASM thread works there.
   tf.env.backends.onnx.wasm.numThreads=1;
-  const [model,tokenizer]=await Promise.all([
-   tf.StyleTextToSpeech2Model.from_pretrained(MODEL,{device:'wasm',dtype:'q8',progress_callback:p=>{if(p.status==='progress'&&p.file?.endsWith('.onnx'))progress('download',Math.round(p.progress||0))}}),
-   tf.AutoTokenizer.from_pretrained(MODEL)
+  const [model,vocab,engine]=await Promise.all([
+   tf.StyleTextToSpeech2Model.from_pretrained(MODEL,{device:'wasm',dtype:'q8',progress_callback:p=>{if(p.status==='progress'&&p.file?.endsWith('.onnx'))modelProgress('download',Math.round(p.progress||0))}}),
+   getVocab(),getSpell()
   ]);
-  return {model,tokenizer,Tensor:tf.Tensor,phonemize:phon.phonemize};
+  return {model,vocab,engine,Tensor:tf.Tensor};
  })().catch(e=>{loaded=null;throw e});
+ else notify(id,loadDetail.stage,loadDetail.value);
  return loaded;
 }
 async function weight(voice){
@@ -32,66 +40,114 @@ async function weight(voice){
   const url=BASE+voice+'.bin';let cache;
   try{cache=await caches.open('prodrive-voice-weights-v1')}catch{}
   let response=await cache?.match(url);
-  if(!response){response=await fetch(url);if(!response.ok)throw Error('voice download');try{await cache?.put(url,response.clone())}catch{}}
+  if(!response){response=await fetch(url);if(!response.ok)throw Error('Voice model download failed');try{await cache?.put(url,response.clone())}catch{}}
   const a=new Float32Array(await response.arrayBuffer());
-  if(a.length<510*256)throw Error('Incomplete voice file');return a;
+  if(a.length<510*256)throw Error('Incomplete voice model');return a;
  })().catch(e=>{weights.delete(voice);throw e}));
  return weights.get(voice)
 }
-// Keep punctuation and spaces, and use Italian phonemes for Italian instead of English G2P.
-async function pronounce(text,language,phonemize){
- const sections=text.split(/([;:,.!?…—“”"()])/u);
- const out=[];
- for(const s of sections){
-  if(!s.trim()||/^[;:,.!?…—“”"()]$/u.test(s)){out.push(s);continue}
-  let p;
-  if(language==='it'){const {engine}=await getSpell();await engine.loadVoice('it');p=engine.phonemes(s.trim()).replace(/\n/gu,' ')}
-  else p=(await phonemize(s.trim(),language)).join(' ');
-  out.push((/^\s/u.test(s)?' ':'')+p+(/\s$/u.test(s)?' ':''));
+// Match Kokoro's IPA vocabulary: tied affricates and diphthongs each use a single trained symbol.
+const ipaMap=[['a^ɪ','I'],['a^ʊ','W'],['d^z','ʣ'],['d^ʒ','ʤ'],['e^ɪ','A'],['o^ʊ','O'],['ə^ʊ','Q'],['s^s','S'],['t^s','ʦ'],['t^ʃ','ʧ'],['ɔ^ɪ','Y']];
+const punctuation=/^(?:[;:,.!?…—“”"()])$/u;
+function spokenText(text,lang){
+ let s=text.normalize('NFC').replace(/[’‘]/gu,"'").replace(/[«»]/gu,'"').replace(/\s+/gu,' ').trim();
+ if(lang==='it'){
+  s=s.replace(/\bkm\s*\/\s*h\b/giu,"chilometri all'ora").replace(/\bkm\b/giu,'chilometri').replace(/\bkg\b/giu,'chilogrammi')
+    .replace(/\b(CQC|ABS|ADR|UE|CE|ESP|ASR|EBS)\b/gu,m=>m.split('').join(' '))
+    .replace(/(?<=\d)\s*\/\s*(?=\d|[A-Z])/gu,' barra ');
  }
- let result=out.join('').replace(/\s+/gu,' ').trim().replace(/ʲ/g,'j');
- if(language==='en')result=result.replace(/r/g,'ɹ').replace(/x/g,'k').replace(/ɬ/g,'l');
- return result;
+ return s
+}
+function ipaNormalize(raw,lang){
+ let s=raw.replace(/\([a-z]{2}(?:-[a-z]+)?\)/giu,'').replace(/[͜͡]/gu,'^').replace(/\u200d/gu,'^').replace(/_/gu,'');
+ for(const [a,b] of ipaMap)s=s.split(a).join(b);
+ // eSpeak without the tie option can still output these Italian affricates.
+ if(lang==='it')s=s.replace(/dʒ/gu,'ʤ').replace(/tʃ/gu,'ʧ').replace(/dz/gu,'ʣ').replace(/ts/gu,'ʦ');
+ else s=s.replace(/dʒ/gu,'ʤ').replace(/tʃ/gu,'ʧ').replace(/aɪ/gu,'I').replace(/aʊ/gu,'W').replace(/eɪ/gu,'A').replace(/əʊ/gu,'Q').replace(/ɔɪ/gu,'Y').replace(/r/gu,'ɹ').replace(/x|ç/gu,'k').replace(/ɬ/gu,'l').replace(/ɚ/gu,'əɹ');
+ return s.replace(/\^/gu,'').replace(/ʲ/gu,'j').replace(/[\u0329\u032a\u0303]/gu,'').replace(/-/gu,'').replace(/\s+/gu,' ').trim()
+}
+async function pronounce(text,lang,engine){
+ const langCode=locale[lang];await engine.loadVoice(langCode);engine.setVoice(langCode);
+ // Decimal points and commas between digits must stay with their numbers.
+ const sections=text.split(/([;:!?…—“”"()]|(?<!\d)[.,]|[.,](?!\d))/u),out=[];
+ for(const raw of sections){
+  if(!raw.trim()||punctuation.test(raw)){out.push(raw);continue}
+  const p=engine.phonemes(raw.trim(),{voice:langCode,ipa:true,tie:true,separator:'^'});
+  if(!p.trim()&&/[\p{L}\p{N}]/u.test(raw))throw Error('A word could not be pronounced');
+  out.push((/^\s/u.test(raw)?' ':'')+ipaNormalize(p,lang)+( /\s$/u.test(raw)?' ':''));
+ }
+ return out.join('').replace(/\s+/gu,' ').trim()
+}
+function tokensFor(phones,vocab){
+ const ids=[];for(let ch of phones){
+  if(!(ch in vocab)){
+   if(ch==='ɡ'&&'g' in vocab)ch='g';
+   else if(ch==='g'&&'ɡ' in vocab)ch='ɡ';
+   else if(ch==='ɾ'&&'r' in vocab)ch='r';
+   else if(ch==='ɐ'&&'a' in vocab)ch='a';
+   else if(ch==='ʔ'&&'t' in vocab)ch='t';
+   else if(ch==='–'||ch==='-')ch=' ';
+   else if(ch==='\n'||/\p{M}/u.test(ch))continue;
+   else if(/[\p{P}\p{S}]/u.test(ch)&&!/\p{L}/u.test(ch))continue;
+  }
+  if(!(ch in vocab))throw Error('Unsupported phoneme '+ch);
+  ids.push(vocab[ch])
+ }
+ return ids
+}
+function splitAtWord(text,max=145){
+ const out=[];let rest=text.trim();while(rest.length>max){
+  let i=rest.lastIndexOf(' ',max);
+  if(i<1){i=rest.indexOf(' ',max);if(i<1){out.push(rest);return out}}
+  // Choose a natural clause ending if it is close to the desired split.
+  const part=rest.slice(0,i);const ends=[part.lastIndexOf('; '),part.lastIndexOf(', '),part.lastIndexOf('. '),part.lastIndexOf(': ')];
+  const p=Math.max(...ends);if(p>Math.floor(max*.55))i=p+1;
+  out.push(rest.slice(0,i).trim());rest=rest.slice(i).trim()
+ }
+ if(rest)out.push(rest);return out
+}
+function validatedPCM(value,count,rate){
+ const pcm=new Float32Array(value);let peak=0,sum=0;
+ for(const n of pcm){if(!Number.isFinite(n))throw Error('Invalid AI waveform');peak=Math.max(peak,Math.abs(n));sum+=n*n}
+ if(pcm.length<Math.max(2400,Math.floor(count*.022*24000/rate))||peak<.004||peak>5||Math.sqrt(sum/Math.max(1,pcm.length))<.001)throw Error('Incomplete AI waveform');
+ if(peak>.96){const gain=.96/peak;for(let i=0;i<pcm.length;i++)pcm[i]*=gain}
+ return pcm
 }
 async function synth(id,text,lang,rate,gender){
- const progress=(stage,value)=>{if(latest===id)postMessage({id,stage,value})};
- const config=configs[lang];if(!config)throw Error('Unsupported language');
- const tf=await load(progress);if(latest!==id)return;const w=await weight(config[gender]);if(latest!==id)return;progress('generating');
- // Short chunks prevent token truncation. Concatenate PCM before playback, not while speaking.
- const chunks=[];let rest=text.replace(/\s+/gu,' ').trim();
- while(rest.length>190){let i=rest.lastIndexOf(' ',190);if(i<1)i=190;chunks.push(rest.slice(0,i));rest=rest.slice(i).trim()}
- if(rest)chunks.push(rest);
- const clips=[];
+ if(!locale[lang])throw Error('Unsupported reading language');
+ const tf=await load(id);if(latest!==id)return;
+ const w=await weight(voiceFile[gender]);if(latest!==id)return;
+ notify(id,'generating');
+ const chunks=splitAtWord(spokenText(text,lang));const clips=[];
  async function make(chunk){
   if(latest!==id)return;
-  const phones=await pronounce(chunk,config.phonemes,tf.phonemize);
-  const {input_ids}=tf.tokenizer(phones,{truncation:false});
-  const count=input_ids.dims.at(-1)-2;
-  if(count>509){let i=chunk.lastIndexOf(' ',Math.ceil(chunk.length/2));if(i<1)throw Error('Text too long');await make(chunk.slice(0,i));await make(chunk.slice(i).trim());return}
-  if(count<1)throw Error('No speech tokens');
-  const style=w.slice(count*256,count*256+256);
+  const phones=await pronounce(chunk,lang,tf.engine);const ids=tokensFor(phones,tf.vocab),count=ids.length;
+  if(!count)throw Error('Empty phoneme sequence');
+  const divide=async()=>{
+   let pos=chunk.lastIndexOf(' ',Math.ceil(chunk.length/2));
+   if(pos<1)pos=chunk.indexOf(' ',Math.ceil(chunk.length/2));if(pos<1)throw Error('Could not generate complete natural speech');
+   await make(chunk.slice(0,pos).trim());await make(chunk.slice(pos).trim())
+  };
+  if(count>240){await divide();return}
+  const style=w.slice((count-1)*256,count*256),input_ids=new tf.Tensor('int64',BigInt64Array.from([0,...ids,0],BigInt),[1,count+2]);
   if(latest!==id)return;
-  const result=await tf.model({input_ids,style:new tf.Tensor('float32',style,[1,256]),speed:new tf.Tensor('float32',[rate],[1])});
-  const pcm=new Float32Array(result.waveform.data);
-  if(pcm.length<2400||(chunk.length>35&&pcm.length<24000))throw Error('Audio unexpectedly short');
-  clips.push(pcm);
+  try{
+   const result=await tf.model({input_ids,style:new tf.Tensor('float32',style,[1,256]),speed:new tf.Tensor('float32',new Float32Array([rate]),[1])});
+   if(latest!==id)return;
+   clips.push(validatedPCM(result.waveform.data,count,rate))
+  }catch(e){if(chunk.split(/\s+/u).length<3)throw e;await divide()}
  }
  for(const chunk of chunks){if(latest!==id)return;await make(chunk)}
- if(latest!==id)return;
- const gap=1920,len=clips.reduce((n,a)=>n+a.length,0)+gap*Math.max(0,clips.length-1);
- const pcm=new Float32Array(len);let pos=0;
+ if(latest!==id)return;if(!clips.length)throw Error('No speech generated');
+ const gap=1440,len=clips.reduce((n,a)=>n+a.length,0)+gap*(clips.length-1),pcm=new Float32Array(len);let pos=0;
  for(const clip of clips){pcm.set(clip,pos);pos+=clip.length+gap}
- postMessage({id,pcm,rate:24000},[pcm.buffer]);
+ postMessage({id,pcm,rate:24000},[pcm.buffer])
 }
-let latest=0,serial=Promise.resolve();
 self.onmessage=e=>{
  const {id,text,lang,rate,gender,type}=e.data||{};
  if(type==='cancel'){if(latest===id)latest=0;return}
  if(!Number.isSafeInteger(id)||typeof text!=='string'||!text.trim()||text.length>9000)return;
  latest=id;
- serial=serial.then(()=>{
-  if(latest!==id)return;
-  const speed=Math.max(.7,Math.min(1.2,Number(rate)||1));
-  return synth(id,text,lang,speed,gender==='female'?'female':'male')
- }).catch(err=>{if(latest===id)postMessage({id,error:String(err?.message||err).slice(0,240)})});
+ serial=serial.then(()=>{if(latest===id)return synth(id,text,lang,Math.max(.7,Math.min(1.2,Number(rate)||1)),gender==='female'?'female':'male')})
+ .catch(err=>{if(latest===id)postMessage({id,error:String(err?.message||err).slice(0,240)})})
 };

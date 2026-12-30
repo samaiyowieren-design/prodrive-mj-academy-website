@@ -189,8 +189,8 @@ function ribbons(){
   menu(!!v.tray)
   const badge=$('#rReading')
   if(badge){
-   badge.hidden=!v.reading
-   badge.textContent=v.reading?tr('Lettura in corso|Host reading aloud|Host dey read am'):''
+   badge.hidden=true
+   badge.textContent=''
   }
   $('#vTools').hidden=!v.tools
   $('[data-act=vPen]').setAttribute('aria-pressed',String(!!v.tools))

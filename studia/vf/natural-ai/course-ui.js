@@ -39,15 +39,15 @@ function stopAudio(){
 }
 function naturalError(e){
  if(String(e).includes('audio-locked'))return tr('Tocca di nuovo il pulsante audio per attivarlo.|Tap the speaker again to enable audio.|Tap speaker again to allow audio.');
- if(String(e).includes('model-loading-timeout'))return tr('Audio AI non ancora disponibile. Riprova con Chrome o Edge aggiornato.|AI audio is not ready yet. Retry with updated Chrome or Edge.|AI audio never ready yet. Retry with updated Chrome or Edge.');
+ if(String(e).includes('model-loading-timeout'))return tr('Il modello AI non è ancora pronto. Riprova con Chrome o Edge aggiornato.|AI audio is not ready yet. Retry with updated Chrome or Edge.|AI audio never ready yet. Retry with updated Chrome or Edge.');
  if(String(e).includes('model-timeout'))return tr('Preparazione troppo lenta. Riprova con internet attivo: il modello già scaricato resta disponibile.|Preparation took too long. Retry with internet enabled; downloaded model data is kept.|E take too long. Retry with internet on.');
  return tr('Audio AI non disponibile. Riprova con internet attivo.|AI audio could not load. Retry with internet enabled.|AI audio no load. Try again with internet on.')+' ('+String(e).slice(0,120)+')'
 }
-function speakNaturalText(id,text,button){
+function speakNaturalText(id,text,button,lang=state.lang){
  if(window.studyRoom?.follow)return;
  if(activeRead===id){stopAudio();return}
  stopAudio();
- const voice=selectedVoice(localVoices()),rate=voicePref().rate;
+ const voice=selectedVoice(localVoices(lang),lang),rate=voicePref(lang).rate;
  if(!window.ProdriveNatural.available()){pdStatus(id,button,tr('Usa Chrome o Edge aggiornato per la voce AI.|Use an updated Chrome or Edge browser for AI audio.|Use updated Chrome or Edge for AI voice.'));return}
  if(!String(text||'').trim()){pdStatus(id,button,tr('Nessun testo da leggere.|No text to read.|No text to read.'));return}
  const token=playToken;
@@ -57,8 +57,8 @@ function speakNaturalText(id,text,button){
  // Tell students immediately so their own chosen voice prepares in parallel.
  if(id==='read'||id==='whyRead'){window.studyRoom?.read(id,rate);window.studyRoom?.changed()}
  window.prodriveReader.play({text,voice,rate,
-  onProgress(stage,percent){if(token!==playToken)return;pdStatus(id,button,stage==='recording'?tr('Caricamento audio AI pronto…|Loading prepared AI audio…|AI recording dey load…'):stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':stage==='generating'?tr('Preparazione audio…|Generating audio…|Audio dey prepare…'):tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
-  onStart(){if(token===playToken)pdStatus(id,button,tr('Lettura in corso…|Reading aloud…|Voice dey read…')+' '+voice.name)},
+  onProgress(stage,percent){if(token!==playToken)return;pdStatus(id,button,stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':stage==='generating'?tr('Preparazione audio…|Generating audio…|Audio dey prepare…'):tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
+  onStart(){if(token!==playToken)return;if(id==='preview'){const status=$('#voiceNotice');if(status)status.textContent=''}else{const status=$('#pdVoiceStatus');if(status){status.hidden=true;status.textContent=''}}},
   onEnd(){if(token===playToken)endRead()},
   onError(e){if(token!==playToken)return;endRead(naturalError(e));if(id==='read'||id==='whyRead')window.studyRoom?.read('')}
  })
@@ -68,10 +68,11 @@ function speak(id='read'){
  if(id!=='preview'&&(page!=='quiz'||id==='whyRead'&&!canShow()))return;
  const q=id==='preview'?null:getQ(),sample=tr('Benvenuti in aula. Oggi studiamo insieme i segnali stradali.|Welcome to class. Today we will study road signs together.|Welcome to class. Today we go learn about road signs together.');
  const texts=q?.[id==='whyRead'?'e':'q'];
- speakNaturalText(id,id==='preview'?sample:(texts?.[state.lang]||texts?.[0]||''),$('#'+id))
+ const language=id==='preview'||texts?.[state.lang]?state.lang:0;
+ speakNaturalText(id,id==='preview'?sample:(texts?.[language]||''),$('#'+id),language)
 }
 function speakStudyNatural(q,button){
- if(q)speakNaturalText('study-'+q.id,q.q[state.lang]||q.q[0],button)
+ if(q){const language=q.q[state.lang]?state.lang:0;speakNaturalText('study-'+q.id,q.q[language],button,language)}
 }
 function voiceDialog(){personalVoiceDialog()}
 function personalVoiceDialog(){
@@ -82,7 +83,7 @@ function personalVoiceDialog(){
  dialog.innerHTML='<h2>'+voiceTitle()+'</h2><p>'+tr('Scegli Nicola o Sara. La scelta rimane su questo dispositivo e vale per tutte le letture.|Choose Nicola or Sara. Your choice is saved on this device for every reading.|Choose Nicola or Sara. Your choice go stay for this device.')+'</p>'+
  '<label>'+tr('Voce di lettura|Reading voice|Reading voice')+'<select id="deviceVoice">'+localVoices().map(v=>'<option value="'+voiceId(v)+'">'+esc(voiceName(v))+'</option>').join('')+'</select></label>'+
  '<label>'+tr('Velocità|Speed|Speed')+'<select id="pace"><option value="1">1×</option><option value="0.9">0.9×</option><option value="0.8">0.8×</option></select></label>'+
- '<p role="status" id="voiceNotice">'+tr('Le registrazioni AI pronte si riproducono senza scaricare il modello. Se mancano, il browser prepara la voce naturale.|Prepared AI recordings play without downloading the model. If a clip is missing, the browser prepares the natural voice.|Ready AI recordings fit play without model download. If recording never ready, browser go prepare am.')+'</p>'+
+ '<p role="status" id="voiceNotice">'+tr('La voce legge il testo in tempo reale. Al primo uso il browser scarica il modello AI.|The voice reads the text live. On the first use, the browser downloads the AI model.|Voice dey read the text live. Browser go download the AI model the first time.')+'</p>'+
  '<div class="actions">'+(following?'':'<button type="button" class="gold" id="preview">'+ic('sound')+testLabel()+'</button>')+'<button type="button" class="outline" id="personalVoiceDone">'+tr('Fine|Done|Done')+'</button></div>';
  const choice=dialog.querySelector('#deviceVoice'),pace=dialog.querySelector('#pace');
  choice.value=voicePref().gender;pace.value=String(voicePref().rate);

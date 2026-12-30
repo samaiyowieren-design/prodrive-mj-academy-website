@@ -213,8 +213,7 @@ window.studyRoom=(()=>{
    enableSound()
    if(!host)try{
     // Request device playback from the student's own join gesture.
-    const init=new SpeechSynthesisUtterance(' ')
-    init.volume=0;window.speechSynthesis.speak(init)
+    void window.prodriveReader?.unlock().catch(()=>{})
    }catch{}
    const quizOnly=(e.submitter||document.activeElement)===$('#rOnly')
    const audioVideo=!restored&&!quizOnly&&!!window.RTCPeerConnection
