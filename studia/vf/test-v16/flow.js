@@ -97,18 +97,30 @@ window.studyFlow=(()=>{
    const label=vf(q.a);
    return '<article class="flowQuestion" id="flow-q-'+q.id+'"><div class="flowQuestionTop"><b>'+i+'</b><strong class="'+(q.a?'flowTrue':'flowFalse')+'" aria-label="'+esc(label)+'">'+(q.a?'V':'F')+'</strong></div>'+(q.sign?'<img class="flowSign" src="'+esc(art(q.sign))+'" alt="'+w('sign')+'">':'')+'<h2>'+esc(q.q[state.lang]||q.q[0])+'</h2><div class="flowQuestionTools">'+tool('illustration',txt('Scheda illustrata','Illustrated explanation'),ic('bulb'),q)+tool('speak',txt('Ascolta','Read aloud'),ic('sound'),q)+tool('translation',txt('Traduzione','Translation'),transIcon,q)+tool('manual',txt('Manuale','Handbook'),ic('book'),q)+'</div></article><div class="flowAttempts"><b>'+lab('(TU) Hai risposto:','(YOU) Answered:','(YOU) Answer:')+'</b><div><span class="flowGood">'+lab('Giusto','Correct')+' '+count.good+'</span><span class="flowBad">'+lab('Sbagliato','Incorrect')+' '+count.bad+'</span></div></div>'
  }
- function testIds(){return [...new Set(studying.flatMap(g=>g.ids))].filter(id=>byId.has(id)&&!byId.get(id).qaMissingFigure)}
+ const TEST_LIMIT=40;
+ function eligibleIds(list){return [...new Set(list.flatMap(g=>g.ids))].filter(id=>byId.has(id)&&!byId.get(id).qaMissingFigure)}
+ function testIds(){return eligibleIds(studying)}
+ function shuffled(ids){return sample(ids.map(id=>byId.get(id)).filter(Boolean)).slice(0,TEST_LIMIT)}
+ function poolForKey(key){
+   const parts=String(key).split('_').slice(1), keys=new Set(), topics=new Set();
+   if(parts.length%2)return [];
+   for(let i=0;i<parts.length;i+=2){
+     const t=Number(parts[i]),s=Number(parts[i+1]);
+     if(Number.isInteger(t)&&Number.isInteger(s)&&BANK[t]?.length){keys.add(t+'_'+s);topics.add(t)}
+   }
+   return eligibleIds(makeGroups([...topics]).filter(g=>keys.has(g.key)))
+ }
  function studyPage(){
    if(!studying.length){page='flowSheets';sheetPage();return}
-   const g=studying[shown],n=studying.reduce((a,x)=>a+x.rows.length,0),eligible=testIds().length;
+   const g=studying[shown],n=studying.reduce((a,x)=>a+x.rows.length,0),eligible=Math.min(TEST_LIMIT,testIds().length);
    const offset=studying.slice(0,shown).reduce((a,x)=>a+x.rows.length,0);
    root.innerHTML=heading(txt('Argomenti','Topics')+' '+licence())+'<div class="flowStudyInfo"><h2>'+esc(where(g))+'</h2><label><span>'+lab('Scegli scheda','Choose sheet')+'</span><select id="flowStudySelect">'+studying.map((x,i)=>'<option value="'+i+'" '+(i===shown?'selected':'')+'>'+esc(where(x))+'</option>').join('')+'</select></label><p>'+g.rows.length+' '+lab('domande caricate','questions loaded')+' · '+n+' '+lab('totali','total selected')+'</p><button class="outline compact" type="button" data-flow="sheets">'+lab('Scegli schede','Choose sheets')+'</button></div><div class="flowQuestions">'+g.rows.map((q,i)=>question(byId.get(q.id),offset+i+1)).join('')+'</div><div class="flowSheetNav"><button data-flow="prior" '+(shown===0?'disabled':'')+'>'+ic('back')+' '+lab('Scheda precedente','Previous sheet')+'</button><button data-flow="nextSheet" '+(shown===studying.length-1?'disabled':'')+'>'+lab('Prossima scheda','Next sheet')+' '+ic('arrow')+'</button></div><div class="flowDock flowTestDock"><button data-flow="start" '+(eligible?'':'disabled')+'>'+ic('play')+' '+lab('Inizia il test','Start the test','Start test')+' · '+eligible+'</button></div>';
    root.querySelector('#flowStudySelect').onchange=e=>{shown=Number(e.target.value);render()}
  }
  function start(){
-   const ids=testIds();
+   const ids=shuffled(testIds());
    if(!ids.length)return;
-   // Same IDs used in the review page and quiz, no filler/repeats.
+   // Draw a fresh set of up to 40 unique eligible questions from the selected study sheets.
    const key='flow_'+studying.map(g=>g.key).join('_');
    const list=studying.map(g=>g.key); lastRoute={topics:chooserTopics.slice(),selected:[...selected],list,shown,sourcePage,studyBack};
    quizOptions((instant,italianOnly)=>begin(key,ids,true,false,40,false,{practiceInstant:instant,italianOnly}))
@@ -133,7 +145,8 @@ window.studyFlow=(()=>{
  }
  function restart(){
    if(!enabled()||!isSession()||!session())return false;
-   const ids=session().ids.slice(),key=current;
+   const key=current,pool=poolForKey(key),ids=shuffled(pool.length?pool:session().ids);
+   if(!ids.length)return false;
    quizOptions((instant,italianOnly)=>begin(key,ids,true,false,40,false,{practiceInstant:instant,italianOnly}));return true
  }
  function track(id,ok){
