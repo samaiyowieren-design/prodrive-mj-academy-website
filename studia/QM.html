@@ -487,9 +487,9 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-QM.js"></script><script src="vf/quiz-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/natural-ai/reader.js?v=28"></script>
+<canvas id="ink" hidden></canvas><script src="bank-QM.js?v=30"></script><script src="vf/quiz-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/natural-ai/reader.js?v=28"></script>
 <script src="vf/natural-ai/course-ui.js?v=28"></script>
-<script src="vf/cqc-v29.js?v=29"></script><script id="runtime">'use strict';
+<script src="vf/cqc-v30.js?v=30"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -571,7 +571,7 @@ function home(){
  <h1>${course==='B'?w('licence'):''} <em>${licence()}</em></h1>
  <div class="numbers"><span>${ic('book')}${BANK.length} ${w('topics').toLowerCase()}</span><span>${ic('list')}${num(byId.size)} ${w('questions')}</span><span>${ic('globe')}${course==='B'?'IT':3} ${course==='B'?'':w('lang')}</span></div>
  <div class="actions">${btn('start',ic('play')+w(resume?'resume':'start'),'gold')}${btn('mix',ic('shuffle')+w('mix'),'ghost')}${btn('exam',ic('list')+w('exam'),'ghost')}</div></div></section>
- ${reviewMenu()}<p class="courseNote">${tr(BUNDLE.note)}</p><p class="courseNote" role="note">${cqcCoverage()}</p><div class="catalog"><h2>${w('topics')} <small id="count"></small></h2>
+ ${reviewMenu()}<p class="courseNote">${tr(BUNDLE.note)}</p><p class="courseNote" role="note">${cqcCoverage()}</p><p class="courseNote">${esc(tr('Ripasso integrativo: 6 nuove domande illustrate, con formulazione adattata e risposta verificata. Non incluse nella simulazione esame.|Supplementary practice: 6 new illustrated questions with adapted wording and checked answers. Excluded from exam simulation.|Extra practice: 6 new illustrated questions, words adapted and answers checked. Dem no dey inside exam simulation.'))}</p><div class="catalog"><h2>${w('topics')} <small id="count"></small></h2>
  <div class="tools">${btn('voice',ic('sound')+voiceTitle(),'outline voiceBtn')}<label class="search">${ic('search')}<input type="search" id="search" placeholder="${w('find')}" aria-label="${w('find')}" value="${esc(query)}"></label>
  <label class="filter"><select id="filter" aria-label="${w('topics')}">${['all','fresh','part','done'].map(k=>'<option value="'+k+'">'+w(k)+'</option>').join('')}</select>${ic('down')}</label></div></div><div class="cards" id="cards"></div>`;
  $('#filter').value=filter;$('#search').oninput=e=>{query=e.target.value;cards()};$('#filter').onchange=e=>{filter=e.target.value;cards()};cards()
