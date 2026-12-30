@@ -57,7 +57,7 @@ function speakNaturalText(id,text,button,lang=state.lang){
  // Tell students immediately so their own chosen voice prepares in parallel.
  if(id==='read'||id==='whyRead'){window.studyRoom?.read(id,rate);window.studyRoom?.changed()}
  window.prodriveReader.play({text,voice,rate,
-  onProgress(stage,percent){if(token!==playToken)return;pdStatus(id,button,stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':stage==='generating'?tr('Preparazione audio…|Generating audio…|Audio dey prepare…'):tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
+  onProgress(stage,percent){if(token!==playToken)return;pdStatus(id,button,stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':stage==='generating'?tr('Preparazione audio…|Generating audio…|Audio dey prepare…')+(percent==='webgpu'?' (GPU)':percent==='wasm'?' (CPU)':''):tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
   onStart(){if(token!==playToken)return;if(id==='preview'){const status=$('#voiceNotice');if(status)status.textContent=''}else{const status=$('#pdVoiceStatus');if(status){status.hidden=true;status.textContent=''}}},
   onEnd(){if(token===playToken)endRead()},
   onError(e){if(token!==playToken)return;endRead(naturalError(e));if(id==='read'||id==='whyRead')window.studyRoom?.read('')}
@@ -74,6 +74,31 @@ function speak(id='read'){
 function speakStudyNatural(q,button){
  if(q){const language=q.q[state.lang]?state.lang:0;speakNaturalText('study-'+q.id,q.q[language],button,language)}
 }
+
+let pdPrepareTimer=0;
+function pdPrepareVisible(){
+ const reader=window.prodriveReader;if(!reader||reader.active)return;
+ try{
+  let q=null;
+  if(page==='quiz')q=getQ();
+  else{
+   let best=Infinity;
+   for(const card of document.querySelectorAll('.flowQuestion[id^="flow-q-"]')){
+    const r=card.getBoundingClientRect();if(r.bottom<=0||r.top>=window.innerHeight)continue;
+    const distance=Math.abs((r.top+r.bottom)/2-window.innerHeight/2);
+    if(distance<best){best=distance;q=byId.get(Number(card.id.slice(7)))}
+   }
+  }
+  if(!q){reader.discardPrepared();return}
+  const lang=q.q?.[state.lang]?state.lang:0,text=q.q?.[lang];
+  if(text)reader.prepare({text,voice:selectedVoice(localVoices(lang),lang),rate:voicePref(lang).rate})
+ }catch{}
+}
+window.prodrivePrepareQuestion=()=>{
+ clearTimeout(pdPrepareTimer);pdPrepareTimer=setTimeout(pdPrepareVisible,180);
+};
+window.addEventListener('scroll',()=>{if(document.querySelector('.flowQuestion'))window.prodrivePrepareQuestion()},{passive:true,capture:true});
+
 function voiceDialog(){personalVoiceDialog()}
 function personalVoiceDialog(){
  let dialog=$('#personalVoice');
@@ -83,7 +108,7 @@ function personalVoiceDialog(){
  dialog.innerHTML='<h2>'+voiceTitle()+'</h2><p>'+tr('Scegli Nicola o Sara. La scelta rimane su questo dispositivo e vale per tutte le letture.|Choose Nicola or Sara. Your choice is saved on this device for every reading.|Choose Nicola or Sara. Your choice go stay for this device.')+'</p>'+
  '<label>'+tr('Voce di lettura|Reading voice|Reading voice')+'<select id="deviceVoice">'+localVoices().map(v=>'<option value="'+voiceId(v)+'">'+esc(voiceName(v))+'</option>').join('')+'</select></label>'+
  '<label>'+tr('Velocità|Speed|Speed')+'<select id="pace"><option value="1">1×</option><option value="0.9">0.9×</option><option value="0.8">0.8×</option></select></label>'+
- '<p role="status" id="voiceNotice">'+tr('La voce legge il testo in tempo reale. Al primo uso il browser scarica il modello AI.|The voice reads the text live. On the first use, the browser downloads the AI model.|Voice dey read the text live. Browser go download the AI model the first time.')+'</p>'+
+ '<p role="status" id="voiceNotice">'+tr('La voce legge il testo in tempo reale. Il modello si scarica al primo uso; la domanda visibile viene preparata in memoria.|The voice reads the text live. The first use downloads the model; the current question is prepared in memory.|Voice dey read live. The first time e downloads the model; e prepares the question for memory.')+'</p>'+
  '<div class="actions">'+(following?'':'<button type="button" class="gold" id="preview">'+ic('sound')+testLabel()+'</button>')+'<button type="button" class="outline" id="personalVoiceDone">'+tr('Fine|Done|Done')+'</button></div>';
  const choice=dialog.querySelector('#deviceVoice'),pace=dialog.querySelector('#pace');
  choice.value=voicePref().gender;pace.value=String(voicePref().rate);
@@ -95,6 +120,6 @@ function personalVoiceDialog(){
  choice.onchange=pace.onchange=saveChoice;
  dialog.querySelector('#preview')?.addEventListener('click',()=>speak('preview'));
  dialog.querySelector('#personalVoiceDone').onclick=()=>{saveChoice();dialog.close()};
- dialog.onclose=()=>{if(activeRead==='preview')stopAudio()};
+ dialog.onclose=()=>{if(activeRead==='preview')stopAudio();window.prodrivePrepareQuestion?.()};
  dialog.showModal()
 }

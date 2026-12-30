@@ -20,20 +20,49 @@ function getVocab(){
  if(!vocabPromise)vocabPromise=fetch(CONFIG).then(async r=>{if(!r.ok)throw Error('AI vocabulary download failed');const cfg=await r.json();if(!cfg.vocab||!Number.isInteger(cfg.vocab[' ']))throw Error('Invalid AI vocabulary');return cfg.vocab}).catch(e=>{vocabPromise=null;throw e});
  return vocabPromise;
 }
+async function gpuAvailable(){
+ if(!navigator.gpu||navigator.connection?.saveData)return false;
+ const mobile=/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent||'');
+ // Full precision GPU is best on a capable computer; avoid a 300+ MB download on constrained phones.
+ if(mobile||navigator.deviceMemory&&navigator.deviceMemory<4)return false;
+ try{
+  const a=await Promise.race([navigator.gpu.requestAdapter({powerPreference:'high-performance'}),new Promise(resolve=>setTimeout(()=>resolve(null),2500))]);
+  if(!a||a.isFallbackAdapter||a.info?.isFallbackAdapter||/swiftshader|llvmpipe|software/i.test([a.info?.vendor,a.info?.architecture,a.info?.description].join(' ')))return false;
+  return true
+ }catch{return false}
+}
+async function modelFor(tf,backend){
+ const isGpu=backend==='webgpu';
+ return tf.StyleTextToSpeech2Model.from_pretrained(MODEL,{device:backend,dtype:isGpu?'fp32':'q8',progress_callback:p=>{
+   if(p.status==='progress'&&p.file?.endsWith('.onnx'))modelProgress('download',Math.round(p.progress||0));
+ }})
+}
 async function load(id){
  if(!loaded)loaded=(async()=>{
   modelProgress('loading');
   const tf=await import(TRANSFORMERS);
   tf.env.allowLocalModels=false;tf.env.useBrowserCache=true;
-  tf.env.backends.onnx.wasm.numThreads=1;
-  const [model,vocab,engine]=await Promise.all([
-   tf.StyleTextToSpeech2Model.from_pretrained(MODEL,{device:'wasm',dtype:'q8',progress_callback:p=>{if(p.status==='progress'&&p.file?.endsWith('.onnx'))modelProgress('download',Math.round(p.progress||0))}}),
-   getVocab(),getSpell()
-  ]);
-  return {model,vocab,engine,Tensor:tf.Tensor};
+  // Use multiple WASM threads only when the hosting origin already supports isolation.
+  tf.env.backends.onnx.wasm.numThreads=self.crossOriginIsolated?Math.min(4,navigator.hardwareConcurrency||1):1;
+  let backend=await gpuAvailable()?'webgpu':'wasm';
+  const details=Promise.all([getVocab(),getSpell()]);details.catch(()=>{});
+  let model;
+  try{model=await modelFor(tf,backend)}
+  catch(e){if(backend!=='webgpu')throw e;backend='wasm';modelProgress('loading');model=await modelFor(tf,backend)}
+  const [vocab,engine]=await details;
+  loadDetail={stage:'generating',value:backend};
+  return {model,vocab,engine,Tensor:tf.Tensor,tf,backend};
  })().catch(e=>{loaded=null;throw e});
  else notify(id,loadDetail.stage,loadDetail.value);
  return loaded;
+}
+async function cpuFallback(bundle,id){
+ if(bundle.backend!=='webgpu')return false;
+ try{await bundle.model.dispose?.()}catch{}
+ bundle.backend='wasm';modelProgress('loading');
+ bundle.model=await modelFor(bundle.tf,'wasm');
+ notify(id,'generating','wasm');
+ return true
 }
 async function weight(voice){
  if(!weights.has(voice))weights.set(voice,(async()=>{
@@ -117,8 +146,8 @@ async function synth(id,text,lang,rate,gender){
  if(!locale[lang])throw Error('Unsupported reading language');
  const tf=await load(id);if(latest!==id)return;
  const w=await weight(voiceFile[gender]);if(latest!==id)return;
- notify(id,'generating');
- const chunks=splitAtWord(spokenText(text,lang));const clips=[];
+ notify(id,'generating',tf.backend);
+ const chunks=splitAtWord(spokenText(text,lang),tf.backend==='webgpu'?145:85);const clips=[];
  async function make(chunk){
   if(latest!==id)return;
   const phones=await pronounce(chunk,lang,tf.engine);const ids=tokensFor(phones,tf.vocab),count=ids.length;
@@ -135,7 +164,7 @@ async function synth(id,text,lang,rate,gender){
    const result=await tf.model({input_ids,style:new tf.Tensor('float32',style,[1,256]),speed:new tf.Tensor('float32',new Float32Array([rate]),[1])});
    if(latest!==id)return;
    clips.push(validatedPCM(result.waveform.data,count,rate))
-  }catch(e){if(chunk.split(/\s+/u).length<3)throw e;await divide()}
+  }catch(e){if(latest!==id)return;if(await cpuFallback(tf,id)){if(latest===id)await make(chunk);return}if(chunk.split(/\s+/u).length<3)throw e;await divide()}
  }
  for(const chunk of chunks){if(latest!==id)return;await make(chunk)}
  if(latest!==id)return;if(!clips.length)throw Error('No speech generated');

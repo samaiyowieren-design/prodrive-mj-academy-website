@@ -487,8 +487,8 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script src="vf/quiz-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/natural-ai/reader.js?v=25"></script>
-<script src="vf/natural-ai/course-ui.js?v=25"></script>
+<canvas id="ink" hidden></canvas><script src="bank-Q.js"></script><script src="vf/quiz-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/natural-ai/reader.js?v=26"></script>
+<script src="vf/natural-ai/course-ui.js?v=26"></script>
 <script id="runtime">'use strict';
 
 
@@ -806,7 +806,7 @@ function render(top=true){
  $('#teach').innerHTML=ic(teaching?'exit':'full')+'<span>'+w(teaching?'exit':'teach')+'</span>';$('#teach').title=w(teaching?'exit':'teach');$('#teach').setAttribute('aria-pressed',String(teaching));
  $('#share').innerHTML=ic('share')+w('share');$('#share').title=w('desk');
  $('#foot').innerHTML='<span>PRODRIVE M&amp;J ACADEMY · '+licence()+' · '+tr('Studio autonomo|Self-study|Self-study')+'</span>'+(!saved?'<b>'+w('noStore')+'</b>':'')+btn('about',ic('info')+w('about'));
- phoneFrame(); if(window.studyUI?.render()){}else if(page==="quiz"&&isPhone())phoneQuiz();else ({home,progress,quiz,result:results,welcome})[page]();window.updateClassQuiz?.();
+ phoneFrame(); if(window.studyUI?.render()){}else if(page==="quiz"&&isPhone())phoneQuiz();else ({home,progress,quiz,result:results,welcome})[page]();window.updateClassQuiz?.();window.prodrivePrepareQuestion?.();
  if(top)window.scrollTo({top:0,behavior:'instant'})
 }
 function welcome(){
