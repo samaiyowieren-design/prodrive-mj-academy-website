@@ -2,14 +2,14 @@ import hashlib, json, os, re, subprocess, pathlib, sys
 import numpy as np
 import onnxruntime as ort
 from urllib.request import urlretrieve
-BASE = 'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/468588286ebb2dd77c25b9771e5d165896538cce/'
-VOCAB = 'https://huggingface.co/hexgrad/Kokoro-82M/resolve/785407d1adfa7ae8fbef8ffd85f34ca127da3039/config.json'
+BASE = 'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/'
+VOCAB = 'https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/config.json'
 root=pathlib.Path('audio'); root.mkdir(exist_ok=True)
 model=pathlib.Path('/tmp/pd-kokoro'); model.mkdir(exist_ok=True)
 def get(url,name):
     f=model/name
     if not f.exists():
-        urlretrieve(url,f)
+        subprocess.run(['curl','-fL','--retry','3','--connect-timeout','20','--max-time','300',url,'-o',str(f)],check=True)
     return f
 vocab=json.loads(get(VOCAB,'config.json').read_text())['vocab']
 so=ort.SessionOptions(); so.intra_op_num_threads=2; so.inter_op_num_threads=1
