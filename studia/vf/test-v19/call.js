@@ -167,7 +167,7 @@ window.createClassCall=function(r,{send,sync,leave,expandPanel=()=>{},configureR
   }
   const job=pending
   try{
-   const voice=selectedVoice(localVoices().filter(v=>!v.wave));
+   const voice=selectedVoice(localVoices().filter(v=>!v.wave&&!v.buffered));
    const a=reading={job};
    unlockTimer=setTimeout(blocked,8500);
    window.prodriveReader.play({text:job.text,voice,lang:voice?.lang||(state.lang?'en-GB':'it-IT'),rate:job.rate,
@@ -588,4 +588,5 @@ window.createClassCall=function(r,{send,sync,leave,expandPanel=()=>{},configureR
  function dispose(){clearInterval(timer);dead=true;pause()}
  return {roster,follow,discuss,receive,pause,dispose,connectionStatus,relayChanged(){reconnectMedia(false);connectionStatus()},resume(){if(!dead&&window.RTCPeerConnection){connected=true;labels();publish();connectionStatus()}},get presenter(){return presenter},get permission(){return permission},get mode(){return mode},get paused(){return paused},get connected(){return connected}}
 }
+
 
