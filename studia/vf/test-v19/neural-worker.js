@@ -5,17 +5,17 @@ const BASE='https://huggingface.co/'+MODEL+'/resolve/main/voices/';
 const TRANSFORMERS='https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.1/dist/transformers.min.js';
 const SPELL='https://cdn.jsdelivr.net/npm/@spelling-creator/spellophone@0.2.1/dist/browser.js';
 const PHONEMIZER='https://cdn.jsdelivr.net/npm/phonemizer@1.2.1/dist/phonemizer.js';
-const configs={it:{voice:'im_nicola',phonemes:'it'},en:{voice:'bm_george',phonemes:'en'},pcm:{voice:'bm_george',phonemes:'en'}};
+const configs={it:{male:'im_nicola',female:'if_sara',phonemes:'it'},en:{male:'bm_george',female:'bf_emma',phonemes:'en'},pcm:{male:'bm_george',female:'bf_emma',phonemes:'en'}};
 let spell=null;
 async function getSpell(){
  if(!spell)spell=import(SPELL).then(async m=>({m,engine:await m.createEspeak({cdn:'jsdelivr',languages:['en','it']})})).catch(e=>{spell=null;throw e});
  return spell;
 }
-async function fast(id,text,lang,rate){
+async function fast(id,text,lang,rate,gender){
  postMessage({id,stage:'loading'});
- const {m,engine}=await getSpell();await engine.loadVoice(lang==='it'?'it':'en-gb');
+ const {m,engine}=await getSpell();const base=lang==='it'?'it':'en-gb';await engine.loadVoice(base);if(gender==='female')engine.setVoice(base+'+f3');
  postMessage({id,stage:'generating'});
- const result=engine.synthesize(text,{rate:Math.round(165*rate),pitch:45,range:40,volume:100,endPause:true});
+ const result=engine.synthesize(text,{rate:Math.round(165*rate),pitch:gender==='female'?50:45,range:40,volume:100,endPause:true});
  const pcm=m.toFloat32(result.samples);
  if(!pcm.length)throw Error('Empty generated audio');
  postMessage({id,pcm,rate:result.sampleRate},[pcm.buffer]);
@@ -62,10 +62,10 @@ async function pronounce(text,language,phonemize){
  if(language==='en')result=result.replace(/r/g,'ɹ').replace(/x/g,'k').replace(/ɬ/g,'l');
  return result;
 }
-async function synth(id,text,lang,rate){
+async function synth(id,text,lang,rate,gender){
  const progress=(stage,value)=>postMessage({id,stage,value});
  const config=configs[lang];if(!config)throw Error('Unsupported language');
- const tf=await load(progress);const w=await weight(config.voice);progress('generating');
+ const tf=await load(progress);const w=await weight(config[gender]);progress('generating');
  // Short chunks prevent token truncation. Concatenate PCM before playback, not while speaking.
  const chunks=[];let rest=text.replace(/\s+/gu,' ').trim();
  while(rest.length>190){let i=rest.lastIndexOf(' ',190);if(i<1)i=190;chunks.push(rest.slice(0,i));rest=rest.slice(i).trim()}
@@ -91,7 +91,7 @@ async function synth(id,text,lang,rate){
 }
 let serial=Promise.resolve();
 self.onmessage=e=>{
- const {id,text,lang,rate,mode}=e.data||{};
+ const {id,text,lang,rate,mode,gender}=e.data||{};
  if(!Number.isSafeInteger(id)||typeof text!=='string'||!text.trim()||text.length>9000)return;
- serial=serial.then(()=>{const speed=Math.max(.7,Math.min(1.2,Number(rate)||1));return mode==='fast'?fast(id,text,lang,speed):synth(id,text,lang,speed)}).catch(err=>postMessage({id,error:String(err?.message||err).slice(0,180)}));
+ serial=serial.then(()=>{const speed=Math.max(.7,Math.min(1.2,Number(rate)||1));const voiceGender=gender==='female'?'female':'male';return mode==='fast'?fast(id,text,lang,speed,voiceGender):synth(id,text,lang,speed,voiceGender)}).catch(err=>postMessage({id,error:String(err?.message||err).slice(0,180)}));
 };

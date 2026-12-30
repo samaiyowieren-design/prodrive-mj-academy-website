@@ -162,15 +162,15 @@ window.createClassCall=function(r,{send,sync,leave,expandPanel=()=>{},configureR
  }
  function play(){
   if(!pending||dead)return
-  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){
-   info(tr('Lettura non disponibile. Prova un altro browser.|Reading unavailable. Try another browser.|Try another browser for reading.'));return
-  }
   const job=pending
   try{
-   const voice=selectedVoice(localVoices().filter(v=>!v.wave&&!v.buffered));
+   const voice=selectedVoice(localVoices().filter(v=>!v.wave));
+   if(!voice?.buffered&&(!window.speechSynthesis||!window.SpeechSynthesisUtterance)){
+    info(tr('Lettura non disponibile. Prova un altro browser.|Reading unavailable. Try another browser.|Try another browser for reading.'));return
+   }
    const a=reading={job};
-   unlockTimer=setTimeout(blocked,8500);
-   window.prodriveReader.play({text:job.text,voice,lang:voice?.lang||(state.lang?'en-GB':'it-IT'),rate:job.rate,
+   if(!voice?.buffered)unlockTimer=setTimeout(blocked,8500);
+   window.prodriveReader.play({text:job.text,voice,lang:voice?.lang||(state.lang?'en-GB':'it-IT'),rate:voicePref().id?voicePref().rate:job.rate,
     onStart(){if(reading===a){pending=null;clearTimeout(unlockTimer);el('avRetry').hidden=!audioBlocked;document.querySelector('.avUnlock')?.remove()}},
     onEnd(){if(reading===a){reading=pending=null;clearTimeout(unlockTimer)}},
     onError(){if(reading===a){reading=null;pending=job;blocked()}}
@@ -207,7 +207,7 @@ window.createClassCall=function(r,{send,sync,leave,expandPanel=()=>{},configureR
   const text=getQ()[job.id==='whyRead'?'e':'q'][state.lang]
   if(!text)return
   pending={text,rate:Number.isFinite(job.rate)?Math.min(1.6,Math.max(.5,job.rate)):1}
-  retryTimer=setTimeout(cancelRead,90000)
+  retryTimer=setTimeout(cancelRead,210000)
   play()
  }
  function stop(i){

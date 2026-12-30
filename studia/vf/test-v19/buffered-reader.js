@@ -3,11 +3,14 @@
  'use strict';
  const script=document.currentScript.src;
  const naturalCandidates=[
-  {buffered:true,mode:'natural',voiceURI:'pd-ai-it',name:'PRODRIVE · Nicola (audio)',lang:'it-IT',modelLang:'it',localService:true},
-  {buffered:true,mode:'natural',voiceURI:'pd-ai-en',name:'PRODRIVE · George (audio)',lang:'en-GB',modelLang:'en',localService:true},
-  {buffered:true,mode:'natural',voiceURI:'pd-ai-pcm',name:'PRODRIVE · George (Pidgin text)',lang:'en-GB',modelLang:'pcm',localService:true}
+  {buffered:true,gender:'male',mode:'natural',voiceURI:'pd-ai-it',name:'PRODRIVE · Nicola (audio)',lang:'it-IT',modelLang:'it',localService:true},
+  {buffered:true,gender:'male',mode:'natural',voiceURI:'pd-ai-en',name:'PRODRIVE · George (audio)',lang:'en-GB',modelLang:'en',localService:true},
+  {buffered:true,gender:'male',mode:'natural',voiceURI:'pd-ai-pcm',name:'PRODRIVE · George (Pidgin text)',lang:'en-GB',modelLang:'pcm',localService:true}
  ];
  const candidates=naturalCandidates.map(v=>({...v,mode:'fast',voiceURI:'pd-fast-'+v.modelLang,name:'PRODRIVE · Audio stabile (fast)'}));
+ const femaleNaturalCandidates=naturalCandidates.map(v=>({...v,gender:'female',voiceURI:'pd-ai-'+v.modelLang+'-female',name:v.modelLang==='it'?'PRODRIVE · Sara (audio)':v.modelLang==='pcm'?'PRODRIVE · Emma (Pidgin text)':'PRODRIVE · Emma (audio)'}));
+ const femaleCandidates=femaleNaturalCandidates.map(v=>({...v,mode:'fast',voiceURI:'pd-fast-'+v.modelLang+'-female',name:'PRODRIVE · Audio stabile (fast)'}));
+ function voicesFor(index){return [candidates[index],femaleCandidates[index],naturalCandidates[index],femaleNaturalCandidates[index]].filter(Boolean)}
  function available(){return !!(root.Worker&&(root.AudioContext||root.webkitAudioContext))}
  function createBuffered(options={}){
   const Context=options.Context||root.AudioContext||root.webkitAudioContext;
@@ -37,7 +40,7 @@
   }
   function getWorker(){
    if(worker)return worker;
-   worker=new WorkerClass(new URL('neural-worker.js?v=20.1',script),{type:'module'});
+   worker=new WorkerClass(new URL('neural-worker.js?v=21',script),{type:'module'});
    worker.onmessage=e=>{
     const j=active,d=e.data||{};if(!j||d.id!==j.id)return;
     if(d.error){fail(j,d.error);return}
@@ -50,7 +53,7 @@
   function play(o){
    stop();
    if(!Context||!WorkerClass){o.onError?.('unavailable');return false}
-   const lang=o.voice.modelLang,key=JSON.stringify([o.voice.mode,lang,o.rate,o.text]),job=active={id:++seq,key,options:o,source:null,waiting:false,timeout:0};
+   const lang=o.voice.modelLang,key=JSON.stringify([o.voice.mode,o.voice.gender||'male',lang,o.rate,o.text]),job=active={id:++seq,key,options:o,source:null,waiting:false,timeout:0};
    // Resume audio inside the original click gesture, before asynchronous model download.
    let resume;try{resume=ready()}catch(e){fail(job,e.message);return false}
    Promise.resolve(resume).then(()=>{
@@ -59,13 +62,13 @@
     const cached=cache.get(key);
     if(cached){playPcm(job,cached.pcm,cached.rate);return}
     job.waiting=true;job.timeout=setTimeout(()=>fail(job,'model-timeout'),180000);
-    o.onProgress?.('loading');getWorker().postMessage({id:job.id,text:o.text,rate:o.rate,lang,mode:o.voice.mode});
+    o.onProgress?.('loading');getWorker().postMessage({id:job.id,text:o.text,rate:o.rate,lang,mode:o.voice.mode,gender:o.voice.gender||'male'});
    }).catch(e=>fail(job,String(e.message||e)));
    return true
   }
   return {play,cancel:stop,unlock:ready,get active(){return !!active}}
  }
- root.ProdriveBuffered={available,candidates,naturalCandidates,createBuffered};
+ root.ProdriveBuffered={available,candidates,naturalCandidates,femaleCandidates,femaleNaturalCandidates,voicesFor,createBuffered};
  if(root.prodriveReader&&available()){
   const native=root.prodriveReader,buff=createBuffered();
   root.prodriveReader={

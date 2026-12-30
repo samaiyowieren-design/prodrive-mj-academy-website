@@ -854,9 +854,9 @@ window.studyRoom=(()=>{
   const el=old||document.createElement('aside');el.id='vRoom';el.classList.toggle('rTeacher',r.host)
   $('.vSpace').before(el)
   if(!old){
-   el.innerHTML='<div id="rToolbar"><span id="rClock" role="timer" aria-live="off"></span><button type="button" id="rPanelToggle" aria-expanded="true" aria-controls="avPin rDetail avStage"></button></div><div id="avPending"></div><section id="rVotes" hidden><h3></h3><div id="rVoteStatus" role="status" aria-live="polite"></div><div id="rVoteBody"></div></section><div id="rChatToast" role="status" hidden></div><div id="avPin"><div class="rTop"><b></b><button id="rInvite"></button></div><div role="status" id="rArrival"></div><span id="rReading" role="status" hidden></span><p id="rNet" class="rNet" role="status"></p><div id="avActions"></div></div><details id="rDetail"><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit" hidden>'+tr('Esci|Leave|Comot')+'</button></div><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
+   el.innerHTML='<div id="rToolbar"><span id="rClock" role="timer" aria-live="off"></span><button type="button" id="rVoice"></button><button type="button" id="rPanelToggle" aria-expanded="true" aria-controls="avPin rDetail avStage"></button></div><div id="avPending"></div><section id="rVotes" hidden><h3></h3><div id="rVoteStatus" role="status" aria-live="polite"></div><div id="rVoteBody"></div></section><div id="rChatToast" role="status" hidden></div><div id="avPin"><div class="rTop"><b></b><button id="rInvite"></button></div><div role="status" id="rArrival"></div><span id="rReading" role="status" hidden></span><p id="rNet" class="rNet" role="status"></p><div id="avActions"></div></div><details id="rDetail"><summary id="rCount"></summary><div id="rBody"><div id="rList"></div><div id="rPages"><button id="rBack">←</button><span id="rPg"></span><button id="rNext">→</button></div><div class="rButtons"><button id="rExit" hidden>'+tr('Esci|Leave|Comot')+'</button></div><p id="rStatus"></p><div id="rLog" aria-live="polite"></div><form id="rChat"><input maxlength="300" placeholder="Chat" aria-label="Chat" required><button aria-label="'+tr('Invia|Send|Send')+'">➤</button></form></div></details>'
    $('#rInvite').onclick=()=>showLink(r);$('#rInvite').hidden=!r.host
-   $('#rExit').onclick=leave
+   $('#rExit').onclick=leave;$('#rVoice').onclick=personalVoiceDialog
    const clock=$('#rClock'),tick=()=>{
     const seconds=Math.max(0,Math.floor((Date.now()-r.opened)/1000))
     clock.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')
@@ -885,6 +885,7 @@ window.studyRoom=(()=>{
     message(r,r.id,text);send(r,{type:'say',text});input.value=''
    }
   }
+  $('#rVoice').textContent=voiceTitle();$('#rVoice').title=tr('Impostazioni voce personale|Personal voice settings|Your voice settings');
   setPanel(r,!!r.panelHidden);roster(r);renderVotes(r);alerts(r)
   if(changed||!old)sync(r);else if(r.host)window.studyRoom.changed()
   if(r.marks.length)classroomInk.receiveMarks(r.marks)

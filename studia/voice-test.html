@@ -1,16 +1,16 @@
 <!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>PRODRIVE · Test audio</title>
 <style>body{font:17px system-ui;background:#0b2342;color:#fff;max-width:760px;margin:48px auto;padding:24px}h1{color:#ffdc76}main{background:#fff;color:#11243e;border-radius:20px;padding:24px}button{background:#102d50;color:white;font:600 16px system-ui;border:0;border-radius:12px;padding:14px 20px;cursor:pointer;margin:4px}button:first-of-type{background:#f9cd61;color:#10243e}button:disabled{opacity:.5}#status{min-height:48px}a{color:#ffdc76}progress{width:100%}small{display:block;color:#546476;margin-top:12px}</style>
 <h1>PRODRIVE M&J ACADEMY</h1><main><h2>Prova audio stabile</h2><p>Choose a language to test the new complete-audio reader. The fast stable voice prepares audio locally. Natural mode uses a larger model (about 100 MB), and may take longer.</p>
-<label>Reading mode: <select id="mode"><option value="fast">Stable fast</option><option value="natural">Natural AI (large download)</option></select></label><div><button data-l="0">Italiano</button><button data-l="1">English</button><button data-l="2">Pidgin English</button><button id="stop">Stop</button></div><p id="status" role="status">Pronto / Ready</p><progress id="progress" max="100" hidden></progress><small>Pidgin text uses English pronunciation. Voice engines: eSpeak NG / Spellophone (fast) and Kokoro-82M (natural). Audio is generated on your computer.</small></main>
+<label>Reading mode: <select id="mode"><option value="fast">Stable fast</option><option value="natural">Natural AI (large download)</option></select></label> <label>Voice / Voce: <select id="gender"><option value="male">Male · Maschile</option><option value="female">Female · Femminile</option></select></label><div><button data-l="0">Italiano</button><button data-l="1">English</button><button data-l="2">Pidgin English</button><button id="stop">Stop</button></div><p id="status" role="status">Pronto / Ready</p><progress id="progress" max="100" hidden></progress><small>Pidgin text uses English pronunciation. Voice engines: eSpeak NG / Spellophone (fast) and Kokoro-82M (natural). Audio is generated on your computer.</small></main>
 <p><a href="C-test-v19.html?action=together">Aula C/CE</a> · <a href="D-test-v19.html?action=together">Aula D/DE</a></p>
-<script src="vf/test-v19/reader.js?v=19.1"></script><script src="vf/test-v19/buffered-reader.js?v=20.1"></script>
+<script src="vf/test-v19/reader.js?v=19.1"></script><script src="vf/test-v19/buffered-reader.js?v=21"></script>
 <script>
 const status=document.querySelector('#status'),progress=document.querySelector('#progress');
 const sentences=['Il regolamento prevede disposizioni relative ai tempi di guida e di riposo.','Welcome to Prodrive Academy. Today we will study the rules about driving time and rest periods.','Welcome to Prodrive Academy. Today we go learn about driving time and rest periods.'];
 let token=0;document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{
  const id=++token,n=Number(b.dataset.l);progress.hidden=true;status.textContent='Preparing audio…';
  if(!ProdriveBuffered.available()){status.textContent='Buffered audio is not supported in this browser.';return}
- prodriveReader.play({text:sentences[n],voice:(document.querySelector("#mode").value==="natural"?ProdriveBuffered.naturalCandidates:ProdriveBuffered.candidates)[n],rate:1,
+ prodriveReader.play({text:sentences[n],voice:ProdriveBuffered.voicesFor(n).find(v=>v.mode===document.querySelector('#mode').value&&v.gender===document.querySelector('#gender').value),rate:1,
  onProgress(stage,p){if(id!==token)return;progress.hidden=stage!=='download';if(stage==='download'){progress.value=p;status.textContent='Downloading voice: '+p+'%'}else status.textContent=stage==='loading'?'Loading voice model…':'Generating complete audio…'},
  onStart(){if(id===token){progress.hidden=true;status.textContent='Playing prepared audio now…'}},
  onEnd(){if(id===token)status.textContent='Playback completed. / Riproduzione completata.'},
@@ -18,4 +18,6 @@ let token=0;document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{
  });
 });
 document.querySelector('#stop').onclick=()=>{token++;prodriveReader.cancel();progress.hidden=true;status.textContent='Stopped.'};
+for(const el of document.querySelectorAll('#mode,#gender'))el.onchange=()=>{token++;prodriveReader.cancel();progress.hidden=true;status.textContent='Pronto / Ready';try{localStorage.setItem('prodrive.voice-test.'+el.id,el.value)}catch{}};
+for(const el of document.querySelectorAll('#mode,#gender'))try{const saved=localStorage.getItem('prodrive.voice-test.'+el.id);if([...el.options].some(o=>o.value===saved))el.value=saved}catch{}
 </script></html>
