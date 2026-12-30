@@ -57,7 +57,7 @@ function speakNaturalText(id,text,button,lang=state.lang){
  // Tell students immediately so their own chosen voice prepares in parallel.
  if(id==='read'||id==='whyRead'){window.studyRoom?.read(id,rate);window.studyRoom?.changed()}
  window.prodriveReader.play({text,voice,rate,
-  onProgress(stage,percent){if(token!==playToken)return;pdStatus(id,button,stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':stage==='generating'?tr('Preparazione audio…|Generating audio…|Audio dey prepare…')+(percent==='webgpu'?' (GPU)':percent==='wasm'?' (CPU)':''):tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
+  onProgress(stage,percent){if(token!==playToken)return;if(stage==='generating'){if(id==='preview'){const status=$('#voiceNotice');if(status)status.textContent=''}else{const status=$('#pdVoiceStatus');if(status){status.hidden=true;status.textContent=''}}return}pdStatus(id,button,stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
   onStart(){if(token!==playToken)return;if(id==='preview'){const status=$('#voiceNotice');if(status)status.textContent=''}else{const status=$('#pdVoiceStatus');if(status){status.hidden=true;status.textContent=''}}},
   onEnd(){if(token===playToken)endRead()},
   onError(e){if(token!==playToken)return;endRead(naturalError(e));if(id==='read'||id==='whyRead')window.studyRoom?.read('')}
