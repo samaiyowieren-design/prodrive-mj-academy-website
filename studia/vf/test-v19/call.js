@@ -153,7 +153,7 @@ window.createClassCall=function(r,{send,sync,leave,expandPanel=()=>{},configureR
  function cancelRead(){
   clearTimeout(unlockTimer);clearTimeout(retryTimer)
   pending=null;el('avRetry').hidden=!audioBlocked;document.querySelector('.avUnlock')?.remove()
-  if(reading){reading=null;window.speechSynthesis?.cancel()}
+  if(reading){reading=null;window.prodriveReader?.cancel()}
  }
  function blocked(){
   if(!pending||dead)return
@@ -167,22 +167,21 @@ window.createClassCall=function(r,{send,sync,leave,expandPanel=()=>{},configureR
   }
   const job=pending
   try{
-   const voice=selectedVoice(localVoices().filter(v=>!v.wave))
-   const a=reading=new SpeechSynthesisUtterance(job.text)
-   if(voice)a.voice=voice
-   a.lang=voice?.lang||(state.lang?'en-GB':'it-IT');a.rate=job.rate
-   a.onstart=()=>{if(reading===a){pending=null;clearTimeout(unlockTimer);el('avRetry').hidden=!audioBlocked;document.querySelector('.avUnlock')?.remove()}}
-   a.onend=()=>{if(reading===a){reading=pending=null;clearTimeout(unlockTimer)}}
-   a.onerror=()=>{if(reading===a){reading=null;pending=job;blocked()}}
-   unlockTimer=setTimeout(blocked,1800)
-   window.speechSynthesis.speak(a)
+   const voice=selectedVoice(localVoices().filter(v=>!v.wave));
+   const a=reading={job};
+   unlockTimer=setTimeout(blocked,8500);
+   window.prodriveReader.play({text:job.text,voice,lang:voice?.lang||(state.lang?'en-GB':'it-IT'),rate:job.rate,
+    onStart(){if(reading===a){pending=null;clearTimeout(unlockTimer);el('avRetry').hidden=!audioBlocked;document.querySelector('.avUnlock')?.remove()}},
+    onEnd(){if(reading===a){reading=pending=null;clearTimeout(unlockTimer)}},
+    onError(){if(reading===a){reading=null;pending=job;blocked()}}
+   });
   }catch{reading=null;blocked()}
  }
  function unlock(){
   failedAudio.clear();audioBlocked=false
   el('avRetry').hidden=!audioBlocked;document.querySelector('.avUnlock')?.remove()
   if(pending){
-   if(reading){reading=null;window.speechSynthesis?.cancel()}
+   if(reading){reading=null;window.prodriveReader?.cancel()}
    clearTimeout(unlockTimer);play()
   }
   for(const p of peers.values())if(p.audio.srcObject||p.screenAudio.srcObject)hear(p)
