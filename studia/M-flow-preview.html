@@ -487,9 +487,9 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-M.js"></script><script src="vf/quiz-flow-preview-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/flow-preview-natural22.js?v=22"></script><script src="vf/natural-ai/reader.js?v=28"></script>
+<canvas id="ink" hidden></canvas><script src="bank-M.js"></script><script src="vf/quiz-flow-preview-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/flow-preview-cqc-v29.js?v=29"></script><script src="vf/natural-ai/reader.js?v=28"></script>
 <script src="vf/natural-ai/course-ui.js?v=28"></script>
-<script id="runtime">'use strict';
+<script src="vf/cqc-v29.js?v=29"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -571,7 +571,7 @@ function home(){
  <h1>${course==='B'?w('licence'):''} <em>${licence()}</em></h1>
  <div class="numbers"><span>${ic('book')}${BANK.length} ${w('topics').toLowerCase()}</span><span>${ic('list')}${num(byId.size)} ${w('questions')}</span><span>${ic('globe')}${course==='B'?'IT':3} ${course==='B'?'':w('lang')}</span></div>
  <div class="actions">${btn('start',ic('play')+w(resume?'resume':'start'),'gold')}${btn('mix',ic('shuffle')+w('mix'),'ghost')}${btn('exam',ic('list')+w('exam'),'ghost')}</div></div></section>
- ${reviewMenu()}<p class="courseNote">${tr(BUNDLE.note)}</p><div class="catalog"><h2>${w('topics')} <small id="count"></small></h2>
+ ${reviewMenu()}<p class="courseNote">${tr(BUNDLE.note)}</p><p class="courseNote" role="note">${cqcCoverage()}</p><div class="catalog"><h2>${w('topics')} <small id="count"></small></h2>
  <div class="tools">${btn('voice',ic('sound')+voiceTitle(),'outline voiceBtn')}<label class="search">${ic('search')}<input type="search" id="search" placeholder="${w('find')}" aria-label="${w('find')}" value="${esc(query)}"></label>
  <label class="filter"><select id="filter" aria-label="${w('topics')}">${['all','fresh','part','done'].map(k=>'<option value="'+k+'">'+w(k)+'</option>').join('')}</select>${ic('down')}</label></div></div><div class="cards" id="cards"></div>`;
  $('#filter').value=filter;$('#search').oninput=e=>{query=e.target.value;cards()};$('#filter').onchange=e=>{filter=e.target.value;cards()};cards()
@@ -616,7 +616,7 @@ Object.assign(words,{
 const langs=['it','en','pcm'],pad=n=>String(n).padStart(2,'0'),SIZE=40;
 let state,course,byId,BANK,current='',page='home',saved=true,teaching=false,realFull=false,hidden=false,query='',filter='all',timer,custom=new Map(),homeScroll=0,review=false,speaking=false;
 const session=()=>state.sessions[current], getQ=()=>byId.get(session().ids[session().i]),licence=()=>BUNDLE.label;
-const code=()=>'prodrive.flow.preview.1.'+course;
+const code=()=>'prodrive.solo.1.'+course;
 const num=n=>n.toLocaleString(langs[state.lang]==='it'?'it-IT':'en-GB');
 let quizLanguageBefore=null;
 const translationsDisabled=()=>!student&&!window.studyRoom?.active&&(page==='quiz'||page==='result')&&session()?.italianOnly===true;
@@ -628,10 +628,10 @@ function syncQuizLanguage(){
 }
 function loadCourse(c,language){
  quizLanguageBefore=null;
- course=c;BANK=BUNDLE.bank[c];byId=new Map(BANK.flatMap((rows,t)=>rows.map(q=>[q.id,{...q,t}])));
+ course=c;BANK=CQC29.prepare(c,BUNDLE.bank[c]);byId=new Map(BANK.flatMap((rows,t)=>rows.map(q=>[q.id,{...q,t}])));
  state={lang:language??BUNDLE.lang??0,log:{},sessions:{},last:null};saved=true;
  try{
-  const prev=JSON.parse(localStorage.getItem(code()));
+  const prev=JSON.parse(localStorage.getItem(code())||localStorage.getItem('prodrive.flow.preview.1.'+course));
   if(prev&&prev.log&&prev.sessions&&langs[prev.lang]){
    for(const [k,s] of Object.entries(prev.sessions))if(!s.ids?.every(id=>byId.has(id))||!s.ids.length||s.i>=s.ids.length)delete prev.sessions[k];
    state=prev
@@ -812,13 +812,13 @@ function render(top=true){
 function welcome(){
  root.innerHTML='<section class="box outcome"><div class="eyebrow">'+w('student')+'</div><h1>'+licence()+'</h1><h2>'+esc(BUNDLE.caption)+'</h2><p>'+BUNDLE.ids.length+' '+w('questions')+' · '+w(BUNDLE.exam?'examFormat':'practiceFormat')+'</p><div class="actions">'+btn('studentStart',ic('play')+w('ready'),'gold')+'</div></section>'
 }
-function setIds(t,i){const rows=BANK[t];return Array.from({length:SIZE},(_,j)=>rows[(i*SIZE+j)%rows.length].id)}
+function setIds(t,i){const rows=BANK[t];return rows.slice(i*SIZE,(i+1)*SIZE).map(q=>q.id)}
 function choose(t){
  if((page==='home'||page==='progress')&&window.studyFlow?.openTopic(t))return;
  const qs=BANK[t];let out='';
  for(let i=0;i<Math.ceil(qs.length/SIZE);i++){
   const s=state.sessions[t+'-'+i];
-  out+=btn('set','<strong>'+w('set')+' '+pad(1+i)+'</strong><span>'+(s?count(s):0)+' / 40 '+(s?.finished?ic('check'):'')+'</span>','set','data-t="'+t+'" data-i="'+i+'"')
+  out+=btn('set','<strong>'+w('set')+' '+pad(1+i)+'</strong><span>'+(s?count(s):0)+' / '+Math.min(SIZE,qs.length-i*SIZE)+' '+(s?.finished?ic('check'):'')+'</span>','set','data-t="'+t+'" data-i="'+i+'"')
  }
  openDialog('<h2>'+title(t)+'</h2><p>'+w('pick')+' · '+qs.length+' '+w('questions')+'</p><div class="sets">'+out+'</div>')
 }
@@ -841,7 +841,7 @@ function restartQuiz(){
  const s=session(),key=current,ids=s.ids.slice();
  if(student)return studentStart();
  if(window.studyRoom?.active||teaching)return begin(key,ids,true,s.exam,s.minutes,s.instant);
- if(s.exam)return quizOptions((instant,italianOnly)=>begin(key,ids,true,true,s.minutes,instant,{italianOnly}));
+ if(s.exam)return startExam(true);
  startPractice(key,ids,true,null,s.topicScope)
 }
 function begin(key,ids,replace=false,exam=false,minutes=0,instant=false,options={}){
@@ -866,15 +866,26 @@ function enterTopic(t){
  const k=Object.keys(state.sessions).reverse().find(k=>k.startsWith(t+'-')&&!state.sessions[k].finished);
  if(k)begin(k);else if(BANK[t].some(q=>q.id in state.log))choose(t);else startSet(t)
 }
-function sample(rows){
- const ids=rows.map(q=>q.id);
+function sample(rows,limit=40){
+ const ids=[...new Set(rows.map(q=>q.id))];
  for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
- return ids.slice(0,40)
+ return ids.slice(0,limit)
 }
 function mixed(){if(window.studyUI?.repeatTopics?.())return;startPractice('mix',sample([...byId.values()]),true)}
+function cqcProfile(){return CQC29.profiles[course]}
+function cqcCoverage(){
+ const p=cqcProfile();
+ return esc(tr('Archivio in aggiornamento · |Bank being updated · |We dey update the bank · ')+num(byId.size)+tr(' disponibili · | available · | available · ')+num(p.verified)+tr(' verificati su | verified out of | confirmed out of ')+num(p.officialTotal)+tr(' quesiti ministeriali.| Ministry questions.| Ministry questions.'));
+}
+function cqcPracticeNotice(){return tr('Simulazione di allenamento: archivio CQC parziale. Non è un esame ufficiale completo.|Practice simulation: partial CQC bank. Not a complete official exam.|Practice test: CQC bank never complete. No be full official exam.')}
+function cqcStartExam(timed){
+ const ids=CQC29.examIds(course,[...byId.values()]),p=cqcProfile();
+ if(ids.length!==p.total){openDialog('<h2>'+w('examTitle')+'</h2><p>'+esc(tr('Archivio insufficiente per questa simulazione.|Not enough questions for this simulation.|Questions never reach for this practice.'))+'</p>');return}
+ begin('exam',ids,true,true,timed?p.minutes:0,pendingInstant,{italianOnly:pendingItalianOnly})
+}
 function startExam(fresh=false){
  const live=state.sessions.exam;
- if(!fresh&&live&&!live.finished){
+ if(!fresh&&live&&!live.finished&&CQC29.valid(course,live,byId)){
   openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+tr('Hai un esame in corso.|You have an unfinished exam.|You get exam wey never finish.')+'</p><div class="actions">'+btn('resumeExam',w('same'),'gold')+btn('freshExam',w('againExam'),'outline')+'</div>');
   return;
  }
@@ -884,7 +895,7 @@ let pendingInstant=false,pendingItalianOnly=false;
 function examDuration(instant,italianOnly=false){
  pendingInstant=instant;pendingItalianOnly=italianOnly;
  if(pop.open)pop.close();
- openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+tr('Scegli la durata di esercitazione.|Choose your practice time limit.|Choose how long you wan practise.')+'</p><div class="actions">'+btn('timed',w('timed'),'gold')+btn('free',w('free'),'outline')+'</div>');
+ openDialog('<h2>'+w('examTitle')+' · '+licence()+'</h2><p>'+esc(cqcPracticeNotice())+'</p><p>'+cqcProfile().total+' '+w('questions')+' · '+tr('Massimo errori: |Maximum errors: |Maximum mistakes: ')+cqcProfile().maxErrors+'</p><p>'+tr('Scegli la durata di esercitazione.|Choose your practice time limit.|Choose how long you wan practise.')+'</p><div class="actions">'+btn('timed',cqcProfile().minutes+' '+tr('minuti|minutes|minutes'),'gold')+btn('free',w('free'),'outline')+'</div>');
 }
 function signPractice(){
  const signs=[...byId.values()].filter(q=>q.sign);
@@ -1053,7 +1064,7 @@ function mistakes(){const s=session();return s.ids.filter((id,j)=>s.answers[j]!=
 function results(){
  const s=session(),bad=mistakes(),[t,i]=current.split('-'),more=i!==undefined&&(+i+1)*40<BANK[t].length;
  const summary=s.ids.map((id,j)=>btn('review','<b>'+ (j+1)+'</b><span>'+esc(byId.get(id).q[state.lang])+'</span><strong>'+(s.answers[j]==null?'—':vf(s.answers[j]))+'</strong>'+ic('next'),'report '+(s.answers[j]===byId.get(id).a?'ok':'bad'),'data-i="'+j+'"')).join('');
- root.innerHTML=heading()+`<section class="box outcome"><div class="eyebrow">${w(s.timeout?'timeout':'finish')}</div><h1>${s.ids.length-bad.length} / ${s.ids.length}</h1><p>${w('score')} · ${w('skipped')} ${s.ids.length-Object.values(s.answers).filter(a=>typeof a==='boolean').length}</p>
+ root.innerHTML=heading()+`<section class="box outcome"><div class="eyebrow">${w(s.timeout?'timeout':'finish')}</div><h1>${s.ids.length-bad.length} / ${s.ids.length}</h1><p>${w('score')} · ${w('skipped')} ${s.ids.length-Object.values(s.answers).filter(a=>typeof a==='boolean').length}</p>${s.exam&&CQC29.valid(course,s,byId)?'<p>'+esc(tr('Soglia di esercitazione: |Practice benchmark: |Practice target: '))+bad.length+' / '+cqcProfile().maxErrors+' '+esc(tr('errori massimi |maximum errors |maximum mistakes '))+' · '+esc(bad.length<=cqcProfile().maxErrors?tr('Raggiunta|Met|You reach am'):tr('Non raggiunta|Not met|You never reach am'))+'</p><p>'+esc(cqcPracticeNotice())+'</p>':''}
  <div class="actions">${bad.length?btn('again',ic('retry')+w('again')+' ('+bad.length+')','gold'):''}
  ${student?'':more?btn('more',w('newset')+ic('next'),'gold'):btn(s.exam?'exam':'mix',w(s.exam?'againExam':'retryMix'),'gold')}
  ${btn('restart',w('restart'),'outline')}${btn('report',ic('save')+w('saveResult'),'outline')}${student?'':btn('home',w('back'),'outline')}</div></section>
@@ -1246,7 +1257,7 @@ function goHome(){
 }
 function studentStart(){begin('lesson',BUNDLE.ids.slice(),true,BUNDLE.exam)}
 function resumeOrStart(){
- if(state.last&&state.sessions[state.last]&&!state.sessions[state.last].finished)return begin(state.last);
+ if(state.last&&state.sessions[state.last]&&!state.sessions[state.last].finished){const s=state.sessions[state.last];if(s.exam&&!CQC29.valid(course,s,byId))return startExam(true);return begin(state.last)}
  const t=BANK.findIndex(qs=>qs.some(q=>!(q.id in state.log)));
  if(t<0)return mixed();
  const i=BANK[t].findIndex(q=>!(q.id in state.log));
@@ -1279,7 +1290,7 @@ document.addEventListener('click',e=>{
  case 'start':resumeOrStart();break;case 'studentStart':studentStart();break;
  case 'open':enterTopic(+t);break;case 'choose':choose(+t);break;case 'set':startSet(+t,+i);break;
  case 'mix':mixed();break;case 'clear':filter='all';query='';home();break;
- case 'exam':startExam();break;case 'freshExam':pop.close();startExam(true);break;case 'resumeExam':begin('exam');break;case 'timed':case 'free':begin('exam',sample([...byId.values()]),true,true,act==='timed'?40:0,pendingInstant,{italianOnly:pendingItalianOnly});break;
+ case 'exam':startExam();break;case 'freshExam':pop.close();startExam(true);break;case 'resumeExam':begin('exam');break;case 'timed':case 'free':cqcStartExam(act==='timed');break;
  case 'submit':askSubmit();break;case 'finish':finish(false);break;
  case 'yes':case 'no':answer(act==='yes');break;case 'reveal':answer(null);break;
  case 'jump':move(+i);break;case 'next':advance();break;case 'prev':move(session().i-1);break;
@@ -1293,7 +1304,7 @@ document.addEventListener('click',e=>{
  case 'load':$('#upload').click();break;case 'remove':{const id=getQ().id;URL.revokeObjectURL(custom.get(id));custom.delete(id);render(false)}break;
  case 'reset':openDialog('<h2>'+licence()+' · '+w('ask')+'</h2><div class="actions">'+btn('close',w('cancel'),'outline')+btn('confirm',w('reset'),'gold')+'</div>');break;
  case 'confirm':pop.close();state.stars=[];state.log={};state.sessions={};state.last=null;current='';query='';filter='all';homeScroll=0;save();render();break;
- case 'about':openDialog('<h2>'+w('about')+'</h2><p>'+tr(BUNDLE.note)+'</p><p>'+w('source')+'</p><p>'+w('key')+'</p><p>'+w('local')+'</p><b>ID · Patenti Superiori · 04/04/2025</b>');break
+ case 'about':openDialog('<h2>'+w('about')+'</h2><p>'+tr(BUNDLE.note)+'</p><p>'+w('source')+'</p><p>'+w('key')+'</p><p>'+w('local')+'</p><b>CQC · verifica parziale · 25/11/2025</b>');break
  }
 });
 document.addEventListener('keydown',e=>{

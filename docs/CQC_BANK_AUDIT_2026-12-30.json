@@ -1,0 +1,162 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "pages": 185,
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa",
+    "sha256": "8b95f4871dca30158981ec25c816f2a148eb2f5cb8fcdcad8de52f8d271d1cc6",
+    "unique_ids": 5528,
+    "topic_counts": {
+      "1": 75,
+      "2": 221,
+      "3": 136,
+      "4": 313,
+      "5": 101,
+      "6": 196,
+      "7": 181,
+      "8": 476,
+      "9": 107,
+      "10": 123,
+      "11": 353,
+      "12": 1093,
+      "13": 312,
+      "14": 780,
+      "15": 390,
+      "16": 671
+    }
+  },
+  "website": {
+    "Q": {
+      "existing": 479,
+      "topic_sizes": [
+        206,
+        273
+      ],
+      "official_total": 1929,
+      "website_questions_with_matching_text_and_answer": 477,
+      "matched_official_ids": 477,
+      "same_text_answer_conflicts": 0,
+      "official_text_other_category": 0,
+      "unmatched_approx": 2,
+      "unique_website_ids": 479,
+      "translations_complete": 479
+    },
+    "M": {
+      "existing": 81,
+      "topic_sizes": [
+        81
+      ],
+      "official_total": 1758,
+      "website_questions_with_matching_text_and_answer": 0,
+      "matched_official_ids": 0,
+      "same_text_answer_conflicts": 0,
+      "official_text_other_category": 0,
+      "unmatched_approx": 81,
+      "unique_website_ids": 81,
+      "translations_complete": 81
+    },
+    "P": {
+      "existing": 146,
+      "topic_sizes": [
+        146
+      ],
+      "official_total": 1841,
+      "website_questions_with_matching_text_and_answer": 0,
+      "matched_official_ids": 0,
+      "same_text_answer_conflicts": 0,
+      "official_text_other_category": 0,
+      "unmatched_approx": 146,
+      "unique_website_ids": 146,
+      "translations_complete": 146
+    },
+    "QM": {
+      "existing": 560,
+      "topic_sizes": [
+        206,
+        273,
+        81
+      ],
+      "official_total": 3687,
+      "website_questions_with_matching_text_and_answer": 477,
+      "matched_official_ids": 477,
+      "same_text_answer_conflicts": 0,
+      "official_text_other_category": 0,
+      "unmatched_approx": 83,
+      "unique_website_ids": 560,
+      "translations_complete": 560
+    },
+    "QP": {
+      "existing": 625,
+      "topic_sizes": [
+        206,
+        273,
+        146
+      ],
+      "official_total": 3770,
+      "website_questions_with_matching_text_and_answer": 477,
+      "matched_official_ids": 477,
+      "same_text_answer_conflicts": 0,
+      "official_text_other_category": 0,
+      "unmatched_approx": 148,
+      "unique_website_ids": 625,
+      "translations_complete": 625
+    }
+  },
+  "profiles": {
+    "Q": {
+      "total": 40,
+      "minutes": 50,
+      "maxErrors": 4,
+      "officialTotal": 1929,
+      "verified": 478
+    },
+    "M": {
+      "total": 30,
+      "minutes": 40,
+      "maxErrors": 3,
+      "officialTotal": 1758,
+      "verified": 0
+    },
+    "P": {
+      "total": 30,
+      "minutes": 40,
+      "maxErrors": 3,
+      "officialTotal": 1841,
+      "verified": 0
+    },
+    "QM": {
+      "total": 70,
+      "minutes": 90,
+      "maxErrors": 7,
+      "officialTotal": 3687,
+      "verified": 478,
+      "common": 40,
+      "special": 30
+    },
+    "QP": {
+      "total": 70,
+      "minutes": 90,
+      "maxErrors": 7,
+      "officialTotal": 3770,
+      "verified": 478,
+      "common": 40,
+      "special": 30
+    }
+  },
+  "release": 29,
+  "activeExcludedSiteIds": [
+    400208
+  ],
+  "activeCounts": {
+    "Q": 478,
+    "M": 81,
+    "P": 146,
+    "QM": 559,
+    "QP": 624
+  },
+  "notes": [
+    "478 Comune items matched text (accent-insensitive) and answer against source. The unmatched legacy item is excluded from active sessions; original bank is preserved.",
+    "CQC Mercì/Persone remain separate practice banks based on existing patente revision questions, not authenticated Ministry CQC specialist questions.",
+    "All existing texts and translations preserved; translation accuracy and full illustrations still require review.",
+    "No claim of complete official bank. No external PDF question texts copied into the website."
+  ]
+}
