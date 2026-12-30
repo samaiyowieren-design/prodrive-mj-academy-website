@@ -39,6 +39,7 @@ function stopAudio(){
 }
 function naturalError(e){
  if(String(e).includes('audio-locked'))return tr('Tocca di nuovo il pulsante audio per attivarlo.|Tap the speaker again to enable audio.|Tap speaker again to allow audio.');
+ if(String(e).includes('model-loading-timeout'))return tr('Audio AI non ancora disponibile. Riprova con Chrome o Edge aggiornato.|AI audio is not ready yet. Retry with updated Chrome or Edge.|AI audio never ready yet. Retry with updated Chrome or Edge.');
  if(String(e).includes('model-timeout'))return tr('Preparazione troppo lenta. Riprova con internet attivo: il modello già scaricato resta disponibile.|Preparation took too long. Retry with internet enabled; downloaded model data is kept.|E take too long. Retry with internet on.');
  return tr('Audio AI non disponibile. Riprova con internet attivo.|AI audio could not load. Retry with internet enabled.|AI audio no load. Try again with internet on.')+' ('+String(e).slice(0,120)+')'
 }
@@ -52,11 +53,11 @@ function speakNaturalText(id,text,button){
  const token=playToken;
  activeRead=id;speaking=true;pdReadButton=button||null;pdReadLabel=button?.getAttribute('aria-label')||'';
  if(button){button.setAttribute('aria-busy','true');button.classList.add('pdReading');button.setAttribute('aria-label',tr('Ferma lettura|Stop reading|Stop reading'))}
- pdStatus(id,button,tr('Preparazione voce AI… Attendi la riproduzione.|Preparing AI voice… Wait for playback.|AI voice dey prepare… wait small.'));
+ pdStatus(id,button,tr('Caricamento audio AI…|Loading AI audio…|AI audio dey load…'));
  // Tell students immediately so their own chosen voice prepares in parallel.
  if(id==='read'||id==='whyRead'){window.studyRoom?.read(id,rate);window.studyRoom?.changed()}
  window.prodriveReader.play({text,voice,rate,
-  onProgress(stage,percent){if(token!==playToken)return;pdStatus(id,button,stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':stage==='generating'?tr('Preparazione audio…|Generating audio…|Audio dey prepare…'):tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
+  onProgress(stage,percent){if(token!==playToken)return;pdStatus(id,button,stage==='recording'?tr('Caricamento audio AI pronto…|Loading prepared AI audio…|AI recording dey load…'):stage==='download'?tr('Download modello AI (primo uso)|Downloading AI model (first use)|AI model dey download')+' '+Math.round(percent||0)+'%':stage==='generating'?tr('Preparazione audio…|Generating audio…|Audio dey prepare…'):tr('Caricamento voce AI…|Loading AI voice…|AI voice dey load…'))},
   onStart(){if(token===playToken)pdStatus(id,button,tr('Lettura in corso…|Reading aloud…|Voice dey read…')+' '+voice.name)},
   onEnd(){if(token===playToken)endRead()},
   onError(e){if(token!==playToken)return;endRead(naturalError(e));if(id==='read'||id==='whyRead')window.studyRoom?.read('')}
@@ -81,7 +82,7 @@ function personalVoiceDialog(){
  dialog.innerHTML='<h2>'+voiceTitle()+'</h2><p>'+tr('Scegli Nicola o Sara. La scelta rimane su questo dispositivo e vale per tutte le letture.|Choose Nicola or Sara. Your choice is saved on this device for every reading.|Choose Nicola or Sara. Your choice go stay for this device.')+'</p>'+
  '<label>'+tr('Voce di lettura|Reading voice|Reading voice')+'<select id="deviceVoice">'+localVoices().map(v=>'<option value="'+voiceId(v)+'">'+esc(voiceName(v))+'</option>').join('')+'</select></label>'+
  '<label>'+tr('Velocità|Speed|Speed')+'<select id="pace"><option value="1">1×</option><option value="0.9">0.9×</option><option value="0.8">0.8×</option></select></label>'+
- '<p role="status" id="voiceNotice">'+tr('Al primo utilizzo il modello AI (circa 100 MB) viene scaricato e salvato dal browser. Attendi che l’audio sia pronto.|First use downloads the AI model (about 100 MB) and the browser caches it. Wait until audio is ready.|First use go download AI model. Wait make audio ready.')+'</p>'+
+ '<p role="status" id="voiceNotice">'+tr('Le registrazioni AI pronte si riproducono senza scaricare il modello. Se mancano, il browser prepara la voce naturale.|Prepared AI recordings play without downloading the model. If a clip is missing, the browser prepares the natural voice.|Ready AI recordings fit play without model download. If recording never ready, browser go prepare am.')+'</p>'+
  '<div class="actions">'+(following?'':'<button type="button" class="gold" id="preview">'+ic('sound')+testLabel()+'</button>')+'<button type="button" class="outline" id="personalVoiceDone">'+tr('Fine|Done|Done')+'</button></div>';
  const choice=dialog.querySelector('#deviceVoice'),pace=dialog.querySelector('#pace');
  choice.value=voicePref().gender;pace.value=String(voicePref().rate);
