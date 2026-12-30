@@ -2,11 +2,12 @@
 (function(root){
  'use strict';
  const script=document.currentScript.src;
- const candidates=[
-  {buffered:true,voiceURI:'pd-ai-it',name:'PRODRIVE · Nicola (audio)',lang:'it-IT',modelLang:'it',localService:true},
-  {buffered:true,voiceURI:'pd-ai-en',name:'PRODRIVE · George (audio)',lang:'en-GB',modelLang:'en',localService:true},
-  {buffered:true,voiceURI:'pd-ai-pcm',name:'PRODRIVE · George (Pidgin text)',lang:'en-GB',modelLang:'pcm',localService:true}
+ const naturalCandidates=[
+  {buffered:true,mode:'natural',voiceURI:'pd-ai-it',name:'PRODRIVE · Nicola (audio)',lang:'it-IT',modelLang:'it',localService:true},
+  {buffered:true,mode:'natural',voiceURI:'pd-ai-en',name:'PRODRIVE · George (audio)',lang:'en-GB',modelLang:'en',localService:true},
+  {buffered:true,mode:'natural',voiceURI:'pd-ai-pcm',name:'PRODRIVE · George (Pidgin text)',lang:'en-GB',modelLang:'pcm',localService:true}
  ];
+ const candidates=naturalCandidates.map(v=>({...v,mode:'fast',voiceURI:'pd-fast-'+v.modelLang,name:'PRODRIVE · Audio stabile (fast)'}));
  function available(){return !!(root.Worker&&(root.AudioContext||root.webkitAudioContext))}
  function createBuffered(options={}){
   const Context=options.Context||root.AudioContext||root.webkitAudioContext;
@@ -36,7 +37,7 @@
   }
   function getWorker(){
    if(worker)return worker;
-   worker=new WorkerClass(new URL('neural-worker.js?v=20',script),{type:'module'});
+   worker=new WorkerClass(new URL('neural-worker.js?v=20.1',script),{type:'module'});
    worker.onmessage=e=>{
     const j=active,d=e.data||{};if(!j||d.id!==j.id)return;
     if(d.error){fail(j,d.error);return}
@@ -49,7 +50,7 @@
   function play(o){
    stop();
    if(!Context||!WorkerClass){o.onError?.('unavailable');return false}
-   const lang=o.voice.modelLang,key=JSON.stringify([lang,o.rate,o.text]),job=active={id:++seq,key,options:o,source:null,waiting:false,timeout:0};
+   const lang=o.voice.modelLang,key=JSON.stringify([o.voice.mode,lang,o.rate,o.text]),job=active={id:++seq,key,options:o,source:null,waiting:false,timeout:0};
    // Resume audio inside the original click gesture, before asynchronous model download.
    let resume;try{resume=ready()}catch(e){fail(job,e.message);return false}
    Promise.resolve(resume).then(()=>{
@@ -58,13 +59,13 @@
     const cached=cache.get(key);
     if(cached){playPcm(job,cached.pcm,cached.rate);return}
     job.waiting=true;job.timeout=setTimeout(()=>fail(job,'model-timeout'),180000);
-    o.onProgress?.('loading');getWorker().postMessage({id:job.id,text:o.text,rate:o.rate,lang});
+    o.onProgress?.('loading');getWorker().postMessage({id:job.id,text:o.text,rate:o.rate,lang,mode:o.voice.mode});
    }).catch(e=>fail(job,String(e.message||e)));
    return true
   }
   return {play,cancel:stop,unlock:ready,get active(){return !!active}}
  }
- root.ProdriveBuffered={available,candidates,createBuffered};
+ root.ProdriveBuffered={available,candidates,naturalCandidates,createBuffered};
  if(root.prodriveReader&&available()){
   const native=root.prodriveReader,buff=createBuffered();
   root.prodriveReader={

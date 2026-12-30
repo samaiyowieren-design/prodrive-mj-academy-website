@@ -3,8 +3,23 @@
 const MODEL='onnx-community/Kokoro-82M-v1.0-ONNX';
 const BASE='https://huggingface.co/'+MODEL+'/resolve/main/voices/';
 const TRANSFORMERS='https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.1/dist/transformers.min.js';
+const SPELL='https://cdn.jsdelivr.net/npm/@spelling-creator/spellophone@0.2.1/dist/browser.js';
 const PHONEMIZER='https://cdn.jsdelivr.net/npm/phonemizer@1.2.1/dist/phonemizer.js';
 const configs={it:{voice:'im_nicola',phonemes:'it'},en:{voice:'bm_george',phonemes:'en'},pcm:{voice:'bm_george',phonemes:'en'}};
+let spell=null;
+async function getSpell(){
+ if(!spell)spell=import(SPELL).then(async m=>({m,engine:await m.createEspeak({cdn:'jsdelivr',languages:['en','it']})})).catch(e=>{spell=null;throw e});
+ return spell;
+}
+async function fast(id,text,lang,rate){
+ postMessage({id,stage:'loading'});
+ const {m,engine}=await getSpell();await engine.loadVoice(lang==='it'?'it':'en-gb');
+ postMessage({id,stage:'generating'});
+ const result=engine.synthesize(text,{rate:Math.round(165*rate),pitch:45,range:40,volume:100,endPause:true});
+ const pcm=m.toFloat32(result.samples);
+ if(!pcm.length)throw Error('Empty generated audio');
+ postMessage({id,pcm,rate:result.sampleRate},[pcm.buffer]);
+}
 let loaded=null;const weights=new Map();
 async function load(progress){
  if(!loaded)loaded=(async()=>{
@@ -38,7 +53,9 @@ async function pronounce(text,language,phonemize){
  const out=[];
  for(const s of sections){
   if(!s.trim()||/^[;:,.!?…—“”"()]$/u.test(s)){out.push(s);continue}
-  const p=(await phonemize(s.trim(),language)).join(' ');
+  let p;
+  if(language==='it'){const {engine}=await getSpell();await engine.loadVoice('it');p=engine.phonemes(s.trim()).replace(/\n/gu,' ')}
+  else p=(await phonemize(s.trim(),language)).join(' ');
   out.push((/^\s/u.test(s)?' ':'')+p+(/\s$/u.test(s)?' ':''));
  }
  let result=out.join('').replace(/\s+/gu,' ').trim().replace(/ʲ/g,'j');
@@ -74,7 +91,7 @@ async function synth(id,text,lang,rate){
 }
 let serial=Promise.resolve();
 self.onmessage=e=>{
- const {id,text,lang,rate}=e.data||{};
+ const {id,text,lang,rate,mode}=e.data||{};
  if(!Number.isSafeInteger(id)||typeof text!=='string'||!text.trim()||text.length>9000)return;
- serial=serial.then(()=>synth(id,text,lang,Math.max(.7,Math.min(1.2,Number(rate)||1)))).catch(err=>postMessage({id,error:String(err?.message||err).slice(0,180)}));
+ serial=serial.then(()=>{const speed=Math.max(.7,Math.min(1.2,Number(rate)||1));return mode==='fast'?fast(id,text,lang,speed):synth(id,text,lang,speed)}).catch(err=>postMessage({id,error:String(err?.message||err).slice(0,180)}));
 };
