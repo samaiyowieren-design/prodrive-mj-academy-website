@@ -1,0 +1,28 @@
+name: Stop superseded prepared-audio build
+on:
+  push:
+    branches: [natural-ai-audio-v23]
+    paths: ['.github/workflows/stop-prepared-audio.yml']
+permissions:
+  actions: write
+  contents: read
+jobs:
+  cancel-previous:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Stop the superseded audio generation only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          run_id=52803193147
+          status=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq '.status')
+          name=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq '.name')
+          if [ "$name" != "Build complete PRODRIVE Natural AI audio cache" ]; then
+            echo "Unexpected workflow name; refusing to cancel"; exit 1
+          fi
+          if [ "$status" != "completed" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/cancel"
+          fi
+          echo "Superseded recording build is stopped or cancellation requested."
