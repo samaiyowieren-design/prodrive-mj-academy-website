@@ -487,9 +487,9 @@ body:not(.student) .head .brand small{display:block;letter-spacing:1px;color:#ff
 <button id="share" data-act="share"></button><button id="teach" data-act="teach"></button></div></div></header>
 <main id="app" class="wrap"></main><footer class="wrap" id="foot"></footer>
 <dialog id="pop"></dialog><div role="status" id="toast"></div>
-<canvas id="ink" hidden></canvas><script src="bank-QP.js?v=32"></script><script src="vf/quiz-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/natural-ai/reader.js?v=28"></script>
+<canvas id="ink" hidden></canvas><script src="bank-QP.js?v=33"></script><script src="vf/quiz-natural22.js?v=25"></script><script src="vf/call-natural22.js?v=22"></script><script src="vf/room-natural22.js?v=25"></script><script src="vf/natural-ai/reader.js?v=28"></script>
 <script src="vf/natural-ai/course-ui.js?v=28"></script>
-<script src="vf/cqc-v30.js?v=30"></script><script id="runtime">'use strict';
+<script src="vf/cqc-v33.js?v=33"></script><script id="runtime">'use strict';
 
 
 const $=s=>document.querySelector(s), root=$('#app'), pop=$('#pop');
@@ -571,7 +571,7 @@ function home(){
  <h1>${course==='B'?w('licence'):''} <em>${licence()}</em></h1>
  <div class="numbers"><span>${ic('book')}${BANK.length} ${w('topics').toLowerCase()}</span><span>${ic('list')}${num(byId.size)} ${w('questions')}</span><span>${ic('globe')}${course==='B'?'IT':3} ${course==='B'?'':w('lang')}</span></div>
  <div class="actions">${btn('start',ic('play')+w(resume?'resume':'start'),'gold')}${btn('mix',ic('shuffle')+w('mix'),'ghost')}${btn('exam',ic('list')+w('exam'),'ghost')}</div></div></section>
- ${reviewMenu()}<p class="courseNote">${tr(BUNDLE.note)}</p><p class="courseNote" role="note">${cqcCoverage()}</p><p class="courseNote">${esc(tr('Ripasso integrativo: 40 domande illustrate, con formulazione adattata e risposta verificata. Non incluse nella simulazione esame.|Supplementary practice: 40 illustrated questions with adapted wording and checked answers. Excluded from exam simulation.|Extra practice: 40 illustrated questions, words adapted and answers checked. Dem no dey inside exam simulation.'))}</p><div class="catalog"><h2>${w('topics')} <small id="count"></small></h2>
+ ${reviewMenu()}<p class="courseNote">${tr(BUNDLE.note)}</p><p class="courseNote" role="note">${cqcCoverage()}</p><p class="courseNote">${esc(tr('Ripasso integrativo: 497 domande di ripasso con formulazione adattata e chiavi confrontate. Non incluse nella simulazione esame.|Supplementary practice: 497 supplementary questions with adapted wording and matched answer keys. Excluded from exam simulation.|Extra practice: 497 extra questions, words adapted and answer keys matched. Dem no dey inside exam simulation.'))}</p><div class="catalog"><h2>${w('topics')} <small id="count"></small></h2>
  <div class="tools">${btn('voice',ic('sound')+voiceTitle(),'outline voiceBtn')}<label class="search">${ic('search')}<input type="search" id="search" placeholder="${w('find')}" aria-label="${w('find')}" value="${esc(query)}"></label>
  <label class="filter"><select id="filter" aria-label="${w('topics')}">${['all','fresh','part','done'].map(k=>'<option value="'+k+'">'+w(k)+'</option>').join('')}</select>${ic('down')}</label></div></div><div class="cards" id="cards"></div>`;
  $('#filter').value=filter;$('#search').oninput=e=>{query=e.target.value;cards()};$('#filter').onchange=e=>{filter=e.target.value;cards()};cards()
@@ -629,11 +629,12 @@ function syncQuizLanguage(){
 function loadCourse(c,language){
  quizLanguageBefore=null;
  course=c;BANK=CQC29.prepare(c,BUNDLE.bank[c]);byId=new Map(BANK.flatMap((rows,t)=>rows.map(q=>[q.id,{...q,t}])));
- state={lang:language??BUNDLE.lang??0,log:{},sessions:{},last:null};saved=true;
+ state={lang:language??BUNDLE.lang??0,log:{},sessions:{},last:null,cqcLayout:33};saved=true;
  try{
   const prev=JSON.parse(localStorage.getItem(code()));
   if(prev&&prev.log&&prev.sessions&&langs[prev.lang]){
    for(const [k,s] of Object.entries(prev.sessions))if(!s.ids?.every(id=>byId.has(id))||!s.ids.length||s.i>=s.ids.length)delete prev.sessions[k];
+   if(prev.cqcLayout!==33){for(const k of Object.keys(prev.sessions))if(/^\d+-\d+$/.test(k)||k.startsWith('flow_'))delete prev.sessions[k];prev.cqcLayout=33;}
    state=prev
   }
   if(language!=null)state.lang=language;
@@ -872,7 +873,7 @@ function mixed(){if(window.studyUI?.repeatTopics?.())return;startPractice('mix',
 function cqcProfile(){return CQC29.profiles[course]}
 function cqcCoverage(){
  const p=cqcProfile();
- return esc(tr('Archivio in aggiornamento · |Bank being updated · |We dey update the bank · ')+num(byId.size)+tr(' disponibili · | available · | available · ')+num(p.verified)+tr(' verificati su | verified out of | confirmed out of ')+num(p.officialTotal)+tr(' quesiti ministeriali.| Ministry questions.| Ministry questions.'));
+ return esc(tr('Archivio in aggiornamento · |Bank being updated · |We dey update the bank · ')+num(byId.size)+tr(' disponibili · | available · | available · ')+num(p.verified)+tr(' con testo IT e risposta verificati su | Italian text and key matched out of | Italian text and answer key match out of ')+num(p.officialTotal)+tr(' quesiti ministeriali.| Ministry questions.| Ministry questions.'));
 }
 function cqcPracticeNotice(){return tr('Simulazione di allenamento: archivio CQC parziale. Non è un esame ufficiale completo.|Practice simulation: partial CQC bank. Not a complete official exam.|Practice test: CQC bank never complete. No be full official exam.')}
 function cqcStartExam(timed){
@@ -926,7 +927,7 @@ function acceptCards(id,values){
  const task=pending.get(id);if(task){pending.delete(id);task.ok(values)}
 }
 function getCard(name){
- if(!student&&/^(qc[0-9]+\.webp|b[0-9]+\.jpg)$/.test(name))return Promise.resolve('collection/'+name);
+ if(/^(qc[0-9]+\.webp|b[0-9]+\.jpg)$/.test(name))return Promise.resolve('collection/'+name);
  if(IMAGES[name])return Promise.resolve(IMAGES[name]);
  const file=BUNDLE.index?.[name];
  if(file==null)return Promise.reject(Error('Missing image'));
@@ -1300,7 +1301,7 @@ document.addEventListener('click',e=>{
  case 'load':$('#upload').click();break;case 'remove':{const id=getQ().id;URL.revokeObjectURL(custom.get(id));custom.delete(id);render(false)}break;
  case 'reset':openDialog('<h2>'+licence()+' · '+w('ask')+'</h2><div class="actions">'+btn('close',w('cancel'),'outline')+btn('confirm',w('reset'),'gold')+'</div>');break;
  case 'confirm':pop.close();state.stars=[];state.log={};state.sessions={};state.last=null;current='';query='';filter='all';homeScroll=0;save();render();break;
- case 'about':openDialog('<h2>'+w('about')+'</h2><p>'+tr(BUNDLE.note)+'</p><p>'+w('source')+'</p><p>'+w('key')+'</p><p>'+w('local')+'</p><b>CQC · verifica parziale · 25/11/2025</b>');break
+ case 'about':openDialog('<h2>'+w('about')+'</h2><p>'+tr(BUNDLE.note)+'</p><p>'+w('source')+'</p><p>'+w('key')+'</p><p>'+w('local')+'</p><b>CQC · testo italiano e chiavi verificati parzialmente · 25/11/2025</b>');break
  }
 });
 document.addEventListener('keydown',e=>{

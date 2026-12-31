@@ -379,7 +379,7 @@ function ribbons(){
  '<g clip-path="url(#flow'+i+')">'+cloth+'<path d="M0 0h110v50H0z" fill="url(#silk'+i+')"/><path d="'+curve+'" stroke="#ffffff70" stroke-width="1.2" fill="none"/></g></svg><span>'+['Italiano','English','Pidgin English'][i]+'</span></button>'
  }).join('')+'</div>';
 }
-const ids=['C','D','Q','M','P','QM','QP'],totals=[3201,2968,518,81,146,599,664];
+const ids=['C','D','Q','M','P','QM','QP'],totals=[3201,2968,1913,81,146,1994,2059];
 const title=i=>(i<2?'Patente ':'')+classes[i][0];
 const site=location.protocol==='file:'?'https://www.prodrivemjacademy.it/':'';
 if(site)document.querySelectorAll('a[href="privacy.html"],a[href="delete-account.html"]').forEach(a=>a.href=site+a.getAttribute('href'));
