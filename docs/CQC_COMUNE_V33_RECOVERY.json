@@ -1,0 +1,65 @@
+{
+  "originalRecords": 1931,
+  "imagesDecoded": 1931,
+  "uniqueOfficialIdMatches": 1913,
+  "verifiedItalianTextAndKey": 1416,
+  "supplementaryParaphrases": 497,
+  "duplicateRecordsDeduplicated": 16,
+  "quarantined": [
+    {
+      "appTopic": 4,
+      "sheet": 25,
+      "sheetQuestion": 6,
+      "appImagePath": "assets/cqc_comune/v7_review/topic_04/s25_q06.webp"
+    },
+    {
+      "appTopic": 9,
+      "sheet": 1,
+      "sheetQuestion": 9,
+      "appImagePath": "assets/cqc_comune/v7_review/topic_09/s01_q09.png"
+    }
+  ],
+  "missingMinistryIds": [
+    31130,
+    31131,
+    31133,
+    31135,
+    31136,
+    31137,
+    31813,
+    31814,
+    31815,
+    31816,
+    31817,
+    31818,
+    31820,
+    31821,
+    31823,
+    31824
+  ],
+  "topicCounts": [
+    58,
+    302,
+    206,
+    272,
+    25,
+    74,
+    196,
+    149,
+    399,
+    103,
+    129
+  ],
+  "websiteCounts": {
+    "Q": 1913,
+    "QM": 1994,
+    "QP": 2059
+  },
+  "packCount": 139,
+  "reusedLiveCards": 478,
+  "newWebCards": 1435,
+  "imageBytesOptimized": 59106366,
+  "preservedPriorActiveIds": 518,
+  "recoveredTranslations": "App-supplied; not independently certified for every record",
+  "imageVerification": "All original files decoded, one-to-one paths validated; sampled visual review, not complete visual-content audit"
+}
