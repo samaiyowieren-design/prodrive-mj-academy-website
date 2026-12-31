@@ -1,11 +1,11 @@
-const library=[["C","Patente C/CE",3201],["D","Patente D/DE",2968],["Q","CQC Comune",484],["M","CQC Merci",81],["P","CQC Persone",146],["QM","CQC Comune + Merci",565],["QP","CQC Comune + Persone",630]];
+const library=[["C","Patente C/CE",3201],["D","Patente D/DE",2968],["Q","CQC Comune",498],["M","CQC Merci",81],["P","CQC Persone",146],["QM","CQC Comune + Merci",579],["QP","CQC Comune + Persone",644]];
 const langs=['it','en','pcm'],params=new URLSearchParams(location.search),select=document.querySelector('#language');
 const read=k=>{try{return localStorage.getItem('prodrive.solo.1.'+k)}catch{return null}};
 let lang=[params.get('lang'),read('language'),'it'].find(l=>langs.includes(l));
 const t=s=>s.split('|')[langs.indexOf(lang)];
 function draw(){
  select.value=document.documentElement.lang=lang;
- const dest=k=>k+'-flow-preview.html?lang='+lang+(!['C','D'].includes(k)?'&cqc=30':'');
+ const dest=k=>k+'-flow-preview.html?lang='+lang+(!['C','D'].includes(k)?'&cqc=31':'');
  let lastCD;try{lastCD=localStorage.getItem('prodrive.flow.preview.1.recent')}catch{}const last=['C','D'].includes(lastCD)?lastCD:read('recent');
  let resume='';
  document.querySelector('#courses').innerHTML=library.map(([id,label,total])=>{

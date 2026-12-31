@@ -379,12 +379,12 @@ function ribbons(){
  '<g clip-path="url(#flow'+i+')">'+cloth+'<path d="M0 0h110v50H0z" fill="url(#silk'+i+')"/><path d="'+curve+'" stroke="#ffffff70" stroke-width="1.2" fill="none"/></g></svg><span>'+['Italiano','English','Pidgin English'][i]+'</span></button>'
  }).join('')+'</div>';
 }
-const ids=['C','D','Q','M','P','QM','QP'],totals=[3201,2968,484,81,146,565,630];
+const ids=['C','D','Q','M','P','QM','QP'],totals=[3201,2968,498,81,146,579,644];
 const title=i=>(i<2?'Patente ':'')+classes[i][0];
 const site=location.protocol==='file:'?'https://www.prodrivemjacademy.it/':'';
 if(site)document.querySelectorAll('a[href="privacy.html"],a[href="delete-account.html"]').forEach(a=>a.href=site+a.getAttribute('href'));
 const studyURL=()=>site+'studia/?lang='+language;
-const href=(i,a='topics')=>a==='menu'?site+'studia/course.html?course='+ids[i]+'&lang='+language+'&from=home':site+'studia/'+ids[i]+(['C','D'].includes(ids[i])||a!=='together'?'-flow-preview':'')+'.html?lang='+language+'&action='+a+'&voice=28'+(i>=2?'&cqc=30':'');
+const href=(i,a='topics')=>a==='menu'?site+'studia/course.html?course='+ids[i]+'&lang='+language+'&from=home':site+'studia/'+ids[i]+(['C','D'].includes(ids[i])||a!=='together'?'-flow-preview':'')+'.html?lang='+language+'&action='+a+'&voice=28'+(i>=2?'&cqc=31':'');
 function row(i){
  let p=0;try{p=Math.min(100,Math.round(100*Object.keys(JSON.parse(localStorage.getItem((['C','D'].includes(ids[i])?'prodrive.flow.appqa.2.':'prodrive.solo.1.')+ids[i])||'{}').log||{}).length/totals[i]))}catch{}
  return '<a href="'+href(i,'progress')+'">'+title(i)+'<progress max="100" value="'+p+'"></progress>'+p+'%</a>'

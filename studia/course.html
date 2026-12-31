@@ -80,7 +80,7 @@ if(params.get('course')==='B')location.replace('index.html?lang='+lang);
 const $=id=>document.getElementById(id);
 const tr=s=>s.split('|')[valid.indexOf(lang)]??s.split('|')[0];
 const art=n=>'course-art/'+n+'.webp';
-const href=action=>course+(['C','D'].includes(course)||(!['B','C','D'].includes(course)&&action!=='together')?'-flow-preview':'')+'.html?lang='+lang+'&action='+action+'&voice=28'+(!['B','C','D'].includes(course)?'&cqc=30':'');
+const href=action=>course+(['C','D'].includes(course)||(!['B','C','D'].includes(course)&&action!=='together')?'-flow-preview':'')+'.html?lang='+lang+'&action='+action+'&voice=28'+(!['B','C','D'].includes(course)?'&cqc=31':'');
 const siteHome=()=> '../index.html?lang='+lang;
 const label=courses[course][0];
 const actions=[

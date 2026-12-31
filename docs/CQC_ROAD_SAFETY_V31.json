@@ -1,0 +1,207 @@
+{
+  "release": 31,
+  "source": "Recovered academy draft PRODRIVE_CQC_COMUNE_TOPIC06_20Q_TEXT_RECOVERY_DRAFT.zip (app topic 6); answer keys checked against Ministry list dated 2025-11-25.",
+  "added": [
+    {
+      "siteId": 631833,
+      "sourceQuestionId": 31833,
+      "answer": true,
+      "image": "qc631833.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631835,
+      "sourceQuestionId": 31835,
+      "answer": true,
+      "image": "qc631835.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631838,
+      "sourceQuestionId": 31838,
+      "answer": true,
+      "image": "qc631838.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631839,
+      "sourceQuestionId": 31839,
+      "answer": true,
+      "image": "qc631839.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631841,
+      "sourceQuestionId": 31841,
+      "answer": true,
+      "image": "qc631841.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631842,
+      "sourceQuestionId": 31842,
+      "answer": false,
+      "image": "qc631842.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631843,
+      "sourceQuestionId": 31843,
+      "answer": false,
+      "image": "qc631843.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631844,
+      "sourceQuestionId": 31844,
+      "answer": false,
+      "image": "qc631844.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631845,
+      "sourceQuestionId": 31845,
+      "answer": false,
+      "image": "qc631845.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631846,
+      "sourceQuestionId": 31846,
+      "answer": false,
+      "image": "qc631846.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631847,
+      "sourceQuestionId": 31847,
+      "answer": false,
+      "image": "qc631847.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631848,
+      "sourceQuestionId": 31848,
+      "answer": true,
+      "image": "qc631848.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631849,
+      "sourceQuestionId": 31849,
+      "answer": true,
+      "image": "qc631849.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 631851,
+      "sourceQuestionId": 31851,
+      "answer": true,
+      "image": "qc631851.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    }
+  ],
+  "available": {
+    "Q": 498,
+    "QM": 579,
+    "QP": 644
+  },
+  "verifiedExact": 478,
+  "roadSafetyPracticeTotal": 20,
+  "remainingDraftRecords": 0,
+  "safetyReviewSources": [
+    "https://road-safety.transport.ec.europa.eu/eu-road-safety-policy/priorities/safe-road-use/archive/distraction_en",
+    "https://road-safety.transport.ec.europa.eu/european-road-safety-observatory/statistics-and-analysis-archive/fatigue/effects-fatigue-driving_en",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0045"
+  ],
+  "notes": [
+    "All 20 draft answer keys matched Ministry ID keys. This 20-question family is supplementary; no exact ministry wording or full coverage claimed.",
+    "Fourteen new individual image files, reviewed; improved hazard/fault context, explanations and examples in all three languages.",
+    "Preserve practice topic position and existing question IDs, voice and exam pool.",
+    "Tap to enlarge study illustrations on all five CQC flow pages."
+  ]
+}
