@@ -1,0 +1,4389 @@
+{
+  "status": "UNVERIFIED; lexical candidate matches, not established official IDs or permission to assign artwork",
+  "course": "PERSONE",
+  "legacyRecords": 146,
+  "exactNormalizedTextAndKey": 0,
+  "candidateMethod": "TF-IDF character/word similarity, same official answer filter, top 3 only; no automatic assignment",
+  "candidates": [
+    {
+      "legacyWebId": 28805,
+      "legacyText": "Gli autobus sono di norma muniti di porte e uscite di sicurezza.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.1.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35708,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza",
+          "answer": true,
+          "similarity": 0.6109
+        },
+        {
+          "officialId": 35633,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza di un autobus possono essere porte o finestrini",
+          "answer": true,
+          "similarity": 0.4099
+        },
+        {
+          "officialId": 35682,
+          "officialTopic": 15,
+          "italian": "Lo scuolabus deve essere munito di uscite di sicurezza",
+          "answer": true,
+          "similarity": 0.3818
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28944,
+      "legacyText": "La categoria internazionale M1 comprende veicoli a motore destinati al trasporto di persone, aventi più di otto posti a sedere oltre al sedile del conducente e massa massima non superiore a 5 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.140.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35579,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.2669
+        },
+        {
+          "officialId": 35581,
+          "officialTopic": 15,
+          "italian": "Alla classe II appartengono gli autobus destinati al trasporto di massimo 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.2549
+        },
+        {
+          "officialId": 35549,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autocarri, intesi come veicoli destinati al trasporto occasionale di persone",
+          "answer": false,
+          "similarity": 0.2107
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28862,
+      "legacyText": "Gli estintori presenti sugli autobus devono essere di tipo omologato.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.40.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35719,
+          "officialTopic": 15,
+          "italian": "Le cinture di sicurezza degli autobus devono essere di tipo omologato",
+          "answer": true,
+          "similarity": 0.6313
+        },
+        {
+          "officialId": 35759,
+          "officialTopic": 15,
+          "italian": "I sistemi di ritenuta per bambini devono essere di tipo omologato",
+          "answer": true,
+          "similarity": 0.5191
+        },
+        {
+          "officialId": 35651,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere di tipo approvato",
+          "answer": true,
+          "similarity": 0.507
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28910,
+      "legacyText": "La pressione di gonfiaggio degli pneumatici di un autobus deve essere verificata e comparata con i valori minimi indicati sulla carta di circolazione.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.98.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.2982
+        },
+        {
+          "officialId": 35749,
+          "officialTopic": 15,
+          "italian": "L'informazione sull'uso delle cinture di sicurezza sugli autobus può essere fornita con apposita annotazione sulla carta di circolazione del veicolo",
+          "answer": false,
+          "similarity": 0.1928
+        },
+        {
+          "officialId": 35390,
+          "officialTopic": 14,
+          "italian": "Nella carta della mobilità aziendale è indicato lo standard dei fattori di qualità del servizio quali il tipo di pneumatici utilizzati",
+          "answer": false,
+          "similarity": 0.1798
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28927,
+      "legacyText": "Un autobus con servizio interurbano con posti in piedi può appartenere alla classe \"II\" o alla classe ‘A’.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.123.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35573,
+          "officialTopic": 15,
+          "italian": "Alla classe A appartengono gli autobus destinati ai servizi di linea urbani",
+          "answer": true,
+          "similarity": 0.3514
+        },
+        {
+          "officialId": 35574,
+          "officialTopic": 15,
+          "italian": "Alla classe I appartengono gli autobus destinati ai servizi di linea urbani",
+          "answer": true,
+          "similarity": 0.35
+        },
+        {
+          "officialId": 35575,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al noleggio con conducente",
+          "answer": true,
+          "similarity": 0.3419
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28883,
+      "legacyText": "Sugli autobus interregionali con più di trenta posti, deve trovarsi almeno un estintore da 200 grammi a schiuma per ogni fila di sedili.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.52.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35965,
+          "officialTopic": 16,
+          "italian": "I servizi di linea interregionali se interessano più di 5 regioni sono di competenza statale, altrimenti regionale",
+          "answer": false,
+          "similarity": 0.1498
+        },
+        {
+          "officialId": 35964,
+          "officialTopic": 16,
+          "italian": "I servizi di linea interregionali sono di competenza regionale",
+          "answer": false,
+          "similarity": 0.1496
+        },
+        {
+          "officialId": 35972,
+          "officialTopic": 16,
+          "italian": "I servizi automobilistici interregionali si svolgono su un percorso che collega non più di due Regioni",
+          "answer": false,
+          "similarity": 0.1456
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28810,
+      "legacyText": "Gli autobus fino a 22 posti a sedere devono essere dotati di 3 uscite di emergenza.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.3.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35708,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza",
+          "answer": true,
+          "similarity": 0.3958
+        },
+        {
+          "officialId": 35643,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza che possono essere realizzate tramite finestrini di emergenza",
+          "answer": true,
+          "similarity": 0.3919
+        },
+        {
+          "officialId": 35611,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere equamente ripartite sui due lati dell'autobus",
+          "answer": true,
+          "similarity": 0.3358
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28897,
+      "legacyText": "Gli specchi retrovisori possono essere integralmente sostituiti da telecamere opportunamente disposte.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.114.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34917,
+          "officialTopic": 14,
+          "italian": "La rete integrata di trasporti è costituita sempre da due sistemi di trasporto",
+          "answer": false,
+          "similarity": 0.1388
+        },
+        {
+          "officialId": 36351,
+          "officialTopic": 16,
+          "italian": "Nell'accordo UE-Regno Unito, gli autobus utilizzati come veicoli di rinforzo devono essere dello stesso colore di quelli sostituiti",
+          "answer": false,
+          "similarity": 0.1356
+        },
+        {
+          "officialId": 35555,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono veicoli che possono essere destinati esclusivamente ad uso terzi",
+          "answer": false,
+          "similarity": 0.113
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28877,
+      "legacyText": "Ogni sei mesi gli estintori presenti sugli autobus vanno svuotati, puliti internamente e ricaricati.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.49.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35654,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere caricati prima della partenza",
+          "answer": false,
+          "similarity": 0.228
+        },
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.1867
+        },
+        {
+          "officialId": 35118,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare che gli estintori siano stati revisionati da non più di 12 mesi",
+          "answer": false,
+          "similarity": 0.1745
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28925,
+      "legacyText": "Un autobus con servizio urbano può appartenere alla classe \"I\" o alla classe \"A\".",
+      "legacyAnswer": true,
+      "legacyCard": "D9.121.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35574,
+          "officialTopic": 15,
+          "italian": "Alla classe I appartengono gli autobus destinati ai servizi di linea urbani",
+          "answer": true,
+          "similarity": 0.4375
+        },
+        {
+          "officialId": 35573,
+          "officialTopic": 15,
+          "italian": "Alla classe A appartengono gli autobus destinati ai servizi di linea urbani",
+          "answer": true,
+          "similarity": 0.4375
+        },
+        {
+          "officialId": 35575,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al noleggio con conducente",
+          "answer": true,
+          "similarity": 0.3922
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28891,
+      "legacyText": "Le uscite di emergenza presenti sugli autobus con più di trenta posti possono essere solo porte.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.30.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35613,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono coincidere con le porte di servizio",
+          "answer": false,
+          "similarity": 0.3669
+        },
+        {
+          "officialId": 35616,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere comandate solo dal conducente",
+          "answer": false,
+          "similarity": 0.3637
+        },
+        {
+          "officialId": 35615,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere realizzate solo sul lato destro dell'autobus",
+          "answer": false,
+          "similarity": 0.3427
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28964,
+      "legacyText": "La categoria internazionale O comprende rimorchi e semirimorchi.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.149.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34868,
+          "officialTopic": 14,
+          "italian": "La sede stradale comprende i golfi di fermata",
+          "answer": true,
+          "similarity": 0.1435
+        },
+        {
+          "officialId": 36452,
+          "officialTopic": 16,
+          "italian": "Per guidare filoveicoli è necessaria la titolarità della patente di guida della categoria D oppure della categoria DE",
+          "answer": true,
+          "similarity": 0.141
+        },
+        {
+          "officialId": 35225,
+          "officialTopic": 14,
+          "italian": "Per servizio regolare, a livello internazionale, s'intende un servizio che può essere specializzato per il trasporto esclusivo di talune categorie di viaggiatori",
+          "answer": true,
+          "similarity": 0.1281
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28908,
+      "legacyText": "La pulizia del parabrezza non è rilevante ai fini del funzionamento e della durata delle spazzole del tergicristallo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.96.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36035,
+          "officialTopic": 16,
+          "italian": "La copia conforme della licenza comunitaria non è necessaria ai fini della circolazione nello svolgimento dei servizi internazionali",
+          "answer": false,
+          "similarity": 0.1329
+        },
+        {
+          "officialId": 35134,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare il corretto funzionamento dello spinterogeno",
+          "answer": false,
+          "similarity": 0.1288
+        },
+        {
+          "officialId": 36481,
+          "officialTopic": 16,
+          "italian": "La predisposizione di sistemi per l'accessibilità ai mezzi pubblici come le piattaforme per l'elevamento delle carrozzelle è inutile ai fini del miglioramento della mobilità delle persone con disabilità motoria o a mobilità ridotta",
+          "answer": false,
+          "similarity": 0.1247
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28876,
+      "legacyText": "Le cassette contenenti materiale di primo soccorso non sono necessarie se sull'autobus è presente un contatto radiomobile con un ospedale.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.24.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35664,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus può mancare ma in tal caso deve essere presente almeno un medico a bordo",
+          "answer": false,
+          "similarity": 0.1695
+        },
+        {
+          "officialId": 35661,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus è facoltativa",
+          "answer": false,
+          "similarity": 0.1568
+        },
+        {
+          "officialId": 35662,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus è obbligatoria solamente per autobus con più di 16 posti escluso il conducente",
+          "answer": false,
+          "similarity": 0.1537
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28969,
+      "legacyText": "La categoria internazionale O comprende tutti i veicoli di importazione extra UE.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.154.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36004,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è la patente internazionale",
+          "answer": false,
+          "similarity": 0.202
+        },
+        {
+          "officialId": 36321,
+          "officialTopic": 16,
+          "italian": "In materia di autotrasporti occasionali di viaggiatori in Stati extra UE in Italia si fa riferimento, per tutti i trasporti extra UE all’accordo Interbus",
+          "answer": false,
+          "similarity": 0.1974
+        },
+        {
+          "officialId": 36310,
+          "officialTopic": 16,
+          "italian": "I servizi occasionali extra UE non comprendono i servizi a navetta",
+          "answer": false,
+          "similarity": 0.1902
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28836,
+      "legacyText": "Di norma la legge non obbliga i conducenti di autocarri che circolano nei centri abitati ad indossare le cinture di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.67.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.3585
+        },
+        {
+          "officialId": 35746,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus non si deve preoccupare che i passeggeri si attengano all'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.2967
+        },
+        {
+          "officialId": 35077,
+          "officialTopic": 14,
+          "italian": "Nei centri abitati, di regola, è vietata la circolazione dei veicoli di massa a pieno carico superiore a 7,5 t sui binari tranviari a raso",
+          "answer": false,
+          "similarity": 0.2171
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28960,
+      "legacyText": "La categoria internazionale O1 comprende i rimorchi di massa massima non superiore a 0,75 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.145.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36378,
+          "officialTopic": 16,
+          "italian": "La validità massima dell'autorizzazione per i servizi internazionali regolari UE-Regno Unito è di cinque anni",
+          "answer": true,
+          "similarity": 0.1493
+        },
+        {
+          "officialId": 35765,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini di età superiore a 3 anni devono utilizzare appositi sistemi di ritenuta, se presenti sul veicolo",
+          "answer": true,
+          "similarity": 0.1455
+        },
+        {
+          "officialId": 36452,
+          "officialTopic": 16,
+          "italian": "Per guidare filoveicoli è necessaria la titolarità della patente di guida della categoria D oppure della categoria DE",
+          "answer": true,
+          "similarity": 0.134
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28860,
+      "legacyText": "Sugli autobus con più di trenta posti, deve trovarsi almeno un estintore da cinque litri se a schiuma, oppure due estintori da due chili ciascuno se a neve carbonica.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.38.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35645,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono muniti di estintori",
+          "answer": true,
+          "similarity": 0.1805
+        },
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.1683
+        },
+        {
+          "officialId": 35125,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertarsi che gli estintori siano stati sottoposti a controllo da non più di 6 mesi",
+          "answer": true,
+          "similarity": 0.1573
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28966,
+      "legacyText": "La categoria internazionale O2 comprende i rimorchi di massa massima superiore a 2 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.151.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35089,
+          "officialTopic": 14,
+          "italian": "La marcia per file parallele è vietata ai veicoli di massa superiore a 12 t",
+          "answer": false,
+          "similarity": 0.1932
+        },
+        {
+          "officialId": 35076,
+          "officialTopic": 14,
+          "italian": "Nei centri abitati la manovra di retromarcia è vietata ai veicoli di massa a pieno carico superiore a 3,5 t",
+          "answer": false,
+          "similarity": 0.1586
+        },
+        {
+          "officialId": 36004,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è la patente internazionale",
+          "answer": false,
+          "similarity": 0.1538
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28939,
+      "legacyText": "La categoria internazionale M1 comprende veicoli a motore destinati al trasporto di persone, aventi al massimo otto posti a sedere oltre al sedile del conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.135.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35551,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono veicoli adibiti al trasporto di persone oltre a nove compreso il conducente",
+          "answer": true,
+          "similarity": 0.2632
+        },
+        {
+          "officialId": 35544,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autobus, intesi come veicoli destinati al trasporto di più di 9 persone",
+          "answer": true,
+          "similarity": 0.2518
+        },
+        {
+          "officialId": 35577,
+          "officialTopic": 15,
+          "italian": "Alla classe III appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": true,
+          "similarity": 0.2491
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28811,
+      "legacyText": "Gli autobus fino a 35 posti a sedere devono essere dotati di 4 uscite di emergenza.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.4.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35708,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza",
+          "answer": true,
+          "similarity": 0.3898
+        },
+        {
+          "officialId": 35643,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza che possono essere realizzate tramite finestrini di emergenza",
+          "answer": true,
+          "similarity": 0.386
+        },
+        {
+          "officialId": 35611,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere equamente ripartite sui due lati dell'autobus",
+          "answer": true,
+          "similarity": 0.3307
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28830,
+      "legacyText": "Durante la marcia in un centro abitato, i conducenti degli autocarri sono, di norma, obbligati a indossare le cinture di sicurezza, ove i veicoli ne siano dotati.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.61.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35743,
+          "officialTopic": 15,
+          "italian": "Per i conducenti di minibus e autobus, è obbligatorio l'utilizzo delle cinture di sicurezza",
+          "answer": true,
+          "similarity": 0.2355
+        },
+        {
+          "officialId": 35731,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza, salvo i casi di esenzione, riguarda il conducente e i passeggeri degli autoveicoli che ne sono provvisti",
+          "answer": true,
+          "similarity": 0.2146
+        },
+        {
+          "officialId": 35719,
+          "officialTopic": 15,
+          "italian": "Le cinture di sicurezza degli autobus devono essere di tipo omologato",
+          "answer": true,
+          "similarity": 0.2053
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28923,
+      "legacyText": "Un autobus con servizio interurbano senza passeggeri in piedi può appartenere alla classe \"III\" o alla classe 'B'.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.124.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35576,
+          "officialTopic": 15,
+          "italian": "Alla classe III appartengono gli autobus di tipo granturismo",
+          "answer": true,
+          "similarity": 0.3604
+        },
+        {
+          "officialId": 35577,
+          "officialTopic": 15,
+          "italian": "Alla classe III appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": true,
+          "similarity": 0.3477
+        },
+        {
+          "officialId": 35573,
+          "officialTopic": 15,
+          "italian": "Alla classe A appartengono gli autobus destinati ai servizi di linea urbani",
+          "answer": true,
+          "similarity": 0.3315
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28807,
+      "legacyText": "Gli autobus sono di norma muniti di cassetta del pronto soccorso.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.2.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35680,
+          "officialTopic": 15,
+          "italian": "Lo scuolabus deve essere munito di cassetta del pronto soccorso",
+          "answer": true,
+          "similarity": 0.6372
+        },
+        {
+          "officialId": 35658,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus è obbligatoria",
+          "answer": true,
+          "similarity": 0.6184
+        },
+        {
+          "officialId": 35712,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di cassetta di primo soccorso",
+          "answer": true,
+          "similarity": 0.5712
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28812,
+      "legacyText": "Gli autobus oltre i 35 posti a sedere devono essere dotati di 5 uscite di emergenza.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.5.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35708,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza",
+          "answer": true,
+          "similarity": 0.3947
+        },
+        {
+          "officialId": 35643,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza che possono essere realizzate tramite finestrini di emergenza",
+          "answer": true,
+          "similarity": 0.3777
+        },
+        {
+          "officialId": 35611,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere equamente ripartite sui due lati dell'autobus",
+          "answer": true,
+          "similarity": 0.3348
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28968,
+      "legacyText": "La categoria internazionale O4 comprende i rimorchi e i semirimorchi che possono essere utilizzati nella marcia fuoristrada.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.153.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.1541
+        },
+        {
+          "officialId": 36044,
+          "officialTopic": 16,
+          "italian": "In ambito internazionale si possono effettuare servizi occasionali specializzati",
+          "answer": false,
+          "similarity": 0.1451
+        },
+        {
+          "officialId": 35520,
+          "officialTopic": 15,
+          "italian": "Il baricentro di un autobus è il punto di aggancio tra veicolo trattore e rimorchio",
+          "answer": false,
+          "similarity": 0.1309
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28919,
+      "legacyText": "Per autobus di classe ‘A’ si intende un autobus con posti in piedi e con numero totale di passeggeri ammesso inferiore a 22, senza contare il conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.115.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35585,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe A se muniti di un numero di posti inferiore o uguale a 22 + 1 (conducente), con sedili e predisposti per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.418
+        },
+        {
+          "officialId": 35583,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe I se muniti di un numero di posti superiore a 22 + 1 (conducente), con spazi per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.3935
+        },
+        {
+          "officialId": 35584,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe III se muniti di un numero di posti superiore a 22 +1 (conducente), con posti esclusivamente per passeggeri seduti",
+          "answer": true,
+          "similarity": 0.3463
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28934,
+      "legacyText": "Un autobus con servizio interurbano senza passeggeri in piedi può appartenere alla classe \"II\" o alla classe ‘A’.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.130.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35582,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus di classe II",
+          "answer": false,
+          "similarity": 0.5043
+        },
+        {
+          "officialId": 35581,
+          "officialTopic": 15,
+          "italian": "Alla classe II appartengono gli autobus destinati al trasporto di massimo 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.3184
+        },
+        {
+          "officialId": 35578,
+          "officialTopic": 15,
+          "italian": "Alla classe A non appartengono gli autobus destinati ai servizi di linea suburbani",
+          "answer": false,
+          "similarity": 0.3123
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28903,
+      "legacyText": "All'inizio del viaggio è necessario verificare il livello del liquido dei freni, del liquido della batteria e lo stato delle spazzole tergicristallo.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.93.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36267,
+          "officialTopic": 16,
+          "italian": "Il documento di controllo, necessario per lo svolgimento dei servizi occasionali in ambito UE, deve essere compilato dall'impresa o dall'autista in duplice esemplare prima dell'inizio di ciascun viaggio",
+          "answer": true,
+          "similarity": 0.1277
+        },
+        {
+          "officialId": 36245,
+          "officialTopic": 16,
+          "italian": "Il documento di controllo - foglio di viaggio, necessario per lo svolgimento dei servizi occasionali UE, deve contenere l'itinerario principale del servizio offerto",
+          "answer": true,
+          "similarity": 0.1198
+        },
+        {
+          "officialId": 35097,
+          "officialTopic": 14,
+          "italian": "È sempre importante, ai fini di una corretta valutazione dei rischi il livello di attenzione del conducente",
+          "answer": true,
+          "similarity": 0.1114
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28863,
+      "legacyText": "Gli estintori presenti sugli autobus devono sottostare a controllo periodico a scadenze prefissate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.41.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35115,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertarsi che gli estintori siano in regola con il controllo periodico",
+          "answer": true,
+          "similarity": 0.2946
+        },
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.2508
+        },
+        {
+          "officialId": 35647,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere efficienti",
+          "answer": true,
+          "similarity": 0.242
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28817,
+      "legacyText": "Sugli autobus, gli spazi riservati alle sedie a rotelle non devono essere obbligatoriamente muniti di sistemi di ritenuta.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.9.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35597,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di barelle",
+          "answer": false,
+          "similarity": 0.2438
+        },
+        {
+          "officialId": 35705,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di coprisedili",
+          "answer": false,
+          "similarity": 0.2335
+        },
+        {
+          "officialId": 35589,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di esclusivamente di posti a sedere",
+          "answer": false,
+          "similarity": 0.2227
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28856,
+      "legacyText": "Coloro che guidano per più di 7 ore al giorno sono esentati dall’uso delle cinture di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.87.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35777,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone anziane",
+          "answer": false,
+          "similarity": 0.3293
+        },
+        {
+          "officialId": 35776,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone in soprappeso",
+          "answer": false,
+          "similarity": 0.292
+        },
+        {
+          "officialId": 35774,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le donne in stato di gravidanza, anche senza certificazione medica che comprovi condizioni di rischio conseguenti all'uso delle cinture",
+          "answer": false,
+          "similarity": 0.2631
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28922,
+      "legacyText": "Per autobus di classe \"III\" si intende un autobus con solo posti a sedere e con numero totale superiore a 22, senza contare il conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.118.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35584,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe III se muniti di un numero di posti superiore a 22 +1 (conducente), con posti esclusivamente per passeggeri seduti",
+          "answer": true,
+          "similarity": 0.4216
+        },
+        {
+          "officialId": 35583,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe I se muniti di un numero di posti superiore a 22 + 1 (conducente), con spazi per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.3756
+        },
+        {
+          "officialId": 35585,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe A se muniti di un numero di posti inferiore o uguale a 22 + 1 (conducente), con sedili e predisposti per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.3009
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28878,
+      "legacyText": "Il pulsante di emergenza presente sugli autobus, se premuto, consente l’immediata apertura di tutte le porte del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.25.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35613,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono coincidere con le porte di servizio",
+          "answer": false,
+          "similarity": 0.2091
+        },
+        {
+          "officialId": 35656,
+          "officialTopic": 15,
+          "italian": "Se il veicolo è munito di estintori e di tutte le dotazioni di sicurezza, non è possibile che si verifichino situazioni di emergenza",
+          "answer": false,
+          "similarity": 0.2048
+        },
+        {
+          "officialId": 34982,
+          "officialTopic": 14,
+          "italian": "Durante la fermata dell'autobus, il conducente deve prestare particolare attenzione all'apertura delle uscite di sicurezza",
+          "answer": false,
+          "similarity": 0.1815
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28857,
+      "legacyText": "Gli autobus devono essere dotati di due cunei fermaruota.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.17.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35126,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertarsi che il veicolo sia dotato dei cunei fermaruota",
+          "answer": true,
+          "similarity": 0.4393
+        },
+        {
+          "officialId": 35649,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere dotati di idonea sede per l'alloggiamento di uno o più estintori",
+          "answer": true,
+          "similarity": 0.2857
+        },
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.2745
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28901,
+      "legacyText": "Vanno verificati periodicamente lo stato di usura e la pressione di gonfiaggio di tutti gli pneumatici.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.91.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35128,
+          "officialTopic": 14,
+          "italian": "L'illuminazione interna degli autobus deve essere periodicamente controllata",
+          "answer": true,
+          "similarity": 0.1685
+        },
+        {
+          "officialId": 35479,
+          "officialTopic": 15,
+          "italian": "La forza centripeta dipende dall'aderenza dei pneumatici",
+          "answer": true,
+          "similarity": 0.1665
+        },
+        {
+          "officialId": 35475,
+          "officialTopic": 15,
+          "italian": "La forza centripeta dipende dall'aderenza dei pneumatici al suolo stradale",
+          "answer": true,
+          "similarity": 0.1466
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28913,
+      "legacyText": "Tutti gli autobus hanno l'obbligo di revisione periodica biennale.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.105.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35488,
+          "officialTopic": 15,
+          "italian": "La mancata revisione periodica del veicolo provoca il suo ribaltamento in curva",
+          "answer": false,
+          "similarity": 0.2694
+        },
+        {
+          "officialId": 35733,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza riguarda tutti gli autobus ad eccezione di quelli immatricolati per noleggio con conducente",
+          "answer": false,
+          "similarity": 0.1825
+        },
+        {
+          "officialId": 35711,
+          "officialTopic": 15,
+          "italian": "Tutti gli autobus devono essere muniti di obliteratrice",
+          "answer": false,
+          "similarity": 0.177
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28972,
+      "legacyText": "Nella classificazione internazionale dei veicoli, il simbolo 'G', associato a quello della categoria internazionale di appartenenza M o N, identifica i veicoli ad uso militare.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.157.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35580,
+          "officialTopic": 15,
+          "italian": "Alla classe I della classificazione UE corrispondono gli autobus interurbani della classificazione nazionale",
+          "answer": false,
+          "similarity": 0.2469
+        },
+        {
+          "officialId": 35567,
+          "officialTopic": 15,
+          "italian": "Secondo la classificazione nazionale, i veicoli per il trasporto di persone per conto di terzi, si distinguono in veicoli di classe A e di classe B",
+          "answer": false,
+          "similarity": 0.2166
+        },
+        {
+          "officialId": 36004,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è la patente internazionale",
+          "answer": false,
+          "similarity": 0.203
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28848,
+      "legacyText": "Il conducente di un autobus adibito a trasporto locale in servizio urbano deve ricordare ai passeggeri seduti l'obbligo di indossare le cinture di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.79.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.4419
+        },
+        {
+          "officialId": 35746,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus non si deve preoccupare che i passeggeri si attengano all'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.4165
+        },
+        {
+          "officialId": 35745,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza sugli autobus riguarda tutti i passeggeri dei veicoli che consentono il trasporto di passeggeri in piedi",
+          "answer": false,
+          "similarity": 0.2998
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28924,
+      "legacyText": "Un autobus con servizio di NCC può appartenere alla classe \"III\" o alla classe 'B'.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.120.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35576,
+          "officialTopic": 15,
+          "italian": "Alla classe III appartengono gli autobus di tipo granturismo",
+          "answer": true,
+          "similarity": 0.4246
+        },
+        {
+          "officialId": 35577,
+          "officialTopic": 15,
+          "italian": "Alla classe III appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": true,
+          "similarity": 0.4081
+        },
+        {
+          "officialId": 35575,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al noleggio con conducente",
+          "answer": true,
+          "similarity": 0.3806
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28865,
+      "legacyText": "L'avvenuto controllo degli estintori presenti sugli autobus da parte di ditta specializzata, deve essere attestato da annotazione posta su apposita targhetta fissata sull’estintore stesso.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.43.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.1923
+        },
+        {
+          "officialId": 35647,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere efficienti",
+          "answer": true,
+          "similarity": 0.1879
+        },
+        {
+          "officialId": 35119,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza degli estintori",
+          "answer": true,
+          "similarity": 0.1864
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28918,
+      "legacyText": "Il conducente prima di iniziare il viaggio non ha l'obbligo di provvedere alla verifica di eventuali perdite d’olio dalle condotte degli organi di frenatura in quanto tale incombenza spetta in ogni caso al proprietario del mezzo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.102.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35334,
+          "officialTopic": 14,
+          "italian": "Per quanto concerne i bagagli del viaggiatore in caso di danno, la responsabilità è del vettore anche nel caso in cui il conducente abbia scaricato le cose dal mezzo e le abbia condotte all'interno dell'albergo",
+          "answer": false,
+          "similarity": 0.167
+        },
+        {
+          "officialId": 35191,
+          "officialTopic": 14,
+          "italian": "Il conducente dell'autobus ha l'obbligo di interrompere il servizio di propria iniziativa, qualora lo ritenga necessario",
+          "answer": false,
+          "similarity": 0.1655
+        },
+        {
+          "officialId": 35201,
+          "officialTopic": 14,
+          "italian": "Il conducente dell'autobus ha l'obbligo di assecondare le richieste di ogni viaggiatore anche se a discapito degli altri passeggeri",
+          "answer": false,
+          "similarity": 0.1475
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28947,
+      "legacyText": "La categoria internazionale M4 comprende veicoli a motore destinati al trasporto di persone, aventi più di otto posti a sedere oltre al sedile del conducente e massa massima non superiore a 5 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.143.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35579,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.2661
+        },
+        {
+          "officialId": 35581,
+          "officialTopic": 15,
+          "italian": "Alla classe II appartengono gli autobus destinati al trasporto di massimo 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.2543
+        },
+        {
+          "officialId": 35549,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autocarri, intesi come veicoli destinati al trasporto occasionale di persone",
+          "answer": false,
+          "similarity": 0.2101
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28840,
+      "legacyText": "Il conducente di un autobus NCC è responsabile dei danni eventualmente subiti dal passeggero che, senza giustificato motivo, non abbia indossato le cinture di sicurezza durante la circolazione.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.71.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35337,
+          "officialTopic": 14,
+          "italian": "Nel contratto di trasporto di persone, il vettore è responsabile dei sinistri che colpiscono il passeggero durante il viaggio",
+          "answer": true,
+          "similarity": 0.2055
+        },
+        {
+          "officialId": 35112,
+          "officialTopic": 14,
+          "italian": "Durante la circolazione, le situazioni di pericolo non sempre possono essere evitate con l'impiego dei dispositivi di sicurezza",
+          "answer": true,
+          "similarity": 0.1778
+        },
+        {
+          "officialId": 35714,
+          "officialTopic": 15,
+          "italian": "Le cinture di sicurezza rientrano tra i dispositivi di sicurezza passiva",
+          "answer": true,
+          "similarity": 0.1758
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28866,
+      "legacyText": "Sugli autobus devono essere presenti una o più cassette, in base a quanto previsto dall’autorizzazione, contenenti il materiale di primo soccorso previsto dalle norme.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.19.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35712,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di cassetta di primo soccorso",
+          "answer": true,
+          "similarity": 0.3747
+        },
+        {
+          "officialId": 35131,
+          "officialTopic": 14,
+          "italian": "Prima di partire con l'autobus, il conducente dell'autobus deve verificare la presenza della cassetta di primo soccorso",
+          "answer": true,
+          "similarity": 0.2708
+        },
+        {
+          "officialId": 35657,
+          "officialTopic": 15,
+          "italian": "Sugli autobus è obbligatorio installare una cassetta del pronto soccorso",
+          "answer": true,
+          "similarity": 0.2146
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28904,
+      "legacyText": "Tutti gli autobus hanno l'obbligo di revisione periodica annuale.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.103.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35737,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza riguarda il conducente e tutti gli altri occupanti degli autobus che ne sono effettivamente provvisti",
+          "answer": true,
+          "similarity": 0.1721
+        },
+        {
+          "officialId": 35767,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini di età inferiore a 3 anni non hanno obbligo di utilizzare le cinture di sicurezza o i dispositivi di ritenuta per bambini",
+          "answer": true,
+          "similarity": 0.148
+        },
+        {
+          "officialId": 35556,
+          "officialTopic": 15,
+          "italian": "Gli autobus urbani hanno prevalenza di posti in piedi",
+          "answer": true,
+          "similarity": 0.145
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28936,
+      "legacyText": "Un autobus in uso proprio appartiene alla classe 'P'.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.132.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35582,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus di classe II",
+          "answer": false,
+          "similarity": 0.3712
+        },
+        {
+          "officialId": 35579,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.2454
+        },
+        {
+          "officialId": 35578,
+          "officialTopic": 15,
+          "italian": "Alla classe A non appartengono gli autobus destinati ai servizi di linea suburbani",
+          "answer": false,
+          "similarity": 0.2444
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28948,
+      "legacyText": "La categoria internazionale M comprende rimorchi e semirimorchi.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.144.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35520,
+          "officialTopic": 15,
+          "italian": "Il baricentro di un autobus è il punto di aggancio tra veicolo trattore e rimorchio",
+          "answer": false,
+          "similarity": 0.1625
+        },
+        {
+          "officialId": 36004,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è la patente internazionale",
+          "answer": false,
+          "similarity": 0.1618
+        },
+        {
+          "officialId": 34870,
+          "officialTopic": 14,
+          "italian": "La sede stradale non comprende i golfi di fermata",
+          "answer": false,
+          "similarity": 0.1387
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28916,
+      "legacyText": "La circolazione di un autobus in difetto di revisione è punita con il ritiro della patente di guida dell'autista.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.108.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35922,
+          "officialTopic": 16,
+          "italian": "Adibire a noleggio con conducente un autobus non munito del prescritto titolo comporta il ritiro della carta di circolazione da due a otto mesi",
+          "answer": false,
+          "similarity": 0.2542
+        },
+        {
+          "officialId": 35921,
+          "officialTopic": 16,
+          "italian": "Adibire a noleggio con conducente un autobus non munito del prescritto titolo comporta il ritiro della carta di circolazione da uno a quattro mesi",
+          "answer": false,
+          "similarity": 0.2471
+        },
+        {
+          "officialId": 35299,
+          "officialTopic": 14,
+          "italian": "Nel titolo di viaggio deve essere presente la data di nascita dell'autista",
+          "answer": false,
+          "similarity": 0.1847
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28854,
+      "legacyText": "Le cinture di sicurezza devono essere obbligatoriamente allacciate solo se si circola a velocità uguale o superiore a 30 km/h.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.85.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35739,
+          "officialTopic": 15,
+          "italian": "Cinture di sicurezza e dispositivi di ritenuta sono obbligatori solo su autobus in servizio di linea",
+          "answer": false,
+          "similarity": 0.2345
+        },
+        {
+          "officialId": 35720,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus deve evitare di allacciare le cinture di sicurezza nei percorsi di breve durata",
+          "answer": false,
+          "similarity": 0.2296
+        },
+        {
+          "officialId": 35423,
+          "officialTopic": 14,
+          "italian": "I passeggeri hanno il dovere di allacciarsi le cinture di sicurezza anche quando il mezzo ne è sprovvisto",
+          "answer": false,
+          "similarity": 0.2054
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28821,
+      "legacyText": "Gli autobus con numero di passeggeri superiore a 17 devono essere muniti di almeno 2 cassette del pronto soccorso.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.12.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35664,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus può mancare ma in tal caso deve essere presente almeno un medico a bordo",
+          "answer": false,
+          "similarity": 0.3461
+        },
+        {
+          "officialId": 35661,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus è facoltativa",
+          "answer": false,
+          "similarity": 0.3402
+        },
+        {
+          "officialId": 35663,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus può essere utilizzata solo da personale medico",
+          "answer": false,
+          "similarity": 0.3271
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28920,
+      "legacyText": "Per autobus di classe 'B' si intende un autobus con solo posti a sedere e con numero totale di passeggeri ammesso inferiore a 22, senza contare il conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.116.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35585,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe A se muniti di un numero di posti inferiore o uguale a 22 + 1 (conducente), con sedili e predisposti per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.3691
+        },
+        {
+          "officialId": 35583,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe I se muniti di un numero di posti superiore a 22 + 1 (conducente), con spazi per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.3383
+        },
+        {
+          "officialId": 35584,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe III se muniti di un numero di posti superiore a 22 +1 (conducente), con posti esclusivamente per passeggeri seduti",
+          "answer": true,
+          "similarity": 0.3278
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28827,
+      "legacyText": "Durante la marcia, tutti gli occupanti di età superiore a 3 anni degli autobus senza posti in piedi devono indossare idonei sistemi di ritenuta, se il veicolo ne è dotato.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.70.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35765,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini di età superiore a 3 anni devono utilizzare appositi sistemi di ritenuta, se presenti sul veicolo",
+          "answer": true,
+          "similarity": 0.3587
+        },
+        {
+          "officialId": 35759,
+          "officialTopic": 15,
+          "italian": "I sistemi di ritenuta per bambini devono essere di tipo omologato",
+          "answer": true,
+          "similarity": 0.222
+        },
+        {
+          "officialId": 35737,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza riguarda il conducente e tutti gli altri occupanti degli autobus che ne sono effettivamente provvisti",
+          "answer": true,
+          "similarity": 0.2208
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28937,
+      "legacyText": "Un autobus con servizio di NCC può appartenere alla classe \"II\" o alla classe \"A\".",
+      "legacyAnswer": false,
+      "legacyCard": "D9.133.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35582,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus di classe II",
+          "answer": false,
+          "similarity": 0.5984
+        },
+        {
+          "officialId": 35581,
+          "officialTopic": 15,
+          "italian": "Alla classe II appartengono gli autobus destinati al trasporto di massimo 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.3777
+        },
+        {
+          "officialId": 35578,
+          "officialTopic": 15,
+          "italian": "Alla classe A non appartengono gli autobus destinati ai servizi di linea suburbani",
+          "answer": false,
+          "similarity": 0.3443
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28915,
+      "legacyText": "La circolazione di un autobus in difetto di revisione è punita con il solo ritiro della carta di circolazione.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.107.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35922,
+          "officialTopic": 16,
+          "italian": "Adibire a noleggio con conducente un autobus non munito del prescritto titolo comporta il ritiro della carta di circolazione da due a otto mesi",
+          "answer": false,
+          "similarity": 0.3495
+        },
+        {
+          "officialId": 35921,
+          "officialTopic": 16,
+          "italian": "Adibire a noleggio con conducente un autobus non munito del prescritto titolo comporta il ritiro della carta di circolazione da uno a quattro mesi",
+          "answer": false,
+          "similarity": 0.3401
+        },
+        {
+          "officialId": 35167,
+          "officialTopic": 14,
+          "italian": "Sugli autobus sono ammessi passeggeri in piedi se il campo S1 della carta di circolazione lo prevede",
+          "answer": false,
+          "similarity": 0.2541
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28899,
+      "legacyText": "La pulizia del parabrezza è rilevante anche ai fini del funzionamento e della durata delle spazzole del tergicristallo.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.89.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35123,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertare l'efficienza e la pulizia dei dispositivi di visione diretta (parabrezza, vetri laterali, ecc.) ed indiretta (specchi retrovisori e dispositivi a telecamera e monitor)",
+          "answer": true,
+          "similarity": 0.1411
+        },
+        {
+          "officialId": 35522,
+          "officialTopic": 15,
+          "italian": "La posizione del baricentro varia in funzione sia del carico che del suo posizionamento sul veicolo",
+          "answer": true,
+          "similarity": 0.1287
+        },
+        {
+          "officialId": 36037,
+          "officialTopic": 16,
+          "italian": "La copia conforme della licenza comunitaria non è necessaria ai fini della circolazione nello svolgimento dei servizi nazionali",
+          "answer": true,
+          "similarity": 0.121
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28806,
+      "legacyText": "Gli autobus sono di norma muniti di estintori.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.31.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35645,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono muniti di estintori",
+          "answer": true,
+          "similarity": 0.7932
+        },
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.6563
+        },
+        {
+          "officialId": 35681,
+          "officialTopic": 15,
+          "italian": "Lo scuolabus deve essere munito di estintori",
+          "answer": true,
+          "similarity": 0.3588
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28926,
+      "legacyText": "Un autobus con servizio suburbano può appartenere alla classe \"I\" o alla classe ‘A’.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.122.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35574,
+          "officialTopic": 15,
+          "italian": "Alla classe I appartengono gli autobus destinati ai servizi di linea urbani",
+          "answer": true,
+          "similarity": 0.3899
+        },
+        {
+          "officialId": 35573,
+          "officialTopic": 15,
+          "italian": "Alla classe A appartengono gli autobus destinati ai servizi di linea urbani",
+          "answer": true,
+          "similarity": 0.3899
+        },
+        {
+          "officialId": 35575,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al noleggio con conducente",
+          "answer": true,
+          "similarity": 0.3705
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28882,
+      "legacyText": "Sugli autobus con al massimo trenta posti, deve trovarsi almeno un estintore da cinque chili a polvere.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.51.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35669,
+          "officialTopic": 15,
+          "italian": "Gli autobus destinati al trasporto di studenti delle scuole dell'obbligo, devono avere almeno 16 posti",
+          "answer": false,
+          "similarity": 0.1581
+        },
+        {
+          "officialId": 36022,
+          "officialTopic": 16,
+          "italian": "La durata della licenza comunitaria è al massimo di tre anni",
+          "answer": false,
+          "similarity": 0.158
+        },
+        {
+          "officialId": 35703,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus devono essere muniti di almeno 35 posti",
+          "answer": false,
+          "similarity": 0.1572
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28900,
+      "legacyText": "Prima di partire occorre verificare la pulizia delle superfici vetrate e degli specchi retrovisori.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.90.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35119,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza degli estintori",
+          "answer": true,
+          "similarity": 0.3485
+        },
+        {
+          "officialId": 35123,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertare l'efficienza e la pulizia dei dispositivi di visione diretta (parabrezza, vetri laterali, ecc.) ed indiretta (specchi retrovisori e dispositivi a telecamera e monitor)",
+          "answer": true,
+          "similarity": 0.3243
+        },
+        {
+          "officialId": 35132,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza della cassetta di pronto soccorso",
+          "answer": true,
+          "similarity": 0.2899
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28850,
+      "legacyText": "Il conducente che non abbia indossato la cintura di sicurezza durante la marcia, può essere proiettato contro il parabrezza in caso d’improvvisa frenata.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.81.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35439,
+          "officialTopic": 14,
+          "italian": "Il conducente dell'autobus, durante il servizio deve indossare la divisa, se prevista",
+          "answer": true,
+          "similarity": 0.1972
+        },
+        {
+          "officialId": 35731,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza, salvo i casi di esenzione, riguarda il conducente e i passeggeri degli autoveicoli che ne sono provvisti",
+          "answer": true,
+          "similarity": 0.1677
+        },
+        {
+          "officialId": 35138,
+          "officialTopic": 14,
+          "italian": "Di norma, i passeggeri in piedi trasportati sugli autobus sono invitati a reggersi agli appositi sostegni durante la marcia per evitare i rischi dovuti a improvvise frenate",
+          "answer": true,
+          "similarity": 0.164
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28864,
+      "legacyText": "Gli estintori presenti sugli autobus devono essere controllati ogni sei mesi.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.42.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.3891
+        },
+        {
+          "officialId": 35647,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere efficienti",
+          "answer": true,
+          "similarity": 0.3624
+        },
+        {
+          "officialId": 35651,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere di tipo approvato",
+          "answer": true,
+          "similarity": 0.3
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28932,
+      "legacyText": "Gli autobus con servizio suburbano non possono avere più del 25% di posti in piedi.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.128.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34968,
+          "officialTopic": 14,
+          "italian": "Gli autobus possono avere altezza massima di 4,40 m se destinati a servizi pubblici di linea urbani e suburbani, circolanti su itinerari prestabiliti",
+          "answer": false,
+          "similarity": 0.2565
+        },
+        {
+          "officialId": 35607,
+          "officialTopic": 15,
+          "italian": "Gli autobus urbani non possono mai essere a 4 porte",
+          "answer": false,
+          "similarity": 0.2473
+        },
+        {
+          "officialId": 35578,
+          "officialTopic": 15,
+          "italian": "Alla classe A non appartengono gli autobus destinati ai servizi di linea suburbani",
+          "answer": false,
+          "similarity": 0.2426
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28853,
+      "legacyText": "Se il veicolo è dotato di airbag frontali e laterali, si può fare a meno di indossare la cintura di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.84.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.2347
+        },
+        {
+          "officialId": 35746,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus non si deve preoccupare che i passeggeri si attengano all'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.2091
+        },
+        {
+          "officialId": 35766,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini devono utilizzare i dispositivi di ritenuta o le cinture di sicurezza se trattasi di autobus urbani con posti in piedi",
+          "answer": false,
+          "similarity": 0.1534
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28879,
+      "legacyText": "Il pulsante di emergenza presente sugli autobus, se premuto, consente l'immediata espulsione verso l'esterno dei vetri dei finestrini di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.26.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35142,
+          "officialTopic": 14,
+          "italian": "Di norma, i passeggeri trasportati sugli autobus sono invitati a rompere i finestrini di emergenza",
+          "answer": false,
+          "similarity": 0.264
+        },
+        {
+          "officialId": 35635,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza di un autobus non possono essere azionate dai passeggeri neppure in caso di emergenza",
+          "answer": false,
+          "similarity": 0.1505
+        },
+        {
+          "officialId": 35656,
+          "officialTopic": 15,
+          "italian": "Se il veicolo è munito di estintori e di tutte le dotazioni di sicurezza, non è possibile che si verifichino situazioni di emergenza",
+          "answer": false,
+          "similarity": 0.14
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28813,
+      "legacyText": "I veicoli aventi massa complessiva a pieno carico maggiore di 3,5 tonnellate devono essere muniti di una coppia di cunei.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.6.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.2246
+        },
+        {
+          "officialId": 35708,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza",
+          "answer": true,
+          "similarity": 0.2061
+        },
+        {
+          "officialId": 35472,
+          "officialTopic": 15,
+          "italian": "La forza centrifuga è maggiore quanto maggiori sono la velocità e la massa del veicolo",
+          "answer": true,
+          "similarity": 0.1731
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28930,
+      "legacyText": "Gli autobus con servizio suburbano non possono avere posti in piedi.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.126.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34968,
+          "officialTopic": 14,
+          "italian": "Gli autobus possono avere altezza massima di 4,40 m se destinati a servizi pubblici di linea urbani e suburbani, circolanti su itinerari prestabiliti",
+          "answer": false,
+          "similarity": 0.2801
+        },
+        {
+          "officialId": 35607,
+          "officialTopic": 15,
+          "italian": "Gli autobus urbani non possono mai essere a 4 porte",
+          "answer": false,
+          "similarity": 0.2759
+        },
+        {
+          "officialId": 35578,
+          "officialTopic": 15,
+          "italian": "Alla classe A non appartengono gli autobus destinati ai servizi di linea suburbani",
+          "answer": false,
+          "similarity": 0.2625
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28808,
+      "legacyText": "Gli estintori presenti a bordo degli autobus devono essere revisionati ogni 6 mesi.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.32.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35647,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere efficienti",
+          "answer": true,
+          "similarity": 0.4219
+        },
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.3927
+        },
+        {
+          "officialId": 35651,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere di tipo approvato",
+          "answer": true,
+          "similarity": 0.3514
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28845,
+      "legacyText": "Il conducente di un autobus non ha l'obbligo di ricordare ai passeggeri di indossare, quando previsto, le cinture di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.76.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.4916
+        },
+        {
+          "officialId": 35746,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus non si deve preoccupare che i passeggeri si attengano all'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.46
+        },
+        {
+          "officialId": 35745,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza sugli autobus riguarda tutti i passeggeri dei veicoli che consentono il trasporto di passeggeri in piedi",
+          "answer": false,
+          "similarity": 0.3061
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28889,
+      "legacyText": "Il pulsante di emergenza presente sull'autobus deve trovarsi sotto il sedile del conducente, per evitare il pericolo di azionamento involontario.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.28.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35170,
+          "officialTopic": 14,
+          "italian": "Durante la salita e la discesa dei passeggeri, il conducente dell'autobus deve aprire le uscite di emergenza",
+          "answer": false,
+          "similarity": 0.1839
+        },
+        {
+          "officialId": 35616,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere comandate solo dal conducente",
+          "answer": false,
+          "similarity": 0.1696
+        },
+        {
+          "officialId": 35720,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus deve evitare di allacciare le cinture di sicurezza nei percorsi di breve durata",
+          "answer": false,
+          "similarity": 0.1636
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28881,
+      "legacyText": "Sugli autobus con al massimo trenta posti, deve trovarsi almeno un estintore da otto litri se a schiuma o uno da tre chili se a neve carbonica.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.50.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36022,
+          "officialTopic": 16,
+          "italian": "La durata della licenza comunitaria è al massimo di tre anni",
+          "answer": false,
+          "similarity": 0.1659
+        },
+        {
+          "officialId": 35703,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus devono essere muniti di almeno 35 posti",
+          "answer": false,
+          "similarity": 0.1336
+        },
+        {
+          "officialId": 34689,
+          "officialTopic": 14,
+          "italian": "L'autostrada ha almeno tre corsie per senso di marcia",
+          "answer": false,
+          "similarity": 0.131
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28906,
+      "legacyText": "Prima di iniziare il viaggio, il conducente deve provvedere a verificare il funzionamento di tutti i dispositivi di illuminazione e segnalazione visiva.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.94.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35119,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza degli estintori",
+          "answer": true,
+          "similarity": 0.2463
+        },
+        {
+          "officialId": 35132,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza della cassetta di pronto soccorso",
+          "answer": true,
+          "similarity": 0.2162
+        },
+        {
+          "officialId": 35131,
+          "officialTopic": 14,
+          "italian": "Prima di partire con l'autobus, il conducente dell'autobus deve verificare la presenza della cassetta di primo soccorso",
+          "answer": true,
+          "similarity": 0.2108
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28905,
+      "legacyText": "La revisione periodica di un autobus deve essere effettuata entro il mese corrispondente a quello in cui è stata sostenuta la revisione nell'anno precedente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.104.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35128,
+          "officialTopic": 14,
+          "italian": "L'illuminazione interna degli autobus deve essere periodicamente controllata",
+          "answer": true,
+          "similarity": 0.1561
+        },
+        {
+          "officialId": 35992,
+          "officialTopic": 16,
+          "italian": "La copia conforme della licenza comunitaria deve essere tenuta a bordo dell'autobus con cui si effettua il servizio di trasporto internazionale",
+          "answer": true,
+          "similarity": 0.1556
+        },
+        {
+          "officialId": 36153,
+          "officialTopic": 16,
+          "italian": "Si intende per servizio occasionale con entrata a carico ed uscita a vuoto quel trasporto di un gruppo di viaggiatori in entrata in uno Stato, effettuato mediante un autobus che in seguito esce dal medesimo Stato senza il gruppo in precedenza trasportato",
+          "answer": true,
+          "similarity": 0.1453
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28942,
+      "legacyText": "La categoria internazionale M comprende veicoli a motore destinati al trasporto di persone, aventi almeno quattro ruote.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.138.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35544,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autobus, intesi come veicoli destinati al trasporto di più di 9 persone",
+          "answer": true,
+          "similarity": 0.2723
+        },
+        {
+          "officialId": 35545,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli scuolabus, intesi come particolare categoria di autobus, destinati al trasporto di alunni con specifici allestimenti",
+          "answer": true,
+          "similarity": 0.2582
+        },
+        {
+          "officialId": 36031,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è il documento rilasciato dalle competenti autorità nazionali che attesta che l'impresa è abilitata al trasporto internazionale di persone su strada",
+          "answer": true,
+          "similarity": 0.2043
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28880,
+      "legacyText": "Il pulsante di emergenza presente sugli autobus, se premuto, consente di lanciare un messaggio di SOS al numero di telefono 118.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.27.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35427,
+          "officialTopic": 14,
+          "italian": "Agli utenti non è consentito parlare al telefono cellulare a bassa voce",
+          "answer": false,
+          "similarity": 0.1649
+        },
+        {
+          "officialId": 35142,
+          "officialTopic": 14,
+          "italian": "Di norma, i passeggeri trasportati sugli autobus sono invitati a rompere i finestrini di emergenza",
+          "answer": false,
+          "similarity": 0.142
+        },
+        {
+          "officialId": 35616,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere comandate solo dal conducente",
+          "answer": false,
+          "similarity": 0.1378
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28962,
+      "legacyText": "La categoria internazionale O3 comprende i rimorchi di massa massima oltre 3,5 tonnellate ma non oltre 10 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.147.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36378,
+          "officialTopic": 16,
+          "italian": "La validità massima dell'autorizzazione per i servizi internazionali regolari UE-Regno Unito è di cinque anni",
+          "answer": true,
+          "similarity": 0.1295
+        },
+        {
+          "officialId": 36452,
+          "officialTopic": 16,
+          "italian": "Per guidare filoveicoli è necessaria la titolarità della patente di guida della categoria D oppure della categoria DE",
+          "answer": true,
+          "similarity": 0.1188
+        },
+        {
+          "officialId": 36221,
+          "officialTopic": 16,
+          "italian": "I servizi occasionali in regime di cabotaggio in ambito UE non sono soggetti ad autorizzazioni, oltre la licenza comunitaria, purché l'itinerario non comprenda Stati extra-UE",
+          "answer": true,
+          "similarity": 0.1148
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28888,
+      "legacyText": "L'annotazione dell'avvenuto controllo semestrale degli estintori presenti sull'autobus deve essere conservata presso l'azienda titolare del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.57.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36015,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria originale deve essere conservata a bordo del veicolo",
+          "answer": false,
+          "similarity": 0.2387
+        },
+        {
+          "officialId": 36271,
+          "officialTopic": 16,
+          "italian": "Il documento di controllo foglio di viaggio in originale deve essere conservato presso la sede dell'impresa",
+          "answer": false,
+          "similarity": 0.2349
+        },
+        {
+          "officialId": 36251,
+          "officialTopic": 16,
+          "italian": "Durante lo svolgimento di un servizio occasionale in ambito UE la copia del documento di controllo - foglio di viaggio deve essere conservata a bordo dell'autobus che effettua il servizio regolare",
+          "answer": false,
+          "similarity": 0.2163
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28855,
+      "legacyText": "Le persone di età superiore a 65 anni non sono obbligate ad indossare le cinture di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.86.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.3825
+        },
+        {
+          "officialId": 35768,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini di età inferiore a 3 anni hanno l'obbligo di utilizzare le cinture di sicurezza o i dispositivi di ritenuta per bambini",
+          "answer": false,
+          "similarity": 0.3156
+        },
+        {
+          "officialId": 35746,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus non si deve preoccupare che i passeggeri si attengano all'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.3055
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28907,
+      "legacyText": "Il conducente, prima di iniziare il viaggio, deve provvedere alla verifica di eventuali perdite d'olio dalle condotte degli organi di frenatura.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.95.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35127,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza degli eventuali martelletti per i finestrini di sicurezza",
+          "answer": true,
+          "similarity": 0.2407
+        },
+        {
+          "officialId": 35119,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza degli estintori",
+          "answer": true,
+          "similarity": 0.2332
+        },
+        {
+          "officialId": 35181,
+          "officialTopic": 14,
+          "italian": "Il conducente di un autobus di linea verifica che le porte siano chiuse prima di partire, dopo la fermata",
+          "answer": true,
+          "similarity": 0.1862
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28815,
+      "legacyText": "Almeno un estintore in dotazione agli autobus deve essere sistemato in prossimità del sedile del conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.34.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35075,
+          "officialTopic": 14,
+          "italian": "I veicoli a motore debbono, di norma, circolare in prossimità del margine destro della carreggiata",
+          "answer": true,
+          "similarity": 0.2255
+        },
+        {
+          "officialId": 34837,
+          "officialTopic": 14,
+          "italian": "Il parcheggio scambiatore è situato in prossimità di stazioni o fermate del trasporto pubblico locale o del trasporto ferroviario",
+          "answer": true,
+          "similarity": 0.2019
+        },
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.1694
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28822,
+      "legacyText": "Gli estintori presenti a bordo degli autobus devono essere revisionati ogni 12 mesi.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.36.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35118,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare che gli estintori siano stati revisionati da non più di 12 mesi",
+          "answer": false,
+          "similarity": 0.4187
+        },
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.3593
+        },
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.3534
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28872,
+      "legacyText": "Gli estintori degli autobus devono essere sostituiti in occasione della revisione periodica del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.45.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.354
+        },
+        {
+          "officialId": 35654,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere caricati prima della partenza",
+          "answer": false,
+          "similarity": 0.3499
+        },
+        {
+          "officialId": 35488,
+          "officialTopic": 15,
+          "italian": "La mancata revisione periodica del veicolo provoca il suo ribaltamento in curva",
+          "answer": false,
+          "similarity": 0.3318
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28898,
+      "legacyText": "Il proprietario o il conducente devono seguire lo scadenzario degli interventi di manutenzione programmata indicato sul manuale di uso e manutenzione fornito dal costruttore del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.88.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36485,
+          "officialTopic": 16,
+          "italian": "Le modalità per chiudere le carrozzelle sono indicate nel manuale di uso e manutenzione del costruttore",
+          "answer": true,
+          "similarity": 0.3784
+        },
+        {
+          "officialId": 35255,
+          "officialTopic": 14,
+          "italian": "La responsabilità civile grava in solido sul conducente e sul proprietario del veicolo",
+          "answer": true,
+          "similarity": 0.1936
+        },
+        {
+          "officialId": 35002,
+          "officialTopic": 14,
+          "italian": "Nelle autostazioni, il fabbricato dei veicoli può essere attrezzato con appositi spazi per effettuare la manutenzione e la riparazione degli autobus",
+          "answer": true,
+          "similarity": 0.1853
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28885,
+      "legacyText": "Durante la stagione invernale, gli estintori presenti sugli autobus possono essere tenuti all'interno del portabagagli.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.54.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.2075
+        },
+        {
+          "officialId": 35689,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus possono non essere muniti degli estintori",
+          "answer": false,
+          "similarity": 0.2015
+        },
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.1864
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28828,
+      "legacyText": "Durante la marcia, i conducenti degli autocarri adibiti al trasporto di merci sono, di norma, obbligati a indossare le cinture di sicurezza, se il veicolo ne è dotato.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.59.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35751,
+          "officialTopic": 15,
+          "italian": "Per i passeggeri di autobus adibiti al trasporto locale e autorizzati al trasporto in piedi, non è obbligatorio l'utilizzo delle cinture di sicurezza",
+          "answer": true,
+          "similarity": 0.2994
+        },
+        {
+          "officialId": 35743,
+          "officialTopic": 15,
+          "italian": "Per i conducenti di minibus e autobus, è obbligatorio l'utilizzo delle cinture di sicurezza",
+          "answer": true,
+          "similarity": 0.2433
+        },
+        {
+          "officialId": 35551,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono veicoli adibiti al trasporto di persone oltre a nove compreso il conducente",
+          "answer": true,
+          "similarity": 0.2263
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28846,
+      "legacyText": "Le cinture di sicurezza degli autocarri non sono soggette ad omologazione.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.77.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35777,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone anziane",
+          "answer": false,
+          "similarity": 0.2417
+        },
+        {
+          "officialId": 35622,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza degli autobus non devono essere segnalate",
+          "answer": false,
+          "similarity": 0.2351
+        },
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.2203
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28946,
+      "legacyText": "La categoria internazionale M3 comprende veicoli a motore destinati al trasporto di persone, aventi più di otto posti a sedere oltre al sedile del conducente e massa massima non superiore a 5 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.142.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35579,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.268
+        },
+        {
+          "officialId": 35581,
+          "officialTopic": 15,
+          "italian": "Alla classe II appartengono gli autobus destinati al trasporto di massimo 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.256
+        },
+        {
+          "officialId": 35549,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autocarri, intesi come veicoli destinati al trasporto occasionale di persone",
+          "answer": false,
+          "similarity": 0.2115
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28814,
+      "legacyText": "Sugli autobus, gli spazi riservati alle sedie a rotelle devono essere obbligatoriamente muniti di sistemi di ritenuta.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.7.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35759,
+          "officialTopic": 15,
+          "italian": "I sistemi di ritenuta per bambini devono essere di tipo omologato",
+          "answer": true,
+          "similarity": 0.2962
+        },
+        {
+          "officialId": 35758,
+          "officialTopic": 15,
+          "italian": "I sistemi di ritenuta per bambini devono essere utilizzati solo se di tipo omologato",
+          "answer": true,
+          "similarity": 0.2676
+        },
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.2668
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28824,
+      "legacyText": "Gli autobus oltre i 22 posti a sedere devono essere dotati di 3 uscite di emergenza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.14.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35616,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere comandate solo dal conducente",
+          "answer": false,
+          "similarity": 0.3782
+        },
+        {
+          "officialId": 35589,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di esclusivamente di posti a sedere",
+          "answer": false,
+          "similarity": 0.364
+        },
+        {
+          "officialId": 35613,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono coincidere con le porte di servizio",
+          "answer": false,
+          "similarity": 0.3637
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28869,
+      "legacyText": "Sugli autobus deve essere presente un pulsante di emergenza posto a portata di mano del conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.22.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35124,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza del triangolo di emergenza",
+          "answer": true,
+          "similarity": 0.2672
+        },
+        {
+          "officialId": 35117,
+          "officialTopic": 14,
+          "italian": "L'illuminazione interna degli autobus deve essere presente ed efficiente",
+          "answer": true,
+          "similarity": 0.1972
+        },
+        {
+          "officialId": 35304,
+          "officialTopic": 14,
+          "italian": "Nel titolo di viaggio deve essere presente il valore",
+          "answer": true,
+          "similarity": 0.1949
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28970,
+      "legacyText": "La categoria internazionale O5 comprende i rimorchi e i semirimorchi con agganciamento automatico.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.155.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35520,
+          "officialTopic": 15,
+          "italian": "Il baricentro di un autobus è il punto di aggancio tra veicolo trattore e rimorchio",
+          "answer": false,
+          "similarity": 0.2274
+        },
+        {
+          "officialId": 36004,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è la patente internazionale",
+          "answer": false,
+          "similarity": 0.1381
+        },
+        {
+          "officialId": 34870,
+          "officialTopic": 14,
+          "italian": "La sede stradale non comprende i golfi di fermata",
+          "answer": false,
+          "similarity": 0.112
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28921,
+      "legacyText": "Per autobus di classe \"I\" si intende un autobus con posti in piedi e con numero totale superiore a 22, senza contare il conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.117.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35583,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe I se muniti di un numero di posti superiore a 22 + 1 (conducente), con spazi per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.4535
+        },
+        {
+          "officialId": 35584,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe III se muniti di un numero di posti superiore a 22 +1 (conducente), con posti esclusivamente per passeggeri seduti",
+          "answer": true,
+          "similarity": 0.399
+        },
+        {
+          "officialId": 35585,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe A se muniti di un numero di posti inferiore o uguale a 22 + 1 (conducente), con sedili e predisposti per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.3653
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28938,
+      "legacyText": "Gli scuolabus sono veicoli per uso speciale.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.134.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35690,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus non hanno uscite di sicurezza",
+          "answer": false,
+          "similarity": 0.304
+        },
+        {
+          "officialId": 35691,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus sono destinati esclusivamente al trasporto di alunni della scuola dell'obbligo",
+          "answer": false,
+          "similarity": 0.297
+        },
+        {
+          "officialId": 35701,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus non possono trasportare studenti",
+          "answer": false,
+          "similarity": 0.295
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28941,
+      "legacyText": "La categoria internazionale M3 comprende veicoli a motore destinati al trasporto di persone, aventi più di otto posti a sedere oltre al sedile del conducente e massa massima superiore a 5 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.137.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35577,
+          "officialTopic": 15,
+          "italian": "Alla classe III appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": true,
+          "similarity": 0.2571
+        },
+        {
+          "officialId": 35544,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autobus, intesi come veicoli destinati al trasporto di più di 9 persone",
+          "answer": true,
+          "similarity": 0.2565
+        },
+        {
+          "officialId": 35551,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono veicoli adibiti al trasporto di persone oltre a nove compreso il conducente",
+          "answer": true,
+          "similarity": 0.2316
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28847,
+      "legacyText": "Le cinture di sicurezza degli autobus non sono soggette ad omologazione.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.78.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35622,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza degli autobus non devono essere segnalate",
+          "answer": false,
+          "similarity": 0.3202
+        },
+        {
+          "officialId": 35777,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone anziane",
+          "answer": false,
+          "similarity": 0.2668
+        },
+        {
+          "officialId": 35832,
+          "officialTopic": 15,
+          "italian": "Gli alunni non possono essere trasportati su autobus privi di cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.2555
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28895,
+      "legacyText": "Se gli specchi retrovisori sono ben regolati, non esistono parti della strada che il conducente non possa vedere chiaramente.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.112.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35785,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus deve osservare le regole del Codice della Strada e non badare al comportamento degli altri conducenti che incontra sulla strada",
+          "answer": false,
+          "similarity": 0.1557
+        },
+        {
+          "officialId": 36424,
+          "officialTopic": 16,
+          "italian": "I fogli di viaggio INTERBUS non esistono, si utilizzano sempre i fogli di viaggio UE",
+          "answer": false,
+          "similarity": 0.1521
+        },
+        {
+          "officialId": 36486,
+          "officialTopic": 16,
+          "italian": "Non esistono modelli di carrozzelle appositamente costruite per agevolarne il trasporto",
+          "answer": false,
+          "similarity": 0.1502
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28834,
+      "legacyText": "Di norma, le cinture di sicurezza non sono obbligatorie sugli autobus di categoria M3.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.74.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35768,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini di età inferiore a 3 anni hanno l'obbligo di utilizzare le cinture di sicurezza o i dispositivi di ritenuta per bambini",
+          "answer": false,
+          "similarity": 0.3732
+        },
+        {
+          "officialId": 35766,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini devono utilizzare i dispositivi di ritenuta o le cinture di sicurezza se trattasi di autobus urbani con posti in piedi",
+          "answer": false,
+          "similarity": 0.3718
+        },
+        {
+          "officialId": 35739,
+          "officialTopic": 15,
+          "italian": "Cinture di sicurezza e dispositivi di ritenuta sono obbligatori solo su autobus in servizio di linea",
+          "answer": false,
+          "similarity": 0.3186
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28819,
+      "legacyText": "Gli autobus sono di norma muniti di tester per il rilevamento di assunzione sostanze alcoliche.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.10.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35589,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di esclusivamente di posti a sedere",
+          "answer": false,
+          "similarity": 0.1574
+        },
+        {
+          "officialId": 35597,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di barelle",
+          "answer": false,
+          "similarity": 0.1505
+        },
+        {
+          "officialId": 35705,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di coprisedili",
+          "answer": false,
+          "similarity": 0.1383
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28896,
+      "legacyText": "Se gli specchi retrovisori di un lato sono sporchi o danneggiati, non vi sono pericoli se quelli dell'altro lato sono in perfetto ordine.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.113.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34744,
+          "officialTopic": 14,
+          "italian": "L'attraversamento pedonale vieta ai pedoni di attraversare la strada dall'uno all'altro lato",
+          "answer": false,
+          "similarity": 0.112
+        },
+        {
+          "officialId": 36108,
+          "officialTopic": 16,
+          "italian": "I servizi regolari specializzati sono soggetti ad autorizzazione anche se sono attivati in base ad un contratto stipulato tra chi organizza il servizio ed il vettore",
+          "answer": false,
+          "similarity": 0.099
+        },
+        {
+          "officialId": 35248,
+          "officialTopic": 14,
+          "italian": "La responsabilità penale prevede esclusivamente il risarcimento del danno a favore del danneggiato",
+          "answer": false,
+          "similarity": 0.0958
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28894,
+      "legacyText": "Vi sono parti della strada che il conducente riesce a vedere direttamente e altre che può vedere solo di riflesso attraverso gli specchi retrovisori.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.111.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35123,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertare l'efficienza e la pulizia dei dispositivi di visione diretta (parabrezza, vetri laterali, ecc.) ed indiretta (specchi retrovisori e dispositivi a telecamera e monitor)",
+          "answer": true,
+          "similarity": 0.2195
+        },
+        {
+          "officialId": 34986,
+          "officialTopic": 14,
+          "italian": "Durante la fermata dell'autobus, il conducente deve utilizzare specchi retrovisori interni ed esterni nonché telecamere e monitor (se presenti)",
+          "answer": true,
+          "similarity": 0.2039
+        },
+        {
+          "officialId": 35783,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus deve tenere conto del comportamento degli altri utenti della strada",
+          "answer": true,
+          "similarity": 0.1477
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28851,
+      "legacyText": "Le donne in stato di gravidanza con particolari condizioni di rischio, purché opportunamente certificate, non sono obbligate ad indossare le cinture di sicurezza.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.82.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35773,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone affette da particolari patologie per le quali le cinture siano controindicate",
+          "answer": true,
+          "similarity": 0.2128
+        },
+        {
+          "officialId": 35723,
+          "officialTopic": 15,
+          "italian": "Le cinture di sicurezza sono munite di cinghie e opportuni sistemi di regolazione",
+          "answer": true,
+          "similarity": 0.2037
+        },
+        {
+          "officialId": 35771,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone affette da patologie particolari con certificazione della ASL (Azienda sanitaria locale)",
+          "answer": true,
+          "similarity": 0.1994
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28909,
+      "legacyText": "Il conducente, prima di partire, non è tenuto a verificare la pulizia delle superfici vetrate in quanto facilmente soggette ad imbrattamento durante il percorso.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.97.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35130,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza del pannello dei carichi sporgenti",
+          "answer": false,
+          "similarity": 0.2529
+        },
+        {
+          "officialId": 35129,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza dei panelli retroriflettenti posteriori",
+          "answer": false,
+          "similarity": 0.2493
+        },
+        {
+          "officialId": 35134,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare il corretto funzionamento dello spinterogeno",
+          "answer": false,
+          "similarity": 0.246
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28818,
+      "legacyText": "Tutti gli estintori in dotazione agli autobus devono essere sistemati in prossimità del sedile del conducente.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.35.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.321
+        },
+        {
+          "officialId": 35806,
+          "officialTopic": 15,
+          "italian": "Eventuali bagagli al seguito dei passeggeri devono essere sistemati nelle vicinanze del conducente dell'autobus",
+          "answer": false,
+          "similarity": 0.2781
+        },
+        {
+          "officialId": 35654,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere caricati prima della partenza",
+          "answer": false,
+          "similarity": 0.2539
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28943,
+      "legacyText": "La categoria internazionale M comprende veicoli a motore destinati al trasporto di persone.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.139.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35544,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autobus, intesi come veicoli destinati al trasporto di più di 9 persone",
+          "answer": true,
+          "similarity": 0.3598
+        },
+        {
+          "officialId": 35545,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli scuolabus, intesi come particolare categoria di autobus, destinati al trasporto di alunni con specifici allestimenti",
+          "answer": true,
+          "similarity": 0.3315
+        },
+        {
+          "officialId": 36031,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è il documento rilasciato dalle competenti autorità nazionali che attesta che l'impresa è abilitata al trasporto internazionale di persone su strada",
+          "answer": true,
+          "similarity": 0.26
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28884,
+      "legacyText": "Sugli autobus con più di trenta posti, deve trovarsi almeno un estintore da otto chili a schiuma, oppure due estintori da quattro chili se a neve carbonica.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.53.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35118,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare che gli estintori siano stati revisionati da non più di 12 mesi",
+          "answer": false,
+          "similarity": 0.1458
+        },
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.1359
+        },
+        {
+          "officialId": 35654,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere caricati prima della partenza",
+          "answer": false,
+          "similarity": 0.1294
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28887,
+      "legacyText": "Gli estintori presenti sugli autobus devono essere controllati ogni dodici mesi.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.56.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.3098
+        },
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.3026
+        },
+        {
+          "officialId": 35654,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere caricati prima della partenza",
+          "answer": false,
+          "similarity": 0.2845
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28914,
+      "legacyText": "La revisione periodica di un autobus deve essere effettuata entro il mese successivo a quello in cui è stata sostenuta la revisione nell'anno precedente.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.106.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35488,
+          "officialTopic": 15,
+          "italian": "La mancata revisione periodica del veicolo provoca il suo ribaltamento in curva",
+          "answer": false,
+          "similarity": 0.2433
+        },
+        {
+          "officialId": 36394,
+          "officialTopic": 16,
+          "italian": "L'autorizzazione per i servizi internazionali UE-Regno Unito ha validità fino al terzo mese successivo alla data indicata nell'autorizzazione",
+          "answer": false,
+          "similarity": 0.2165
+        },
+        {
+          "officialId": 35121,
+          "officialTopic": 14,
+          "italian": "L'illuminazione interna degli autobus non è soggetta a nessun controllo in sede di revisione del veicolo",
+          "answer": false,
+          "similarity": 0.1704
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28933,
+      "legacyText": "Un autobus con servizio interurbano con posti in piedi può appartenere alla classe \"I\" o alla classe 'B'.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.129.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35582,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus di classe II",
+          "answer": false,
+          "similarity": 0.4497
+        },
+        {
+          "officialId": 35578,
+          "officialTopic": 15,
+          "italian": "Alla classe A non appartengono gli autobus destinati ai servizi di linea suburbani",
+          "answer": false,
+          "similarity": 0.329
+        },
+        {
+          "officialId": 35579,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.302
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28852,
+      "legacyText": "Le persone che soffrono di particolari malattie, purché opportunamente certificate, non sono obbligate ad indossare la cintura di sicurezza.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.83.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35771,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone affette da patologie particolari con certificazione della ASL (Azienda sanitaria locale)",
+          "answer": true,
+          "similarity": 0.2069
+        },
+        {
+          "officialId": 35773,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza le persone affette da particolari patologie per le quali le cinture siano controindicate",
+          "answer": true,
+          "similarity": 0.2061
+        },
+        {
+          "officialId": 36503,
+          "officialTopic": 16,
+          "italian": "Nel caso di persone che soffrono di crisi epilettiche, occorre mantenere la calma",
+          "answer": true,
+          "similarity": 0.2033
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28825,
+      "legacyText": "Gli autobus oltre i 35 posti a sedere devono essere dotati di 4 uscite di emergenza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.15.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35616,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere comandate solo dal conducente",
+          "answer": false,
+          "similarity": 0.3732
+        },
+        {
+          "officialId": 35589,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di esclusivamente di posti a sedere",
+          "answer": false,
+          "similarity": 0.3595
+        },
+        {
+          "officialId": 35613,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono coincidere con le porte di servizio",
+          "answer": false,
+          "similarity": 0.3588
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28870,
+      "legacyText": "Il pulsante di emergenza presente sugli autobus, se premuto, consente l'immediato arresto del motore in caso di incidente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.23.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35609,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere utilizzate in caso di pericolo e possono coincidere con le porte di servizio",
+          "answer": true,
+          "similarity": 0.2106
+        },
+        {
+          "officialId": 35014,
+          "officialTopic": 14,
+          "italian": "La velocità degli automezzi ed il loro spazio di arresto in condizioni di emergenza possono essere causa di pericolo durante la marcia",
+          "answer": true,
+          "similarity": 0.1797
+        },
+        {
+          "officialId": 35124,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza del triangolo di emergenza",
+          "answer": true,
+          "similarity": 0.1589
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28861,
+      "legacyText": "Sugli autobus, ogni estintore deve essere alloggiato in idonea sede di cui una situata nei pressi del conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.39.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35649,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere dotati di idonea sede per l'alloggiamento di uno o più estintori",
+          "answer": true,
+          "similarity": 0.359
+        },
+        {
+          "officialId": 35659,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus deve essere alloggiata in apposita sede",
+          "answer": true,
+          "similarity": 0.2278
+        },
+        {
+          "officialId": 35788,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus deve mantenere la calma in ogni situazione",
+          "answer": true,
+          "similarity": 0.2163
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28873,
+      "legacyText": "L’avvenuto controllo degli estintori presenti sugli autobus deve essere certificato dal conducente del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.46.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.3356
+        },
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.2586
+        },
+        {
+          "officialId": 35689,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus possono non essere muniti degli estintori",
+          "answer": false,
+          "similarity": 0.225
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28965,
+      "legacyText": "La categoria internazionale O1 comprende i carrelli appendice.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.150.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36004,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è la patente internazionale",
+          "answer": false,
+          "similarity": 0.1715
+        },
+        {
+          "officialId": 34870,
+          "officialTopic": 14,
+          "italian": "La sede stradale non comprende i golfi di fermata",
+          "answer": false,
+          "similarity": 0.1461
+        },
+        {
+          "officialId": 35226,
+          "officialTopic": 14,
+          "italian": "Per servizio occasionale, a livello internazionale, s'intende un servizio di linea",
+          "answer": false,
+          "similarity": 0.1411
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28886,
+      "legacyText": "Ogni sei mesi il conducente deve provare l'estintore presente sull'autobus, azionandolo per due secondi, annotando data ed esito della prova sull'apposita targhetta posta sull’estintore.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.55.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35749,
+          "officialTopic": 15,
+          "italian": "L'informazione sull'uso delle cinture di sicurezza sugli autobus può essere fornita con apposita annotazione sulla carta di circolazione del veicolo",
+          "answer": false,
+          "similarity": 0.1742
+        },
+        {
+          "officialId": 35118,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare che gli estintori siano stati revisionati da non più di 12 mesi",
+          "answer": false,
+          "similarity": 0.1511
+        },
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.1387
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28931,
+      "legacyText": "Gli autobus con servizio suburbano possono avere al massimo 10 posti in piedi.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.127.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34968,
+          "officialTopic": 14,
+          "italian": "Gli autobus possono avere altezza massima di 4,40 m se destinati a servizi pubblici di linea urbani e suburbani, circolanti su itinerari prestabiliti",
+          "answer": false,
+          "similarity": 0.282
+        },
+        {
+          "officialId": 34966,
+          "officialTopic": 14,
+          "italian": "Gli autobus possono avere larghezza massima di 2,60 metri",
+          "answer": false,
+          "similarity": 0.2488
+        },
+        {
+          "officialId": 34969,
+          "officialTopic": 14,
+          "italian": "Gli autobus possono avere lunghezza massima di 12,00 m se hanno due assi",
+          "answer": false,
+          "similarity": 0.2352
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28912,
+      "legacyText": "Non è consigliato, ogni qualvolta si inizi un viaggio con un autobus, controllare il livello del liquido dei freni, del liquido della batteria e lo stato delle spazzole tergicristallo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.100.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36272,
+          "officialTopic": 16,
+          "italian": "Il documento di controllo (foglio di viaggio) è rilasciato dalle autorità competenti dello Stato in cui ha termine il servizio",
+          "answer": false,
+          "similarity": 0.1115
+        },
+        {
+          "officialId": 36253,
+          "officialTopic": 16,
+          "italian": "Durante lo svolgimento di un servizio occasionale in ambito UE l'originale del documento di controllo - foglio di viaggio deve essere conservato presso l'Autorità competente dello Stato UE destinazione del servizio",
+          "answer": false,
+          "similarity": 0.105
+        },
+        {
+          "officialId": 36251,
+          "officialTopic": 16,
+          "italian": "Durante lo svolgimento di un servizio occasionale in ambito UE la copia del documento di controllo - foglio di viaggio deve essere conservata a bordo dell'autobus che effettua il servizio regolare",
+          "answer": false,
+          "similarity": 0.1
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28871,
+      "legacyText": "Gli autobus devono essere dotati di estintori nel caso non abbiano uscite di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.44.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35622,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza degli autobus non devono essere segnalate",
+          "answer": false,
+          "similarity": 0.3886
+        },
+        {
+          "officialId": 35690,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus non hanno uscite di sicurezza",
+          "answer": false,
+          "similarity": 0.3027
+        },
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.2917
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28902,
+      "legacyText": "Prima di iniziare il viaggio devono essere verificati i livelli di olio per il motore, liquido di raffreddamento e liquido lavacristalli.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.92.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35119,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza degli estintori",
+          "answer": true,
+          "similarity": 0.1262
+        },
+        {
+          "officialId": 35131,
+          "officialTopic": 14,
+          "italian": "Prima di partire con l'autobus, il conducente dell'autobus deve verificare la presenza della cassetta di primo soccorso",
+          "answer": true,
+          "similarity": 0.1104
+        },
+        {
+          "officialId": 35132,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare la presenza della cassetta di pronto soccorso",
+          "answer": true,
+          "similarity": 0.1092
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28929,
+      "legacyText": "Per gli autobus urbani e suburbani non esiste un obbligo di colore particolare.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.125.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35558,
+          "officialTopic": 15,
+          "italian": "Gli autobus urbani sono destinati a circolare prevalentemente nei centri urbani",
+          "answer": true,
+          "similarity": 0.2942
+        },
+        {
+          "officialId": 34955,
+          "officialTopic": 14,
+          "italian": "Gli autobus possono avere altezza massima di 4,30 m se destinati a servizi pubblici di linea urbani e suburbani, circolanti su itinerari prestabiliti",
+          "answer": true,
+          "similarity": 0.294
+        },
+        {
+          "officialId": 35556,
+          "officialTopic": 15,
+          "italian": "Gli autobus urbani hanno prevalenza di posti in piedi",
+          "answer": true,
+          "similarity": 0.2384
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28849,
+      "legacyText": "Sono previste sanzioni per chi, pur facendo uso della cintura di sicurezza, ne alteri o ostacoli il normale funzionamento.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.80.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35769,
+          "officialTopic": 15,
+          "italian": "Sono esenti dall'uso, di cinture di sicurezza gli istruttori di guida nell'esercizio della loro funzione (anche durante le prove d'esame)",
+          "answer": true,
+          "similarity": 0.1687
+        },
+        {
+          "officialId": 35714,
+          "officialTopic": 15,
+          "italian": "Le cinture di sicurezza rientrano tra i dispositivi di sicurezza passiva",
+          "answer": true,
+          "similarity": 0.1371
+        },
+        {
+          "officialId": 35420,
+          "officialTopic": 14,
+          "italian": "Agli utenti non è consentito pretendere che il trasporto sia reso in violazione alle norme di sicurezza previste dal vigente codice della strada",
+          "answer": true,
+          "similarity": 0.1348
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28911,
+      "legacyText": "Prima di iniziare qualunque viaggio con un autobus, devono essere verificati i livelli di olio del cambio di velocità e degli organi del differenziale.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.99.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35654,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere caricati prima della partenza",
+          "answer": false,
+          "similarity": 0.2072
+        },
+        {
+          "officialId": 35791,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus deve superare i limiti di velocità quando lo ritiene necessario",
+          "answer": false,
+          "similarity": 0.1443
+        },
+        {
+          "officialId": 34704,
+          "officialTopic": 14,
+          "italian": "Si definisce \"strada\" qualunque area sulla quale possono transitare pedoni, veicoli, animali",
+          "answer": false,
+          "similarity": 0.1376
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28875,
+      "legacyText": "Gli estintori presenti sugli autobus non possono che essere del tipo a schiuma.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.48.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35689,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus possono non essere muniti degli estintori",
+          "answer": false,
+          "similarity": 0.3037
+        },
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.2763
+        },
+        {
+          "officialId": 35655,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere utilizzati solo dal conducente",
+          "answer": false,
+          "similarity": 0.2481
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28868,
+      "legacyText": "Le uscite di emergenza presenti sugli autobus possono essere porte, finestrini o botole.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.21.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35618,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza degli autobus possono essere porte, finestrini o botole",
+          "answer": true,
+          "similarity": 0.7587
+        },
+        {
+          "officialId": 35633,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza di un autobus possono essere porte o finestrini",
+          "answer": true,
+          "similarity": 0.641
+        },
+        {
+          "officialId": 35643,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di uscite di sicurezza che possono essere realizzate tramite finestrini di emergenza",
+          "answer": true,
+          "similarity": 0.4556
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28867,
+      "legacyText": "Sugli autobus devono essere presenti uscite di emergenza idoneamente segnalate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.20.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35628,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza di un autobus devono essere tutte segnalate",
+          "answer": true,
+          "similarity": 0.4147
+        },
+        {
+          "officialId": 35611,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere equamente ripartite sui due lati dell'autobus",
+          "answer": true,
+          "similarity": 0.3401
+        },
+        {
+          "officialId": 35610,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere facilmente individuabili dai passeggeri",
+          "answer": true,
+          "similarity": 0.3282
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28809,
+      "legacyText": "Gli autobus con un numero di posti a sedere non superiore a 30 posti devono essere muniti di un estintore a schiuma da 5 litri o a neve carbonica da 2 chilogrammi.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.33.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35713,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di estintori",
+          "answer": true,
+          "similarity": 0.3185
+        },
+        {
+          "officialId": 35584,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe III se muniti di un numero di posti superiore a 22 +1 (conducente), con posti esclusivamente per passeggeri seduti",
+          "answer": true,
+          "similarity": 0.2582
+        },
+        {
+          "officialId": 35583,
+          "officialTopic": 15,
+          "italian": "In base alle norme UE, gli autobus si classificano in autobus di classe I se muniti di un numero di posti superiore a 22 + 1 (conducente), con spazi per passeggeri in piedi",
+          "answer": true,
+          "similarity": 0.2526
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28890,
+      "legacyText": "Sugli autobus interregionali con più di trenta posti e percorso superiore a 500 chilometri, deve essere presente a bordo un medico o un paramedico che si occupi di eventuali soccorsi sanitari.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.29.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35664,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus può mancare ma in tal caso deve essere presente almeno un medico a bordo",
+          "answer": false,
+          "similarity": 0.2521
+        },
+        {
+          "officialId": 35663,
+          "officialTopic": 15,
+          "italian": "La cassetta del pronto soccorso degli autobus può essere utilizzata solo da personale medico",
+          "answer": false,
+          "similarity": 0.1914
+        },
+        {
+          "officialId": 35972,
+          "officialTopic": 16,
+          "italian": "I servizi automobilistici interregionali si svolgono su un percorso che collega non più di due Regioni",
+          "answer": false,
+          "similarity": 0.1856
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28832,
+      "legacyText": "L'uso delle cinture di sicurezza non è di norma obbligatorio per i passeggeri di autobus in servizio interregionale, anche se gli stessi ne sono dotati.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.73.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35739,
+          "officialTopic": 15,
+          "italian": "Cinture di sicurezza e dispositivi di ritenuta sono obbligatori solo su autobus in servizio di linea",
+          "answer": false,
+          "similarity": 0.3092
+        },
+        {
+          "officialId": 35766,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini devono utilizzare i dispositivi di ritenuta o le cinture di sicurezza se trattasi di autobus urbani con posti in piedi",
+          "answer": false,
+          "similarity": 0.256
+        },
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.2554
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28835,
+      "legacyText": "La legge non prevede esenzioni dall'obbligo di indossare le cinture di sicurezza per i passeggeri di autobus che effettuano servizi interregionali.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.75.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35753,
+          "officialTopic": 15,
+          "italian": "Il conducente non è tenuto ad informare i passeggeri dell'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.4193
+        },
+        {
+          "officialId": 35746,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus non si deve preoccupare che i passeggeri si attengano all'obbligo di indossare le cinture di sicurezza",
+          "answer": false,
+          "similarity": 0.381
+        },
+        {
+          "officialId": 35745,
+          "officialTopic": 15,
+          "italian": "L'obbligo di utilizzare le cinture di sicurezza sugli autobus riguarda tutti i passeggeri dei veicoli che consentono il trasporto di passeggeri in piedi",
+          "answer": false,
+          "similarity": 0.2846
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28967,
+      "legacyText": "La categoria internazionale O3 comprende quei rimorchi di massa superiore a 10 tonnellate che sono dotati di frenatura continua e sospensioni pneumatiche.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.152.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35089,
+          "officialTopic": 14,
+          "italian": "La marcia per file parallele è vietata ai veicoli di massa superiore a 12 t",
+          "answer": false,
+          "similarity": 0.1507
+        },
+        {
+          "officialId": 35500,
+          "officialTopic": 15,
+          "italian": "L'energia cinetica aumenta nella fase di frenatura del veicolo",
+          "answer": false,
+          "similarity": 0.1401
+        },
+        {
+          "officialId": 35514,
+          "officialTopic": 15,
+          "italian": "La forza di inerzia agevola la frenatura del veicolo",
+          "answer": false,
+          "similarity": 0.1337
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28826,
+      "legacyText": "Gli autobus fino a 22 posti a sedere devono essere dotati di 1 uscita di emergenza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.16.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35589,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di esclusivamente di posti a sedere",
+          "answer": false,
+          "similarity": 0.3572
+        },
+        {
+          "officialId": 35616,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere comandate solo dal conducente",
+          "answer": false,
+          "similarity": 0.3163
+        },
+        {
+          "officialId": 35615,
+          "officialTopic": 15,
+          "italian": "Le uscite di emergenza degli autobus devono essere realizzate solo sul lato destro dell'autobus",
+          "answer": false,
+          "similarity": 0.3055
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28963,
+      "legacyText": "La categoria internazionale O4 comprende i rimorchi di massa massima superiore a 10 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.148.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36378,
+          "officialTopic": 16,
+          "italian": "La validità massima dell'autorizzazione per i servizi internazionali regolari UE-Regno Unito è di cinque anni",
+          "answer": true,
+          "similarity": 0.1522
+        },
+        {
+          "officialId": 35765,
+          "officialTopic": 15,
+          "italian": "Sugli autobus delle categorie internazionali M2 e M3 dotati di cinture di sicurezza i bambini di età superiore a 3 anni devono utilizzare appositi sistemi di ritenuta, se presenti sul veicolo",
+          "answer": true,
+          "similarity": 0.1482
+        },
+        {
+          "officialId": 36452,
+          "officialTopic": 16,
+          "italian": "Per guidare filoveicoli è necessaria la titolarità della patente di guida della categoria D oppure della categoria DE",
+          "answer": true,
+          "similarity": 0.1368
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28858,
+      "legacyText": "I rimorchi degli autobus, di massa complessiva a pieno carico superiore a 3,5 tonnellate, devono essere dotati di due cunei fermaruota.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.18.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35126,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertarsi che il veicolo sia dotato dei cunei fermaruota",
+          "answer": true,
+          "similarity": 0.2794
+        },
+        {
+          "officialId": 35084,
+          "officialTopic": 14,
+          "italian": "Su un'autostrada con tre corsie per senso di marcia un autobus lungo 6,5 m e di massa a pieno carico di 7,5 t può circolare sulla corsia più a sinistra",
+          "answer": true,
+          "similarity": 0.1698
+        },
+        {
+          "officialId": 35649,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere dotati di idonea sede per l'alloggiamento di uno o più estintori",
+          "answer": true,
+          "similarity": 0.1618
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28917,
+      "legacyText": "Durante il viaggio, il conducente di un autobus è tenuto a verificare in ogni momento il funzionamento di tutti i dispositivi di illuminazione e segnalazione visiva, con particolare riferimento ai dispositivi di illuminazione delle uscite di servizio.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.101.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35716,
+          "officialTopic": 15,
+          "italian": "Cinture di sicurezza e dispositivi di ritenuta rientrano tra i dispositivi di protezione attiva",
+          "answer": false,
+          "similarity": 0.2459
+        },
+        {
+          "officialId": 35120,
+          "officialTopic": 14,
+          "italian": "L'illuminazione interna degli autobus non è obbligatoria",
+          "answer": false,
+          "similarity": 0.2459
+        },
+        {
+          "officialId": 35134,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve verificare il corretto funzionamento dello spinterogeno",
+          "answer": false,
+          "similarity": 0.2134
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28859,
+      "legacyText": "Sugli autobus con al massimo trenta posti, deve trovarsi almeno un estintore da cinque litri se a schiuma o uno da due chili se a neve carbonica.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.37.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36024,
+          "officialTopic": 16,
+          "italian": "La durata della licenza comunitaria è al massimo di cinque anni",
+          "answer": true,
+          "similarity": 0.2162
+        },
+        {
+          "officialId": 36378,
+          "officialTopic": 16,
+          "italian": "La validità massima dell'autorizzazione per i servizi internazionali regolari UE-Regno Unito è di cinque anni",
+          "answer": true,
+          "similarity": 0.1247
+        },
+        {
+          "officialId": 35645,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono muniti di estintori",
+          "answer": true,
+          "similarity": 0.1128
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28935,
+      "legacyText": "Un autobus granturismo può appartenere alla classe \"I\" o alla classe \"A\".",
+      "legacyAnswer": false,
+      "legacyCard": "D9.131.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35582,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus di classe II",
+          "answer": false,
+          "similarity": 0.4701
+        },
+        {
+          "officialId": 35578,
+          "officialTopic": 15,
+          "italian": "Alla classe A non appartengono gli autobus destinati ai servizi di linea suburbani",
+          "answer": false,
+          "similarity": 0.3041
+        },
+        {
+          "officialId": 35579,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.3019
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28874,
+      "legacyText": "L'avvenuto controllo degli estintori presenti sugli autobus deve essere annotato sulla carta di circolazione del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.47.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35653,
+          "officialTopic": 15,
+          "italian": "Gli estintori degli autobus devono essere presenti nel numero indicato sulla carta di circolazione",
+          "answer": false,
+          "similarity": 0.4469
+        },
+        {
+          "officialId": 35749,
+          "officialTopic": 15,
+          "italian": "L'informazione sull'uso delle cinture di sicurezza sugli autobus può essere fornita con apposita annotazione sulla carta di circolazione del veicolo",
+          "answer": false,
+          "similarity": 0.3889
+        },
+        {
+          "officialId": 35167,
+          "officialTopic": 14,
+          "italian": "Sugli autobus sono ammessi passeggeri in piedi se il campo S1 della carta di circolazione lo prevede",
+          "answer": false,
+          "similarity": 0.2234
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28823,
+      "legacyText": "Gli autobus fino a 30 posti a sedere devono essere muniti di un estintore a schiuma da 2 litri o a neve carbonica da 5 chilogrammi.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.13.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35589,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di esclusivamente di posti a sedere",
+          "answer": false,
+          "similarity": 0.3234
+        },
+        {
+          "officialId": 35597,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di barelle",
+          "answer": false,
+          "similarity": 0.2366
+        },
+        {
+          "officialId": 35703,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus devono essere muniti di almeno 35 posti",
+          "answer": false,
+          "similarity": 0.222
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28820,
+      "legacyText": "Gli autobus sono di norma muniti di almeno 3 porte e uscite di sicurezza.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.11.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35690,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus non hanno uscite di sicurezza",
+          "answer": false,
+          "similarity": 0.3408
+        },
+        {
+          "officialId": 35703,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus devono essere muniti di almeno 35 posti",
+          "answer": false,
+          "similarity": 0.3285
+        },
+        {
+          "officialId": 35622,
+          "officialTopic": 15,
+          "italian": "Le uscite di sicurezza degli autobus non devono essere segnalate",
+          "answer": false,
+          "similarity": 0.3231
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28971,
+      "legacyText": "Nella classificazione internazionale dei veicoli, il simbolo 'G', associato a quello della categoria internazionale di appartenenza M o N, identifica i veicoli fuoristrada.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.156.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34706,
+          "officialTopic": 14,
+          "italian": "L'autostrada rientra nella classificazione delle strade",
+          "answer": true,
+          "similarity": 0.2631
+        },
+        {
+          "officialId": 36031,
+          "officialTopic": 16,
+          "italian": "La licenza comunitaria per il trasporto internazionale di persone con autobus è il documento rilasciato dalle competenti autorità nazionali che attesta che l'impresa è abilitata al trasporto internazionale di persone su strada",
+          "answer": true,
+          "similarity": 0.1675
+        },
+        {
+          "officialId": 36452,
+          "officialTopic": 16,
+          "italian": "Per guidare filoveicoli è necessaria la titolarità della patente di guida della categoria D oppure della categoria DE",
+          "answer": true,
+          "similarity": 0.1656
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28816,
+      "legacyText": "I veicoli aventi massa complessiva a pieno carico maggiore di 3,5 tonnellate devono essere muniti di almeno due coppie di cunei.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.8.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35703,
+          "officialTopic": 15,
+          "italian": "Gli scuolabus devono essere muniti di almeno 35 posti",
+          "answer": false,
+          "similarity": 0.2677
+        },
+        {
+          "officialId": 35076,
+          "officialTopic": 14,
+          "italian": "Nei centri abitati la manovra di retromarcia è vietata ai veicoli di massa a pieno carico superiore a 3,5 t",
+          "answer": false,
+          "similarity": 0.2015
+        },
+        {
+          "officialId": 35597,
+          "officialTopic": 15,
+          "italian": "Gli autobus devono essere muniti di barelle",
+          "answer": false,
+          "similarity": 0.1889
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28961,
+      "legacyText": "La categoria internazionale O2 comprende i rimorchi di massa massima oltre 0,75 tonnellate ma non oltre 3,5 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.146.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36378,
+          "officialTopic": 16,
+          "italian": "La validità massima dell'autorizzazione per i servizi internazionali regolari UE-Regno Unito è di cinque anni",
+          "answer": true,
+          "similarity": 0.1285
+        },
+        {
+          "officialId": 36452,
+          "officialTopic": 16,
+          "italian": "Per guidare filoveicoli è necessaria la titolarità della patente di guida della categoria D oppure della categoria DE",
+          "answer": true,
+          "similarity": 0.1178
+        },
+        {
+          "officialId": 36221,
+          "officialTopic": 16,
+          "italian": "I servizi occasionali in regime di cabotaggio in ambito UE non sono soggetti ad autorizzazioni, oltre la licenza comunitaria, purché l'itinerario non comprenda Stati extra-UE",
+          "answer": true,
+          "similarity": 0.1139
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28940,
+      "legacyText": "La categoria internazionale M2 comprende veicoli a motore destinati al trasporto di persone, aventi più di otto posti a sedere oltre al sedile del conducente e massa massima non superiore a 5 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.136.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35577,
+          "officialTopic": 15,
+          "italian": "Alla classe III appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": true,
+          "similarity": 0.2554
+        },
+        {
+          "officialId": 35544,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autobus, intesi come veicoli destinati al trasporto di più di 9 persone",
+          "answer": true,
+          "similarity": 0.2547
+        },
+        {
+          "officialId": 35551,
+          "officialTopic": 15,
+          "italian": "Gli autobus sono veicoli adibiti al trasporto di persone oltre a nove compreso il conducente",
+          "answer": true,
+          "similarity": 0.2312
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28945,
+      "legacyText": "La categoria internazionale M2 comprende veicoli a motore destinati al trasporto di persone, aventi più di otto posti a sedere oltre al sedile del conducente e massa massima non superiore a 10 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "D9.141.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35579,
+          "officialTopic": 15,
+          "italian": "Alla classe B appartengono gli autobus destinati al trasporto di più di 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.2637
+        },
+        {
+          "officialId": 35581,
+          "officialTopic": 15,
+          "italian": "Alla classe II appartengono gli autobus destinati al trasporto di massimo 22 persone oltre il conducente",
+          "answer": false,
+          "similarity": 0.2523
+        },
+        {
+          "officialId": 35549,
+          "officialTopic": 15,
+          "italian": "Tra i veicoli per il trasporto pubblico di persone ci sono gli autocarri, intesi come veicoli destinati al trasporto occasionale di persone",
+          "answer": false,
+          "similarity": 0.2084
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28893,
+      "legacyText": "Anche se gli specchi retrovisori sono ben regolati, esistono parti della strada che il conducente non riesce a vedere.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.110.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34986,
+          "officialTopic": 14,
+          "italian": "Durante la fermata dell'autobus, il conducente deve utilizzare specchi retrovisori interni ed esterni nonché telecamere e monitor (se presenti)",
+          "answer": true,
+          "similarity": 0.2457
+        },
+        {
+          "officialId": 35123,
+          "officialTopic": 14,
+          "italian": "Prima di partire, il conducente dell'autobus deve accertare l'efficienza e la pulizia dei dispositivi di visione diretta (parabrezza, vetri laterali, ecc.) ed indiretta (specchi retrovisori e dispositivi a telecamera e monitor)",
+          "answer": true,
+          "similarity": 0.1937
+        },
+        {
+          "officialId": 35783,
+          "officialTopic": 15,
+          "italian": "Il conducente di un autobus deve tenere conto del comportamento degli altri utenti della strada",
+          "answer": true,
+          "similarity": 0.1306
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28829,
+      "legacyText": "Durante la marcia, il conducente di un autobus in servizio interregionale deve indossare le cinture di sicurezza, se il veicolo ne è dotato.",
+      "legacyAnswer": true,
+      "legacyCard": "D9.72.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 35439,
+          "officialTopic": 14,
+          "italian": "Il conducente dell'autobus, durante il servizio deve indossare la divisa, se prevista",
+          "answer": true,
+          "similarity": 0.384
+        },
+        {
+          "officialId": 35719,
+          "officialTopic": 15,
+          "italian": "Le cinture di sicurezza degli autobus devono essere di tipo omologato",
+          "answer": true,
+          "similarity": 0.2394
+        },
+        {
+          "officialId": 35714,
+          "officialTopic": 15,
+          "italian": "Le cinture di sicurezza rientrano tra i dispositivi di sicurezza passiva",
+          "answer": true,
+          "similarity": 0.2379
+        }
+      ]
+    }
+  ]
+}

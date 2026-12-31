@@ -1,0 +1,2439 @@
+{
+  "status": "UNVERIFIED; lexical candidate matches, not established official IDs or permission to assign artwork",
+  "course": "MERCI",
+  "legacyRecords": 81,
+  "exactNormalizedTextAndKey": 0,
+  "candidateMethod": "TF-IDF character/word similarity, same official answer filter, top 3 only; no automatic assignment",
+  "candidates": [
+    {
+      "legacyWebId": 28744,
+      "legacyText": "In un veicolo da trasporto, la posizione del baricentro dipende dalla natura e dalla disposizione del carico.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.1.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36588,
+          "officialTopic": 11,
+          "italian": "Il posizionamento del carico del veicolo influenza la posizione del baricentro",
+          "answer": true,
+          "similarity": 0.4591
+        },
+        {
+          "officialId": 36585,
+          "officialTopic": 11,
+          "italian": "La posizione del baricentro varia in funzione sia del carico che del suo posizionamento sul veicolo",
+          "answer": true,
+          "similarity": 0.4276
+        },
+        {
+          "officialId": 33121,
+          "officialTopic": 11,
+          "italian": "Ai fini della verifica di stabilità del carico occorre individuare la posizione del baricentro della merce sistemata sul piano di appoggio della carrozzeria",
+          "answer": true,
+          "similarity": 0.2646
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28803,
+      "legacyText": "Per caricare o scaricare legname in tronchi di lunghezza superiore ai 7 metri, occorre la presenza a terra di una Guardia Forestale.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.60.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34515,
+          "officialTopic": 13,
+          "italian": "Il trasporto di una trave su un autocarro viene definito eccezionale per dimensioni quando la lunghezza del veicolo più la parte sporgente della trave supera la lunghezza di 11 metri",
+          "answer": false,
+          "similarity": 0.2029
+        },
+        {
+          "officialId": 33087,
+          "officialTopic": 11,
+          "italian": "È vietato installare, sui veicoli adibiti al trasporto di merci, attrezzature che consentono di caricare, scaricare e trasportare la merce",
+          "answer": false,
+          "similarity": 0.1627
+        },
+        {
+          "officialId": 34512,
+          "officialTopic": 13,
+          "italian": "Il trasporto di una trave su un autocarro viene definito eccezionale per dimensioni quando sporge posteriormente del 10% della lunghezza",
+          "answer": false,
+          "similarity": 0.1249
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28745,
+      "legacyText": "Se il baricentro del veicolo è troppo alto, ovvero troppo spostato verso l'avanti o verso il retro, la sua stabilità di marcia è compromessa.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.2.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33234,
+          "officialTopic": 11,
+          "italian": "Se il baricentro del veicolo risulta posizionato verso l'alto rispetto alla sede stradale può essere compromessa la stabilità di marcia in curva",
+          "answer": true,
+          "similarity": 0.401
+        },
+        {
+          "officialId": 33169,
+          "officialTopic": 11,
+          "italian": "Un errato posizionamento del carico può compromettere la stabilità di marcia del veicolo",
+          "answer": true,
+          "similarity": 0.2405
+        },
+        {
+          "officialId": 36583,
+          "officialTopic": 11,
+          "italian": "Lo spostamento del baricentro influenza la stabilità del veicolo",
+          "answer": true,
+          "similarity": 0.2308
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28767,
+      "legacyText": "In un veicolo per il trasporto di liquidi, i diaframmi interni della cisterna servono principalmente come rinforzo della struttura.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.24.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33198,
+          "officialTopic": 11,
+          "italian": "Durante il trasporto di liquidi con cisterne è ammesso il superamento della massa complessiva del veicolo e delle masse massime ammesse sugli assi",
+          "answer": false,
+          "similarity": 0.1744
+        },
+        {
+          "officialId": 33053,
+          "officialTopic": 11,
+          "italian": "Il pallet consiste in bombole ad alta pressione per il trasporto di liquidi",
+          "answer": false,
+          "similarity": 0.1687
+        },
+        {
+          "officialId": 33066,
+          "officialTopic": 11,
+          "italian": "Il trasporto di collettame può essere effettuato con veicolo munito di cisterna",
+          "answer": false,
+          "similarity": 0.1237
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28778,
+      "legacyText": "La verifica della corretta sistemazione del carico riguarda il momento della partenza, ma non quello della riconsegna se questa avviene su proprietà privata del destinatario.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.35.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33933,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la riconsegna della merce avviene quando il mittente ne riceve comunicazione dal destinatario",
+          "answer": false,
+          "similarity": 0.2341
+        },
+        {
+          "officialId": 33932,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la riconsegna della merce avviene quando il vettore abbandona la merce presso il destinatario senza che questi ne entri in possesso",
+          "answer": false,
+          "similarity": 0.2273
+        },
+        {
+          "officialId": 33998,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), il destinatario della merce non ha più interesse alla riconsegna quando non essendo convenuto un termine, la merce viene consegnata entro 50 giorni dal ricevimento della merce da parte del vettore",
+          "answer": false,
+          "similarity": 0.1907
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28779,
+      "legacyText": "La portata del veicolo indica il valore massimo in massa della merce trasportata, con una franchigia del 10% per merci deperibili ad alto contenuto di acqua.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.36.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34126,
+          "officialTopic": 12,
+          "italian": "Nelle zone franche o depositi franchi occorre pagare una franchigia per le merci depositate",
+          "answer": false,
+          "similarity": 0.228
+        },
+        {
+          "officialId": 34001,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), si ha perdita totale e non avaria quando il valore della merce trasportata non è indicato nella lettera di vettura",
+          "answer": false,
+          "similarity": 0.2216
+        },
+        {
+          "officialId": 33180,
+          "officialTopic": 11,
+          "italian": "La portata del rimorchio corrisponde alla sua massa massima a pieno carico",
+          "answer": false,
+          "similarity": 0.1979
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28957,
+      "legacyText": "La categoria internazionale NP comprende veicoli destinati al trasporto di cose in conto proprio.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.70.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34209,
+          "officialTopic": 12,
+          "italian": "La targa TIR è posta sul retro di alcuni veicoli destinati al trasporto di merci in conto proprio",
+          "answer": false,
+          "similarity": 0.3437
+        },
+        {
+          "officialId": 34264,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli per trasporto di cose per conto di terzi deve trovarsi la licenza per il trasporto di cose in conto proprio",
+          "answer": false,
+          "similarity": 0.326
+        },
+        {
+          "officialId": 33284,
+          "officialTopic": 12,
+          "italian": "La guida di un veicolo adibito al trasporto di cose in conto proprio è consentita a qualsiasi persona purché munita di patente di categoria C",
+          "answer": false,
+          "similarity": 0.2989
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28950,
+      "legacyText": "La categoria internazionale N2 comprende veicoli a motore destinati al trasporto di merci, con massa massima superiore a 3,5 tonnellate ma non superiore a 12 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.63.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33650,
+          "officialTopic": 12,
+          "italian": "La licenza comunitaria non è necessaria nel caso di trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non supera 3,5 tonnellate",
+          "answer": true,
+          "similarity": 0.2553
+        },
+        {
+          "officialId": 33297,
+          "officialTopic": 12,
+          "italian": "La licenza per il trasporto in conto proprio è prevista solo per veicoli aventi una massa complessiva superiore a 6 t",
+          "answer": true,
+          "similarity": 0.1989
+        },
+        {
+          "officialId": 34567,
+          "officialTopic": 13,
+          "italian": "I conducenti di veicoli adibiti al trasporto di merci per conto di terzi, se guidano veicoli di massa a pieno carico superiore a 3,5 t, devono aver conseguito la carta di qualificazione del conducente",
+          "answer": true,
+          "similarity": 0.1759
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28754,
+      "legacyText": "Durante una curva, il liquido contenuto in una cisterna si sposta lateralmente verso il lato esterno della curva stessa, aumentando il pericolo di uscita di strada.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.11.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36531,
+          "officialTopic": 11,
+          "italian": "La forza centrifuga tende a proiettare un corpo verso l'esterno della curva",
+          "answer": true,
+          "similarity": 0.2147
+        },
+        {
+          "officialId": 36553,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando la curva è più stretta",
+          "answer": true,
+          "similarity": 0.208
+        },
+        {
+          "officialId": 33226,
+          "officialTopic": 11,
+          "italian": "Un errata sistemazione del carico può aumentare il pericolo di ribaltamento del veicolo per il cedimento di una banchina laterale",
+          "answer": true,
+          "similarity": 0.1808
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28785,
+      "legacyText": "Nel caso del rimorchio o del semirimorchio, il carico può sporgere dalla parte posteriore di non più di 1 metro.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.40.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33022,
+          "officialTopic": 11,
+          "italian": "L'unità di carico non può essere costituita da un semirimorchio",
+          "answer": false,
+          "similarity": 0.356
+        },
+        {
+          "officialId": 34474,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un rimorchio o semirimorchio quando sono sganciati sulla strada",
+          "answer": false,
+          "similarity": 0.3289
+        },
+        {
+          "officialId": 34473,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un trattore stradale senza semirimorchio",
+          "answer": false,
+          "similarity": 0.2962
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28800,
+      "legacyText": "Se per il carico o scarico si utilizza la gru montata sul veicolo, prima di iniziare le operazioni, occorre assicurarsi di aver calato i piedi telescopici dalla sola parte dove si posa a terra il carico.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.57.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33123,
+          "officialTopic": 11,
+          "italian": "Non occorre assicurarsi che le forze che agiscono sul carico durante la marcia del veicolo possano ribaltarlo sul piano di appoggio in senso longitudinale e trasversale",
+          "answer": false,
+          "similarity": 0.1561
+        },
+        {
+          "officialId": 33160,
+          "officialTopic": 11,
+          "italian": "Il carico sporgente nella parte posteriore del veicolo può strisciare sul terreno",
+          "answer": false,
+          "similarity": 0.1315
+        },
+        {
+          "officialId": 33105,
+          "officialTopic": 11,
+          "italian": "Le sponde caricatrici sono attrezzature costituite da una pedana mobile che agevola le operazioni di carico ma non quelle di scarico",
+          "answer": false,
+          "similarity": 0.128
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28757,
+      "legacyText": "Se i diaframmi interni di una cisterna sono aperti, essi non impediscono il passaggio del liquido da uno scomparto ad un altro ma lo rendono più lento e più contenuto.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.14.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33243,
+          "officialTopic": 11,
+          "italian": "I veicoli cisterna sono soggetti ad instabilità a causa del fenomeno dello sbattimento del liquido trasportato",
+          "answer": true,
+          "similarity": 0.1579
+        },
+        {
+          "officialId": 33245,
+          "officialTopic": 11,
+          "italian": "Nell'attraversamento delle rotatorie, i veicoli cisterna sono soggetti al fenomeno dello sbattimento laterale del liquido trasportato",
+          "answer": true,
+          "similarity": 0.1362
+        },
+        {
+          "officialId": 33247,
+          "officialTopic": 11,
+          "italian": "I veicoli cisterna sono soggetti al fenomeno dello sbattimento laterale del liquido trasportato durante le brusche variazioni di traiettorie",
+          "answer": true,
+          "similarity": 0.1265
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28952,
+      "legacyText": "La categoria internazionale N comprende veicoli a motore destinati al trasporto di cose, aventi almeno quattro ruote.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.65.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34629,
+          "officialTopic": 13,
+          "italian": "I veicoli ibridi split sfruttano per la trazione un motore elettrico e un motore termico e sono muniti di quattro ruote motrici",
+          "answer": true,
+          "similarity": 0.2704
+        },
+        {
+          "officialId": 33931,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la riconsegna della merce è un atto complesso che comprende l'avviso di merce arrivata a destinazione, la richiesta di consegna merce fatta dal destinatario e la consegna materiale della merce",
+          "answer": true,
+          "similarity": 0.1544
+        },
+        {
+          "officialId": 36523,
+          "officialTopic": 11,
+          "italian": "La forza motrice è la forza propulsiva generata dal motore e trasmessa alle ruote",
+          "answer": true,
+          "similarity": 0.1485
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28762,
+      "legacyText": "In seguito ad una brusca accelerata, il liquido contenuto in una cisterna tende a spostarsi all'indietro, sovraccaricando le ruote posteriori del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.18.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33247,
+          "officialTopic": 11,
+          "italian": "I veicoli cisterna sono soggetti al fenomeno dello sbattimento laterale del liquido trasportato durante le brusche variazioni di traiettorie",
+          "answer": true,
+          "similarity": 0.1499
+        },
+        {
+          "officialId": 33223,
+          "officialTopic": 11,
+          "italian": "Il sovraccarico del veicolo incide sulla stabilità di marcia",
+          "answer": true,
+          "similarity": 0.1383
+        },
+        {
+          "officialId": 33230,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo da evitare il sovraccarico su uno dei due assi del veicolo",
+          "answer": true,
+          "similarity": 0.1343
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28787,
+      "legacyText": "Se si trasportano carichi sporgenti, occorre verificare che essi non sporgano lateralmente oltre i 3/10 rispetto alla larghezza del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.42.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33109,
+          "officialTopic": 11,
+          "italian": "Il trasporto di carichi sporgenti sui veicoli è sempre vietato",
+          "answer": false,
+          "similarity": 0.2538
+        },
+        {
+          "officialId": 33166,
+          "officialTopic": 11,
+          "italian": "Quando il carico sporge longitudinalmente per l'intera larghezza della parte posteriore del veicolo, i pannelli di segnalazione devono essere almeno 4",
+          "answer": false,
+          "similarity": 0.2145
+        },
+        {
+          "officialId": 33152,
+          "officialTopic": 11,
+          "italian": "I veicoli che trasportano merci pericolose possono essere caricati oltre i limiti della portata massima del veicolo",
+          "answer": false,
+          "similarity": 0.1828
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28965,
+      "legacyText": "La categoria internazionale O1 comprende i carrelli appendice.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.78.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33924,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la presa in carico comprende solo l'esattezza delle indicazioni della lettera di vettura sul numero dei colli",
+          "answer": false,
+          "similarity": 0.1563
+        },
+        {
+          "officialId": 33923,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la presa in carico comprende solo la verifica dello stato apparente della merce e dell'imballaggio",
+          "answer": false,
+          "similarity": 0.156
+        },
+        {
+          "officialId": 33922,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la presa in carico comprende solo il carico della merce e il passaggio della sua detenzione dal mittente al vettore",
+          "answer": false,
+          "similarity": 0.1441
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28802,
+      "legacyText": "Quando si carica o scarica materiale occorre indossare i guanti protettivi solo d'inverno, per evitare l'intorpidimento delle dita; l'estate è invece più sicuro manovrare senza, perché si ha migliore sensibilità.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.59.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34387,
+          "officialTopic": 13,
+          "italian": "Il trasporto marittimo non richiede investimenti importanti per il miglioramento dei servizi",
+          "answer": false,
+          "similarity": 0.1016
+        },
+        {
+          "officialId": 33122,
+          "officialTopic": 11,
+          "italian": "Per evitare il rotolamento del carico occorre accertarsi che la risultante della forza peso e della forza di inerzia cada all'interno del perimetro della base di appoggio della carrozzeria",
+          "answer": false,
+          "similarity": 0.0986
+        },
+        {
+          "officialId": 34394,
+          "officialTopic": 13,
+          "italian": "La modalità di trasporto su gomma si caratterizza per la possibilità dell'imprenditore di evitare l'emissione delle fatture",
+          "answer": false,
+          "similarity": 0.0985
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28961,
+      "legacyText": "La categoria internazionale O2 comprende i rimorchi di massa massima oltre 0,75 tonnellate ma non oltre 3,5 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.74.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33650,
+          "officialTopic": 12,
+          "italian": "La licenza comunitaria non è necessaria nel caso di trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non supera 3,5 tonnellate",
+          "answer": true,
+          "similarity": 0.2572
+        },
+        {
+          "officialId": 33163,
+          "officialTopic": 11,
+          "italian": "È ammessa la sporgenza del carico nella parte posteriore non oltre i 3/10 della lunghezza del veicolo, entro i limiti di sagoma previsti per la categoria del veicolo",
+          "answer": true,
+          "similarity": 0.1898
+        },
+        {
+          "officialId": 33551,
+          "officialTopic": 12,
+          "italian": "Il trasporto di merci per conto di terzi oltre i confini nazionali è da considerarsi sempre trasporto internazionale",
+          "answer": true,
+          "similarity": 0.1508
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28959,
+      "legacyText": "La categoria internazionale NT comprende veicoli destinati al trasporto di cose in conto terzi.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.72.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33330,
+          "officialTopic": 12,
+          "italian": "Gli autoveicoli destinati al trasporto di cose per conto di terzi devono essere dotati di un pannello posteriore con la scritta \"conto terzi\"",
+          "answer": false,
+          "similarity": 0.3143
+        },
+        {
+          "officialId": 34264,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli per trasporto di cose per conto di terzi deve trovarsi la licenza per il trasporto di cose in conto proprio",
+          "answer": false,
+          "similarity": 0.2975
+        },
+        {
+          "officialId": 34209,
+          "officialTopic": 12,
+          "italian": "La targa TIR è posta sul retro di alcuni veicoli destinati al trasporto di merci in conto proprio",
+          "answer": false,
+          "similarity": 0.2699
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28951,
+      "legacyText": "La categoria internazionale N3 comprende veicoli a motore destinati al trasporto di merci, con massa massima superiore a 12 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.64.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33650,
+          "officialTopic": 12,
+          "italian": "La licenza comunitaria non è necessaria nel caso di trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non supera 3,5 tonnellate",
+          "answer": true,
+          "similarity": 0.2103
+        },
+        {
+          "officialId": 33297,
+          "officialTopic": 12,
+          "italian": "La licenza per il trasporto in conto proprio è prevista solo per veicoli aventi una massa complessiva superiore a 6 t",
+          "answer": true,
+          "similarity": 0.1881
+        },
+        {
+          "officialId": 33931,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la riconsegna della merce è un atto complesso che comprende l'avviso di merce arrivata a destinazione, la richiesta di consegna merce fatta dal destinatario e la consegna materiale della merce",
+          "answer": true,
+          "similarity": 0.1725
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28764,
+      "legacyText": "Imboccando una forte salita, il liquido contenuto in una cisterna tende a spostarsi all'indietro, sovraccaricando le ruote posteriori del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.21.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33223,
+          "officialTopic": 11,
+          "italian": "Il sovraccarico del veicolo incide sulla stabilità di marcia",
+          "answer": true,
+          "similarity": 0.1426
+        },
+        {
+          "officialId": 33230,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo da evitare il sovraccarico su uno dei due assi del veicolo",
+          "answer": true,
+          "similarity": 0.1359
+        },
+        {
+          "officialId": 33214,
+          "officialTopic": 11,
+          "italian": "Del sovraccarico di un veicolo sono responsabili il conducente, il proprietario del veicolo ed il committente",
+          "answer": true,
+          "similarity": 0.1338
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28792,
+      "legacyText": "Quando si scarica un veicolo con cassone ribaltabile pieno di sabbia o materiale simile, è bene farlo con molta gradualità e attenzione, facendosi guidare da persona a terra, per limitare il rischio di ribaltamento del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.49.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33002,
+          "officialTopic": 11,
+          "italian": "Per il trasporto di terra, sabbia e materiali inerti si utilizzano, di norma, veicoli muniti di cassone ribaltabile",
+          "answer": true,
+          "similarity": 0.3139
+        },
+        {
+          "officialId": 36556,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando il baricentro è più alto",
+          "answer": true,
+          "similarity": 0.2912
+        },
+        {
+          "officialId": 36560,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando aumenta la velocità",
+          "answer": true,
+          "similarity": 0.2762
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28964,
+      "legacyText": "La categoria internazionale O comprende rimorchi e semirimorchi.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.77.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34470,
+          "officialTopic": 13,
+          "italian": "La normativa internazionale ADR intende per unità di trasporto un complesso veicolare costituito da trattore e un semirimorchio",
+          "answer": true,
+          "similarity": 0.2734
+        },
+        {
+          "officialId": 34469,
+          "officialTopic": 13,
+          "italian": "La normativa internazionale ADR intende per unità di trasporto un autocarro con o senza rimorchio",
+          "answer": true,
+          "similarity": 0.2389
+        },
+        {
+          "officialId": 33077,
+          "officialTopic": 11,
+          "italian": "Il vantaggio dell'autoarticolato è dato dall'interscambiabilità del semirimorchio",
+          "answer": true,
+          "similarity": 0.193
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28783,
+      "legacyText": "Il carico non può, di norma, sporgere anteriormente rispetto alla sagoma del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.38.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33163,
+          "officialTopic": 11,
+          "italian": "È ammessa la sporgenza del carico nella parte posteriore non oltre i 3/10 della lunghezza del veicolo, entro i limiti di sagoma previsti per la categoria del veicolo",
+          "answer": true,
+          "similarity": 0.2491
+        },
+        {
+          "officialId": 34508,
+          "officialTopic": 13,
+          "italian": "Il trasporto di una trave su un autocarro viene definito eccezionale per dimensioni quando sporge anteriormente",
+          "answer": true,
+          "similarity": 0.2035
+        },
+        {
+          "officialId": 33237,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo che il baricentro del veicolo risulti posizionato verso il basso rispetto alla sede stradale",
+          "answer": true,
+          "similarity": 0.1822
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28798,
+      "legacyText": "Se si circola con veicolo trasportante pallets che riempiono meno della metà del vano di carico, non vi sono problemi durante le frenate e le accelerazioni",
+      "legacyAnswer": false,
+      "legacyCard": "C9.55.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33189,
+          "officialTopic": 11,
+          "italian": "I veicoli cisterna non possono viaggiare a pieno carico per problemi di stabilità di marcia",
+          "answer": false,
+          "similarity": 0.1601
+        },
+        {
+          "officialId": 33067,
+          "officialTopic": 11,
+          "italian": "Durante la fase di carico del veicolo, le merci che devono essere consegnate per prime devono essere caricate prima delle altre",
+          "answer": false,
+          "similarity": 0.1434
+        },
+        {
+          "officialId": 33531,
+          "officialTopic": 12,
+          "italian": "Se il vettore ha problemi a consegnare la merce deve chiedere indicazioni al destinatario e non al mittente",
+          "answer": false,
+          "similarity": 0.1403
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28786,
+      "legacyText": "Se si trasportano carichi sporgenti, occorre verificare che essi non sporgano anteriormente oltre i 3/10 della lunghezza del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.41.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34512,
+          "officialTopic": 13,
+          "italian": "Il trasporto di una trave su un autocarro viene definito eccezionale per dimensioni quando sporge posteriormente del 10% della lunghezza",
+          "answer": false,
+          "similarity": 0.2758
+        },
+        {
+          "officialId": 33109,
+          "officialTopic": 11,
+          "italian": "Il trasporto di carichi sporgenti sui veicoli è sempre vietato",
+          "answer": false,
+          "similarity": 0.2659
+        },
+        {
+          "officialId": 34511,
+          "officialTopic": 13,
+          "italian": "Il trasporto di una trave su un autocarro viene definito eccezionale per dimensioni quando sporge posteriormente del 20% della lunghezza",
+          "answer": false,
+          "similarity": 0.2356
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28967,
+      "legacyText": "La categoria internazionale O3 comprende quei rimorchi di massa superiore a 10 tonnellate che sono dotati di frenatura continua e sospensioni pneumatiche.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.80.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36564,
+          "officialTopic": 11,
+          "italian": "L'energia cinetica aumenta nella fase di frenatura del veicolo",
+          "answer": false,
+          "similarity": 0.1395
+        },
+        {
+          "officialId": 33344,
+          "officialTopic": 12,
+          "italian": "L'iscrizione all'Albo nazionale degli autotrasportatori serve solo alle imprese con autoveicoli di massa complessiva a pieno carico inferiore a 1,5 t, in quanto le imprese con autoveicoli di massa superiore sono esentate",
+          "answer": false,
+          "similarity": 0.1394
+        },
+        {
+          "officialId": 33570,
+          "officialTopic": 12,
+          "italian": "Un'impresa di autotrasporto, per poter effettuare trasporti conto terzi con veicoli di portata superiore a 3,5 tonnellate all'interno della UE occorre che sia iscritta all'Albo degli autotrasportatori, sia già titolare di autorizzazione, ma non è necessario che abbia la licenza comunitaria",
+          "answer": false,
+          "similarity": 0.1307
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28795,
+      "legacyText": "Quando si scollegano i tubi dell'aria compressa dei giunti del rimorchio o semirimorchio occorre prima aver indossato idonei indumenti protettivi.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.52.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33199,
+          "officialTopic": 11,
+          "italian": "Per i complessi di veicoli costituiti da una motrice e un rimorchio è necessario verificare che la massa complessiva del rimorchio sia compatibile con la massa rimorchiabile della motrice",
+          "answer": true,
+          "similarity": 0.1786
+        },
+        {
+          "officialId": 33077,
+          "officialTopic": 11,
+          "italian": "Il vantaggio dell'autoarticolato è dato dall'interscambiabilità del semirimorchio",
+          "answer": true,
+          "similarity": 0.166
+        },
+        {
+          "officialId": 34470,
+          "officialTopic": 13,
+          "italian": "La normativa internazionale ADR intende per unità di trasporto un complesso veicolare costituito da trattore e un semirimorchio",
+          "answer": true,
+          "similarity": 0.1605
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28753,
+      "legacyText": "Il vento laterale influisce sulla stabilità del veicolo unicamente se sta percorrendo una curva.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.10.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33246,
+          "officialTopic": 11,
+          "italian": "Percorrendo una curva, i veicoli cisterna sono soggetti al fenomeno della dispersione del carico a causa dello sbattimento laterale del liquido trasportato",
+          "answer": false,
+          "similarity": 0.2814
+        },
+        {
+          "officialId": 34425,
+          "officialTopic": 13,
+          "italian": "La crescita del trasporto merci su strada non influisce sulla sicurezza",
+          "answer": false,
+          "similarity": 0.2516
+        },
+        {
+          "officialId": 33886,
+          "officialTopic": 12,
+          "italian": "La lettera di vettura internazionale CMR quando manca o viene smarrita influisce sulla validità del contratto di trasporto",
+          "answer": false,
+          "similarity": 0.2087
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28748,
+      "legacyText": "Il ribaltamento di un veicolo pesante può essere causato dal cedimento della banchina laterale.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.5.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33226,
+          "officialTopic": 11,
+          "italian": "Un errata sistemazione del carico può aumentare il pericolo di ribaltamento del veicolo per il cedimento di una banchina laterale",
+          "answer": true,
+          "similarity": 0.5005
+        },
+        {
+          "officialId": 36556,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando il baricentro è più alto",
+          "answer": true,
+          "similarity": 0.1813
+        },
+        {
+          "officialId": 36560,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando aumenta la velocità",
+          "answer": true,
+          "similarity": 0.1678
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28969,
+      "legacyText": "La categoria internazionale O comprende tutti i veicoli di importazione extra UE.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.82.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34282,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli per trasporto merci in conto proprio in ambito extra UE deve trovarsi l'autorizzazione internazionale emessa dallo Stato extra UE o autorizzazione CEMT",
+          "answer": false,
+          "similarity": 0.2384
+        },
+        {
+          "officialId": 33868,
+          "officialTopic": 12,
+          "italian": "Tutti i trasporti effettuati nell'UE sono esenti dall'applicazione della CMR (Convenzione sul contratto di autotrasporto internazionale di merci)",
+          "answer": false,
+          "similarity": 0.1831
+        },
+        {
+          "officialId": 34226,
+          "officialTopic": 12,
+          "italian": "L'importazione temporanea relativa a merci UE è un regime doganale",
+          "answer": false,
+          "similarity": 0.1816
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28953,
+      "legacyText": "La categoria internazionale N comprende veicoli a motore destinati al trasporto di cose.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.66.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33931,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la riconsegna della merce è un atto complesso che comprende l'avviso di merce arrivata a destinazione, la richiesta di consegna merce fatta dal destinatario e la consegna materiale della merce",
+          "answer": true,
+          "similarity": 0.2012
+        },
+        {
+          "officialId": 34028,
+          "officialTopic": 12,
+          "italian": "La CMR (Convenzione sul contratto di autotrasporto internazionale di merci) si applica al trasporto combinato",
+          "answer": true,
+          "similarity": 0.1757
+        },
+        {
+          "officialId": 33346,
+          "officialTopic": 12,
+          "italian": "Per effettuare trasporto di cose per conto di terzi l'imprenditore deve iscriversi all'Albo nazionale degli autotrasportatori di cose per conto di terzi",
+          "answer": true,
+          "similarity": 0.1726
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28970,
+      "legacyText": "La categoria internazionale O5 comprende i rimorchi e i semirimorchi con agganciamento automatico.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.83.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34472,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un autocarro al quale sono agganciati due rimorchi",
+          "answer": false,
+          "similarity": 0.2746
+        },
+        {
+          "officialId": 34474,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un rimorchio o semirimorchio quando sono sganciati sulla strada",
+          "answer": false,
+          "similarity": 0.2585
+        },
+        {
+          "officialId": 34473,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un trattore stradale senza semirimorchio",
+          "answer": false,
+          "similarity": 0.2207
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28949,
+      "legacyText": "La categoria internazionale N1 comprende i veicoli a motore destinati al trasporto di merci, con massa massima non superiore a 3,5 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.62.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33650,
+          "officialTopic": 12,
+          "italian": "La licenza comunitaria non è necessaria nel caso di trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non supera 3,5 tonnellate",
+          "answer": true,
+          "similarity": 0.2333
+        },
+        {
+          "officialId": 33297,
+          "officialTopic": 12,
+          "italian": "La licenza per il trasporto in conto proprio è prevista solo per veicoli aventi una massa complessiva superiore a 6 t",
+          "answer": true,
+          "similarity": 0.1897
+        },
+        {
+          "officialId": 34567,
+          "officialTopic": 13,
+          "italian": "I conducenti di veicoli adibiti al trasporto di merci per conto di terzi, se guidano veicoli di massa a pieno carico superiore a 3,5 t, devono aver conseguito la carta di qualificazione del conducente",
+          "answer": true,
+          "similarity": 0.1786
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28966,
+      "legacyText": "La categoria internazionale O2 comprende i rimorchi di massa massima superiore a 2 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.79.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33180,
+          "officialTopic": 11,
+          "italian": "La portata del rimorchio corrisponde alla sua massa massima a pieno carico",
+          "answer": false,
+          "similarity": 0.2677
+        },
+        {
+          "officialId": 33092,
+          "officialTopic": 11,
+          "italian": "Gli autoveicoli muniti di carrozzeria del tipo a furgone di massa massima complessiva superiore a 3,5 t sono classificati per trasporto specifico",
+          "answer": false,
+          "similarity": 0.2226
+        },
+        {
+          "officialId": 33093,
+          "officialTopic": 11,
+          "italian": "Gli autocarri di massa massima complessiva inferiore a 3,5 t sono classificati per trasporto specifico",
+          "answer": false,
+          "similarity": 0.2031
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28784,
+      "legacyText": "Il carico non può, di norma, sporgere lateralmente oltre 30 centimetri rispetto alle luci di posizione del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.39.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36588,
+          "officialTopic": 11,
+          "italian": "Il posizionamento del carico del veicolo influenza la posizione del baricentro",
+          "answer": true,
+          "similarity": 0.1998
+        },
+        {
+          "officialId": 36585,
+          "officialTopic": 11,
+          "italian": "La posizione del baricentro varia in funzione sia del carico che del suo posizionamento sul veicolo",
+          "answer": true,
+          "similarity": 0.1781
+        },
+        {
+          "officialId": 33161,
+          "officialTopic": 11,
+          "italian": "Nel caso di carico sporgente nella parte posteriore, la sporgenza, anche di un solo centimetro, deve essere segnalata in modo idoneo",
+          "answer": true,
+          "similarity": 0.1766
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28790,
+      "legacyText": "Se per il carico o scarico si utilizza la gru montata sul veicolo, prima di iniziare le operazioni, occorre assicurarsi di aver bloccato il veicolo con i piedi telescopici.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.47.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36507,
+          "officialTopic": 11,
+          "italian": "La forza peso di un veicolo cambia se il veicolo è carico o scarico",
+          "answer": true,
+          "similarity": 0.1939
+        },
+        {
+          "officialId": 33196,
+          "officialTopic": 11,
+          "italian": "Prima di partire occorre assicurarsi che i portelli dei passi d'uomo collocati nella parte superiore della cisterna siano correttamente chiusi per evitare la fuoriuscita della merce trasportata",
+          "answer": true,
+          "similarity": 0.1752
+        },
+        {
+          "officialId": 33013,
+          "officialTopic": 11,
+          "italian": "I veicoli muniti di attrezzature di scarramento sono utili per evitare lunghe soste al veicolo mentre il cassone è a terra per operazioni di carico e scarico della merce",
+          "answer": true,
+          "similarity": 0.1659
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28799,
+      "legacyText": "Quando si scarica un veicolo con cassone ribaltabile pieno di sabbia o materiale simile, è bene farlo con rapidità e senza mai arrestarsi fino al fine corsa del pistone sollevatore, per evitare che il materiale si blocchi e si debba così scaricarlo a mano.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.56.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33541,
+          "officialTopic": 12,
+          "italian": "Nel caso di danni alle persone, al materiale o ad altre merci o si debbano sostenere spese causate dall'imperfezione dell'imballaggio o da un difettoso od inadeguato fissaggio delle merci sul veicolo, la responsabilità è sempre del vettore fino al ritorno in sede, anche con il veicolo vuoto",
+          "answer": false,
+          "similarity": 0.1404
+        },
+        {
+          "officialId": 33008,
+          "officialTopic": 11,
+          "italian": "Per il trasporto di terra, sabbia e materiali inerti sfusi si utilizzano, di norma, veicoli muniti di piano di carico continuo senza sponde laterali",
+          "answer": false,
+          "similarity": 0.1377
+        },
+        {
+          "officialId": 33010,
+          "officialTopic": 11,
+          "italian": "Per il trasporto di terra, sabbia e materiali inerti si debbono utilizzare esclusivamente veicoli muniti di attrezzatura per lo scarramento delle carrozzerie",
+          "answer": false,
+          "similarity": 0.1325
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28958,
+      "legacyText": "La categoria internazionale N comprende rimorchi e semirimorchi.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.71.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34474,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un rimorchio o semirimorchio quando sono sganciati sulla strada",
+          "answer": false,
+          "similarity": 0.2897
+        },
+        {
+          "officialId": 34473,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un trattore stradale senza semirimorchio",
+          "answer": false,
+          "similarity": 0.2863
+        },
+        {
+          "officialId": 33022,
+          "officialTopic": 11,
+          "italian": "L'unità di carico non può essere costituita da un semirimorchio",
+          "answer": false,
+          "similarity": 0.2549
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28756,
+      "legacyText": "I diaframmi interni della cisterna riducono gli spostamenti del liquido nelle situazioni di marcia più critiche (curva, accelerazione, frenata).",
+      "legacyAnswer": true,
+      "legacyCard": "C9.13.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33197,
+          "officialTopic": 11,
+          "italian": "Nelle cisterne, appositi tramezzi o frangiflutto trasversali e longitudinali, conformi alle norme ADR riducono le sollecitazioni del liquido in movimento in presenza di serbatoio non completamente riempito",
+          "answer": true,
+          "similarity": 0.1632
+        },
+        {
+          "officialId": 33241,
+          "officialTopic": 11,
+          "italian": "Per evitare lo spostamento del carico durante la marcia del veicolo è opportuno agire su sterzo, freni ed acceleratore con gradualità",
+          "answer": true,
+          "similarity": 0.1603
+        },
+        {
+          "officialId": 33243,
+          "officialTopic": 11,
+          "italian": "I veicoli cisterna sono soggetti ad instabilità a causa del fenomeno dello sbattimento del liquido trasportato",
+          "answer": true,
+          "similarity": 0.1333
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28963,
+      "legacyText": "La categoria internazionale O4 comprende i rimorchi di massa massima superiore a 10 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.76.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33650,
+          "officialTopic": 12,
+          "italian": "La licenza comunitaria non è necessaria nel caso di trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non supera 3,5 tonnellate",
+          "answer": true,
+          "similarity": 0.2448
+        },
+        {
+          "officialId": 33199,
+          "officialTopic": 11,
+          "italian": "Per i complessi di veicoli costituiti da una motrice e un rimorchio è necessario verificare che la massa complessiva del rimorchio sia compatibile con la massa rimorchiabile della motrice",
+          "answer": true,
+          "similarity": 0.1742
+        },
+        {
+          "officialId": 34469,
+          "officialTopic": 13,
+          "italian": "La normativa internazionale ADR intende per unità di trasporto un autocarro con o senza rimorchio",
+          "answer": true,
+          "similarity": 0.1651
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28773,
+      "legacyText": "Imboccando una forte salita, il liquido contenuto in una cisterna tende a spostarsi in avanti, spingendo il veicolo nella direzione di marcia.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.30.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36541,
+          "officialTopic": 11,
+          "italian": "La forza centripeta interviene durante la marcia in salita del veicolo",
+          "answer": false,
+          "similarity": 0.1727
+        },
+        {
+          "officialId": 36549,
+          "officialTopic": 11,
+          "italian": "La forza centrifuga è massima quando il veicolo percorre una salita",
+          "answer": false,
+          "similarity": 0.1684
+        },
+        {
+          "officialId": 33158,
+          "officialTopic": 11,
+          "italian": "Nel caso di trasporto di veicoli tramite veicoli specificamente attrezzati con guide carrabili (cd. bisarche) si deve aver cura di caricare il primo veicolo con la parte posteriore rivolta nella direzione di marcia",
+          "answer": false,
+          "similarity": 0.1656
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28765,
+      "legacyText": "Durante una curva, il liquido di una cisterna si sposta verso l'interno della curva stessa a causa della forma della cisterna.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.22.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33246,
+          "officialTopic": 11,
+          "italian": "Percorrendo una curva, i veicoli cisterna sono soggetti al fenomeno della dispersione del carico a causa dello sbattimento laterale del liquido trasportato",
+          "answer": false,
+          "similarity": 0.3095
+        },
+        {
+          "officialId": 36537,
+          "officialTopic": 11,
+          "italian": "La forza centrifuga tende a portare il veicolo verso l'interno della curva",
+          "answer": false,
+          "similarity": 0.3044
+        },
+        {
+          "officialId": 33198,
+          "officialTopic": 11,
+          "italian": "Durante il trasporto di liquidi con cisterne è ammesso il superamento della massa complessiva del veicolo e delle masse massime ammesse sugli assi",
+          "answer": false,
+          "similarity": 0.1708
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28777,
+      "legacyText": "La verifica della corretta sistemazione del carico spetta unicamente all'azienda di autotrasporto titolare della carta di circolazione del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.34.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33314,
+          "officialTopic": 12,
+          "italian": "La licenza per il trasporto in conto proprio non deve accompagnare la carta di circolazione",
+          "answer": false,
+          "similarity": 0.2097
+        },
+        {
+          "officialId": 33172,
+          "officialTopic": 11,
+          "italian": "La verifica della posizione del baricentro di un veicolo carico è irrilevante ai fini della stabilità di marcia del veicolo in curva",
+          "answer": false,
+          "similarity": 0.2079
+        },
+        {
+          "officialId": 33923,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la presa in carico comprende solo la verifica dello stato apparente della merce e dell'imballaggio",
+          "answer": false,
+          "similarity": 0.1939
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28747,
+      "legacyText": "Quanto più basso è il baricentro del veicolo, tanto più stabile è il veicolo stesso.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.4.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36556,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando il baricentro è più alto",
+          "answer": true,
+          "similarity": 0.2811
+        },
+        {
+          "officialId": 33237,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo che il baricentro del veicolo risulti posizionato verso il basso rispetto alla sede stradale",
+          "answer": true,
+          "similarity": 0.2683
+        },
+        {
+          "officialId": 36583,
+          "officialTopic": 11,
+          "italian": "Lo spostamento del baricentro influenza la stabilità del veicolo",
+          "answer": true,
+          "similarity": 0.2634
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28763,
+      "legacyText": "Imboccando una forte discesa, il liquido contenuto in una cisterna tende a spostarsi in avanti, spingendo il veicolo nella direzione di marcia.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.19.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33243,
+          "officialTopic": 11,
+          "italian": "I veicoli cisterna sono soggetti ad instabilità a causa del fenomeno dello sbattimento del liquido trasportato",
+          "answer": true,
+          "similarity": 0.1197
+        },
+        {
+          "officialId": 33193,
+          "officialTopic": 11,
+          "italian": "La capacità di carico di una autocisterna per merci non pericolose dipende dal peso specifico del liquido e dalla percentuale di vuoto ammesso",
+          "answer": true,
+          "similarity": 0.1183
+        },
+        {
+          "officialId": 33223,
+          "officialTopic": 11,
+          "italian": "Il sovraccarico del veicolo incide sulla stabilità di marcia",
+          "answer": true,
+          "similarity": 0.1146
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28759,
+      "legacyText": "La forma di una cisterna influisce sulla stabilità del veicolo in curva.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.15.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33882,
+          "officialTopic": 12,
+          "italian": "La lettera di vettura internazionale CMR anche se non viene compilata non influisce sulla validità del contratto",
+          "answer": true,
+          "similarity": 0.2769
+        },
+        {
+          "officialId": 36583,
+          "officialTopic": 11,
+          "italian": "Lo spostamento del baricentro influenza la stabilità del veicolo",
+          "answer": true,
+          "similarity": 0.2735
+        },
+        {
+          "officialId": 33223,
+          "officialTopic": 11,
+          "italian": "Il sovraccarico del veicolo incide sulla stabilità di marcia",
+          "answer": true,
+          "similarity": 0.2712
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28758,
+      "legacyText": "Una cisterna monoscomparto è particolarmente instabile quando il suo riempimento è circa il 50/60% del volume totale",
+      "legacyAnswer": true,
+      "legacyCard": "C9.20.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33079,
+          "officialTopic": 11,
+          "italian": "L'uso di autoarticolati è particolarmente indicato nel caso di trasporto intermodale",
+          "answer": true,
+          "similarity": 0.1719
+        },
+        {
+          "officialId": 33082,
+          "officialTopic": 11,
+          "italian": "L'uso dell'autotreno è particolarmente indicato nel caso di frazionamento del carico",
+          "answer": true,
+          "similarity": 0.167
+        },
+        {
+          "officialId": 33171,
+          "officialTopic": 11,
+          "italian": "Quando si trasportano merci su un veicolo è indispensabile verificare accuratamente che il carico sia compatibile con portata e volume utili del veicolo",
+          "answer": true,
+          "similarity": 0.1462
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28971,
+      "legacyText": "Nella classificazione internazionale dei veicoli, il simbolo 'G', associato a quello della categoria internazionale di appartenenza M o N, identifica i veicoli fuoristrada.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.84.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33854,
+          "officialTopic": 12,
+          "italian": "Il contratto di trasporto internazionale di merci su strada può essere regolato dalla CMR (Convenzione sul contratto di autotrasporto internazionale di merci)",
+          "answer": true,
+          "similarity": 0.1512
+        },
+        {
+          "officialId": 34311,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli di enti e imprese che trasportano rifiuti deve trovarsi il formulario di identificazione rifiuti (FIR)",
+          "answer": true,
+          "similarity": 0.1428
+        },
+        {
+          "officialId": 33095,
+          "officialTopic": 11,
+          "italian": "Gli autoveicoli per soccorso stradale sono classificati per uso speciale",
+          "answer": true,
+          "similarity": 0.1417
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28768,
+      "legacyText": "Le aperture dei diaframmi interni in una cisterna hanno lo scopo esclusivo di permettere il passaggio di una persona per la pulizia della cisterna stessa.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.25.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33922,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la presa in carico comprende solo il carico della merce e il passaggio della sua detenzione dal mittente al vettore",
+          "answer": false,
+          "similarity": 0.1331
+        },
+        {
+          "officialId": 33190,
+          "officialTopic": 11,
+          "italian": "La capacità di carico di una cisterna per merci non pericolose dipende dalle prescrizioni delle norme dell'accordo TIR",
+          "answer": false,
+          "similarity": 0.1279
+        },
+        {
+          "officialId": 34443,
+          "officialTopic": 13,
+          "italian": "Il sistema logistico permette il trasferimento esclusivamente di determinate merci",
+          "answer": false,
+          "similarity": 0.1213
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28791,
+      "legacyText": "Quando si scarica il veicolo caricato con pallets pesanti su doppia fila, è bene scaricarne alternativamente uno per lato, per non sbilanciare il veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.48.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36507,
+          "officialTopic": 11,
+          "italian": "La forza peso di un veicolo cambia se il veicolo è carico o scarico",
+          "answer": true,
+          "similarity": 0.1649
+        },
+        {
+          "officialId": 33101,
+          "officialTopic": 11,
+          "italian": "Le gru caricatrici installate sui veicoli consentono di caricare e scaricare colli pesanti e di notevoli dimensioni",
+          "answer": true,
+          "similarity": 0.1494
+        },
+        {
+          "officialId": 36584,
+          "officialTopic": 11,
+          "italian": "L'altezza baricentrica del veicolo scarico è costante",
+          "answer": true,
+          "similarity": 0.138
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28955,
+      "legacyText": "La categoria internazionale N2 comprende veicoli destinati al trasporto di cose, aventi massa massima superiore a 10 tonnellate, ma non superiore a 20 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.68.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33266,
+          "officialTopic": 12,
+          "italian": "Gli autoveicoli adibiti al trasporto di cose aventi portata complessiva superiore a 6 t, sono esenti dalla disciplina dell'autotrasporto di cose in conto proprio",
+          "answer": false,
+          "similarity": 0.2412
+        },
+        {
+          "officialId": 33296,
+          "officialTopic": 12,
+          "italian": "Per effettuare il trasporto di cose in conto proprio il veicolo deve avere una massa superiore alle 3,5 t",
+          "answer": false,
+          "similarity": 0.2377
+        },
+        {
+          "officialId": 33570,
+          "officialTopic": 12,
+          "italian": "Un'impresa di autotrasporto, per poter effettuare trasporti conto terzi con veicoli di portata superiore a 3,5 tonnellate all'interno della UE occorre che sia iscritta all'Albo degli autotrasportatori, sia già titolare di autorizzazione, ma non è necessario che abbia la licenza comunitaria",
+          "answer": false,
+          "similarity": 0.2376
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28766,
+      "legacyText": "In seguito ad una frenata dell'autocisterna, il liquido contenuto, a causa della sua inerzia, si sposta verso la parete posteriore.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.23.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36578,
+          "officialTopic": 11,
+          "italian": "La forza di inerzia agevola la frenatura del veicolo",
+          "answer": false,
+          "similarity": 0.1695
+        },
+        {
+          "officialId": 33246,
+          "officialTopic": 11,
+          "italian": "Percorrendo una curva, i veicoli cisterna sono soggetti al fenomeno della dispersione del carico a causa dello sbattimento laterale del liquido trasportato",
+          "answer": false,
+          "similarity": 0.1654
+        },
+        {
+          "officialId": 36581,
+          "officialTopic": 11,
+          "italian": "La forza di inerzia permette una migliore tenuta di strada del veicolo in curva",
+          "answer": false,
+          "similarity": 0.141
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28797,
+      "legacyText": "Quando si circola con un veicolo dotato di gru, occorre assicurarsi di averla ben fissata prima di mettersi in moto.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.54.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33196,
+          "officialTopic": 11,
+          "italian": "Prima di partire occorre assicurarsi che i portelli dei passi d'uomo collocati nella parte superiore della cisterna siano correttamente chiusi per evitare la fuoriuscita della merce trasportata",
+          "answer": true,
+          "similarity": 0.1934
+        },
+        {
+          "officialId": 36521,
+          "officialTopic": 11,
+          "italian": "Un veicolo in movimento è dotato di energia cinetica proporzionale alla sua massa",
+          "answer": true,
+          "similarity": 0.1328
+        },
+        {
+          "officialId": 33718,
+          "officialTopic": 12,
+          "italian": "Durante un trasporto internazionale l'autorizzazione CEMT è obbligatorio averla a bordo se il veicolo effettua un percorso a vuoto",
+          "answer": true,
+          "similarity": 0.1302
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28796,
+      "legacyText": "Quando si trasportano liquidi in cisterna, prima di partire, occorre assicurarsi della corretta chiusura dei portelli dei passi d'uomo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.53.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33196,
+          "officialTopic": 11,
+          "italian": "Prima di partire occorre assicurarsi che i portelli dei passi d'uomo collocati nella parte superiore della cisterna siano correttamente chiusi per evitare la fuoriuscita della merce trasportata",
+          "answer": true,
+          "similarity": 0.5557
+        },
+        {
+          "officialId": 33228,
+          "officialTopic": 11,
+          "italian": "Ai fini della sicurezza occorre ripartire correttamente il carico per evitare il sovraccarico sugli assi del veicolo",
+          "answer": true,
+          "similarity": 0.194
+        },
+        {
+          "officialId": 33171,
+          "officialTopic": 11,
+          "italian": "Quando si trasportano merci su un veicolo è indispensabile verificare accuratamente che il carico sia compatibile con portata e volume utili del veicolo",
+          "answer": true,
+          "similarity": 0.1103
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28780,
+      "legacyText": "Se si trasportano carichi sporgenti, occorre verificare che essi non sporgano posteriormente oltre i 3/10 della lunghezza del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.37.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33163,
+          "officialTopic": 11,
+          "italian": "È ammessa la sporgenza del carico nella parte posteriore non oltre i 3/10 della lunghezza del veicolo, entro i limiti di sagoma previsti per la categoria del veicolo",
+          "answer": true,
+          "similarity": 0.3663
+        },
+        {
+          "officialId": 34509,
+          "officialTopic": 13,
+          "italian": "Il trasporto di una trave su un autocarro viene definito eccezionale per dimensioni quando la lunghezza del veicolo più la parte sporgente della trave supera la lunghezza di 12 metri",
+          "answer": true,
+          "similarity": 0.2355
+        },
+        {
+          "officialId": 33171,
+          "officialTopic": 11,
+          "italian": "Quando si trasportano merci su un veicolo è indispensabile verificare accuratamente che il carico sia compatibile con portata e volume utili del veicolo",
+          "answer": true,
+          "similarity": 0.1934
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28775,
+      "legacyText": "La verifica della corretta sistemazione del carico riguarda tutta la durata del trasporto.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.32.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33461,
+          "officialTopic": 12,
+          "italian": "Il caricatore è corresponsabile, unitamente al mittente, della cattiva sistemazione del carico sul veicolo",
+          "answer": true,
+          "similarity": 0.2444
+        },
+        {
+          "officialId": 33121,
+          "officialTopic": 11,
+          "italian": "Ai fini della verifica di stabilità del carico occorre individuare la posizione del baricentro della merce sistemata sul piano di appoggio della carrozzeria",
+          "answer": true,
+          "similarity": 0.2134
+        },
+        {
+          "officialId": 33200,
+          "officialTopic": 11,
+          "italian": "Un'errata sistemazione del carico su un autocarro può compromettere la stabilità di marcia del veicolo",
+          "answer": true,
+          "similarity": 0.2123
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28954,
+      "legacyText": "La categoria internazionale N1 comprende veicoli destinati al trasporto di cose, aventi massa massima non superiore a 5 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.67.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33266,
+          "officialTopic": 12,
+          "italian": "Gli autoveicoli adibiti al trasporto di cose aventi portata complessiva superiore a 6 t, sono esenti dalla disciplina dell'autotrasporto di cose in conto proprio",
+          "answer": false,
+          "similarity": 0.2537
+        },
+        {
+          "officialId": 33296,
+          "officialTopic": 12,
+          "italian": "Per effettuare il trasporto di cose in conto proprio il veicolo deve avere una massa superiore alle 3,5 t",
+          "answer": false,
+          "similarity": 0.237
+        },
+        {
+          "officialId": 33092,
+          "officialTopic": 11,
+          "italian": "Gli autoveicoli muniti di carrozzeria del tipo a furgone di massa massima complessiva superiore a 3,5 t sono classificati per trasporto specifico",
+          "answer": false,
+          "similarity": 0.224
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28746,
+      "legacyText": "Quanto più basso è il baricentro del carico, tanto più stabile è il veicolo stesso durante la marcia.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.3.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33237,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo che il baricentro del veicolo risulti posizionato verso il basso rispetto alla sede stradale",
+          "answer": true,
+          "similarity": 0.2472
+        },
+        {
+          "officialId": 33240,
+          "officialTopic": 11,
+          "italian": "Per evitare lo spostamento del carico durante la marcia del veicolo si devono ancorare correttamente le merci al piano di carico",
+          "answer": true,
+          "similarity": 0.2465
+        },
+        {
+          "officialId": 36556,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando il baricentro è più alto",
+          "answer": true,
+          "similarity": 0.2365
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28968,
+      "legacyText": "La categoria internazionale O4 comprende i rimorchi e i semirimorchi che possono essere utilizzati nella marcia fuoristrada.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.81.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34474,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un rimorchio o semirimorchio quando sono sganciati sulla strada",
+          "answer": false,
+          "similarity": 0.2505
+        },
+        {
+          "officialId": 34473,
+          "officialTopic": 13,
+          "italian": "Per unità di trasporto s'intende un trattore stradale senza semirimorchio",
+          "answer": false,
+          "similarity": 0.2362
+        },
+        {
+          "officialId": 33022,
+          "officialTopic": 11,
+          "italian": "L'unità di carico non può essere costituita da un semirimorchio",
+          "answer": false,
+          "similarity": 0.224
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28761,
+      "legacyText": "Il trasporto di materie in polvere con una cisterna è meno problematico rispetto al trasporto di sostanze liquide.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.17.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34310,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli adibiti al trasporto di sostanze pericolose con modalità diverse dalla cisterna deve trovarsi il documento di trasporto per le merci pericolose",
+          "answer": true,
+          "similarity": 0.2193
+        },
+        {
+          "officialId": 34305,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli adibiti al trasporto di sostanze pericolose in cisterna devono trovarsi le istruzioni scritte per trasporto di merci pericolose",
+          "answer": true,
+          "similarity": 0.2167
+        },
+        {
+          "officialId": 34309,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli adibiti al trasporto di sostanze pericolose con modalità diverse dalla cisterna deve trovarsi il certificato di carico del container (se ricorre)",
+          "answer": true,
+          "similarity": 0.2006
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28771,
+      "legacyText": "Un'autocisterna è più soggetta al ribaltamento quando viaggia a vuoto.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.28.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36534,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando aumenta la forza peso",
+          "answer": false,
+          "similarity": 0.2039
+        },
+        {
+          "officialId": 33789,
+          "officialTopic": 12,
+          "italian": "L'accordo UE-Regno Unito non consente viaggi a vuoto",
+          "answer": false,
+          "similarity": 0.194
+        },
+        {
+          "officialId": 36544,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta se aumenta la carreggiata del veicolo",
+          "answer": false,
+          "similarity": 0.1557
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28760,
+      "legacyText": "Una cisterna monoscomparto è più soggetta al pericolo di ribaltamento quando il suo riempimento è parziale (50/60%).",
+      "legacyAnswer": true,
+      "legacyCard": "C9.16.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36556,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando il baricentro è più alto",
+          "answer": true,
+          "similarity": 0.2293
+        },
+        {
+          "officialId": 36553,
+          "officialTopic": 11,
+          "italian": "Il rischio di ribaltamento del veicolo in curva aumenta quando la curva è più stretta",
+          "answer": true,
+          "similarity": 0.2153
+        },
+        {
+          "officialId": 33226,
+          "officialTopic": 11,
+          "italian": "Un errata sistemazione del carico può aumentare il pericolo di ribaltamento del veicolo per il cedimento di una banchina laterale",
+          "answer": true,
+          "similarity": 0.2139
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28774,
+      "legacyText": "La verifica della corretta sistemazione del carico spetta al conducente.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.31.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33460,
+          "officialTopic": 12,
+          "italian": "Il caricatore è responsabile delle violazioni al codice della strada commesse dal conducente quali la cattiva sistemazione del carico sul veicolo",
+          "answer": true,
+          "similarity": 0.2972
+        },
+        {
+          "officialId": 33461,
+          "officialTopic": 12,
+          "italian": "Il caricatore è corresponsabile, unitamente al mittente, della cattiva sistemazione del carico sul veicolo",
+          "answer": true,
+          "similarity": 0.288
+        },
+        {
+          "officialId": 33121,
+          "officialTopic": 11,
+          "italian": "Ai fini della verifica di stabilità del carico occorre individuare la posizione del baricentro della merce sistemata sul piano di appoggio della carrozzeria",
+          "answer": true,
+          "similarity": 0.2267
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28752,
+      "legacyText": "Quanto più è alto il baricentro del veicolo, tanto più stabile è il veicolo stesso.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.9.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33238,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo che il baricentro del veicolo risulti posizionato il più in alto possibile rispetto alla sede stradale",
+          "answer": false,
+          "similarity": 0.2951
+        },
+        {
+          "officialId": 33235,
+          "officialTopic": 11,
+          "italian": "Se il baricentro del veicolo risulta posizionato verso l'alto rispetto alla sede stradale aumenta la stabilità di marcia in curva",
+          "answer": false,
+          "similarity": 0.273
+        },
+        {
+          "officialId": 36589,
+          "officialTopic": 11,
+          "italian": "La differente posizione del carico non modifica il baricentro del veicolo",
+          "answer": false,
+          "similarity": 0.2481
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28972,
+      "legacyText": "Nella classificazione internazionale dei veicoli, il simbolo 'G', associato a quello della categoria internazionale di appartenenza M o N, identifica i veicoli ad uso militare.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.85.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33923,
+          "officialTopic": 12,
+          "italian": "Nella CMR (Convenzione sul contratto di autotrasporto internazionale di merci), la presa in carico comprende solo la verifica dello stato apparente della merce e dell'imballaggio",
+          "answer": false,
+          "similarity": 0.1614
+        },
+        {
+          "officialId": 33099,
+          "officialTopic": 11,
+          "italian": "I veicoli muniti di attrezzature per il trasporto di container sono classificati per uso speciale",
+          "answer": false,
+          "similarity": 0.1569
+        },
+        {
+          "officialId": 33098,
+          "officialTopic": 11,
+          "italian": "Gli autoveicoli muniti di betoniere sono classificati per uso speciale",
+          "answer": false,
+          "similarity": 0.1484
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28749,
+      "legacyText": "Il ribaltamento di un veicolo pesante può avvenire più facilmente in rettilineo e su strada piana.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.6.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 36555,
+          "officialTopic": 11,
+          "italian": "La forza centrifuga è maggiore in rettilineo che non in curva",
+          "answer": false,
+          "similarity": 0.229
+        },
+        {
+          "officialId": 36587,
+          "officialTopic": 11,
+          "italian": "Il baricentro varia a seconda che il veicolo percorra un rettilineo o una curva",
+          "answer": false,
+          "similarity": 0.2072
+        },
+        {
+          "officialId": 34090,
+          "officialTopic": 12,
+          "italian": "La dichiarazione doganale può avvenire solo attraverso la compilazione del formulario DAU",
+          "answer": false,
+          "similarity": 0.1658
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28781,
+      "legacyText": "I carichi comunque sporgenti posteriormente vanno segnalati con gli appositi pannelli di tipo omologato.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.43.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33161,
+          "officialTopic": 11,
+          "italian": "Nel caso di carico sporgente nella parte posteriore, la sporgenza, anche di un solo centimetro, deve essere segnalata in modo idoneo",
+          "answer": true,
+          "similarity": 0.1891
+        },
+        {
+          "officialId": 33165,
+          "officialTopic": 11,
+          "italian": "La sporgenza del carico nella parte posteriore deve essere segnalata mediante uno o due pannelli quadrangolari grandi almeno 50x50 cm, a strisce diagonali bianche e rosse retroriflettenti",
+          "answer": true,
+          "similarity": 0.1711
+        },
+        {
+          "officialId": 34608,
+          "officialTopic": 13,
+          "italian": "Apposite norme tecniche di omologazione disciplinano l'approvazione dei veicoli muniti di propulsione a idrogeno",
+          "answer": true,
+          "similarity": 0.1235
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28755,
+      "legacyText": "In seguito ad una frenata, il liquido contenuto in una cisterna tende a spostarsi in avanti, spingendo il veicolo nella direzione di marcia.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.12.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33243,
+          "officialTopic": 11,
+          "italian": "I veicoli cisterna sono soggetti ad instabilità a causa del fenomeno dello sbattimento del liquido trasportato",
+          "answer": true,
+          "similarity": 0.1379
+        },
+        {
+          "officialId": 33193,
+          "officialTopic": 11,
+          "italian": "La capacità di carico di una autocisterna per merci non pericolose dipende dal peso specifico del liquido e dalla percentuale di vuoto ammesso",
+          "answer": true,
+          "similarity": 0.1266
+        },
+        {
+          "officialId": 33126,
+          "officialTopic": 11,
+          "italian": "I colli devono essere sistemati in modo che non si spostino durante la marcia del veicolo",
+          "answer": true,
+          "similarity": 0.1196
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28794,
+      "legacyText": "Quando si carica o scarica materiale occorre sempre indossare i guanti protettivi e, se necessario, il casco e gli occhiali.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.51.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33788,
+          "officialTopic": 12,
+          "italian": "Un vettore italiano che carica in Francia e scarica in Irlanda può transitare nel Regno Unito",
+          "answer": true,
+          "similarity": 0.1157
+        },
+        {
+          "officialId": 33007,
+          "officialTopic": 11,
+          "italian": "I veicoli muniti di attrezzature di scarramento sono utili per evitare lunghe soste necessarie per caricare o scaricare il vano di carico",
+          "answer": true,
+          "similarity": 0.115
+        },
+        {
+          "officialId": 33150,
+          "officialTopic": 11,
+          "italian": "Le principali caratteristiche delle catene utilizzate per fissare il carico al veicolo sono lo spessore degli anelli e la qualità del materiale costitutivo",
+          "answer": true,
+          "similarity": 0.1015
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28769,
+      "legacyText": "Quando il riempimento di un'autocisterna è di circa il 50-60% della sua capienza, la stabilità del veicolo è maggiore perché il baricentro è più basso.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.26.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33172,
+          "officialTopic": 11,
+          "italian": "La verifica della posizione del baricentro di un veicolo carico è irrilevante ai fini della stabilità di marcia del veicolo in curva",
+          "answer": false,
+          "similarity": 0.1939
+        },
+        {
+          "officialId": 36590,
+          "officialTopic": 11,
+          "italian": "La posizione del baricentro di un veicolo varia con la sua anzianità",
+          "answer": false,
+          "similarity": 0.1841
+        },
+        {
+          "officialId": 33235,
+          "officialTopic": 11,
+          "italian": "Se il baricentro del veicolo risulta posizionato verso l'alto rispetto alla sede stradale aumenta la stabilità di marcia in curva",
+          "answer": false,
+          "similarity": 0.1793
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28751,
+      "legacyText": "Per migliorare la stabilità di marcia del veicolo è bene che il carico o i passeggeri siano posizionati il più possibile sul lato opposto a quello dove si trova il conducente.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.8.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33239,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo che i colli pesanti siano posizionati il più in alto possibile rispetto alla sede stradale",
+          "answer": false,
+          "similarity": 0.2673
+        },
+        {
+          "officialId": 33167,
+          "officialTopic": 11,
+          "italian": "Un errato posizionamento del carico non incide sulla stabilità di marcia del veicolo",
+          "answer": false,
+          "similarity": 0.2554
+        },
+        {
+          "officialId": 33009,
+          "officialTopic": 11,
+          "italian": "L'attrezzatura scarrabile aumenta la stabilità di marcia del veicolo",
+          "answer": false,
+          "similarity": 0.2198
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28750,
+      "legacyText": "Per migliorare la stabilità di marcia del veicolo è bene che il carico o i passeggeri siano posizionati il più possibile sul suo lato destro.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.7.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33239,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo che i colli pesanti siano posizionati il più in alto possibile rispetto alla sede stradale",
+          "answer": false,
+          "similarity": 0.2951
+        },
+        {
+          "officialId": 33167,
+          "officialTopic": 11,
+          "italian": "Un errato posizionamento del carico non incide sulla stabilità di marcia del veicolo",
+          "answer": false,
+          "similarity": 0.2844
+        },
+        {
+          "officialId": 33009,
+          "officialTopic": 11,
+          "italian": "L'attrezzatura scarrabile aumenta la stabilità di marcia del veicolo",
+          "answer": false,
+          "similarity": 0.2454
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28770,
+      "legacyText": "La forma di una cisterna non ha nessuna influenza sulla stabilità del veicolo, salvo quando trasporta sostanze in polvere",
+      "legacyAnswer": false,
+      "legacyCard": "C9.27.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34307,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli adibiti al trasporto di sostanze pericolose in cisterna deve trovarsi il certificato ATP",
+          "answer": false,
+          "similarity": 0.1888
+        },
+        {
+          "officialId": 34308,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli adibiti al trasporto di sostanze pericolose in cisterna deve trovarsi il giornale di viaggio",
+          "answer": false,
+          "similarity": 0.1854
+        },
+        {
+          "officialId": 33167,
+          "officialTopic": 11,
+          "italian": "Un errato posizionamento del carico non incide sulla stabilità di marcia del veicolo",
+          "answer": false,
+          "similarity": 0.1818
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28793,
+      "legacyText": "Quando si trasporta materiale che debba essere trattenuto da cinghie, per il loro serraggio può essere necessario l'uso di un cricchetto tenditore.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.50.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33132,
+          "officialTopic": 11,
+          "italian": "Le cinghie utilizzate per fissare il carico sul veicolo non devono essere lacerate, usurate o presentare dispositivi di serraggio (cricchetti tenditori) danneggiati",
+          "answer": true,
+          "similarity": 0.2793
+        },
+        {
+          "officialId": 33142,
+          "officialTopic": 11,
+          "italian": "Le cinghie (nastri) di tessuto e relativi cricchetti tenditori sono utilizzati generalmente per l'ancoraggio a terra o diretto del carico sistemato sul piano di appoggio della carrozzeria",
+          "answer": true,
+          "similarity": 0.2097
+        },
+        {
+          "officialId": 33144,
+          "officialTopic": 11,
+          "italian": "Le cinghie utilizzate per l'ancoraggio del carico sul veicolo sono munite di apposita etichetta sulla quale viene riportato anche il materiale costitutivo del dispositivo",
+          "answer": true,
+          "similarity": 0.1604
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28962,
+      "legacyText": "La categoria internazionale O3 comprende i rimorchi di massa massima oltre 3,5 tonnellate ma non oltre 10 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.75.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33650,
+          "officialTopic": 12,
+          "italian": "La licenza comunitaria non è necessaria nel caso di trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non supera 3,5 tonnellate",
+          "answer": true,
+          "similarity": 0.2608
+        },
+        {
+          "officialId": 33163,
+          "officialTopic": 11,
+          "italian": "È ammessa la sporgenza del carico nella parte posteriore non oltre i 3/10 della lunghezza del veicolo, entro i limiti di sagoma previsti per la categoria del veicolo",
+          "answer": true,
+          "similarity": 0.228
+        },
+        {
+          "officialId": 33551,
+          "officialTopic": 12,
+          "italian": "Il trasporto di merci per conto di terzi oltre i confini nazionali è da considerarsi sempre trasporto internazionale",
+          "answer": true,
+          "similarity": 0.153
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28956,
+      "legacyText": "La categoria internazionale N3 comprende veicoli destinati al trasporto di cose, aventi massa massima non superiore a 10 tonnellate.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.69.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33266,
+          "officialTopic": 12,
+          "italian": "Gli autoveicoli adibiti al trasporto di cose aventi portata complessiva superiore a 6 t, sono esenti dalla disciplina dell'autotrasporto di cose in conto proprio",
+          "answer": false,
+          "similarity": 0.2488
+        },
+        {
+          "officialId": 33296,
+          "officialTopic": 12,
+          "italian": "Per effettuare il trasporto di cose in conto proprio il veicolo deve avere una massa superiore alle 3,5 t",
+          "answer": false,
+          "similarity": 0.2282
+        },
+        {
+          "officialId": 33092,
+          "officialTopic": 11,
+          "italian": "Gli autoveicoli muniti di carrozzeria del tipo a furgone di massa massima complessiva superiore a 3,5 t sono classificati per trasporto specifico",
+          "answer": false,
+          "similarity": 0.2172
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28960,
+      "legacyText": "La categoria internazionale O1 comprende i rimorchi di massa massima non superiore a 0,75 tonnellate.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.73.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33650,
+          "officialTopic": 12,
+          "italian": "La licenza comunitaria non è necessaria nel caso di trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non supera 3,5 tonnellate",
+          "answer": true,
+          "similarity": 0.2532
+        },
+        {
+          "officialId": 33199,
+          "officialTopic": 11,
+          "italian": "Per i complessi di veicoli costituiti da una motrice e un rimorchio è necessario verificare che la massa complessiva del rimorchio sia compatibile con la massa rimorchiabile della motrice",
+          "answer": true,
+          "similarity": 0.17
+        },
+        {
+          "officialId": 34469,
+          "officialTopic": 13,
+          "italian": "La normativa internazionale ADR intende per unità di trasporto un autocarro con o senza rimorchio",
+          "answer": true,
+          "similarity": 0.1633
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28801,
+      "legacyText": "Quando si scarica il veicolo caricato con pallets pesanti su doppia fila, è bene scaricare prima tutta la fila dal lato conducente, perché in tal modo si migliora la stabilità del veicolo.",
+      "legacyAnswer": false,
+      "legacyCard": "C9.58.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33009,
+          "officialTopic": 11,
+          "italian": "L'attrezzatura scarrabile aumenta la stabilità di marcia del veicolo",
+          "answer": false,
+          "similarity": 0.14
+        },
+        {
+          "officialId": 34339,
+          "officialTopic": 12,
+          "italian": "Quando il conducente del veicolo viola le norme di sicurezza della circolazione stradale, è da ritenersi corresponsabile (obbligato in solido) solo il caricatore",
+          "answer": false,
+          "similarity": 0.1349
+        },
+        {
+          "officialId": 33451,
+          "officialTopic": 12,
+          "italian": "Il caricatore è responsabile delle violazioni al codice della strada commesse dal conducente quali esclusivamente le diverse modalità errate di sistemare il carico sul veicolo",
+          "answer": false,
+          "similarity": 0.1268
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28776,
+      "legacyText": "Il sovraccarico si ha quando il carico supera per massa il valore di portata del veicolo.",
+      "legacyAnswer": true,
+      "legacyCard": "C9.33.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 33223,
+          "officialTopic": 11,
+          "italian": "Il sovraccarico del veicolo incide sulla stabilità di marcia",
+          "answer": true,
+          "similarity": 0.3066
+        },
+        {
+          "officialId": 33230,
+          "officialTopic": 11,
+          "italian": "Il carico deve essere sistemato in modo da evitare il sovraccarico su uno dei due assi del veicolo",
+          "answer": true,
+          "similarity": 0.3018
+        },
+        {
+          "officialId": 33204,
+          "officialTopic": 11,
+          "italian": "Un'errata sistemazione del carico su un autocarro può causare il sovraccarico del veicolo e/o di uno o più assi",
+          "answer": true,
+          "similarity": 0.2742
+        }
+      ]
+    },
+    {
+      "legacyWebId": 28772,
+      "legacyText": "Il trasporto di sostanze liquide con un’autocisterna è meno pericoloso del trasporto di sostanze in polvere",
+      "legacyAnswer": false,
+      "legacyCard": "C9.29.webp",
+      "matchStatus": "unverified candidate only; require full semantic and image check before reuse",
+      "candidateMatches": [
+        {
+          "officialId": 34307,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli adibiti al trasporto di sostanze pericolose in cisterna deve trovarsi il certificato ATP",
+          "answer": false,
+          "similarity": 0.3353
+        },
+        {
+          "officialId": 34308,
+          "officialTopic": 12,
+          "italian": "A bordo dei veicoli adibiti al trasporto di sostanze pericolose in cisterna deve trovarsi il giornale di viaggio",
+          "answer": false,
+          "similarity": 0.3277
+        },
+        {
+          "officialId": 33906,
+          "officialTopic": 12,
+          "italian": "La lettera di vettura internazionale CMR è libera nella sostanza",
+          "answer": false,
+          "similarity": 0.1435
+        }
+      ]
+    }
+  ]
+}

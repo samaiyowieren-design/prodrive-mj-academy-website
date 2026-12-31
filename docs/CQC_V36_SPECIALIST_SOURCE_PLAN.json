@@ -1,0 +1,41 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "reference preparation only; no live changes or exam eligibility changes",
+  "courses": [
+    {
+      "course": "MERCI",
+      "officialCount": 1758,
+      "officialTopicCounts": {
+        "11": 353,
+        "12": 1093,
+        "13": 312
+      },
+      "legacyRecords": 81,
+      "legacyExactTextAndKey": 0,
+      "legacyImageCandidatesPrepared": 81,
+      "translationAndIllustrationStatus": "not yet completed"
+    },
+    {
+      "course": "PERSONE",
+      "officialCount": 1841,
+      "officialTopicCounts": {
+        "14": 780,
+        "15": 390,
+        "16": 671
+      },
+      "legacyRecords": 146,
+      "legacyExactTextAndKey": 0,
+      "legacyImageCandidatesPrepared": 146,
+      "translationAndIllustrationStatus": "not yet completed"
+    }
+  ],
+  "nextSteps": [
+    "Inspect legacy candidate matches and reuse original artwork only when it accurately depicts the official question.",
+    "Translate and explain official questions in Italian, English and Pidgin.",
+    "Create unique labelled artwork for unmatched questions.",
+    "Test all official IDs, answer keys, trilingual strings and images before publication."
+  ]
+}
