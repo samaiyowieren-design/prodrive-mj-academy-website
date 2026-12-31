@@ -1,0 +1,118 @@
+{
+  "version": "V35",
+  "status": "staging only",
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa",
+    "extractedTextSha256": "f921f442aa2ba7b9d73f9cdcd028369b17d87b2e6727e34e8e93a2fd537758af",
+    "commonCount": 1929
+  },
+  "regulatoryContext": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2006/561/2024-12-31/eng/",
+      "articles": "2, 6, 7, 8, 12"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0165-20241231",
+      "articles": "29, 36, 37"
+    }
+  ],
+  "restoredItalian": 497,
+  "answerKeysChanged": 0,
+  "reviewedTranslations": 497,
+  "translationPairsRewritten": 226,
+  "translationPairsRetained": 271,
+  "explanationPairsUpdated": 4,
+  "retainedUniqueExistingCards": 497,
+  "topicsReviewed": {
+    "6": 74,
+    "7": 195,
+    "10": 103,
+    "11": 125
+  },
+  "officialItalianAndKeyExpected": 1929,
+  "practiceOnlyExpected": 0,
+  "specialistStatus": "QM 81, QP 146 existing specialist items; not reconciled against complete specialist official bank.",
+  "limitations": [
+    "Translation semantic review by assistant, not independently certified.",
+    "Existing illustration references retained and checked for resolution; full visual audit of every legacy image not performed.",
+    "Existing examples were preserved, including blank examples; not a new examples generation project.",
+    "Question-bank keys follow dated source, including historical items with explanatory caveats. Not definitive operational legal or medical guidance.",
+    "Browser/device interaction verification pending."
+  ],
+  "testResult": "PASS",
+  "commonQuestionIDsVerified": 1929,
+  "exactItalianAndKeyVerified": 1929,
+  "practiceOnly": 0,
+  "uniqueRestoredCardsResolved": 497,
+  "examSimulationsPassed": 300,
+  "byCourse": {
+    "Q": {
+      "total": 1929,
+      "verifiedCommon": 1929,
+      "practiceOnly": 0,
+      "specialist": 0,
+      "topicCounts": [
+        64,
+        302,
+        206,
+        272,
+        25,
+        84,
+        196,
+        149,
+        399,
+        103,
+        129
+      ],
+      "sampledRecovered": 434,
+      "examSimulations": 100
+    },
+    "QM": {
+      "total": 2010,
+      "verifiedCommon": 1929,
+      "practiceOnly": 0,
+      "specialist": 81,
+      "topicCounts": [
+        64,
+        302,
+        206,
+        272,
+        25,
+        84,
+        196,
+        149,
+        399,
+        103,
+        129,
+        81
+      ],
+      "sampledRecovered": 447,
+      "examSimulations": 100
+    },
+    "QP": {
+      "total": 2075,
+      "verifiedCommon": 1929,
+      "practiceOnly": 0,
+      "specialist": 146,
+      "topicCounts": [
+        64,
+        302,
+        206,
+        272,
+        25,
+        84,
+        196,
+        149,
+        399,
+        103,
+        129,
+        146
+      ],
+      "sampledRecovered": 445,
+      "examSimulations": 100
+    }
+  },
+  "syntaxAndPreviewIsolationTest": "PASS",
+  "browserTest": "not yet verified; local Chromium executable absent; staged browser test pending"
+}
