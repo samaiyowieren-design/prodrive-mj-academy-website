@@ -1,0 +1,289 @@
+{
+  "release": 32,
+  "source": "Recovered academy draft PRODRIVE_CQC_COMUNE_TOPIC07_20Q_TEXT_RECOVERY_CHECKPOINT.zip; answer keys matched Ministry question list dated 2025-11-25.",
+  "reviewDate": "2026-12-31",
+  "legalReview": [
+    "https://eur-lex.europa.eu/eli/reg/2006/561/2024-12-31/ita",
+    "https://eur-lex.europa.eu/eli/reg/2014/165/2020-08-20/eng"
+  ],
+  "review": "Scope, objectives, definition of driver, tachograph activities, applicable mass thresholds including 1 July 2026 amendment, geographical scope, and regular passenger service/emergency exclusions reviewed; historical question 31927 clarified as 'all' to avoid conflating with changed scope.",
+  "added": [
+    {
+      "siteId": 731912,
+      "sourceQuestionId": 31912,
+      "answer": false,
+      "image": "qc731912.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731913,
+      "sourceQuestionId": 31913,
+      "answer": false,
+      "image": "qc731913.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731914,
+      "sourceQuestionId": 31914,
+      "answer": true,
+      "image": "qc731914.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731915,
+      "sourceQuestionId": 31915,
+      "answer": false,
+      "image": "qc731915.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731916,
+      "sourceQuestionId": 31916,
+      "answer": false,
+      "image": "qc731916.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731917,
+      "sourceQuestionId": 31917,
+      "answer": true,
+      "image": "qc731917.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731918,
+      "sourceQuestionId": 31918,
+      "answer": false,
+      "image": "qc731918.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731919,
+      "sourceQuestionId": 31919,
+      "answer": true,
+      "image": "qc731919.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731920,
+      "sourceQuestionId": 31920,
+      "answer": true,
+      "image": "qc731920.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731921,
+      "sourceQuestionId": 31921,
+      "answer": true,
+      "image": "qc731921.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731922,
+      "sourceQuestionId": 31922,
+      "answer": true,
+      "image": "qc731922.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731923,
+      "sourceQuestionId": 31923,
+      "answer": true,
+      "image": "qc731923.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731924,
+      "sourceQuestionId": 31924,
+      "answer": true,
+      "image": "qc731924.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731925,
+      "sourceQuestionId": 31925,
+      "answer": true,
+      "image": "qc731925.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731926,
+      "sourceQuestionId": 31926,
+      "answer": true,
+      "image": "qc731926.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731927,
+      "sourceQuestionId": 31927,
+      "answer": false,
+      "image": "qc731927.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731928,
+      "sourceQuestionId": 31928,
+      "answer": false,
+      "image": "qc731928.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731929,
+      "sourceQuestionId": 31929,
+      "answer": true,
+      "image": "qc731929.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731930,
+      "sourceQuestionId": 31930,
+      "answer": false,
+      "image": "qc731930.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    },
+    {
+      "siteId": 731931,
+      "sourceQuestionId": 31931,
+      "answer": true,
+      "image": "qc731931.webp",
+      "translations": [
+        "it",
+        "en",
+        "pcm"
+      ],
+      "visualReviewed": true,
+      "practiceOnly": true
+    }
+  ],
+  "available": {
+    "Q": 518,
+    "QM": 599,
+    "QP": 664,
+    "M": 81,
+    "P": 146
+  },
+  "verifiedExact": 478,
+  "supplementary": 40,
+  "exam": "Supplementary practice remains excluded from simulations. Existing specialist bank unchanged; full official bank remains incomplete.",
+  "tests": {
+    "distinctNewIllustrations": 20,
+    "verifiedSourceKeys": 20,
+    "simulationsPassed": 300,
+    "inlineJsSyntax": "passed"
+  },
+  "next": "Further driving/rest time and tachograph items, and reconciliation of official CQC question bank."
+}

@@ -1,4 +1,4 @@
-const library=[["C","Patente C/CE",3201],["D","Patente D/DE",2968],["Q","CQC Comune",498],["M","CQC Merci",81],["P","CQC Persone",146],["QM","CQC Comune + Merci",579],["QP","CQC Comune + Persone",644]];
+const library=[["C","Patente C/CE",3201],["D","Patente D/DE",2968],["Q","CQC Comune",518],["M","CQC Merci",81],["P","CQC Persone",146],["QM","CQC Comune + Merci",599],["QP","CQC Comune + Persone",664]];
 const langs=['it','en','pcm'],params=new URLSearchParams(location.search),select=document.querySelector('#language');
 const read=k=>{try{return localStorage.getItem('prodrive.solo.1.'+k)}catch{return null}};
 let lang=[params.get('lang'),read('language'),'it'].find(l=>langs.includes(l));
