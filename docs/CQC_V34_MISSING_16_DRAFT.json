@@ -1,0 +1,327 @@
+{
+  "sourceDate": "2025-11-25",
+  "sourceURL": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa",
+  "status": "draft, not in live quiz; pending original unique illustrations and review",
+  "questions": [
+    {
+      "sourceQuestionId": 31130,
+      "appTopic": 1,
+      "officialTopic": 1,
+      "officialGroup": 7005,
+      "answer": false,
+      "question": {
+        "it": "È necessario inserire la marcia più alta per aumentare la forza di trazione",
+        "en": "A higher gear must be engaged to increase the tractive force.",
+        "pcm": "To increase the pulling force, you must put the gear for higher gear."
+      },
+      "explanation": {
+        "it": "A parità di coppia del motore, una marcia più bassa moltiplica maggiormente la coppia disponibile alle ruote.",
+        "en": "At the same engine torque, a lower gear multiplies the torque available at the wheels more.",
+        "pcm": "If engine torque remain the same, lower gear dey multiply the torque wey reach the wheels more."
+      },
+      "imageBrief": "Truck gearbox cutaway with two ratios labelled MARCIA BASSA and MARCIA ALTA; strong wheel torque arrow only on lower gear; label FORZA DI TRAZIONE. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31131,
+      "appTopic": 1,
+      "officialTopic": 1,
+      "officialGroup": 7005,
+      "answer": false,
+      "question": {
+        "it": "Nelle discese ripide le marce alte consentono un miglior controllo del veicolo",
+        "en": "On steep downhill slopes, high gears give better control of the vehicle.",
+        "pcm": "For steep downhill road, high gear dey give better control of the vehicle."
+      },
+      "explanation": {
+        "it": "Una marcia adeguatamente bassa permette di sfruttare meglio il freno motore e di controllare la velocità in discesa.",
+        "en": "A suitably low gear makes better use of engine braking and helps control downhill speed.",
+        "pcm": "Correct low gear dey help you use engine brake well and control speed for downhill."
+      },
+      "imageBrief": "Heavy lorry descending steep hill; labels PENDENZA, MARCIA BASSA, FRENO MOTORE, CONTROLLO VELOCITÀ; show downhill driving under control. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31133,
+      "appTopic": 1,
+      "officialTopic": 1,
+      "officialGroup": 7005,
+      "answer": false,
+      "question": {
+        "it": "In salita, a parità di pendenza, all'aumentare del carico è necessario inserire una marcia più alta",
+        "en": "When going uphill on the same gradient, a higher gear must be engaged as the load increases.",
+        "pcm": "For uphill road wey the slope remain the same, as the load increase you must put higher gear."
+      },
+      "explanation": {
+        "it": "Con un carico maggiore occorre normalmente più forza di trazione: una marcia più bassa aiuta a ottenerla.",
+        "en": "A greater load normally requires greater tractive force; a lower gear helps provide it.",
+        "pcm": "When load heavy, you normally need more pulling force; lower gear dey help provide am."
+      },
+      "imageBrief": "Two lorries on same uphill gradient, lighter load versus heavier load; highlight heavier load needs lower gear; label SAME SLOPE in Italian STESSA PENDENZA. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31135,
+      "appTopic": 1,
+      "officialTopic": 1,
+      "officialGroup": 7005,
+      "answer": true,
+      "question": {
+        "it": "In salita, a parità di pendenza, all'aumentare del carico è necessario inserire una marcia più bassa",
+        "en": "When going uphill on the same gradient, a lower gear must be engaged as the load increases.",
+        "pcm": "For uphill road wey the slope remain the same, as the load increase you must put lower gear."
+      },
+      "explanation": {
+        "it": "Aumentando la massa del veicolo, aumenta la forza necessaria per superare la pendenza. Una marcia più bassa aumenta la coppia alle ruote.",
+        "en": "As vehicle mass increases, the force needed to climb the slope increases. A lower gear increases wheel torque.",
+        "pcm": "As the vehicle weight increase, e need more force to climb the hill. Lower gear dey increase torque for the wheels."
+      },
+      "imageBrief": "Loaded articulated truck climbing same-grade road; cross-section gearbox lower ratio with gold arrows to driving wheels; labels CARICO MAGGIORE, MARCIA BASSA, COPPIA ALLE RUOTE. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31136,
+      "appTopic": 1,
+      "officialTopic": 1,
+      "officialGroup": 7005,
+      "answer": true,
+      "question": {
+        "it": "All'aumentare della pendenza in salita è necessario inserire una marcia più bassa al fine di aumentare la forza di trazione",
+        "en": "As the uphill gradient increases, a lower gear must be engaged to increase the tractive force.",
+        "pcm": "As uphill road become steeper, you must use lower gear to increase pulling force."
+      },
+      "explanation": {
+        "it": "Una salita più ripida richiede una maggiore forza di trazione. Una marcia più bassa permette di ottenere una coppia maggiore alle ruote.",
+        "en": "A steeper uphill gradient requires greater tractive force. A lower gear produces greater wheel torque.",
+        "pcm": "Steeper uphill road need more pulling force. Lower gear dey give the wheels more torque."
+      },
+      "imageBrief": "Heavy lorry climbing an increasing road gradient, clear gradient arrows and gear indicator going from higher to lower; label PENDENZA MAGGIORE, MARCIA BASSA. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31137,
+      "appTopic": 1,
+      "officialTopic": 1,
+      "officialGroup": 7005,
+      "answer": false,
+      "question": {
+        "it": "Passando dalla terza alla quarta marcia aumenta la forza di trazione",
+        "en": "Changing from third to fourth gear increases the tractive force.",
+        "pcm": "If you change from third gear to fourth gear, pulling force go increase."
+      },
+      "explanation": {
+        "it": "A parità di coppia del motore, passando dalla terza alla quarta marcia si riduce la moltiplicazione della coppia alle ruote.",
+        "en": "At the same engine torque, shifting from third to fourth gear reduces the multiplication of wheel torque.",
+        "pcm": "If engine torque remain the same, fourth gear no dey multiply wheel torque reach third gear."
+      },
+      "imageBrief": "Two comparable gears 3ª and 4ª in realistic gearbox diagram; arrows stronger at 3ª, smaller at 4ª; label FORZA DI TRAZIONE. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31813,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": true,
+      "question": {
+        "it": "È considerato infortunio sul lavoro la lesione che subisce il conducente durante le operazioni di carico e scarico delle merci",
+        "en": "An injury suffered by the driver while loading or unloading goods is considered an occupational accident.",
+        "pcm": "Injury wey driver get when e dey load or unload goods na work-related accident."
+      },
+      "explanation": {
+        "it": "Il carico e lo scarico fanno parte dell’attività lavorativa del conducente; una lesione accidentale durante queste operazioni costituisce un rischio professionale.",
+        "en": "Loading and unloading form part of the driver’s work; an accidental injury during these operations is an occupational risk.",
+        "pcm": "Loading and unloading na part of driver work; accidental injury during that work na occupational risk."
+      },
+      "imageBrief": "Lorry driver with protective gloves at logistics loading dock, boxes and pallet jack, subtle non-graphic injured wrist indicator; labels CARICO, SCARICO, INFORTUNIO. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31814,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": true,
+      "question": {
+        "it": "Il danneggiamento all'apparato muscolo scheletrico durante l'operazione di sostituzione di un pneumatico costituisce infortunio sul lavoro",
+        "en": "Damage to the musculoskeletal system during a tyre replacement constitutes an occupational accident.",
+        "pcm": "Injury to muscle, bone or joint when person dey change tyre for work na work-related accident."
+      },
+      "explanation": {
+        "it": "La sostituzione di uno pneumatico pesante comporta rischi da sforzo, postura e movimentazione; una lesione durante il lavoro rientra tra gli infortuni professionali.",
+        "en": "Replacing a heavy tyre involves lifting, posture and handling risks; an injury at work is an occupational accident.",
+        "pcm": "To change heavy tyre fit cause strain from lifting and bad position; injury wey happen during work na occupational accident."
+      },
+      "imageBrief": "Heavy truck workshop, mechanic/driver using wheel trolley and safe work supports, subtle lower-back strain marker; labels PNEUMATICO PESANTE, RISCHIO MUSCOLO-SCHELETRICO. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31815,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": true,
+      "question": {
+        "it": "Durante l'attività lavorativa la frattura riportata dal conducente che scivoli nel salire sulla cabina sull'autocarro costituisce infortunio sul lavoro",
+        "en": "A fracture sustained by the driver who slips while climbing into the truck cab during work constitutes an occupational accident.",
+        "pcm": "If driver slip while e dey climb truck cabin for work and break bone, na work-related accident."
+      },
+      "explanation": {
+        "it": "Salire o scendere dalla cabina durante l’attività lavorativa è un’operazione con rischio di scivolamento e caduta.",
+        "en": "Climbing into or out of the cab during work carries a risk of slipping and falling.",
+        "pcm": "To climb enter or come down from truck cabin for work fit cause slip and fall."
+      },
+      "imageBrief": "Truck cab steps and handrails, person with boots holding rail, highlighted wet step and non-graphic ankle injury indicator; labels GRADINO, MANIGLIA, RISCHIO DI CADUTA. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31816,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": true,
+      "question": {
+        "it": "La lesione ad una mano subita dal conducente durante l'operazione di aggancio del rimorchio è considerata infortunio sul lavoro",
+        "en": "An injury to the driver's hand while coupling a trailer is considered an occupational accident.",
+        "pcm": "If driver hand injure when e dey couple trailer, na work-related accident."
+      },
+      "explanation": {
+        "it": "L’aggancio del rimorchio comporta rischi di urto e schiacciamento delle mani durante il lavoro.",
+        "en": "Trailer coupling involves impact and hand-crush risks during work.",
+        "pcm": "When driver dey couple trailer, hand fit hit or get trapped; na work risk."
+      },
+      "imageBrief": "Photorealistic lorry coupling to trailer, gloved hands kept clear of coupling mechanism; non-graphic hazard zone highlighted; labels GANCIO, MANI, RISCHIO SCHIACCIAMENTO. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31817,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": true,
+      "question": {
+        "it": "La lesione subita dal conducente in conseguenza di cadute accidentali dal piano di carico dell'autocarro costituisce infortunio sul lavoro",
+        "en": "An injury suffered by the driver following an accidental fall from the truck loading platform constitutes an occupational accident.",
+        "pcm": "If driver fall by accident from truck loading platform and get injury, na work-related accident."
+      },
+      "explanation": {
+        "it": "Il piano di carico è una zona di lavoro sopraelevata: le cadute accidentali possono causare infortuni professionali.",
+        "en": "The loading platform is an elevated work area; accidental falls can cause occupational injuries.",
+        "pcm": "Loading platform na raised work area; accidental fall fit cause work-related injury."
+      },
+      "imageBrief": "Elevated truck loading platform with driver near guarded edge, non-graphic falling hazard symbol; labels PIANO DI CARICO, DISLIVELLO, RISCHIO CADUTA. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31818,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": false,
+      "question": {
+        "it": "L' incidente che coinvolge il conducente professionale, avvenuto all'interno della rimessa al termine del turno di lavoro, non è considerato infortunio sul lavoro",
+        "en": "An accident involving a professional driver inside the depot at the end of the shift is not considered an occupational accident.",
+        "pcm": "Accident wey happen to professional driver inside depot when shift finish no be work-related accident."
+      },
+      "explanation": {
+        "it": "Un incidente nella rimessa al termine del turno può rientrare tra gli infortuni sul lavoro se connesso all’occasione di lavoro.",
+        "en": "An accident inside the depot at the end of the shift may be an occupational accident if connected with work.",
+        "pcm": "Accident inside depot when shift finish fit still be work-related if e connect with the work."
+      },
+      "imageBrief": "Truck depot at end of shift with parked lorry, uniformed driver and highlighted slip hazard at workshop entrance, no injury detail; labels RIMESSA, FINE TURNO, RISCHIO PROFESSIONALE. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31820,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": true,
+      "question": {
+        "it": "Una lesione fisica che si verifica durante la manutenzione del veicolo è un infortunio sul lavoro",
+        "en": "A physical injury occurring during vehicle maintenance is an occupational accident.",
+        "pcm": "Physical injury wey happen when person dey maintain vehicle for work na work-related accident."
+      },
+      "explanation": {
+        "it": "La manutenzione del veicolo è un’attività lavorativa con rischi meccanici e fisici.",
+        "en": "Vehicle maintenance is a work activity involving mechanical and physical risks.",
+        "pcm": "Vehicle maintenance na work wey get mechanical and physical risks."
+      },
+      "imageBrief": "Heavy truck maintenance bay, safety supports, driver checking component with gloves, subtle hazard indicator; labels MANUTENZIONE, RISCHIO MECCANICO. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31821,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": true,
+      "question": {
+        "it": "L'incidente stradale che ha provocato lesioni all'autista durante la sua attività professionale è considerato infortunio sul lavoro",
+        "en": "A road accident that caused injuries to a driver during professional activity is considered an occupational accident.",
+        "pcm": "Road accident wey injure driver when e dey do e professional work na work-related accident."
+      },
+      "explanation": {
+        "it": "Un incidente stradale durante lo svolgimento dell’attività professionale può essere un infortunio sul lavoro.",
+        "en": "A road accident during professional driving can be an occupational accident.",
+        "pcm": "Road accident wey happen during professional driving fit be work-related accident."
+      },
+      "imageBrief": "Roadside aftermath of minor heavy lorry collision, emergency triangle and high visibility worker beside truck; no graphic injury; labels ATTIVITÀ PROFESSIONALE, INCIDENTE STRADALE. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31823,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": false,
+      "question": {
+        "it": "La caduta del conducente dal pianale di carico non rientra tra i rischi professionali",
+        "en": "A driver's fall from the loading platform is not among occupational risks.",
+        "pcm": "Driver fall from loading platform no be work-related risk."
+      },
+      "explanation": {
+        "it": "Le cadute dal pianale di carico sono un rischio professionale da prevenire con accessi sicuri e procedure idonee.",
+        "en": "Falls from the loading platform are an occupational risk that safe access and appropriate procedures help prevent.",
+        "pcm": "Fall from loading platform na work risk; safe access and correct procedure dey help prevent am."
+      },
+      "imageBrief": "Heavy truck cargo deck, safe access ladder and platform edge, highlighted falling hazard; labels PIANALE DI CARICO, ACCESSO SICURO, RISCHIO PROFESSIONALE. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    },
+    {
+      "sourceQuestionId": 31824,
+      "appTopic": 6,
+      "officialTopic": 5,
+      "officialGroup": 7050,
+      "answer": false,
+      "question": {
+        "it": "Gli infortuni derivanti dalla movimentazione del carico non rientrano tra i rischi professionali del conducente",
+        "en": "Accidents resulting from handling cargo are not among the driver's occupational risks.",
+        "pcm": "Accidents wey happen when driver dey move cargo no be work-related risks."
+      },
+      "explanation": {
+        "it": "La movimentazione del carico espone il conducente a rischi di urti, schiacciamento e sovraccarico fisico.",
+        "en": "Handling cargo exposes the driver to impact, crushing and physical strain risks.",
+        "pcm": "When driver dey move cargo, e fit hit body, trap hand or strain muscle; these na work risks."
+      },
+      "imageBrief": "Logistics warehouse with driver moving a pallet using a hand pallet truck, highlighted safe clearance and cargo movement hazard; labels MOVIMENTAZIONE CARICO, URTO, SCHIACCIAMENTO. Photorealistic heavy-vehicle scene, Italian labels, navy-blue and gold PRODRIVE M&J ACADEMY framing; unique image for this question.",
+      "imageStatus": "missing; generate and inspect before release",
+      "translationStatus": "new draft translations; semantic review required"
+    }
+  ]
+}
