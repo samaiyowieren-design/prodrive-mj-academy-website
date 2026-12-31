@@ -1,0 +1,75 @@
+{
+  "status": "staging only",
+  "officialReferenceDate": "2025-11-25",
+  "commonReferenceCoverage": 1929,
+  "verifiedItalianAndAnswer": 1432,
+  "adaptedPracticeOnly": 497,
+  "missingOfficialIds": 0,
+  "added": 16,
+  "cards": 16,
+  "simulations": 300,
+  "byCourse": {
+    "Q": {
+      "total": 1929,
+      "verifiedCommon": 1432,
+      "practiceOnly": 497,
+      "specialist": 0,
+      "topicCounts": [
+        64,
+        302,
+        206,
+        272,
+        25,
+        84,
+        196,
+        149,
+        399,
+        103,
+        129
+      ]
+    },
+    "QM": {
+      "total": 2010,
+      "verifiedCommon": 1432,
+      "practiceOnly": 497,
+      "specialist": 81,
+      "topicCounts": [
+        64,
+        302,
+        206,
+        272,
+        25,
+        84,
+        196,
+        149,
+        399,
+        103,
+        129,
+        81
+      ]
+    },
+    "QP": {
+      "total": 2075,
+      "verifiedCommon": 1432,
+      "practiceOnly": 497,
+      "specialist": 146,
+      "topicCounts": [
+        64,
+        302,
+        206,
+        272,
+        25,
+        84,
+        196,
+        149,
+        399,
+        103,
+        129,
+        146
+      ]
+    }
+  },
+  "limitations": "497 adapted common records still need exact-text rehabilitation. Full legacy image audit, specialist coverage, independent bilingual educator review, and production browser verification pending.",
+  "previewSyntax": "passed for all three course pages",
+  "browserTest": "blocked locally: Chromium executable missing; browser/device interaction validation still required"
+}
