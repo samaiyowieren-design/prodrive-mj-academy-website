@@ -1,0 +1,45 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "staging only",
+  "officialSpecialistTotal": 1758,
+  "officialCommonTotal": 1929,
+  "trilingualDraftCount": 16,
+  "verifiedIllustratedSpecialist": 8,
+  "pendingIllustrations": 8,
+  "legacyPracticeOnly": 81,
+  "legacyImagesPreserved": true,
+  "legacyImageReview": {
+    "checked": [
+      "C9.1.webp",
+      "C9.2.webp",
+      "C9.4.webp",
+      "C9.9.webp",
+      "C9.49.webp",
+      "C9.53.webp"
+    ],
+    "decision": "retain legacy cards; embedded legacy wording prevents unmodified assignment to different official questions; candidate reuse requires revised labels with correct question and duplicate-image exclusion"
+  },
+  "verifiedQuestionIDs": [
+    32997,
+    32998,
+    32999,
+    33000,
+    33001,
+    33002,
+    33003,
+    33004
+  ],
+  "examEnabled": false,
+  "testResult": "PASS",
+  "sourceExactTextsAndKeys": 1937,
+  "commonRecordsUnchanged": 1929,
+  "legacyPracticeOnlyPreserved": 81,
+  "uniqueWebPVerified": 8,
+  "insufficientVerifiedSpecialistExamBlockedTests": 100,
+  "inlineScriptsSyntaxChecked": 1,
+  "browserTestStatus": "NOT RUN: local Chromium executable missing; staged preview remains unpublished until phone/laptop browser testing.",
+  "imageQA": "8 accepted, including 2 corrected after review; 8 more illustrations pending."
+}
