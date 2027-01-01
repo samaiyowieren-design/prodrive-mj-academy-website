@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V49 staging: 16 official Italian questions and keys checked; 15 reviewed illustrated questions integrated; remaining 1 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V49 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33189,
@@ -386,7 +386,8 @@
         "pcm": "Before dem comot, check truck mass and how weight spread on each axle."
       },
       "illustrationBrief": "Stationary European heavy flatbed on axle weighing platforms, one large restrained crate on bed, label MASSE SUI SINGOLI ASSI and MASSA COMPLESSIVA DA VERIFICARE, no measured figures.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33204.webp"
     }
   ]
 }
