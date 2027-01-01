@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V49 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V49 staging: 16 official Italian questions and keys checked; 15 reviewed illustrated questions integrated; remaining 1 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33189,
@@ -218,7 +218,8 @@
         "pcm": "Baffles help reduce effect of liquid movement; dem no remove am completely."
       },
       "illustrationBrief": "Conceptual cutaway of parked heavy tanker with internal transverse and longitudinal partitions/baffles, realistic perforated baffle plates, color arrows for liquid motion, label FRANGIFLUTTO and MOVIMENTO DEL LIQUIDO; no certification mark.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33197.webp"
     },
     {
       "sourceQuestionId": 33198,
@@ -241,7 +242,8 @@
         "pcm": "Check total mass and how weight spread before dem comot."
       },
       "illustrationBrief": "Parked heavy tanker on industrial weighbridge with distinct labels MASSA COMPLESSIVA and MASSE SUGLI ASSI, no numerical weights or operational advice.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33198.webp"
     },
     {
       "sourceQuestionId": 33199,
@@ -264,7 +266,8 @@
         "pcm": "Check truck and trailer data before joining the combination."
       },
       "illustrationBrief": "Photorealistic European heavy rigid truck with separate drawbar trailer carrying restrained crates, labels MASSA RIMORCHIABILE DELLA MOTRICE and MASSA COMPLESSIVA DEL RIMORCHIO, no numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33199.webp"
     },
     {
       "sourceQuestionId": 33200,
@@ -287,7 +290,8 @@
         "pcm": "Check how dem spread and secure cargo before driving."
       },
       "illustrationBrief": "Parked heavy rigid flatbed truck with restrained crates, label DISTRIBUZIONE DEL CARICO and STABILITÀ DI MARCIA; conceptual mass distribution.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33200.webp"
     },
     {
       "sourceQuestionId": 33201,
@@ -310,7 +314,8 @@
         "pcm": "Correct unsafe cargo arrangement before dem comot."
       },
       "illustrationBrief": "Parked heavy truck being checked at a cargo inspection area, inspector near vehicle without police insignia, conceptual label SISTEMAZIONE DEL CARICO DA VERIFICARE; no claim about particular sanction.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33201.webp"
     },
     {
       "sourceQuestionId": 33202,
@@ -333,7 +338,8 @@
         "pcm": "Check cargo position and how weight spread."
       },
       "illustrationBrief": "Rear view of parked European flatbed truck with restrained cargo, indicative center-of-gravity label BARICENTRO INDICATIVO and STABILITÀ, no numerical claims.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33202.webp"
     },
     {
       "sourceQuestionId": 33203,
@@ -356,7 +362,8 @@
         "pcm": "Check cargo arrangement separately from electrical system."
       },
       "illustrationBrief": "Parked heavy flatbed with restrained crates labeled DISTRIBUZIONE DELLE MASSE, separate inset with truck battery marked IMPIANTO ELETTRICO: CONTROLLO DISTINTO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33203.webp"
     },
     {
       "sourceQuestionId": 33204,
