@@ -1,0 +1,384 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V48 staging: 16 official Italian questions and keys checked; 7 reviewed illustrated questions integrated; remaining 9 text-only; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33173,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": true,
+      "question": {
+        "it": "La portata è il carico che può essere effettivamente trasportato sul veicolo",
+        "en": "Payload is the load that can actually be carried on the vehicle.",
+        "pcm": "Portata na the load wey truck fit actually carry."
+      },
+      "explanation": {
+        "it": "La portata esprime la capacità utile di trasporto del veicolo, distinta dalla sua tara e dalla massa complessiva a pieno carico.",
+        "en": "Payload represents the vehicle's useful carrying capacity, distinct from its tare and fully loaded gross mass.",
+        "pcm": "Payload show useful load wey truck fit carry; e different from tare and fully loaded total mass."
+      },
+      "example": {
+        "it": "Prima di caricare la merce si verifica la portata del veicolo.",
+        "en": "Before loading goods, check the vehicle's payload.",
+        "pcm": "Before dem load goods, check truck payload."
+      },
+      "illustrationBrief": "European heavy flatbed truck with properly secured crates, callout PORTATA: CARICO UTILE pointing to goods, separate VEHICLE mass label without numbers.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33173.webp"
+    },
+    {
+      "sourceQuestionId": 33174,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": true,
+      "question": {
+        "it": "La massa complessiva a pieno carico è sempre indicata sul documento di circolazione del veicolo",
+        "en": "The fully loaded gross mass is always stated on the vehicle's registration document.",
+        "pcm": "The total mass when truck fully loaded dey stated for vehicle registration document."
+      },
+      "explanation": {
+        "it": "Il documento di circolazione riporta i dati di massa del veicolo, compresa la massa complessiva a pieno carico prevista.",
+        "en": "The registration document specifies vehicle mass data, including its prescribed fully loaded gross mass.",
+        "pcm": "Vehicle registration document show truck mass information, including allowed fully loaded total mass."
+      },
+      "example": {
+        "it": "Si consulta la documentazione del veicolo prima di determinare il carico ammesso.",
+        "en": "Check vehicle documentation before determining permitted cargo.",
+        "pcm": "Check truck document before deciding allowed cargo."
+      },
+      "illustrationBrief": "Parked European heavy truck next to generic illustrative vehicle document icon, callout MASSA COMPLESSIVA A PIENO CARICO: DATO DEL DOCUMENTO; no fabricated official document or numerical entries.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33174.webp"
+    },
+    {
+      "sourceQuestionId": 33175,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": true,
+      "question": {
+        "it": "Il carico che può essere effettivamente trasportato sul veicolo è individuato dalla portata del veicolo",
+        "en": "The load that can actually be carried on the vehicle is identified by its payload.",
+        "pcm": "The load wey truck fit actually carry dey determined by truck payload."
+      },
+      "explanation": {
+        "it": "La portata indica la quantità di carico utile trasportabile, da considerare insieme agli altri limiti applicabili al trasporto.",
+        "en": "Payload indicates useful cargo capacity and must be considered alongside other applicable transport limits.",
+        "pcm": "Payload show useful load wey truck fit carry; dem must consider other relevant limits too."
+      },
+      "example": {
+        "it": "Prima di caricare si controllano la portata e la distribuzione delle masse.",
+        "en": "Before loading, check payload and mass distribution.",
+        "pcm": "Before loading, check payload and how weight spread."
+      },
+      "illustrationBrief": "Photorealistic European heavy box truck with secured goods, callouts CARICO UTILE and PORTATA DA VERIFICARE; no numerical ratings.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33175.webp"
+    },
+    {
+      "sourceQuestionId": 33176,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": true,
+      "question": {
+        "it": "La portata degli autocarri è indicata sul documento di circolazione",
+        "en": "The payload of trucks is indicated on the vehicle's registration document.",
+        "pcm": "Truck payload dey indicated for vehicle registration document."
+      },
+      "explanation": {
+        "it": "La portata dell'autocarro è un dato da verificare nella documentazione di circolazione pertinente, tenendo conto delle caratteristiche del veicolo.",
+        "en": "A truck's payload is checked in its relevant registration documentation, taking vehicle characteristics into account.",
+        "pcm": "Dem check truck payload for correct vehicle registration documents, based on truck characteristics."
+      },
+      "example": {
+        "it": "Si controllano i dati di portata prima di programmare un trasporto di merci.",
+        "en": "Check payload data before planning a freight journey.",
+        "pcm": "Check payload details before planning to carry goods."
+      },
+      "illustrationBrief": "Heavy European rigid truck parked beside a generic document pictogram labeled PORTATA: DATO DEL VEICOLO; no imitation actual official certificate, no made-up values.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33176.webp"
+    },
+    {
+      "sourceQuestionId": 33177,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "La portata di un veicolo aumenta all'aumentare della tara del veicolo",
+        "en": "A vehicle's payload increases as its tare increases.",
+        "pcm": "Truck payload increase when truck tare increase."
+      },
+      "explanation": {
+        "it": "A parità di massa complessiva ammessa, un aumento della tara riduce la portata utile. Le due grandezze non aumentano necessariamente insieme.",
+        "en": "For the same permitted gross mass, higher tare reduces useful payload. The two quantities do not necessarily increase together.",
+        "pcm": "If allowed total mass remain the same, higher tare reduce payload. The two things no dey increase together."
+      },
+      "example": {
+        "it": "L'installazione di un allestimento più pesante può ridurre il carico utile disponibile.",
+        "en": "A heavier body installation may reduce available payload.",
+        "pcm": "Heavier truck body fit reduce useful load wey truck fit carry."
+      },
+      "illustrationBrief": "Two comparable parked European heavy rigid trucks with same mass class, one visibly heavier fitted body, one standard flatbed, conceptual separate note STESSA MASSA MASSIMA, TARA MAGGIORE = PORTATA MINORE; no numerical masses.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33177.webp"
+    },
+    {
+      "sourceQuestionId": 33178,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "La massa complessiva a pieno carico coincide con la massa del veicolo in ordine di marcia",
+        "en": "The fully loaded gross mass is the same as the vehicle's mass in running order.",
+        "pcm": "Total mass when truck fully loaded na same thing as truck mass in running order."
+      },
+      "explanation": {
+        "it": "La massa in ordine di marcia e la massa complessiva a pieno carico sono grandezze distinte. La seconda considera il limite complessivo del veicolo carico.",
+        "en": "Mass in running order and fully loaded gross mass are distinct quantities. The latter concerns the overall limit for the loaded vehicle.",
+        "pcm": "Mass in running order and fully loaded total mass no be same thing. The second one concern total limit for loaded truck."
+      },
+      "example": {
+        "it": "Si distinguono i dati del veicolo in ordine di marcia e quelli a pieno carico.",
+        "en": "Distinguish the mass data for the vehicle in running order from those for the fully loaded vehicle.",
+        "pcm": "Know difference between mass when truck ready to work and total mass when e fully loaded."
+      },
+      "illustrationBrief": "Two distinct photographic panels same European heavy rigid flatbed empty vs properly secured crates; labels MASSA IN ORDINE DI MARCIA and MASSA A PIENO CARICO, no numbers.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33178.webp"
+    },
+    {
+      "sourceQuestionId": 33179,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "La massa complessiva a pieno carico è la differenza tra la portata e la tara",
+        "en": "The fully loaded gross mass is the difference between payload and tare.",
+        "pcm": "Total mass when truck fully loaded na payload minus tare."
+      },
+      "explanation": {
+        "it": "La massa complessiva a pieno carico si distingue da tara e portata; nel rapporto didattico tra queste grandezze si considera la somma di tara e portata, non la loro differenza.",
+        "en": "Fully loaded gross mass is distinct from tare and payload; in the teaching relationship between these quantities, it is the sum of tare and payload, not their difference.",
+        "pcm": "Total mass when truck fully loaded different from tare and payload; for basic calculation na tare plus payload, no be subtraction."
+      },
+      "example": {
+        "it": "Nell'esercizio si sommano tara e portata per ottenere la massa complessiva a pieno carico.",
+        "en": "In the exercise, add tare and payload to obtain fully loaded gross mass.",
+        "pcm": "For exercise, add tare and payload to get total mass when fully loaded."
+      },
+      "illustrationBrief": "Photorealistic European heavy flatbed with secured cargo, clean simple equation TARA + PORTATA = MASSA COMPLESSIVA A PIENO CARICO, no numerical values.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33180,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "La portata del rimorchio corrisponde alla sua massa massima a pieno carico",
+        "en": "A trailer's payload corresponds to its maximum fully loaded mass.",
+        "pcm": "Trailer payload na same thing as maximum mass when trailer fully loaded."
+      },
+      "explanation": {
+        "it": "La portata del rimorchio riguarda il carico utile. La massa massima a pieno carico comprende anche la massa del rimorchio stesso.",
+        "en": "The trailer's payload concerns useful cargo. Its maximum fully loaded mass also includes the trailer's own mass.",
+        "pcm": "Trailer payload concern useful goods. Maximum loaded mass include trailer own mass too."
+      },
+      "example": {
+        "it": "Si distingue la massa del rimorchio vuoto dal carico che può trasportare.",
+        "en": "Distinguish the empty trailer's mass from the load it can carry.",
+        "pcm": "Know difference between empty trailer weight and load wey trailer fit carry."
+      },
+      "illustrationBrief": "European heavy truck and flatbed trailer with securely restrained crates, callouts MASSA DEL RIMORCHIO and CARICO UTILE, no numerical values.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33181,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "La portata è pari al peso della carrozzeria installata sul veicolo",
+        "en": "Payload equals the weight of the body fitted to the vehicle.",
+        "pcm": "Payload equal weight of body wey dem fit on truck."
+      },
+      "explanation": {
+        "it": "La massa della carrozzeria installata contribuisce alla massa del veicolo; la portata indica invece la capacità utile di trasporto.",
+        "en": "The installed body's mass contributes to vehicle mass; payload instead indicates useful carrying capacity.",
+        "pcm": "Weight of body wey dem install na part of truck mass; payload na useful load wey truck fit carry."
+      },
+      "example": {
+        "it": "La massa di un cassone non coincide con la portata dell'autocarro.",
+        "en": "A tipper body's mass is not the same as the truck's payload.",
+        "pcm": "Weight of truck body no be same as truck payload."
+      },
+      "illustrationBrief": "Parked European rigid flatbed truck with visible metal drop-side body and properly secured crates, distinct callouts CARROZZERIA and CARICO UTILE; no numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33182,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "La portata di un autoveicolo coincide con la sua massa complessiva a pieno carico",
+        "en": "A motor vehicle's payload equals its fully loaded gross mass.",
+        "pcm": "Truck payload equal total mass when fully loaded."
+      },
+      "explanation": {
+        "it": "La portata rappresenta il carico utile, mentre la massa complessiva a pieno carico comprende anche la massa del veicolo.",
+        "en": "Payload represents useful cargo, whereas fully loaded gross mass also includes the vehicle's mass.",
+        "pcm": "Payload na useful load, but fully loaded total mass include truck own mass too."
+      },
+      "example": {
+        "it": "Si considera sia la massa del veicolo sia quella delle merci trasportate.",
+        "en": "Consider both vehicle mass and the mass of carried goods.",
+        "pcm": "Consider truck own weight and weight of goods wey e carry."
+      },
+      "illustrationBrief": "Parked European heavy flatbed with secured crates, labels PORTATA: CARICO UTILE to crates and MASSA COMPLESSIVA to whole loaded vehicle via bracket; no numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33183,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "La portata di un veicolo corrisponde alla sua massa in ordine di marcia",
+        "en": "A vehicle's payload corresponds to its mass in running order.",
+        "pcm": "Truck payload na same thing as mass in running order."
+      },
+      "explanation": {
+        "it": "La massa in ordine di marcia descrive il veicolo nelle condizioni previste per la marcia; la portata riguarda la capacità utile di carico.",
+        "en": "Mass in running order describes the vehicle under specified running conditions; payload concerns useful load capacity.",
+        "pcm": "Mass in running order describe truck for driving conditions; payload concern goods wey truck fit carry."
+      },
+      "example": {
+        "it": "Prima del viaggio si distinguono i dati di massa del veicolo dalla capacità di carico.",
+        "en": "Before the journey, distinguish vehicle mass data from cargo capacity.",
+        "pcm": "Before journey, know difference between truck mass details and cargo capacity."
+      },
+      "illustrationBrief": "European heavy empty flatbed lorry next to a separate row of wooden cargo crates on pavement, ready for loading, labels MASSA IN ORDINE DI MARCIA and PORTATA: CAPACITÀ DI CARICO; no numbers.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33183.webp"
+    },
+    {
+      "sourceQuestionId": 33184,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": true,
+      "question": {
+        "it": "Il carico effettivamente trasportato su un veicolo non deve causare il superamento della sua massa complessiva a pieno carico",
+        "en": "The actual load carried by a vehicle must not cause its fully loaded gross mass limit to be exceeded.",
+        "pcm": "Goods wey truck actually carry must no make truck pass fully loaded total mass limit."
+      },
+      "explanation": {
+        "it": "Il carico effettivo deve essere compatibile con la massa massima del veicolo e con gli altri limiti applicabili, comprese le masse sugli assi.",
+        "en": "Actual cargo must be compatible with maximum vehicle mass and other applicable limits, including axle loads.",
+        "pcm": "Goods wey truck carry must fit maximum truck mass and other relevant limits, including axle weight."
+      },
+      "example": {
+        "it": "Si controlla la massa del veicolo carico prima della partenza.",
+        "en": "Check the loaded vehicle's mass before departure.",
+        "pcm": "Check weight of loaded truck before journey."
+      },
+      "illustrationBrief": "European heavy flatbed carrying secured crates stationary on industrial weighbridge; labels MASSA COMPLESSIVA DA VERIFICARE and CARICO EFFETTIVO, no actual measured value.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33185,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": true,
+      "question": {
+        "it": "Nel caso di veicoli muniti di carrozzeria a furgone, il volume di carico è pari al prodotto della superficie del piano di appoggio e dell'altezza utile interna della carrozzeria",
+        "en": "For vehicles with box bodies, cargo volume equals the product of the supporting floor area and the usable internal height of the body.",
+        "pcm": "For box truck, cargo volume na the floor area times useful inside height."
+      },
+      "explanation": {
+        "it": "Per un vano di forma parallelepipeda, il volume utile geometrico si ottiene moltiplicando la superficie del piano di appoggio per l'altezza utile interna.",
+        "en": "The geometric usable volume of a rectangular compartment is calculated by multiplying floor area by internal usable height.",
+        "pcm": "For rectangular cargo compartment, useful volume na floor area multiply by inside useful height."
+      },
+      "example": {
+        "it": "La superficie del pavimento comprende lunghezza e larghezza; si moltiplica poi per l'altezza utile.",
+        "en": "The floor area includes length and width; multiply it by usable height.",
+        "pcm": "Floor area get length and width; multiply am by useful height."
+      },
+      "illustrationBrief": "Open rear of parked European box truck, empty rectangular cargo compartment, dimensionless shaded actual interior floor labeled SUPERFICIE DEL PIANO and vertical arrow inside labeled ALTEZZA UTILE INTERNA; formula VOLUME = SUPERFICIE × ALTEZZA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33186,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "Nel caso di veicoli muniti di carrozzeria a furgone, il volume di carico è pari al prodotto della lunghezza del piano di appoggio della carrozzeria e dell'altezza utile interna della carrozzeria",
+        "en": "For vehicles with box bodies, cargo volume equals the product of the floor length and the usable internal height of the body.",
+        "pcm": "For box truck, cargo volume na floor length times useful inside height."
+      },
+      "explanation": {
+        "it": "Per calcolare il volume geometrico occorre considerare anche la larghezza, quindi la superficie completa del piano di appoggio, non soltanto la lunghezza.",
+        "en": "Geometric volume also needs the width, thus the full floor area rather than length alone.",
+        "pcm": "To calculate volume, dem must include width too, so use full floor area no be length alone."
+      },
+      "example": {
+        "it": "Lunghezza, larghezza e altezza utile sono le dimensioni necessarie per un vano rettangolare.",
+        "en": "Length, width and usable height are needed for a rectangular compartment.",
+        "pcm": "Length, width and useful height na the dimensions needed for rectangular cargo area."
+      },
+      "illustrationBrief": "Parked European heavy box truck with open cargo compartment, accurate interior arrows LUNGHEZZA, LARGHEZZA and ALTEZZA UTILE marking three distinct axes, no numerical dimensions.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33187,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "Nel caso di veicoli muniti di carrozzeria a cassone, il volume di carico è pari al prodotto della lunghezza del piano di appoggio e del limite massimo di altezza imposto dalle norme per autoveicoli (4 m)",
+        "en": "For vehicles with open load bodies, cargo volume equals the product of floor length and the maximum legal vehicle height of 4 metres.",
+        "pcm": "For open body truck, cargo volume na floor length times maximum legal truck height of 4 metres."
+      },
+      "explanation": {
+        "it": "La sola lunghezza moltiplicata per un limite di altezza non determina un volume. Occorre considerare tutte le dimensioni utili disponibili e i limiti applicabili alla sagoma.",
+        "en": "Length alone multiplied by a height limit does not give volume. Consider all usable dimensions and applicable overall dimensional limits.",
+        "pcm": "Length alone times height limit no give volume. Consider all useful dimensions and allowed truck size limits."
+      },
+      "example": {
+        "it": "Si distinguono l'altezza utile del carico e l'altezza complessiva da terra.",
+        "en": "Distinguish usable cargo height from overall height above ground.",
+        "pcm": "Know difference between useful cargo height and overall height from ground."
+      },
+      "illustrationBrief": "European heavy rigid open drop-side truck, correct length and width arrows on actual bed and vertical arrow from bed floor to body side top, separate label ALTEZZA COMPLESSIVA: LIMITE DISTINTO; no fabricated measurements.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33188,
+      "officialTopic": 11,
+      "officialGroup": 7162,
+      "answer": false,
+      "question": {
+        "it": "I veicoli muniti di piano di carico aggiuntivo sopra la cabina del conducente possono raggiungere 4,4 m di altezza dal suolo, compreso il carico",
+        "en": "Vehicles with an extra loading platform above the driver's cab may reach 4.4 metres above ground including the load.",
+        "pcm": "Trucks wey get extra loading platform above driver cab fit reach 4.4 metres from ground including load."
+      },
+      "explanation": {
+        "it": "L'aggiunta di un piano sopra la cabina non permette in generale di superare il limite di altezza applicabile. Si verifica l'ingombro complessivo del veicolo carico.",
+        "en": "An additional platform above the cab does not generally allow the applicable height limit to be exceeded. Check overall height of the loaded vehicle.",
+        "pcm": "Extra load platform above cab no generally allow truck pass allowed height limit. Check overall height of loaded truck."
+      },
+      "example": {
+        "it": "L'altezza da terra si controlla fino al punto più elevato del complesso carico.",
+        "en": "Measure overall height from the ground to the highest point of the loaded combination.",
+        "pcm": "Check total height from ground reach highest part of loaded truck."
+      },
+      "illustrationBrief": "Parked European specialized heavy truck with physically plausible over-cab loading platform and small secured cargo, vertical dimensionless arrow ground to highest point, label ALTEZZA COMPLESSIVA DA VERIFICARE; no unverified numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
