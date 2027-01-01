@@ -1,0 +1,385 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V38 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33013,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento sono utili per evitare lunghe soste al veicolo mentre il cassone è a terra per operazioni di carico e scarico della merce",
+        "en": "Vehicles fitted with demountable-body equipment help avoid lengthy vehicle stops while the body is on the ground for loading and unloading goods.",
+        "pcm": "Vehicles wey get equipment to remove their cargo body help make lorry no wait long while the body dey ground for loading and unloading."
+      },
+      "explanation": {
+        "it": "Il cassone può restare a terra mentre il veicolo viene utilizzato per un altro trasporto con un corpo di carico compatibile. Ne risulta una minore attesa del veicolo.",
+        "en": "The body can remain on the ground while the vehicle is used for another delivery with a compatible body, reducing vehicle waiting time.",
+        "pcm": "Container fit remain for ground while lorry dey do another delivery with compatible body, so lorry no go wait long."
+      },
+      "example": {
+        "it": "Un cassone viene scaricato al deposito mentre il camion ritira un altro cassone già pronto.",
+        "en": "One body is unloaded at a depot while the lorry collects another that is ready.",
+        "pcm": "Dem unload one body for depot while lorry collect another wey don ready."
+      },
+      "illustrationBrief": "Heavy hooklift yard scene: detached body being unloaded safely while a second secured body is mounted, labels CASSONE A TERRA / AUTOCARRO OPERATIVO; VERO — riduce attesa del veicolo.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33014,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": false,
+      "question": {
+        "it": "Per il trasporto di terra, sabbia e materiali inerti sfusi si devono utilizzare veicoli muniti di sponde montacarichi",
+        "en": "To transport loose soil, sand and aggregates, vehicles equipped with tail lifts must be used.",
+        "pcm": "To carry loose soil, sand and aggregates, na vehicles wey get tail lift dem must use."
+      },
+      "explanation": {
+        "it": "La sponda montacarichi serve soprattutto al sollevamento e all'abbassamento di colli e unità di carico. Per i materiali sfusi si impiegano normalmente cassoni idonei, spesso ribaltabili.",
+        "en": "A tail lift is mainly used to raise and lower packages and load units. Loose materials are normally transported in suitable bodies, often tippers.",
+        "pcm": "Tail lift mainly dey raise and lower packages and load units. Loose materials normally dey inside suitable cargo body, often tipping body."
+      },
+      "example": {
+        "it": "Un cassone ribaltabile contiene sabbia sfusa; una sponda montacarichi movimenta colli imballati.",
+        "en": "A tipping body carries loose sand; a tail lift handles packaged goods.",
+        "pcm": "Tipping body dey carry loose sand; tail lift dey move packaged goods."
+      },
+      "illustrationBrief": "Heavy tipper full of gravel below its sidewalls and separate parked box lorry with proper tail lift at loading dock, label CASSONE RIBALTABILE / SPONDA MONTACARICHI; FALSO — non è necessaria la sponda montacarichi.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33015,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "L'unità di carico può essere utilizzata per il trasporto intermodale delle merci",
+        "en": "A load unit can be used for intermodal goods transport.",
+        "pcm": "Dem fit use load unit to carry goods through different transport modes."
+      },
+      "explanation": {
+        "it": "Il trasporto intermodale consente di trasferire un'unità di carico tra diversi modi di trasporto senza scaricare necessariamente la merce contenuta durante il passaggio.",
+        "en": "Intermodal transport allows a load unit to be transferred between different modes without necessarily unloading the goods inside when changing modes.",
+        "pcm": "Intermodal transport allow dem move load unit between different ways of transport without necessarily unloading goods inside when dem change mode."
+      },
+      "example": {
+        "it": "Un container passa dal camion al treno senza aprire il container per scaricare la merce.",
+        "en": "A container is transferred from a lorry to a train without opening it to unload the goods.",
+        "pcm": "Dem move container from lorry to train without opening am to unload goods."
+      },
+      "illustrationBrief": "Intermodal terminal with heavy container lorry, freight train and gantry crane transferring a sealed container, labels STRADA / FERROVIA / UNITÀ DI CARICO; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33015.webp"
+    },
+    {
+      "sourceQuestionId": 33016,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "I container sono unità di carico usati nel traffico intermodale",
+        "en": "Containers are load units used in intermodal traffic.",
+        "pcm": "Containers na load units wey dem dey use for intermodal transport."
+      },
+      "explanation": {
+        "it": "Un container raccoglie e protegge le merci in un'unità trasferibile fra veicoli e altri modi di trasporto compatibili.",
+        "en": "A container holds and protects goods in one unit that can be transferred between vehicles and other compatible transport modes.",
+        "pcm": "Container dey hold and protect goods as one unit wey dem fit move between vehicles and other compatible transport modes."
+      },
+      "example": {
+        "it": "Un container marittimo può proseguire il viaggio su strada o su ferrovia mediante attrezzature idonee.",
+        "en": "A shipping container can continue its journey by road or rail using suitable equipment.",
+        "pcm": "Shipping container fit continue journey by road or rail with correct equipment."
+      },
+      "illustrationBrief": "Photorealistic freight port heavy tractor and container semitrailer beside container crane and freight train, clear CONTAINER / TRAFFICO INTERMODALE labels; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33017,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": false,
+      "question": {
+        "it": "L'unità di carico denominata pallet è costituita da un semirimorchio realizzato per il trasporto combinato strada-rotaia",
+        "en": "The load unit called a pallet consists of a semitrailer built for combined road–rail transport.",
+        "pcm": "Load unit wey dem call pallet na semitrailer wey dem build for combined road and rail transport."
+      },
+      "explanation": {
+        "it": "Il pallet è una piattaforma per raggruppare e movimentare le merci, solitamente con un carrello elevatore. Non è un semirimorchio.",
+        "en": "A pallet is a platform used to group and handle goods, often with a forklift. It is not a semitrailer.",
+        "pcm": "Pallet na flat platform wey dem use gather and move goods, often with forklift. E no be semitrailer."
+      },
+      "example": {
+        "it": "Scatole fissate su un pallet vengono movimentate come un unico insieme; il semirimorchio è invece un veicolo trainato.",
+        "en": "Boxes secured on a pallet are handled together; a semitrailer is instead a towed vehicle.",
+        "pcm": "Dem move boxes wey secure on pallet together; semitrailer na vehicle wey truck dey tow."
+      },
+      "illustrationBrief": "Foreground pallet with wrapped cartons at freight dock and separate heavy tractor with semitrailer behind, labels PALLET / SEMIRIMORCHIO; FALSO — il pallet è una piattaforma.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33017.webp"
+    },
+    {
+      "sourceQuestionId": 33018,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": false,
+      "question": {
+        "it": "L'unità di carico è il singolo lavoratore impegnato nel carico e scarico delle merci",
+        "en": "A load unit is the individual worker involved in loading and unloading goods.",
+        "pcm": "Load unit na the individual worker wey dey load and unload goods."
+      },
+      "explanation": {
+        "it": "L'unità di carico è un insieme di merci o un supporto che consente di movimentarle come una singola unità; non è una persona.",
+        "en": "A load unit is a group of goods or a carrier that allows them to be handled as one unit; it is not a person.",
+        "pcm": "Load unit na goods wey dem group or support wey make dem fit move as one unit; e no be person."
+      },
+      "example": {
+        "it": "Un pallet di merce è un'unità di carico; l'addetto al magazzino è un lavoratore.",
+        "en": "A pallet of goods is a load unit; the warehouse worker is a worker.",
+        "pcm": "Pallet of goods na load unit; warehouse worker na person wey dey work."
+      },
+      "illustrationBrief": "Heavy box truck at loading bay, worker standing safely near wrapped pallet, labels UNITÀ DI CARICO / ADDETTO AL MAGAZZINO; FALSO — l'unità di carico non è il lavoratore.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33019,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "L'unità di carico può essere costituita da un container",
+        "en": "A load unit can consist of a container.",
+        "pcm": "Load unit fit be container."
+      },
+      "explanation": {
+        "it": "Il container costituisce una struttura di carico trasferibile e permette di gestire le merci contenute come una singola unità.",
+        "en": "A container is a transferable cargo structure and allows the goods within it to be handled as a single unit.",
+        "pcm": "Container na cargo structure wey dem fit transfer and handle the goods inside as one unit."
+      },
+      "example": {
+        "it": "Un container sigillato viene movimentato come unità senza manipolare singolarmente i colli.",
+        "en": "A sealed container is handled as one unit without handling each package separately.",
+        "pcm": "Dem fit move sealed container as one unit without moving each package separately."
+      },
+      "illustrationBrief": "Heavy truck at container terminal with sealed container sitting correctly on semitrailer, callout CONTAINER = UNITÀ DI CARICO; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33019.webp"
+    },
+    {
+      "sourceQuestionId": 33020,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "I container sono considerati unità di carico",
+        "en": "Containers are considered load units.",
+        "pcm": "Dem consider containers as load units."
+      },
+      "explanation": {
+        "it": "Il container consente di riunire le merci e di trasferirle come una sola unità, con mezzi di movimentazione compatibili.",
+        "en": "A container allows goods to be grouped and transferred as one unit using compatible handling equipment.",
+        "pcm": "Container dey allow dem gather goods and transfer am as one unit with suitable handling equipment."
+      },
+      "example": {
+        "it": "In un terminal si trasferisce l'intero container anziché movimentare separatamente tutti i colli.",
+        "en": "At a terminal the whole container is transferred instead of moving every package separately.",
+        "pcm": "For terminal dem transfer whole container instead of moving each package one by one."
+      },
+      "illustrationBrief": "Photorealistic heavy container lorry beside stack of shipping containers at terminal, label UNITÀ DI CARICO: CONTAINER; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33020.webp"
+    },
+    {
+      "sourceQuestionId": 33021,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "I container e le casse mobili hanno dimensioni e caratteristiche unificate su base internazionale",
+        "en": "Containers and swap bodies have dimensions and characteristics standardised on an international basis.",
+        "pcm": "Containers and swap bodies get dimensions and features wey dem standardise internationally."
+      },
+      "explanation": {
+        "it": "Esistono dimensioni e caratteristiche normalizzate che agevolano la compatibilità delle unità di carico con attrezzature e mezzi di trasporto; ciò non significa che tutte le unità siano identiche.",
+        "en": "Standardised dimensions and characteristics facilitate compatibility with handling equipment and transport vehicles; not every unit is identical.",
+        "pcm": "Standard size and features help load units fit handling equipment and transport vehicles; e no mean say all units be exactly the same."
+      },
+      "example": {
+        "it": "Un terminal può utilizzare attrezzature compatibili con le tipologie di unità previste.",
+        "en": "A terminal can use equipment compatible with the supported types of load units.",
+        "pcm": "Terminal fit use equipment wey compatible with the types of load units dem support."
+      },
+      "illustrationBrief": "Container and swap body parked on compatible heavy transport chassis, callouts CONTAINER / CASSA MOBILE / CARATTERISTICHE NORMALIZZATE; no invented dimensions; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33021.webp"
+    },
+    {
+      "sourceQuestionId": 33022,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": false,
+      "question": {
+        "it": "L'unità di carico non può essere costituita da un semirimorchio",
+        "en": "A load unit cannot consist of a semitrailer.",
+        "pcm": "Load unit no fit be semitrailer."
+      },
+      "explanation": {
+        "it": "Un semirimorchio idoneo può costituire un'unità di carico nel trasporto intermodale; la compatibilità dipende dal tipo di semirimorchio e dal sistema utilizzato.",
+        "en": "A suitable semitrailer can be a load unit in intermodal transport; compatibility depends on its type and the system used.",
+        "pcm": "Suitable semitrailer fit be load unit for intermodal transport; compatibility depend on the kind of semitrailer and system wey dem use."
+      },
+      "example": {
+        "it": "Un semirimorchio compatibile può essere trasferito su un carro ferroviario attrezzato.",
+        "en": "A compatible semitrailer can be transferred onto a suitably equipped rail wagon.",
+        "pcm": "Dem fit transfer compatible semitrailer onto rail wagon wey get correct equipment."
+      },
+      "illustrationBrief": "Intermodal terminal with detached compatible semitrailer on specialized rail pocket wagon and heavy tractor nearby, label SEMIRIMORCHIO / CARRO FERROVIARIO ATTREZZATO; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33022.webp"
+    },
+    {
+      "sourceQuestionId": 33023,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": false,
+      "question": {
+        "it": "L'unità di carico è sempre del tipo a movimentazione manuale",
+        "en": "A load unit is always designed for manual handling.",
+        "pcm": "Load unit na always the type wey person dey move by hand."
+      },
+      "explanation": {
+        "it": "Le unità di carico possono essere piccole oppure grandi e pesanti. Molte richiedono mezzi meccanici di movimentazione idonei.",
+        "en": "Load units can be small or large and heavy. Many require suitable mechanical handling equipment.",
+        "pcm": "Load units fit small or big and heavy. Plenty require correct mechanical equipment to move dem."
+      },
+      "example": {
+        "it": "Un container viene movimentato con attrezzature apposite, non a mano.",
+        "en": "A container is moved using dedicated equipment, not by hand.",
+        "pcm": "Dem dey move container with special equipment, no be by hand."
+      },
+      "illustrationBrief": "Photorealistic container being lifted by terminal crane with heavy container truck stopped safely, labels MOVIMENTAZIONE MECCANICA / CONTAINER; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33023.webp"
+    },
+    {
+      "sourceQuestionId": 33024,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": false,
+      "question": {
+        "it": "Gli autocarri con centine e telone sono considerati unità di carico nel traffico intermodale",
+        "en": "Trucks with bows and tarpaulin are considered load units in intermodal traffic.",
+        "pcm": "Trucks wey get frame and tarpaulin cover na load units for intermodal transport."
+      },
+      "explanation": {
+        "it": "Un autocarro completo con centine e telone è un veicolo stradale; non coincide di per sé con un'unità di carico intermodale trasferibile.",
+        "en": "A complete rigid truck with bows and tarpaulin is a road vehicle; it is not itself a transferable intermodal load unit.",
+        "pcm": "Complete rigid lorry wey get frame and tarpaulin na road vehicle; e no be transferable intermodal load unit by itself."
+      },
+      "example": {
+        "it": "Un container trasferibile su più modi di trasporto è distinto da un autocarro centinato.",
+        "en": "A container transferable across transport modes is distinct from a rigid tarpaulin-covered lorry.",
+        "pcm": "Container wey dem fit transfer between different transport modes different from rigid lorry wey get tarpaulin cover."
+      },
+      "illustrationBrief": "Heavy rigid curtainside truck beside sealed container at intermodal terminal, label AUTOCARRO CON TELONE / UNITÀ DI CARICO; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33025,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "Le casse mobili sono unità di carico utilizzate nel traffico intermodale",
+        "en": "Swap bodies are load units used in intermodal traffic.",
+        "pcm": "Swap bodies na load units wey dem dey use for intermodal transport."
+      },
+      "explanation": {
+        "it": "Una cassa mobile è un'unità amovibile per il trasporto di merci, utilizzabile in sistemi intermodali compatibili.",
+        "en": "A swap body is a removable cargo unit usable within compatible intermodal systems.",
+        "pcm": "Swap body na removable cargo unit wey dem fit use for compatible intermodal systems."
+      },
+      "example": {
+        "it": "Una cassa mobile può essere trasferita tra un autocarro e un mezzo ferroviario idoneo.",
+        "en": "A swap body can be transferred between a lorry and suitable rail equipment.",
+        "pcm": "Dem fit transfer swap body between lorry and suitable rail equipment."
+      },
+      "illustrationBrief": "Photo of swap body with retractable support legs parked on flat logistics yard, adjacent suitable heavy chassis and freight train, label CASSA MOBILE / TRASPORTO INTERMODALE; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33025.webp"
+    },
+    {
+      "sourceQuestionId": 33026,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": false,
+      "question": {
+        "it": "Le rampe di carico della carrozzeria del veicolo si considerano unità di carico",
+        "en": "The loading ramps of a vehicle body are considered load units.",
+        "pcm": "Loading ramps wey dey vehicle body na load units."
+      },
+      "explanation": {
+        "it": "Le rampe sono attrezzature di accesso per le operazioni di carico e scarico. Non costituiscono normalmente l'unità che raggruppa le merci da trasportare.",
+        "en": "Ramps provide access for loading and unloading operations. They are not normally the unit that groups goods for transport.",
+        "pcm": "Ramp dey give access for loading and unloading work. Normally e no be the unit wey gather goods to carry."
+      },
+      "example": {
+        "it": "Una rampa consente l'accesso al piano di carico; un pallet raggruppa le merci.",
+        "en": "A ramp provides access to the load bed; a pallet groups goods together.",
+        "pcm": "Ramp dey provide access to load bed; pallet dey gather goods together."
+      },
+      "illustrationBrief": "Parked heavy box truck with deployed loading ramp resting on level warehouse ground, wrapped pallet inside, labels RAMPA DI CARICO / PALLET; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33027,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "Le casse mobili sono considerate unità di carico",
+        "en": "Swap bodies are considered load units.",
+        "pcm": "Dem consider swap bodies as load units."
+      },
+      "explanation": {
+        "it": "La cassa mobile è un corpo di carico amovibile che consente di trasferire le merci contenute come una sola unità.",
+        "en": "A swap body is a removable cargo body allowing goods inside it to be transferred as a single unit.",
+        "pcm": "Swap body na removable cargo body wey allow dem transfer goods inside as one unit."
+      },
+      "example": {
+        "it": "Una cassa mobile può essere depositata e successivamente ritirata da un veicolo compatibile.",
+        "en": "A swap body can be set down and subsequently collected by a compatible vehicle.",
+        "pcm": "Dem fit drop swap body and later collect am with compatible vehicle."
+      },
+      "illustrationBrief": "Heavy swap-body transport lorry backing towards a distinct swap body on properly deployed support legs, stationary demonstration, label CASSA MOBILE = UNITÀ DI CARICO; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33028,
+      "officialTopic": 11,
+      "officialGroup": 7152,
+      "answer": true,
+      "question": {
+        "it": "Per effettuare trasporti combinati si utilizzano unità di carico",
+        "en": "Load units are used to carry out combined transport.",
+        "pcm": "Dem dey use load units to do combined transport."
+      },
+      "explanation": {
+        "it": "Nel trasporto combinato si impiegano unità di carico compatibili con i diversi modi utilizzati, così da agevolare il trasferimento della merce fra le tratte.",
+        "en": "Combined transport uses load units compatible with the different modes involved, facilitating the transfer of goods between journey legs.",
+        "pcm": "Combined transport dey use load units wey compatible with the different transport modes, so transfer of goods between journey parts go easier."
+      },
+      "example": {
+        "it": "Un container effettua una tratta su strada e una tratta su ferrovia con attrezzature compatibili.",
+        "en": "A container travels one leg by road and another by rail using compatible equipment.",
+        "pcm": "Container travel one part by road and another part by rail with suitable equipment."
+      },
+      "illustrationBrief": "Photorealistic logistics terminal showing heavy container tractor, dedicated freight rail wagon and sealed container, labelled TRATTA STRADALE / TRATTA FERROVIARIA / UNITÀ DI CARICO; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
