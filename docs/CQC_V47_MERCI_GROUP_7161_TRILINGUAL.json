@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V47 staging: 16 official Italian questions and keys checked; 15 reviewed illustrated questions integrated; remaining 1 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V47 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33157,
@@ -218,7 +218,8 @@
         "pcm": "Dem put correct panel at the end of cargo wey extend, as rules require."
       },
       "illustrationBrief": "Close rear view of European flatbed with single timber beam and clearly square 50x50-style retroreflective diagonal red-white panel mounted facing rear at the end; labels PANNELLO QUADRANGOLARE and STRISCE RETRORIFLETTENTI, no fabricated approval marks.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33165.webp"
     },
     {
       "sourceQuestionId": 33166,
