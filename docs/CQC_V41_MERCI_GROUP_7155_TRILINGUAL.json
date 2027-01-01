@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V41 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V41 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33061,
@@ -194,7 +194,8 @@
         "pcm": "Driver wey get many deliveries arrange goods so e fit reach the correct packages for each stop."
       },
       "illustrationBrief": "Stationary heavy multi-drop box truck at depot, cargo grouped into clear separate delivery units with visible labels CONSEGNA 1 / CONSEGNA 2 / CONSEGNA 3; FALSO — considerare l'ordine di consegna.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33068.webp"
     },
     {
       "sourceQuestionId": 33069,
@@ -217,7 +218,8 @@
         "pcm": "Waste compactor truck for city collection na example of special vehicle for that work."
       },
       "illustrationBrief": "Photorealistic parked European heavy municipal refuse collection truck with intact compactor rear and closed waste bins in safe depot; labels AUTOCOMPATTATORE / RIFIUTI SOLIDI URBANI; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33069.webp"
     },
     {
       "sourceQuestionId": 33070,
@@ -264,7 +266,8 @@
         "pcm": "Suitable dry box body fit protect packs of paper from water."
       },
       "illustrationBrief": "Stationary heavy dry box-bodied lorry with wrapped paper reams on pallets at warehouse; compare with separate refrigerated truck featuring refrigeration unit; labels CARTA PALLETTIZZATA / VEICOLO FRIGORIFERO ATP; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33071.webp"
     },
     {
       "sourceQuestionId": 33072,
@@ -287,7 +290,8 @@
         "pcm": "Parcel box truck no need change to silo truck for powder products."
       },
       "illustrationBrief": "Photorealistic two stationary European heavy trucks at freight depot: parcels in box truck and distinct sealed bulk powder silo vehicle; labels COLLETTAME / SILOS PER PULVERULENTI; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33072.webp"
     },
     {
       "sourceQuestionId": 33073,
@@ -310,7 +314,8 @@
         "pcm": "Dem use correct refrigerated truck when food must stay for the temperature wey rules require."
       },
       "illustrationBrief": "Photorealistic stationary heavy refrigerated goods truck at refrigerated depot, clearly visible front refrigeration unit and insulated closed body; labels GRUPPO FRIGORIFERO / CARROZZERIA ISOTERMICA; VERO — temperatura prescritta.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33073.webp"
     },
     {
       "sourceQuestionId": 33074,
@@ -333,7 +338,8 @@
         "pcm": "Livestock truck get special equipment, including correct ventilation and partitions where rules require am."
       },
       "illustrationBrief": "Photorealistic parked heavy European livestock transport truck, clean ventilated livestock body with secure partitions visible, no distressed animals; labels VEICOLO PER ANIMALI VIVI / VENTILAZIONE; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33074.webp"
     },
     {
       "sourceQuestionId": 33075,
@@ -356,7 +362,8 @@
         "pcm": "For only few packages, e fit make more sense to choose goods vehicle of correct size."
       },
       "illustrationBrief": "Photorealistic parked European tractor-semitrailer with large empty cargo capacity, small group of cartons at depot beside a smaller heavy rigid goods truck; labels AUTOARTICOLATO / PICCOLA QUANTITÀ; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33075.webp"
     },
     {
       "sourceQuestionId": 33076,
@@ -379,7 +386,8 @@
         "pcm": "For terminal, another compatible tractor fit connect to semitrailer following safety procedure."
       },
       "illustrationBrief": "Photorealistic stationary European road tractor and separate supported semitrailer on correctly deployed landing legs at secure freight terminal, second compatible tractor parked separately; labels TRATTORE STRADALE / SEMIRIMORCHIO INTERCAMBIABILE; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc41_33076.webp"
     }
   ]
 }
