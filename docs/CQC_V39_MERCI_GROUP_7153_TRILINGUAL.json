@@ -1,0 +1,385 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V39 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33029,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "Le navi porta container sono considerate unità di carico nel traffico intermodale",
+        "en": "Container ships are considered load units in intermodal traffic.",
+        "pcm": "Container ships na load units for intermodal transport."
+      },
+      "explanation": {
+        "it": "La nave portacontainer è un mezzo di trasporto; i container che trasporta sono le unità di carico trasferibili tra modi compatibili.",
+        "en": "A container ship is a means of transport; the containers it carries are load units that can be transferred between compatible modes.",
+        "pcm": "Container ship na means of transport; containers wey e carry na load units wey dem fit transfer between compatible transport modes."
+      },
+      "example": {
+        "it": "In porto si trasferisce un container tra nave e autocarro; la nave non è il container.",
+        "en": "At a port a container is transferred between ship and lorry; the ship itself is not the container.",
+        "pcm": "For port dem fit transfer container between ship and lorry; ship itself no be container."
+      },
+      "illustrationBrief": "Photo of a heavy container lorry at port with a container ship moored in background, labels NAVE = MEZZO DI TRASPORTO / CONTAINER = UNITÀ DI CARICO; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33029.webp"
+    },
+    {
+      "sourceQuestionId": 33030,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "L'unità di carico è un sindacato che tutela gli interessi dei caricatori professionali",
+        "en": "A load unit is a trade union which protects the interests of professional loaders.",
+        "pcm": "Load unit na trade union wey dey protect interests of professional loaders."
+      },
+      "explanation": {
+        "it": "L'unità di carico è un concetto logistico riferito a merci raggruppate o a un supporto trasferibile, non un'organizzazione sindacale.",
+        "en": "A load unit is a logistics concept referring to grouped goods or a transferable cargo carrier, not a trade union.",
+        "pcm": "Load unit na logistics concept about goods wey dem group or cargo carrier wey dem fit transfer, no be trade union."
+      },
+      "example": {
+        "it": "Un pallet carico di scatole costituisce un'unità di carico, mentre un sindacato è un'organizzazione di persone.",
+        "en": "A pallet loaded with boxes is a load unit; a trade union is an organisation of people.",
+        "pcm": "Pallet wey carry boxes na load unit; trade union na organisation of people."
+      },
+      "illustrationBrief": "Heavy box truck by warehouse with securely wrapped pallet load in foreground, label UNITÀ DI CARICO: PALLET; FALSO — non è un sindacato.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33031,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": true,
+      "question": {
+        "it": "L'unità di carico è una unità logistica utilizzata per la movimentazione e lo stoccaggio delle merci",
+        "en": "A load unit is a logistics unit used for handling and storing goods.",
+        "pcm": "Load unit na logistics unit wey dem use move and store goods."
+      },
+      "explanation": {
+        "it": "Le merci possono essere raggruppate in un'unità per facilitarne la movimentazione e lo stoccaggio, ad esempio mediante pallet, container o altri supporti idonei.",
+        "en": "Goods can be grouped into a unit to make handling and storage easier, for example on pallets, in containers or other suitable carriers.",
+        "pcm": "Dem fit group goods as one unit so e go easier to move and store, for example pallet, container or other suitable carrier."
+      },
+      "example": {
+        "it": "Scatole raggruppate su un pallet possono essere collocate in magazzino e successivamente caricate su un autocarro.",
+        "en": "Boxes grouped on a pallet can be stored in a warehouse and later loaded onto a lorry.",
+        "pcm": "Boxes wey dem group for pallet fit dey warehouse and later dem load am inside lorry."
+      },
+      "illustrationBrief": "Photo of neatly stored pallet units in warehouse beside heavy goods lorry at dock, labels STOCCAGGIO / UNITÀ DI CARICO; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33032,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "I cunei di stazionamento che equipaggiano il veicolo sono da considerarsi unità di carico",
+        "en": "The wheel chocks carried on a vehicle are considered load units.",
+        "pcm": "Wheel chocks wey vehicle carry na load units."
+      },
+      "explanation": {
+        "it": "I cunei di stazionamento sono dispositivi per contrastare il movimento involontario del veicolo quando è fermo, non supporti che raggruppano le merci in un'unità di carico.",
+        "en": "Wheel chocks are devices intended to help prevent unintended movement of a stationary vehicle, not carriers that group goods into a load unit.",
+        "pcm": "Wheel chocks na equipment wey help stop parked vehicle from moving by mistake; dem no be carrier wey group goods as a load unit."
+      },
+      "example": {
+        "it": "Un cuneo vicino alla ruota di un autocarro fermo è distinto da un pallet di merci.",
+        "en": "A wheel chock beside the wheel of a parked lorry is distinct from a pallet of goods.",
+        "pcm": "Wheel chock near wheel of parked lorry different from pallet of goods."
+      },
+      "illustrationBrief": "Heavy lorry parked safely on level yard, clear wheel chock positioned at tyre with wrapped pallet on warehouse floor separate, labels CUNEO DI STAZIONAMENTO / UNITÀ DI CARICO; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33032.webp"
+    },
+    {
+      "sourceQuestionId": 33033,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": true,
+      "question": {
+        "it": "Per effettuare trasporti combinati si possono utilizzare casse mobili",
+        "en": "Swap bodies can be used to carry out combined transport.",
+        "pcm": "Dem fit use swap bodies for combined transport."
+      },
+      "explanation": {
+        "it": "Le casse mobili sono unità amovibili che possono essere utilizzate nel trasporto combinato, purché compatibili con i mezzi e le attrezzature utilizzati.",
+        "en": "Swap bodies are removable units that can be used in combined transport where compatible with the vehicles and equipment involved.",
+        "pcm": "Swap bodies na removable units wey dem fit use for combined transport if dem compatible with the vehicles and equipment wey dem use."
+      },
+      "example": {
+        "it": "Una cassa mobile idonea può essere trasferita tra un autocarro e un sistema ferroviario compatibile.",
+        "en": "A suitable swap body can be transferred between a lorry and a compatible rail system.",
+        "pcm": "Suitable swap body fit transfer between lorry and compatible rail system."
+      },
+      "illustrationBrief": "Intermodal yard with clearly freestanding swap body on deployed proper support legs, heavy road chassis and rail freight wagon in background, label CASSA MOBILE / TRASPORTO COMBINATO; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33033.webp"
+    },
+    {
+      "sourceQuestionId": 33034,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "I container e le casse mobili sono trasportati esclusivamente tramite veicoli stradali",
+        "en": "Containers and swap bodies are transported exclusively by road vehicles.",
+        "pcm": "Na road vehicles only dey carry containers and swap bodies."
+      },
+      "explanation": {
+        "it": "Queste unità possono essere utilizzate con altri modi di trasporto, come la ferrovia, se il sistema è compatibile; i container idonei sono impiegati anche nel trasporto marittimo.",
+        "en": "These units can be used with other modes such as rail where the system is compatible; suitable containers are also used in maritime transport.",
+        "pcm": "Dem fit use these units with other modes like rail if the system compatible; suitable containers dey also travel by ship."
+      },
+      "example": {
+        "it": "Un container può percorrere una tratta su camion e una su treno.",
+        "en": "A container can travel one leg by lorry and another by train.",
+        "pcm": "Container fit travel one part by lorry and another part by train."
+      },
+      "illustrationBrief": "Photo of container road lorry beside actual freight rail wagons carrying containers, labels STRADA / FERROVIA; FALSO — non esclusivamente su strada.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33034.webp"
+    },
+    {
+      "sourceQuestionId": 33035,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "Per effettuare trasporti combinati si utilizzano autoveicoli muniti permanentemente di carrozzeria cisterna",
+        "en": "Combined transport is carried out using motor vehicles permanently fitted with a tank body.",
+        "pcm": "Na motor vehicles wey permanently get tank body dem dey use for combined transport."
+      },
+      "explanation": {
+        "it": "Il trasporto combinato non richiede una carrozzeria cisterna permanente: si possono impiegare unità trasferibili idonee, comprese casse mobili e container.",
+        "en": "Combined transport does not require a fixed tank body; suitable transferable units, including swap bodies and containers, can be used.",
+        "pcm": "Combined transport no require permanent tank body; dem fit use suitable transferable units like swap body and container."
+      },
+      "example": {
+        "it": "Un container su semirimorchio compatibile può proseguire su ferrovia senza una cisterna fissa sul camion.",
+        "en": "A container on a compatible semitrailer can continue by rail without a fixed tank body on the lorry.",
+        "pcm": "Container on compatible semitrailer fit continue by rail without permanent tank body for lorry."
+      },
+      "illustrationBrief": "Heavy tanker parked separately from a container tractor-semitrailer near railway terminal, labels CISTERNA FISSA / CONTAINER TRASFERIBILE; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33036,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": true,
+      "question": {
+        "it": "I container e le casse mobili trovano largo impiego nei trasporti combinati",
+        "en": "Containers and swap bodies are widely used in combined transport.",
+        "pcm": "Containers and swap bodies dey widely used for combined transport."
+      },
+      "explanation": {
+        "it": "Le unità trasferibili agevolano il passaggio delle merci tra le diverse tratte dei sistemi combinati compatibili.",
+        "en": "Transferable units make it easier for goods to move between the legs of compatible combined transport systems.",
+        "pcm": "Transferable units dey make am easier for goods to move between parts of compatible combined transport systems."
+      },
+      "example": {
+        "it": "Un centro intermodale può gestire container e casse mobili destinati alle tratte stradali e ferroviarie.",
+        "en": "An intermodal centre can handle containers and swap bodies intended for road and rail legs.",
+        "pcm": "Intermodal centre fit handle containers and swap bodies wey dey go road and rail journey."
+      },
+      "illustrationBrief": "Photo of heavy truck carrying container and distinct swap body on stable support legs at busy rail freight terminal, labels CONTAINER / CASSA MOBILE; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33037,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "Per effettuare trasporti combinati è obbligatorio utilizzare autoveicoli muniti di gru o sponda montacarichi",
+        "en": "To carry out combined transport, vehicles equipped with a crane or tail lift must be used.",
+        "pcm": "To do combined transport, dem must use vehicles wey get crane or tail lift."
+      },
+      "explanation": {
+        "it": "La movimentazione delle unità di carico può avvenire con attrezzature del terminal o con altri sistemi idonei; gru e sponda montacarichi sul veicolo non sono requisiti generali del trasporto combinato.",
+        "en": "Load units may be handled with terminal equipment or other suitable systems; an onboard crane or tail lift is not a general requirement of combined transport.",
+        "pcm": "Dem fit move load unit with terminal equipment or other suitable system; crane or tail lift on lorry no be general requirement for combined transport."
+      },
+      "example": {
+        "it": "Un terminal può trasferire un container con una gru a portale mentre l'autocarro è privo di gru propria.",
+        "en": "A terminal can transfer a container using a gantry crane while the lorry has no onboard crane.",
+        "pcm": "Terminal fit move container with gantry crane even if lorry no get crane of e own."
+      },
+      "illustrationBrief": "Stationary heavy container tractor below terminal gantry crane with correctly attached spreader and no people beneath, labels GRU DEL TERMINAL / AUTOCARRO; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33037.webp"
+    },
+    {
+      "sourceQuestionId": 33038,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "I container e le casse mobili non hanno dimensioni standard e le caratteristiche costruttive sono libere",
+        "en": "Containers and swap bodies have no standard dimensions and their construction characteristics are unrestricted.",
+        "pcm": "Containers and swap bodies no get standard dimensions and dem fit build dem any way."
+      },
+      "explanation": {
+        "it": "Per queste unità esistono dimensioni e caratteristiche normalizzate che agevolano interoperabilità e movimentazione; sono previste più tipologie e configurazioni compatibili.",
+        "en": "These units have standardised dimensions and characteristics that support interoperability and handling; there are different compatible unit types and configurations.",
+        "pcm": "These units get standard dimensions and features wey help interoperability and movement; different compatible types and configurations dey."
+      },
+      "example": {
+        "it": "Un container di tipologia normalizzata può essere movimentato con attrezzature compatibili con quella tipologia.",
+        "en": "A standardised container type can be handled by equipment compatible with that type.",
+        "pcm": "Container of standard type fit move with equipment wey compatible with that type."
+      },
+      "illustrationBrief": "Comparison of two distinct container and swap-body units on compatible heavy transport chassis, labels CONTAINER / CASSA MOBILE / CARATTERISTICHE NORMALIZZATE; no invented measurements; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33038.webp"
+    },
+    {
+      "sourceQuestionId": 33039,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": true,
+      "question": {
+        "it": "Per effettuare trasporti combinati si possono utilizzare container",
+        "en": "Containers can be used to carry out combined transport.",
+        "pcm": "Dem fit use containers for combined transport."
+      },
+      "explanation": {
+        "it": "I container idonei sono unità di carico trasferibili tra i mezzi e i sistemi di trasporto compatibili.",
+        "en": "Suitable containers are load units that can be transferred between compatible transport vehicles and systems.",
+        "pcm": "Suitable containers na load units wey dem fit transfer between compatible vehicles and transport systems."
+      },
+      "example": {
+        "it": "Un container può essere trasportato su strada e su ferrovia in tratte differenti di uno stesso viaggio.",
+        "en": "A container can be transported by road and rail on different legs of the same journey.",
+        "pcm": "Container fit travel by road and train for different parts of same journey."
+      },
+      "illustrationBrief": "Heavy container lorry and freight railway flat wagon at an intermodal yard, label CONTAINER / TRASPORTO COMBINATO; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33039.webp"
+    },
+    {
+      "sourceQuestionId": 33040,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "I container e le casse mobili hanno dimensioni e caratteristiche stabilite dalle singole aziende di trasporto",
+        "en": "Container and swap-body dimensions and characteristics are determined by individual transport companies.",
+        "pcm": "Na individual transport companies dey decide dimensions and features of containers and swap bodies."
+      },
+      "explanation": {
+        "it": "La compatibilità dei sistemi è favorita da caratteristiche e dimensioni normalizzate; le aziende scelgono le tipologie adatte, ma non stabiliscono liberamente gli standard comuni.",
+        "en": "System compatibility is supported by standardised characteristics and dimensions; companies choose suitable types but do not independently set common standards.",
+        "pcm": "Standard dimensions and features dey help systems work together; companies choose suitable types but no be each company dey decide common standards by itself."
+      },
+      "example": {
+        "it": "Due operatori possono utilizzare unità dello stesso tipo normalizzato e attrezzature compatibili.",
+        "en": "Two operators can use units of the same standardised type and compatible equipment.",
+        "pcm": "Two operators fit use same standard type of unit and compatible equipment."
+      },
+      "illustrationBrief": "Two heavy lorries from generic companies carrying compatible containers at a terminal, labels TIPI NORMALIZZATI / COMPATIBILITÀ; no brand names or numerical dimensions; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33041,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": true,
+      "question": {
+        "it": "I container e le casse mobili possono non essere di proprietà delle aziende che le utilizzano",
+        "en": "Containers and swap bodies need not be owned by the companies using them.",
+        "pcm": "Containers and swap bodies no must belong to companies wey dey use dem."
+      },
+      "explanation": {
+        "it": "La disponibilità di queste unità può derivare anche da noleggio, leasing o altri accordi; proprietà e utilizzo non coincidono necessariamente.",
+        "en": "These units may also be available through rental, leasing or other agreements; ownership and use do not necessarily coincide.",
+        "pcm": "Company fit get these units through rent, lease or other agreement; who own am and who use am no always be same person."
+      },
+      "example": {
+        "it": "Un'impresa di trasporto può utilizzare un container messo a disposizione da un altro operatore in base a un accordo.",
+        "en": "A transport company can use a container supplied by another operator under an agreement.",
+        "pcm": "Transport company fit use container wey another operator provide under agreement."
+      },
+      "illustrationBrief": "Heavy container lorry collecting neutral rental container at depot, labels UNITÀ UTILIZZATA / NOLEGGIO O ACCORDO, no invented contracts; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33042,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": true,
+      "question": {
+        "it": "I pallet devono poter sopportare il peso delle merci eventualmente stipate sopra di essi",
+        "en": "Pallets must be able to bear the weight of the goods that may be stacked on them.",
+        "pcm": "Pallets must fit carry the weight of goods wey dem put or stack on top."
+      },
+      "explanation": {
+        "it": "Il pallet deve essere idoneo alle merci e alla massa che deve sostenere; integrità e capacità di carico sono importanti per una movimentazione sicura.",
+        "en": "A pallet must be suitable for the goods and mass it supports; condition and load-bearing capability are important for safe handling.",
+        "pcm": "Pallet must suit the goods and weight wey e support; condition and how much load e fit carry matter for safe movement."
+      },
+      "example": {
+        "it": "Una merce pesante richiede un pallet idoneo a sostenerne il peso.",
+        "en": "Heavy goods require a pallet suitable for supporting their weight.",
+        "pcm": "Heavy goods need pallet wey fit support the weight."
+      },
+      "illustrationBrief": "Heavy goods lorry at loading dock, foreground sturdy intact wooden pallet supporting tightly secured dense cartons, labels PALLET IDONEO / PESO DELLE MERCI; no invented capacity; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33043,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": true,
+      "question": {
+        "it": "Il pallet consiste in una piattaforma sulla quale vengono raggruppate le merci",
+        "en": "A pallet is a platform on which goods are grouped.",
+        "pcm": "Pallet na flat platform where dem dey group goods."
+      },
+      "explanation": {
+        "it": "Il pallet costituisce una base che raccoglie più colli in un insieme movimentabile e stoccabile come unità, quando opportunamente sistemati e stabilizzati.",
+        "en": "A pallet is a base that gathers packages into a unit for handling and storage when appropriately arranged and stabilised.",
+        "pcm": "Pallet na base wey gather packages together so dem fit move and store am as one unit when goods arrange and stable well."
+      },
+      "example": {
+        "it": "Scatole raggruppate su un pallet formano un'unica unità di carico.",
+        "en": "Boxes grouped on a pallet form one load unit.",
+        "pcm": "Boxes wey dem group on pallet form one load unit."
+      },
+      "illustrationBrief": "Photo warehouse dock with parked heavy box-bodied lorry, neatly wrapped cartons on clearly visible wood pallet, labels PIATTAFORMA / MERCI RAGGRUPPATE; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33043.webp"
+    },
+    {
+      "sourceQuestionId": 33044,
+      "officialTopic": 11,
+      "officialGroup": 7153,
+      "answer": false,
+      "question": {
+        "it": "Le merci movimentate con pallet non devono essere stabilizzate con cinghie o altri sistemi per consentire maggiore flessibilità della movimentazione",
+        "en": "Goods handled on pallets must not be stabilised using straps or other systems, in order to allow greater handling flexibility.",
+        "pcm": "Goods wey dem dey move on pallets no suppose secure with straps or other system so e go flexible to move."
+      },
+      "explanation": {
+        "it": "Le merci devono essere stabilizzate con sistemi adatti alle loro caratteristiche e alle operazioni previste; la flessibilità non giustifica un carico instabile.",
+        "en": "Goods need suitable stabilisation for their characteristics and planned operations; flexibility does not justify an unstable load.",
+        "pcm": "Dem need secure goods with system wey suit the goods and work wey dem plan; flexibility no be reason to leave load unstable."
+      },
+      "example": {
+        "it": "Un insieme di scatole su pallet può essere stabilizzato con sistemi appropriati prima della movimentazione.",
+        "en": "A group of boxes on a pallet can be stabilised with appropriate systems before handling.",
+        "pcm": "Dem fit secure boxes wey dey pallet with suitable system before dem move am."
+      },
+      "illustrationBrief": "Heavy lorry at freight dock and two stationary pallet units: one properly wrapped and secured with appropriate straps, one empty pallet nearby, labels MERCI STABILIZZATE / SISTEMA DI FISSAGGIO; FALSO — il carico va stabilizzato.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
