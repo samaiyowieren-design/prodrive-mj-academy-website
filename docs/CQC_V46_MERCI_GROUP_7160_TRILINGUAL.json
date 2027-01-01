@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V46 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V46 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33141,
@@ -26,7 +26,8 @@
         "pcm": "Before journey, check how dem arrange straps and the angle wey dem make."
       },
       "illustrationBrief": "European heavy flatbed truck with restrained crate and clearly visible angle marker between taut strap and bed plane at anchor point, label ANGOLO CINGHIA-PIANALE; no numeric values.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33141.webp"
     },
     {
       "sourceQuestionId": 33142,
@@ -73,7 +74,8 @@
         "pcm": "Correct strap connect the cargo anchor point directly to truck anchor point."
       },
       "illustrationBrief": "European heavy flatbed with industrial crate frame having designated rated attachment lugs, direct textile strap linking lug to bed lashing point, label ANCORAGGIO DIRETTO and CINGHIA IDONEA.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33143.webp"
     },
     {
       "sourceQuestionId": 33144,
@@ -120,7 +122,8 @@
         "pcm": "Dem check label to choose correct equipment to secure goods."
       },
       "illustrationBrief": "Macro photo sewn strap specification label on orange intact strap in European truck freight area, callout DATI DI CAPACITÀ E TENSIONE; show no invented numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33145.webp"
     },
     {
       "sourceQuestionId": 33146,
@@ -143,7 +146,8 @@
         "pcm": "Person no fit know tare weight of truck from strap label."
       },
       "illustrationBrief": "Parked European truck with secured crate and enlarged sewn strap label inset, callout DATI DELLA CINGHIA; separate truck-document icon labeled DATI DEL VEICOLO, no made-up numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33146.webp"
     },
     {
       "sourceQuestionId": 33147,
@@ -166,7 +170,8 @@
         "pcm": "Know difference between strap capacity and truck mass limits."
       },
       "illustrationBrief": "European heavy flatbed truck and visible restraint strap label, distinct callouts CARATTERISTICHE DELLA CINGHIA and MASSA DEL VEICOLO: DATO DISTINTO; no fabricated numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33147.webp"
     },
     {
       "sourceQuestionId": 33148,
@@ -189,7 +194,8 @@
         "pcm": "Dem secure heavy machine on trailer with correct chains."
       },
       "illustrationBrief": "European low-loader freight vehicle carrying heavy construction machinery, purpose-made chains run to designated lashing points, labels CATENE IDONEE and ANCORAGGIO DIRETTO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33148.webp"
     },
     {
       "sourceQuestionId": 33149,
@@ -260,7 +266,8 @@
         "pcm": "Suitable tanker carry water for the work wey dem plan."
       },
       "illustrationBrief": "Photorealistic European water tanker truck parked at water supply depot; label CISTERNA IDONEA and ACQUA NON PERICOLOSA; no ADR hazard markings.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33151.webp"
     },
     {
       "sourceQuestionId": 33152,
@@ -331,7 +338,8 @@
         "pcm": "Dem move and lock cover as equipment instructions talk."
       },
       "illustrationBrief": "European heavy goods truck with vertically guided sliding canvas cover, detailed view of guide and fabric edge, labels TELO SCORREVOLE and GUIDA VERTICALE; avoid standard horizontal curtainsider being mislabeled.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33154.webp"
     },
     {
       "sourceQuestionId": 33155,
