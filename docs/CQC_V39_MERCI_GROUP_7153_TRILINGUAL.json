@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V39 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V39 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33029,
@@ -50,7 +50,8 @@
         "pcm": "Pallet wey carry boxes na load unit; trade union na organisation of people."
       },
       "illustrationBrief": "Heavy box truck by warehouse with securely wrapped pallet load in foreground, label UNITÀ DI CARICO: PALLET; FALSO — non è un sindacato.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33030.webp"
     },
     {
       "sourceQuestionId": 33031,
@@ -73,7 +74,8 @@
         "pcm": "Boxes wey dem group for pallet fit dey warehouse and later dem load am inside lorry."
       },
       "illustrationBrief": "Photo of neatly stored pallet units in warehouse beside heavy goods lorry at dock, labels STOCCAGGIO / UNITÀ DI CARICO; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33031.webp"
     },
     {
       "sourceQuestionId": 33032,
@@ -168,7 +170,8 @@
         "pcm": "Container on compatible semitrailer fit continue by rail without permanent tank body for lorry."
       },
       "illustrationBrief": "Heavy tanker parked separately from a container tractor-semitrailer near railway terminal, labels CISTERNA FISSA / CONTAINER TRASFERIBILE; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33035.webp"
     },
     {
       "sourceQuestionId": 33036,
@@ -191,7 +194,8 @@
         "pcm": "Intermodal centre fit handle containers and swap bodies wey dey go road and rail journey."
       },
       "illustrationBrief": "Photo of heavy truck carrying container and distinct swap body on stable support legs at busy rail freight terminal, labels CONTAINER / CASSA MOBILE; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33036.webp"
     },
     {
       "sourceQuestionId": 33037,
@@ -286,7 +290,8 @@
         "pcm": "Two operators fit use same standard type of unit and compatible equipment."
       },
       "illustrationBrief": "Two heavy lorries from generic companies carrying compatible containers at a terminal, labels TIPI NORMALIZZATI / COMPATIBILITÀ; no brand names or numerical dimensions; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33040.webp"
     },
     {
       "sourceQuestionId": 33041,
@@ -309,7 +314,8 @@
         "pcm": "Transport company fit use container wey another operator provide under agreement."
       },
       "illustrationBrief": "Heavy container lorry collecting neutral rental container at depot, labels UNITÀ UTILIZZATA / NOLEGGIO O ACCORDO, no invented contracts; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33041.webp"
     },
     {
       "sourceQuestionId": 33042,
@@ -332,7 +338,8 @@
         "pcm": "Heavy goods need pallet wey fit support the weight."
       },
       "illustrationBrief": "Heavy goods lorry at loading dock, foreground sturdy intact wooden pallet supporting tightly secured dense cartons, labels PALLET IDONEO / PESO DELLE MERCI; no invented capacity; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33042.webp"
     },
     {
       "sourceQuestionId": 33043,
@@ -379,7 +386,8 @@
         "pcm": "Dem fit secure boxes wey dey pallet with suitable system before dem move am."
       },
       "illustrationBrief": "Heavy lorry at freight dock and two stationary pallet units: one properly wrapped and secured with appropriate straps, one empty pallet nearby, labels MERCI STABILIZZATE / SISTEMA DI FISSAGGIO; FALSO — il carico va stabilizzato.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc39_33044.webp"
     }
   ]
 }
