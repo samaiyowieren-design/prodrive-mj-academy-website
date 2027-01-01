@@ -1,0 +1,386 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V49 group 7164: 16 official Italian questions and keys checked; draft translations, explanations and examples prepared; independent bilingual educator review recommended; text-only, not live. Exam keys are retained as source, not a blanket legal permission to overload.",
+  "regulatoryReferences": {
+    "dateChecked": "2027-01-02",
+    "articles": [
+      "https://www.aci.it/fileadmin/cds/art-167.php",
+      "https://www.aci.it/fileadmin/cds/art-168.php",
+      "https://www.aci.it/fileadmin/cds/art-10.php"
+    ],
+    "note": "Article 167 distinguishes mass limits, measurement reductions and sanction thresholds. Article 168 establishes penalties for dangerous-goods mass excess. Article 10 contains special provisions; exam answers must not be treated as general permission to overload."
+  },
+  "questions": [
+    {
+      "sourceQuestionId": 33205,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": true,
+      "question": {
+        "it": "Il carico deve essere sistemato in modo da distribuire il più uniformemente possibile la massa sulla struttura portante",
+        "en": "The load must be arranged so that its mass is distributed as evenly as possible over the supporting structure.",
+        "pcm": "Dem must arrange load so the weight spread as evenly as possible on the support structure."
+      },
+      "explanation": {
+        "it": "La distribuzione del carico deve tenere conto della struttura portante e dei limiti del veicolo, evitando concentrazioni di massa.",
+        "en": "Load distribution should account for the supporting structure and vehicle limits, avoiding concentrated mass.",
+        "pcm": "How load spread must consider the support structure and truck limits; avoid put all weight for one spot."
+      },
+      "example": {
+        "it": "Controllare la distribuzione delle masse e il fissaggio prima della partenza.",
+        "en": "Check mass distribution and cargo securing before departure.",
+        "pcm": "Check how weight spread and how cargo secure before dem comot."
+      },
+      "illustrationBrief": "Parked European flatbed truck with multiple restrained uniform crates spread along actual bed, label DISTRIBUZIONE UNIFORME and STRUTTURA PORTANTE, no numerical masses.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33206,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "Più colli di piccole dimensioni devono essere concentrati nella parte posteriore del piano di carico della carrozzeria",
+        "en": "Several small packages must be concentrated at the rear of the body’s loading platform.",
+        "pcm": "Dem must gather plenty small packages for back of truck loading platform."
+      },
+      "explanation": {
+        "it": "Il carico non va concentrato nella parte posteriore solo perché composto da colli piccoli; va distribuito considerando i limiti e la stabilità del veicolo.",
+        "en": "Small packages should not be concentrated at the rear merely because they are small; distribute them considering vehicle limits and stability.",
+        "pcm": "Dem no suppose gather small packages for back just because dem small; spread dem according to truck limits and stability."
+      },
+      "example": {
+        "it": "Prima del viaggio, controllare come le masse sono ripartite sul veicolo.",
+        "en": "Before driving, check how the masses are distributed over the vehicle.",
+        "pcm": "Before driving, check how weight spread on truck."
+      },
+      "illustrationBrief": "Two illustrative panels, parked heavy flatbed with small crates concentrated at rear marked DA EVITARE versus crates distributed along bed marked DISTRIBUZIONE DA VERIFICARE; no numerical limits.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33207,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": true,
+      "question": {
+        "it": "Un unico collo molto pesante deve essere sistemato sul piano di carico della carrozzeria utilizzando, ove possibile, lunghe travi di appoggio",
+        "en": "A single very heavy package must be positioned on the body’s loading platform using long support beams where possible.",
+        "pcm": "For one very heavy package, dem must put am on loading platform with long support beams where possible."
+      },
+      "explanation": {
+        "it": "Quando appropriato, travi di appoggio idonee contribuiscono a ripartire la massa di un collo pesante; valutare la compatibilità con il piano di carico e il fissaggio.",
+        "en": "Where appropriate, suitable support beams help spread the mass of a heavy package; assess compatibility with the loading platform and securing arrangement.",
+        "pcm": "Where e suitable, correct support beams help spread weight of heavy package; check if loading bed and securing arrangement fit am."
+      },
+      "example": {
+        "it": "Verificare i sistemi di appoggio e la capacità del piano prima del carico.",
+        "en": "Check support arrangements and platform capacity before loading.",
+        "pcm": "Check supports and capacity of loading bed before loading."
+      },
+      "illustrationBrief": "Parked heavy flatbed with one restrained large heavy machine resting on two long robust load-spreading support beams, labels TRAVI DI APPOGGIO and COLLO PESANTE; conceptual, no load-rating claim.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33208,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "Più colli di piccole dimensioni devono essere concentrati nella parte anteriore del piano di carico della carrozzeria",
+        "en": "Several small packages must be concentrated at the front of the body’s loading platform.",
+        "pcm": "Dem must gather plenty small packages for front of truck loading platform."
+      },
+      "explanation": {
+        "it": "La presenza di più colli piccoli non impone di concentrarli davanti. Occorre considerare la distribuzione complessiva delle masse.",
+        "en": "Having several small packages does not require concentrating them at the front. Consider overall mass distribution.",
+        "pcm": "If packages small and plenty, no mean dem must gather am for front. Consider how all weight spread."
+      },
+      "example": {
+        "it": "Controllare la ripartizione delle masse prima di partire.",
+        "en": "Check how the mass is distributed before departure.",
+        "pcm": "Check how weight spread before dem comot."
+      },
+      "illustrationBrief": "Two illustrative panels, parked heavy rigid truck with packages clustered immediately behind cab marked DA EVITARE versus cargo spread along bed marked DISTRIBUZIONE DA VERIFICARE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33209,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "Ai fini della sicurezza, il carico deve essere disposto verticalmente lontano dal baricentro geometrico del piano di appoggio della carrozzeria",
+        "en": "For safety, the load must be positioned vertically far from the geometric centre of gravity of the body’s supporting platform.",
+        "pcm": "For safety, dem must position the load vertically far away from geometric centre of the loading platform."
+      },
+      "explanation": {
+        "it": "La stabilità richiede una corretta posizione del baricentro del carico e una distribuzione adeguata; allontanarlo dal centro di riferimento non è una regola di sicurezza.",
+        "en": "Stability requires appropriate cargo centre-of-gravity placement and mass distribution; moving it away from the reference centre is not a safety rule.",
+        "pcm": "Stability need correct position of cargo centre of gravity and weight distribution; moving am far from centre no be safety rule."
+      },
+      "example": {
+        "it": "Valutare la posizione del baricentro e i carichi sugli assi.",
+        "en": "Assess centre-of-gravity position and axle loads.",
+        "pcm": "Check where centre of gravity dey and axle loads."
+      },
+      "illustrationBrief": "Parked heavy truck side elevation with secured central low crate, indicative centre of gravity marker on cargo and geometric reference midpoint of loading bed, callouts BARICENTRO INDICATIVO and CENTRO DEL PIANO, no numerical claim.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33210,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": true,
+      "question": {
+        "it": "Più colli di piccole dimensioni devono essere distribuiti nel modo più omogeneo possibile sul piano di carico della carrozzeria",
+        "en": "Several small packages must be distributed as evenly as possible over the body's loading platform.",
+        "pcm": "Dem must spread plenty small packages as evenly as possible for truck loading platform."
+      },
+      "explanation": {
+        "it": "Distribuire i colli in modo omogeneo aiuta a evitare concentrazioni di massa, nel rispetto dei limiti del veicolo.",
+        "en": "Distributing packages evenly helps avoid concentrated mass while observing vehicle limits.",
+        "pcm": "Spreading packages evenly help avoid too much weight for one point, while respecting truck limits."
+      },
+      "example": {
+        "it": "Prima della partenza, controllare la ripartizione e il fissaggio.",
+        "en": "Before departure, check cargo distribution and securing.",
+        "pcm": "Before dem comot, check how cargo spread and secure."
+      },
+      "illustrationBrief": "Photorealistic parked heavy flatbed truck loaded with multiple small neatly restrained uniform crates across bed, label COLLI DISTRIBUITI and PIANO DI CARICO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33211,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "È ammessa la tolleranza di sovraccarico per il trasporto delle merci pericolose purché nel limite del 5% della massa complessiva a pieno carico del veicolo",
+        "en": "An overload tolerance for carrying dangerous goods is permitted provided it is within 5% of the vehicle’s fully loaded gross mass.",
+        "pcm": "Dem allow overload tolerance for dangerous goods if e no pass 5% of truck fully loaded total mass."
+      },
+      "explanation": {
+        "it": "Il quesito è falso: non si può usare una percentuale di tolleranza come autorizzazione a superare la massa ammessa di un veicolo che trasporta merci pericolose. Si applicano le prescrizioni specifiche.",
+        "en": "The statement is false: a tolerance percentage is not permission to exceed the permitted mass of a vehicle carrying dangerous goods. Specific requirements apply.",
+        "pcm": "The statement false: tolerance percentage no be permission to pass allowed mass for truck carrying dangerous goods. Special rules apply."
+      },
+      "example": {
+        "it": "Verificare la massa ammessa e i requisiti del trasporto prima della partenza.",
+        "en": "Check the permitted mass and transport requirements before departure.",
+        "pcm": "Check allowed mass and transport requirements before dem comot."
+      },
+      "illustrationBrief": "Parked heavy tanker at weighbridge, abstract warning callout MERCI PERICOLOSE and LIMITE DI MASSA DA RISPETTARE, no fabricated ADR plates or numerical ratings.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33212,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "La tolleranza relativa al carico pari al 5% si applica anche ai veicoli che trasportano merci pericolose come, ad esempio, il GPL",
+        "en": "The 5% loading tolerance also applies to vehicles carrying dangerous goods such as LPG.",
+        "pcm": "The 5% load tolerance also apply to trucks wey carry dangerous goods like LPG."
+      },
+      "explanation": {
+        "it": "Per le merci pericolose, compreso il GPL, non si deve interpretare una tolleranza percentuale come facoltà di sovraccaricare il veicolo.",
+        "en": "For dangerous goods, including LPG, a percentage tolerance must not be interpreted as permission to overload the vehicle.",
+        "pcm": "For dangerous goods including LPG, no take percentage tolerance as permission to overload truck."
+      },
+      "example": {
+        "it": "Rispettare la massa autorizzata per il trasporto.",
+        "en": "Respect the authorised mass for the transport.",
+        "pcm": "Respect allowed mass for the transport."
+      },
+      "illustrationBrief": "Parked European heavy LPG pressure tanker (conceptual identified by label GPL, no fictitious regulatory plates), indicator MASSA AMMESSA DA VERIFICARE; no loading procedure.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33213,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "Il sovraccarico del veicolo di oltre il 5% della massa complessiva a pieno carico ammissibile comporta l'applicazione di sanzioni a carico del proprietario del veicolo ma non del conducente",
+        "en": "An overload exceeding 5% of the vehicle’s permitted fully loaded gross mass results in penalties for the vehicle owner but not the driver.",
+        "pcm": "If overload pass 5% of truck allowed total mass, penalty go reach truck owner but no reach driver."
+      },
+      "explanation": {
+        "it": "Anche il conducente può essere destinatario delle sanzioni previste per il sovraccarico: la responsabilità non ricade esclusivamente sul proprietario.",
+        "en": "The driver may also be subject to overload penalties: responsibility is not limited to the owner.",
+        "pcm": "Driver too fit receive overload penalty; responsibility no be owner alone."
+      },
+      "example": {
+        "it": "Il conducente verifica la massa prima di iniziare il viaggio.",
+        "en": "The driver checks the mass before starting the journey.",
+        "pcm": "Driver check truck mass before journey start."
+      },
+      "illustrationBrief": "Parked heavy goods truck on industrial scale, driver and generic owner representative standing in safe designated area; labels CONDUCENTE and PROPRIETARIO, no fine amounts or actual enforcement procedure.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33214,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": true,
+      "question": {
+        "it": "Del sovraccarico di un veicolo sono responsabili il conducente, il proprietario del veicolo ed il committente",
+        "en": "The driver, vehicle owner and contracting party are responsible for vehicle overloading.",
+        "pcm": "Driver, vehicle owner and person wey contract transport get responsibility for truck overloading."
+      },
+      "explanation": {
+        "it": "Le sanzioni previste per il sovraccarico possono riguardare il conducente, il proprietario e il committente quando il trasporto è effettuato esclusivamente per conto di quest'ultimo.",
+        "en": "Overload penalties can concern the driver, owner and contracting party when the transport is carried out exclusively on the latter's behalf.",
+        "pcm": "Overload penalty fit concern driver, owner and person wey contract transport when dem carry out the trip only for that person."
+      },
+      "example": {
+        "it": "Verificare le responsabilità applicabili e il rispetto dei limiti di massa.",
+        "en": "Check applicable responsibilities and compliance with mass limits.",
+        "pcm": "Check who get applicable responsibility and respect mass limits."
+      },
+      "illustrationBrief": "Parked European heavy goods truck in logistics yard with three distinct conceptual role portraits outside vehicle, labels CONDUCENTE, PROPRIETARIO, COMMITTENTE: TRASPORTO PER CONTO ESCLUSIVO; no impersonation of real people.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33215,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "È ammessa la tolleranza di sovraccarico del 5% del peso complessivo a pieno carico ammissibile del veicolo per il trasporto di benzina in cisterne",
+        "en": "A 5% overload tolerance of the permitted fully loaded gross vehicle weight is allowed for transporting petrol in tanks.",
+        "pcm": "Dem allow 5% overload tolerance of allowed total truck weight for carrying petrol in tank."
+      },
+      "explanation": {
+        "it": "Il trasporto di benzina rientra nelle merci pericolose: non si deve considerare la percentuale indicata come permesso di superare la massa ammessa.",
+        "en": "Petrol transport is dangerous-goods transport: the stated percentage must not be treated as permission to exceed the permitted mass.",
+        "pcm": "Petrol transport na dangerous-goods transport; no take that percentage as permission to pass allowed mass."
+      },
+      "example": {
+        "it": "Controllare la massa consentita prima del trasporto.",
+        "en": "Check the permitted mass before transport.",
+        "pcm": "Check allowed mass before transport."
+      },
+      "illustrationBrief": "Parked heavy fuel tanker on weighbridge, callouts BENZINA and MASSA CONSENTITA DA RISPETTARE, no numbers on signs, no loading operations.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33216,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "Per un autocarro mezzo d'opera non è consentito un sovraccarico del 3% della sua massa complessiva a pieno carico",
+        "en": "A construction-work truck is not allowed an overload of 3% of its fully loaded gross mass.",
+        "pcm": "For construction-work truck, dem no allow 3% overload of fully loaded total mass."
+      },
+      "explanation": {
+        "it": "Il quesito ministeriale è falso. Per i mezzi d'opera si devono distinguere le disposizioni specifiche e le soglie sanzionatorie dai limiti effettivi di massa; non è un'autorizzazione generale al sovraccarico.",
+        "en": "The Ministry answer is false. For construction-work vehicles, distinguish special provisions and penalty thresholds from actual mass limits; this is not a general permission to overload.",
+        "pcm": "Ministry answer false. For construction-work trucks, separate special rules and penalty thresholds from actual mass limits; e no be general permit to overload."
+      },
+      "example": {
+        "it": "Prima della marcia, verificare i limiti applicabili al mezzo d'opera e al percorso.",
+        "en": "Before driving, verify the limits applicable to the construction vehicle and route.",
+        "pcm": "Before driving, check limits for construction truck and route."
+      },
+      "illustrationBrief": "Parked heavy European multi-axle construction dump truck on weighbridge, labels MEZZO D'OPERA and LIMITI SPECIFICI DA VERIFICARE, no percentages, no legal approval claim.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33217,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "Il sovraccarico del veicolo incide sul corretto funzionamento del tachigrafo",
+        "en": "Vehicle overloading affects the correct operation of the tachograph.",
+        "pcm": "Truck overloading affect whether tachograph dey work correctly."
+      },
+      "explanation": {
+        "it": "Il quesito distingue il sovraccarico, relativo ai limiti di massa, dal corretto funzionamento del tachigrafo.",
+        "en": "The question distinguishes overloading, which concerns mass limits, from correct tachograph operation.",
+        "pcm": "The question separate overloading wey concern mass limits from tachograph operation."
+      },
+      "example": {
+        "it": "Verificare la massa e il tachigrafo come controlli distinti.",
+        "en": "Check mass and tachograph as separate checks.",
+        "pcm": "Check mass and tachograph separately."
+      },
+      "illustrationBrief": "Parked loaded heavy truck on weighbridge, separate conceptual close-up of dashboard digital tachograph without invented displayed data, labels MASSA VEICOLO and TACHIGRAFO: CONTROLLO DISTINTO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33218,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "È ammessa la tolleranza di sovraccarico per il trasporto di benzina purché nel limite del 5% della massa complessiva a pieno carico ammissibile del veicolo",
+        "en": "An overload tolerance for petrol transport is allowed provided it is within 5% of the vehicle’s permitted fully loaded gross mass.",
+        "pcm": "Dem allow overload tolerance for carrying petrol if e no pass 5% of truck allowed fully loaded total mass."
+      },
+      "explanation": {
+        "it": "Non si deve usare una tolleranza percentuale per giustificare il superamento della massa ammessa nel trasporto di benzina.",
+        "en": "A percentage tolerance must not be used to justify exceeding permitted mass when transporting petrol.",
+        "pcm": "No use percentage tolerance to justify passing allowed mass when carrying petrol."
+      },
+      "example": {
+        "it": "Verificare massa consentita e requisiti specifici prima di partire.",
+        "en": "Check permitted mass and specific requirements before departure.",
+        "pcm": "Check allowed mass and special requirements before dem comot."
+      },
+      "illustrationBrief": "Parked heavy fuel tanker beside logistics weighing facility, label TRASPORTO BENZINA and LIMITE DI MASSA, no numeric values.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33219,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "Il sovraccarico del veicolo incide sull'efficienza del limitatore di velocità",
+        "en": "Vehicle overloading affects the efficiency of the speed limiter.",
+        "pcm": "Truck overloading affect efficiency of speed limiter."
+      },
+      "explanation": {
+        "it": "Il sovraccarico attiene alla massa del veicolo; il limitatore di velocità è un sistema distinto e va controllato separatamente.",
+        "en": "Overloading concerns vehicle mass; the speed limiter is a separate system and should be checked separately.",
+        "pcm": "Overloading concern truck mass; speed limiter na separate system wey dem check separately."
+      },
+      "example": {
+        "it": "Controllare i limiti di massa senza confonderli con il controllo del limitatore.",
+        "en": "Check mass limits separately from the limiter check.",
+        "pcm": "Check mass limits separately from speed limiter check."
+      },
+      "illustrationBrief": "Parked loaded heavy truck on industrial scale and separate conceptual dashboard speed-limiter icon without digits, labels MASSA DEL VEICOLO and LIMITATORE DI VELOCITÀ: CONTROLLO DISTINTO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33220,
+      "officialTopic": 11,
+      "officialGroup": 7164,
+      "answer": false,
+      "question": {
+        "it": "È consentito un sovraccarico massimo del 15% rispetto alla massa complessiva a pieno carico ammissibile del veicolo",
+        "en": "A maximum overload of 15% above the vehicle’s permitted fully loaded gross mass is allowed.",
+        "pcm": "Dem allow maximum overload of 15% above truck allowed fully loaded total mass."
+      },
+      "explanation": {
+        "it": "Il quesito è falso: non esiste un'autorizzazione generale a superare la massa ammessa di quella percentuale. Si devono rispettare i limiti effettivamente applicabili.",
+        "en": "The statement is false: there is no general permission to exceed permitted mass by that percentage. The actual applicable limits must be respected.",
+        "pcm": "The statement false: no general permission to pass allowed mass by that percentage. Respect the limits wey apply."
+      },
+      "example": {
+        "it": "Prima della partenza confrontare la massa effettiva con quella ammessa.",
+        "en": "Before departure, compare actual mass with permitted mass.",
+        "pcm": "Before dem comot, compare actual mass with allowed mass."
+      },
+      "illustrationBrief": "Parked heavy rigid goods truck on industrial weighbridge; labels MASSA EFFETTIVA and MASSA AMMESSA DA VERIFICARE, no invented weights or percentages.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}

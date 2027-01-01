@@ -1,0 +1,385 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V49 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33189,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": false,
+      "question": {
+        "it": "I veicoli cisterna non possono viaggiare a pieno carico per problemi di stabilità di marcia",
+        "en": "Tanker vehicles cannot travel fully loaded because of driving stability problems.",
+        "pcm": "Tanker trucks no fit travel fully loaded because of stability problems."
+      },
+      "explanation": {
+        "it": "Non esiste un divieto generale di viaggiare a pieno carico per le cisterne: occorre rispettare la capacità ammessa, il vuoto previsto e i limiti di massa.",
+        "en": "There is no general ban on tankers travelling fully loaded: the permitted capacity, required ullage and mass limits must be respected.",
+        "pcm": "No general ban say tanker no fit travel fully loaded; e must respect allowed capacity, required empty space and mass limits."
+      },
+      "example": {
+        "it": "Prima di partire, verificare la quantità di liquido ammessa per quella cisterna.",
+        "en": "Before departure, check the permitted liquid quantity for that tanker.",
+        "pcm": "Before dem comot, check how much liquid that tanker fit carry."
+      },
+      "illustrationBrief": "Parked European non-hazardous water tanker, conceptual cutaway showing permitted liquid level and ullage, no exact percentages, no hazardous placards; label RIEMPIMENTO AMMESSO DA VERIFICARE.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33189.webp"
+    },
+    {
+      "sourceQuestionId": 33190,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": false,
+      "question": {
+        "it": "La capacità di carico di una cisterna per merci non pericolose dipende dalle prescrizioni delle norme dell'accordo TIR",
+        "en": "The loading capacity of a tank for non-dangerous goods depends on the provisions of the TIR agreement.",
+        "pcm": "Capacity of tank for non-dangerous goods depend on rules for TIR agreement."
+      },
+      "explanation": {
+        "it": "Le prescrizioni TIR non individuano la capacità di carico della cisterna; questa va valutata considerando le caratteristiche del serbatoio, il liquido e i limiti applicabili.",
+        "en": "TIR provisions do not determine the tank's loading capacity; assess tank characteristics, the liquid and applicable limits.",
+        "pcm": "TIR rules no determine tanker load capacity; check tank characteristics, the liquid and relevant limits."
+      },
+      "example": {
+        "it": "Per conoscere la quantità ammessa, consultare i dati della cisterna anziché il regime doganale.",
+        "en": "To determine the permitted quantity, consult tanker data rather than customs arrangements.",
+        "pcm": "To know allowed quantity, check tanker data instead of customs arrangement."
+      },
+      "illustrationBrief": "Parked food-grade heavy tanker, label CAPACITÀ DELLA CISTERNA DA VERIFICARE and separate generic customs document icon marked TIR: CONCETTO DISTINTO, no official document imitation.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33190.webp"
+    },
+    {
+      "sourceQuestionId": 33191,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "La capacità di carico di una cisterna per merci non pericolose dipende dalla percentuale di vuoto ammesso",
+        "en": "The loading capacity of a tank for non-dangerous goods depends on the permitted percentage of empty space.",
+        "pcm": "Capacity of tank for non-dangerous goods depend on the allowed percentage of empty space."
+      },
+      "explanation": {
+        "it": "Il vuoto ammesso è parte del volume della cisterna che deve essere considerata nella determinazione della quantità di liquido trasportabile.",
+        "en": "The permitted ullage is the part of the tank volume that must be considered when determining the quantity of liquid that can be carried.",
+        "pcm": "Allowed empty space na part of tanker volume wey dem must consider to know how much liquid e fit carry."
+      },
+      "example": {
+        "it": "Prima del riempimento, verificare il livello previsto e il vuoto ammesso.",
+        "en": "Before filling, verify the prescribed level and permitted ullage.",
+        "pcm": "Before filling, check required liquid level and allowed empty space."
+      },
+      "illustrationBrief": "Photorealistic parked heavy water tanker with conceptual cutaway showing liquid below clear empty space, label VUOTO AMMESSO and LIVELLO DEL LIQUIDO, no numerical percentages.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33191.webp"
+    },
+    {
+      "sourceQuestionId": 33192,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": false,
+      "question": {
+        "it": "La capacità di carico di una cisterna per merci non pericolose dipende dalla tipologia dell'impianto frenante di cui è munito il veicolo",
+        "en": "The loading capacity of a tank for non-dangerous goods depends on the type of braking system fitted to the vehicle.",
+        "pcm": "Capacity of tank for non-dangerous goods depend on type of brake system wey vehicle get."
+      },
+      "explanation": {
+        "it": "La tipologia dell'impianto frenante non determina la capacità di carico della cisterna; occorre verificare le caratteristiche del liquido, del serbatoio e i limiti previsti.",
+        "en": "The type of braking system does not determine tank loading capacity; verify the liquid, tank characteristics and prescribed limits.",
+        "pcm": "Brake system type no determine tanker load capacity; check liquid, tank characteristics and allowed limits."
+      },
+      "example": {
+        "it": "Controllare separatamente i dati di riempimento e l'efficienza dei freni.",
+        "en": "Check filling data and brake condition separately.",
+        "pcm": "Check filling data and brake condition separately."
+      },
+      "illustrationBrief": "Heavy parked non-hazardous tanker, label CAPACITÀ DEL SERBATOIO to tank and separate inset showing a heavy vehicle brake disc marked IMPIANTO FRENANTE: CONTROLLO DISTINTO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33192.webp"
+    },
+    {
+      "sourceQuestionId": 33193,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "La capacità di carico di una autocisterna per merci non pericolose dipende dal peso specifico del liquido e dalla percentuale di vuoto ammesso",
+        "en": "The loading capacity of a road tanker for non-dangerous goods depends on the specific weight of the liquid and the permitted percentage of empty space.",
+        "pcm": "Capacity of tanker for non-dangerous goods depend on specific weight of the liquid and allowed percentage of empty space."
+      },
+      "explanation": {
+        "it": "La quantità caricabile dipende sia dalle caratteristiche del liquido, compreso il suo peso specifico, sia dal vuoto ammesso della cisterna.",
+        "en": "The permitted quantity depends on the liquid's characteristics, including its specific weight, and the tank's permitted ullage.",
+        "pcm": "Allowed quantity depend on liquid characteristics, including specific weight, and the allowed empty space."
+      },
+      "example": {
+        "it": "Confrontare i dati del liquido da trasportare con quelli della cisterna prima del carico.",
+        "en": "Compare the liquid's data with the tanker data before loading.",
+        "pcm": "Compare liquid data with tanker data before loading."
+      },
+      "illustrationBrief": "Heavy non-hazardous liquid tanker, cutaway showing liquid and unfilled space, label PESO SPECIFICO DEL LIQUIDO and VUOTO AMMESSO, no numbers.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33193.webp"
+    },
+    {
+      "sourceQuestionId": 33194,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "La capacità della cisterna per trasporto di merci non pericolose, a pressione atmosferica, è commisurata alla portata utile del veicolo sul quale è installata",
+        "en": "The capacity of a tank for non-dangerous goods at atmospheric pressure is matched to the payload of the vehicle on which it is installed.",
+        "pcm": "Capacity of tank for non-dangerous goods at atmospheric pressure dey matched to payload of the vehicle wey carry am."
+      },
+      "explanation": {
+        "it": "La capacità della cisterna deve essere compatibile con la portata utile del veicolo, rispettando anche i limiti applicabili.",
+        "en": "The tank capacity must be compatible with the vehicle's payload, while respecting applicable limits.",
+        "pcm": "Tank capacity must match the vehicle payload and still respect relevant limits."
+      },
+      "example": {
+        "it": "Prima del carico verificare la portata utile e i dati della cisterna.",
+        "en": "Before loading, verify the payload and tanker data.",
+        "pcm": "Before loading, check payload and tanker data."
+      },
+      "illustrationBrief": "Parked European atmospheric-pressure food-grade tanker on industrial weighbridge; label CAPACITÀ DELLA CISTERNA and PORTATA UTILE DEL VEICOLO, no made-up masses.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33194.webp"
+    },
+    {
+      "sourceQuestionId": 33195,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": false,
+      "question": {
+        "it": "Il mancato rispetto del vuoto massimo del volume totale per trasporto di merci non pericolose diminuisce la fluttuazione della merce liquida trasportata e aumenta la stabilità di marcia del veicolo",
+        "en": "Failure to respect the maximum permitted empty space of the total volume for non-dangerous goods reduces liquid movement and increases driving stability.",
+        "pcm": "If dem no respect the maximum allowed empty space for non-dangerous goods, liquid movement go reduce and vehicle go more stable."
+      },
+      "explanation": {
+        "it": "Non si può presumere che superare il vuoto massimo ammesso riduca le oscillazioni: il movimento del liquido deve essere considerato per la stabilità del veicolo.",
+        "en": "Exceeding the permitted maximum ullage cannot be assumed to reduce sloshing: liquid movement must be considered for vehicle stability.",
+        "pcm": "No assume say if empty space pass maximum, liquid movement go reduce; dem must consider liquid movement for vehicle stability."
+      },
+      "example": {
+        "it": "Rispettare il livello di riempimento previsto anziché scegliere liberamente il vuoto.",
+        "en": "Respect the prescribed fill level instead of choosing the ullage arbitrarily.",
+        "pcm": "Respect required fill level; no just choose any empty space."
+      },
+      "illustrationBrief": "Parked European water tanker conceptual tank cross-section with liquid wave and ample airspace, label MOVIMENTO DEL LIQUIDO and VUOTO DA VERIFICARE, no implication of acceptable fill.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33195.webp"
+    },
+    {
+      "sourceQuestionId": 33196,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "Prima di partire occorre assicurarsi che i portelli dei passi d'uomo collocati nella parte superiore della cisterna siano correttamente chiusi per evitare la fuoriuscita della merce trasportata",
+        "en": "Before departing, ensure that the manhole covers on top of the tank are correctly closed to prevent the goods from escaping.",
+        "pcm": "Before dem comot, check say the manhole covers on top tanker close well so goods no go escape."
+      },
+      "explanation": {
+        "it": "I portelli dei passi d'uomo devono essere correttamente chiusi prima della marcia, per evitare fuoriuscite della merce trasportata.",
+        "en": "Manhole covers must be properly closed before driving to prevent leakage of the transported goods.",
+        "pcm": "Manhole covers must close well before driving so the goods no go leak out."
+      },
+      "example": {
+        "it": "Eseguire il controllo dei portelli secondo le procedure previste, a veicolo fermo.",
+        "en": "Check covers according to the prescribed procedures while the vehicle is stationary.",
+        "pcm": "Check covers following required procedure when truck stop."
+      },
+      "illustrationBrief": "European parked non-hazardous tanker with a close-up of properly closed circular top manhole cover with secured latches, label PORTELLO DEL PASSO D'UOMO and CHIUSURA DA VERIFICARE, no person climbing.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc49_33196.webp"
+    },
+    {
+      "sourceQuestionId": 33197,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "Nelle cisterne, appositi tramezzi o frangiflutto trasversali e longitudinali, conformi alle norme ADR riducono le sollecitazioni del liquido in movimento in presenza di serbatoio non completamente riempito",
+        "en": "In tanks, appropriate transverse and longitudinal partitions or baffles compliant with ADR rules reduce the forces from moving liquid when the tank is not completely full.",
+        "pcm": "For tank, proper crosswise and lengthwise partitions or baffles wey follow ADR rules reduce force from moving liquid if tank no completely full."
+      },
+      "explanation": {
+        "it": "I tramezzi o frangiflutto riducono le sollecitazioni del liquido in movimento; devono essere conformi alle prescrizioni applicabili.",
+        "en": "Partitions and baffles reduce the forces of moving liquid and must comply with applicable requirements.",
+        "pcm": "Partitions and baffles reduce force from moving liquid and must follow relevant rules."
+      },
+      "example": {
+        "it": "La funzione dei frangiflutto è limitare gli effetti del movimento del liquido, non eliminarli.",
+        "en": "Baffles help limit the effects of liquid movement rather than eliminate them.",
+        "pcm": "Baffles help reduce effect of liquid movement; dem no remove am completely."
+      },
+      "illustrationBrief": "Conceptual cutaway of parked heavy tanker with internal transverse and longitudinal partitions/baffles, realistic perforated baffle plates, color arrows for liquid motion, label FRANGIFLUTTO and MOVIMENTO DEL LIQUIDO; no certification mark.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33198,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": false,
+      "question": {
+        "it": "Durante il trasporto di liquidi con cisterne è ammesso il superamento della massa complessiva del veicolo e delle masse massime ammesse sugli assi",
+        "en": "When transporting liquids by tank, exceeding the gross vehicle mass and the maximum permitted axle masses is allowed.",
+        "pcm": "When tanker dey transport liquid, dem fit pass vehicle total mass and maximum allowed axle masses."
+      },
+      "explanation": {
+        "it": "Non è ammesso superare la massa complessiva del veicolo né le masse massime consentite sugli assi.",
+        "en": "Neither the gross vehicle mass limit nor maximum permitted axle masses may be exceeded.",
+        "pcm": "Dem no fit pass vehicle total mass limit or maximum allowed axle masses."
+      },
+      "example": {
+        "it": "Verificare il peso complessivo e la ripartizione delle masse prima della partenza.",
+        "en": "Check gross mass and mass distribution before departure.",
+        "pcm": "Check total mass and how weight spread before dem comot."
+      },
+      "illustrationBrief": "Parked heavy tanker on industrial weighbridge with distinct labels MASSA COMPLESSIVA and MASSE SUGLI ASSI, no numerical weights or operational advice.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33199,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "Per i complessi di veicoli costituiti da una motrice e un rimorchio è necessario verificare che la massa complessiva del rimorchio sia compatibile con la massa rimorchiabile della motrice",
+        "en": "For vehicle combinations consisting of a motor vehicle and trailer, check that the trailer's gross mass is compatible with the motor vehicle's permitted towable mass.",
+        "pcm": "For truck and trailer combination, check say trailer total mass match truck allowed towing mass."
+      },
+      "explanation": {
+        "it": "La massa complessiva del rimorchio deve essere compatibile con la massa rimorchiabile della motrice e con gli altri limiti applicabili.",
+        "en": "The trailer's gross mass must be compatible with the towing vehicle's permitted towable mass and other applicable limits.",
+        "pcm": "Trailer total mass must match the towing truck allowed towing mass and relevant limits."
+      },
+      "example": {
+        "it": "Verificare i dati della motrice e del rimorchio prima di formare il complesso.",
+        "en": "Check the towing vehicle and trailer data before assembling the combination.",
+        "pcm": "Check truck and trailer data before joining the combination."
+      },
+      "illustrationBrief": "Photorealistic European heavy rigid truck with separate drawbar trailer carrying restrained crates, labels MASSA RIMORCHIABILE DELLA MOTRICE and MASSA COMPLESSIVA DEL RIMORCHIO, no numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33200,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "Un'errata sistemazione del carico su un autocarro può compromettere la stabilità di marcia del veicolo",
+        "en": "Incorrect load arrangement on a lorry can compromise driving stability.",
+        "pcm": "Wrong way dem arrange load for truck fit spoil stability when driving."
+      },
+      "explanation": {
+        "it": "La sistemazione del carico influisce sulla distribuzione delle masse e sulla stabilità di marcia.",
+        "en": "Load arrangement affects mass distribution and driving stability.",
+        "pcm": "How dem arrange load affect how weight spread and stability when driving."
+      },
+      "example": {
+        "it": "Verificare la distribuzione e il fissaggio del carico prima della marcia.",
+        "en": "Check cargo distribution and securing before driving.",
+        "pcm": "Check how dem spread and secure cargo before driving."
+      },
+      "illustrationBrief": "Parked heavy rigid flatbed truck with restrained crates, label DISTRIBUZIONE DEL CARICO and STABILITÀ DI MARCIA; conceptual mass distribution.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33201,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": false,
+      "question": {
+        "it": "Un'errata sistemazione del carico su un autocarro è sanzionata con il sequestro del veicolo",
+        "en": "Incorrect arrangement of the load on a lorry is punished by seizure of the vehicle.",
+        "pcm": "Wrong way dem arrange cargo for truck mean dem go seize the vehicle."
+      },
+      "explanation": {
+        "it": "Il quesito è falso: non si può affermare che l'errata sistemazione comporti automaticamente il sequestro del veicolo. È comunque necessario sistemare correttamente il carico.",
+        "en": "The statement is false: incorrect load arrangement does not automatically imply vehicle seizure. Cargo must still be correctly arranged.",
+        "pcm": "The statement false: wrong cargo arrangement no automatically mean dem go seize truck. Cargo still must dey arranged correctly."
+      },
+      "example": {
+        "it": "Correggere la sistemazione non sicura prima della partenza.",
+        "en": "Correct unsafe load arrangement before departure.",
+        "pcm": "Correct unsafe cargo arrangement before dem comot."
+      },
+      "illustrationBrief": "Parked heavy truck being checked at a cargo inspection area, inspector near vehicle without police insignia, conceptual label SISTEMAZIONE DEL CARICO DA VERIFICARE; no claim about particular sanction.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33202,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "Un'errata sistemazione del carico su un autocarro può avere conseguenze sulla stabilità di marcia",
+        "en": "Incorrect load arrangement on a lorry can have consequences for driving stability.",
+        "pcm": "Wrong way dem arrange load for truck fit affect stability when driving."
+      },
+      "explanation": {
+        "it": "Una distribuzione non corretta delle masse può influire sulla stabilità del veicolo durante la marcia.",
+        "en": "Incorrect mass distribution can affect vehicle stability while driving.",
+        "pcm": "If weight no spread well e fit affect truck stability when driving."
+      },
+      "example": {
+        "it": "Controllare la posizione del carico e la ripartizione delle masse.",
+        "en": "Check cargo placement and mass distribution.",
+        "pcm": "Check cargo position and how weight spread."
+      },
+      "illustrationBrief": "Rear view of parked European flatbed truck with restrained cargo, indicative center-of-gravity label BARICENTRO INDICATIVO and STABILITÀ, no numerical claims.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33203,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": false,
+      "question": {
+        "it": "Un'errata sistemazione del carico su un autocarro può provocare danni all'impianto elettrico del veicolo",
+        "en": "Incorrect load arrangement on a lorry can cause damage to the vehicle's electrical system.",
+        "pcm": "Wrong way dem arrange load for truck fit damage vehicle electrical system."
+      },
+      "explanation": {
+        "it": "Il quesito riguarda gli effetti tipici della sistemazione del carico, come stabilità e distribuzione delle masse, non il funzionamento dell'impianto elettrico.",
+        "en": "The question concerns typical effects of load arrangement, such as stability and mass distribution, not electrical system operation.",
+        "pcm": "The question concern normal effects of cargo arrangement like stability and weight distribution, no be electrical system operation."
+      },
+      "example": {
+        "it": "Controllare la sistemazione del carico separatamente dall'impianto elettrico.",
+        "en": "Check cargo arrangement separately from the electrical system.",
+        "pcm": "Check cargo arrangement separately from electrical system."
+      },
+      "illustrationBrief": "Parked heavy flatbed with restrained crates labeled DISTRIBUZIONE DELLE MASSE, separate inset with truck battery marked IMPIANTO ELETTRICO: CONTROLLO DISTINTO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33204,
+      "officialTopic": 11,
+      "officialGroup": 7163,
+      "answer": true,
+      "question": {
+        "it": "Un'errata sistemazione del carico su un autocarro può causare il sovraccarico del veicolo e/o di uno o più assi",
+        "en": "Incorrect load arrangement on a lorry can cause overloading of the vehicle and/or one or more axles.",
+        "pcm": "Wrong way dem arrange cargo for truck fit overload the vehicle or one or more axles, or both."
+      },
+      "explanation": {
+        "it": "La sistemazione e la quantità del carico devono rispettare sia i limiti di massa complessiva sia quelli di ciascun asse.",
+        "en": "Cargo arrangement and quantity must respect both gross mass and individual axle limits.",
+        "pcm": "Cargo arrangement and quantity must respect total mass limits and each axle limit."
+      },
+      "example": {
+        "it": "Prima della partenza controllare la massa del veicolo e la ripartizione sui singoli assi.",
+        "en": "Before departure, check vehicle mass and distribution over individual axles.",
+        "pcm": "Before dem comot, check truck mass and how weight spread on each axle."
+      },
+      "illustrationBrief": "Stationary European heavy flatbed on axle weighing platforms, one large restrained crate on bed, label MASSE SUI SINGOLI ASSI and MASSA COMPLESSIVA DA VERIFICARE, no measured figures.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
