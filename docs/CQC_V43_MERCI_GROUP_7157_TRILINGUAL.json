@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V43 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V43 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33093,
@@ -170,7 +170,8 @@
         "pcm": "Container carrier wey get load show equipment for goods transport."
       },
       "illustrationBrief": "Photorealistic parked European tractor-semitrailer container carrier at port terminal with standard shipping container on skeletal chassis, visible twist-lock mounting points; callouts PORTACONTAINER / TRASPORTO MERCI.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33099.webp"
     },
     {
       "sourceQuestionId": 33100,
@@ -241,7 +242,8 @@
         "pcm": "Two trucks with different equipment fit get crane behind cab or at the back."
       },
       "illustrationBrief": "Photorealistic side-view comparison of two parked European heavy flatbed lorries with compact stowed loader cranes correctly mounted behind cab on first and rear overhang on second; callouts GRU DIETRO CABINA / GRU SULLO SBALZO POSTERIORE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33102.webp"
     },
     {
       "sourceQuestionId": 33103,
@@ -264,7 +266,8 @@
         "pcm": "Truck with loader crane behind cab show the normal position."
       },
       "illustrationBrief": "Photorealistic heavy stationary flatbed lorry with clearly mounted folded loader crane immediately behind driver's cab; callouts CABINA / GRU DIETRO LA CABINA; no crane in front of cab.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33103.webp"
     },
     {
       "sourceQuestionId": 33104,
@@ -287,7 +290,8 @@
         "pcm": "Box truck with back lift fit make handling packages easier."
       },
       "illustrationBrief": "Photorealistic parked European heavy rigid box truck rear three-quarter view with empty rear tail lift lowered safely to level ground, clear platform; callouts SPONDA CARICATRICE POSTERIORE / PIANO DI CARICO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33104.webp"
     },
     {
       "sourceQuestionId": 33105,
@@ -310,7 +314,8 @@
         "pcm": "Correct lift platform fit move packages between ground and cargo floor both directions."
       },
       "illustrationBrief": "Photorealistic parked European heavy box truck with rear empty hydraulic lift platform at cargo floor level and ground-level dock, clear vertical up/down arrow beside platform optionally; callouts PEDANA MOBILE / CARICO E SCARICO; no active operation.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33105.webp"
     },
     {
       "sourceQuestionId": 33106,
@@ -333,7 +338,8 @@
         "pcm": "Regular check of tail lift and connected equipment help keep am working well."
       },
       "illustrationBrief": "Photorealistic stationary European heavy truck at maintenance garage with safely stowed loader crane and suitable inspection technician using checklist, no active repairs or suspended parts; callouts CONTROLLO PERIODICO / ATTREZZATURA.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33106.webp"
     },
     {
       "sourceQuestionId": 33107,
@@ -356,7 +362,8 @@
         "pcm": "Cargo wey dem arrange and secure correctly help reduce goods movement during transport."
       },
       "illustrationBrief": "Photorealistic stationary European heavy open-body goods truck with evenly arranged stable palletised cargo and clearly anchored restraints, balanced composition; callouts DISTRIBUZIONE DEL CARICO / FISSAGGIO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33107.webp"
     },
     {
       "sourceQuestionId": 33108,
@@ -379,7 +386,8 @@
         "pcm": "After dem arrange goods, dem check the position and securing before departure."
       },
       "illustrationBrief": "Photorealistic parked European heavy flatbed truck with stable cargo correctly positioned and suitable rated restraint system attached to proper anchor points; callouts POSIZIONE CORRETTA / ANCORAGGIO; no active unsafe operation.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc43_33108.webp"
     }
   ]
 }
