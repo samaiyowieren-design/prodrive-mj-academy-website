@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V42 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V42 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33077,
@@ -122,7 +122,8 @@
         "pcm": "For big boat, check correct equipped vehicle and route conditions before transport."
       },
       "illustrationBrief": "Photorealistic stationary heavy tractor with specialised boat-carrying low trailer and securely cradled long boat in transport depot, distinct rigid drawbar truck in background; callouts SUPPORTO PER IMBARCAZIONE / DIMENSIONI DA VERIFICARE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33081.webp"
     },
     {
       "sourceQuestionId": 33082,
@@ -145,7 +146,8 @@
         "pcm": "Goods for different delivery stages fit enter motor truck and trailer if capacity and safety allow am."
       },
       "illustrationBrief": "Photorealistic stationary European rigid box truck and coupled separate box drawbar trailer each with distinct appropriately secured parcel groups visible through open loading access; callouts CARICO MOTRICE / CARICO RIMORCHIO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33082.webp"
     },
     {
       "sourceQuestionId": 33083,
@@ -192,7 +194,8 @@
         "pcm": "Before departure, check total weight and cargo size against the limits wey apply."
       },
       "illustrationBrief": "Photorealistic stationary laden heavy goods truck positioned on weighbridge, stable contained load within body with visible measuring arch; callouts CONTROLLO MASSA / CONTROLLO SAGOMA; no invented numeric values.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33084.webp"
     },
     {
       "sourceQuestionId": 33085,
@@ -263,7 +266,8 @@
         "pcm": "Suitable tail lift fit help loading and unloading."
       },
       "illustrationBrief": "Photorealistic parked European heavy rigid box truck at logistics depot with correctly installed tail lift lowered to ground, clear unloaded platform; callouts SPONDA MONTACARICHI / ATTREZZATURA IDONEA.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33087.webp"
     },
     {
       "sourceQuestionId": 33088,
@@ -286,7 +290,8 @@
         "pcm": "Open truck body fit get removable sideboard extensions and tarpaulin suitable for the goods."
       },
       "illustrationBrief": "Photorealistic stationary European heavy open-body goods truck with removable sideboard extensions and a properly fitted tarpaulin over part of body, clear separate details; callouts COPERTURA TELATA / SOVRASPONDE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33088.webp"
     },
     {
       "sourceQuestionId": 33089,
@@ -309,7 +314,8 @@
         "pcm": "Tanker for compatible product na example of specific transport vehicle."
       },
       "illustrationBrief": "Photorealistic stationary European heavy rigid road tanker with clear cylindrical tank body, technical fittings and no active loading at depot; callouts AUTOCISTERNA / CARROZZERIA A CISTERNA.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33089.webp"
     },
     {
       "sourceQuestionId": 33090,
@@ -332,7 +338,8 @@
         "pcm": "Correct insulated body fit protect food according to conditions for that transport."
       },
       "illustrationBrief": "Photorealistic stationary European heavy refrigerated or insulated box-bodied truck at food logistics depot, clearly visible insulated body and refrigeration unit if fitted; callouts FURGONE ISOTERMICO / TRASPORTO DERRATE ATP.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33090.webp"
     },
     {
       "sourceQuestionId": 33091,
@@ -355,7 +362,8 @@
         "pcm": "Concrete mixer truck wey deliver concrete na specific transport vehicle."
       },
       "illustrationBrief": "Photorealistic parked European heavy four-axle concrete mixer truck at construction-material depot, proper drum and folded discharge chute; callouts AUTOBETONIERA / TAMBURO MISCELATORE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc42_33091.webp"
     },
     {
       "sourceQuestionId": 33092,
