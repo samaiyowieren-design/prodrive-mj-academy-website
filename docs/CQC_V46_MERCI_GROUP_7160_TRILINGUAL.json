@@ -1,0 +1,385 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V46 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33141,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "Ai fini del corretto ancoraggio dei colli sul veicolo si deve tenere conto dell'angolo tra la cinghia e il piano di appoggio dei colli",
+        "en": "For correct cargo anchoring, the angle between the strap and the supporting surface of the packages must be considered.",
+        "pcm": "To secure goods correctly, dem must consider the angle between strap and surface wey carry goods."
+      },
+      "explanation": {
+        "it": "L'angolo di utilizzo della cinghia rispetto al piano di appoggio influisce sulla componente delle forze di ritenuta; va valutato secondo il metodo adottato.",
+        "en": "The strap angle relative to the supporting surface affects the components of restraint forces and must be considered for the method used.",
+        "pcm": "Angle between strap and truck bed affect how the securing force work; dem must consider am for the method wey dem use."
+      },
+      "example": {
+        "it": "Prima del trasporto si controllano la disposizione e l'inclinazione delle cinghie.",
+        "en": "Before transport, check the arrangement and inclination of the straps.",
+        "pcm": "Before journey, check how dem arrange straps and the angle wey dem make."
+      },
+      "illustrationBrief": "European heavy flatbed truck with restrained crate and clearly visible angle marker between taut strap and bed plane at anchor point, label ANGOLO CINGHIA-PIANALE; no numeric values.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33142,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "Le cinghie (nastri) di tessuto e relativi cricchetti tenditori sono utilizzati generalmente per l'ancoraggio a terra o diretto del carico sistemato sul piano di appoggio della carrozzeria",
+        "en": "Textile straps (webbing) and their ratchet tensioners are generally used for tie-down or direct anchoring of cargo on the body's supporting surface.",
+        "pcm": "Straps made of fabric and their ratchets normally dey used for tie-down or direct securing of goods for truck bed."
+      },
+      "explanation": {
+        "it": "Le cinghie in tessuto con cricchetto possono essere impiegate in sistemi di ancoraggio per attrito (a terra) o diretti, se adatte al metodo e al carico.",
+        "en": "Textile ratchet straps can be used for frictional tie-down or direct restraint when suitable for the load and method.",
+        "pcm": "Fabric ratchet straps fit hold goods down by friction or secure goods directly when dem suitable for the method and cargo."
+      },
+      "example": {
+        "it": "Il sistema a terra aumenta il contatto con il piano; quello diretto collega punti di ritenuta idonei.",
+        "en": "A tie-down system increases contact with the bed; a direct system connects suitable restraint points.",
+        "pcm": "Tie-down increase contact with truck bed; direct securing connect correct anchor points."
+      },
+      "illustrationBrief": "Two distinct photographic panels of European heavy flatbed truck: crate secured by over-top tie-down and suitable equipment with direct straps to rated lugs; label ANCORAGGIO A TERRA and ANCORAGGIO DIRETTO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33142.webp"
+    },
+    {
+      "sourceQuestionId": 33143,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": false,
+      "question": {
+        "it": "Non è ammesso utilizzare cinghie (nastri) di tessuto e relativi cricchetti tenditori per l'ancoraggio diretto del carico sistemato sul piano di appoggio della carrozzeria",
+        "en": "Textile straps (webbing) and their ratchet tensioners may not be used for direct anchoring of cargo on the body's supporting surface.",
+        "pcm": "Dem no allow fabric straps and ratchets for direct securing of goods for truck bed."
+      },
+      "explanation": {
+        "it": "Le cinghie idonee possono far parte di un ancoraggio diretto, se collegate ai punti appropriati e utilizzate secondo le specifiche.",
+        "en": "Suitable straps may form part of a direct restraint if attached to appropriate points and used according to specifications.",
+        "pcm": "Correct straps fit be part of direct securing if dem connect am to correct points and use am as specification talk."
+      },
+      "example": {
+        "it": "Una cinghia idonea collega direttamente un punto predisposto del carico a un punto di ancoraggio del veicolo.",
+        "en": "A suitable strap directly connects a designated load point to a vehicle lashing point.",
+        "pcm": "Correct strap connect the cargo anchor point directly to truck anchor point."
+      },
+      "illustrationBrief": "European heavy flatbed with industrial crate frame having designated rated attachment lugs, direct textile strap linking lug to bed lashing point, label ANCORAGGIO DIRETTO and CINGHIA IDONEA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33144,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "Le cinghie utilizzate per l'ancoraggio del carico sul veicolo sono munite di apposita etichetta sulla quale viene riportato anche il materiale costitutivo del dispositivo",
+        "en": "Straps used to anchor cargo on vehicles have a special label that also states the material from which the device is made.",
+        "pcm": "Straps wey dem use secure goods for truck get label wey show material dem use make am."
+      },
+      "explanation": {
+        "it": "L'etichetta identificativa riporta informazioni tecniche sulla cinghia, compreso il materiale costitutivo, necessarie per riconoscere e utilizzare il dispositivo.",
+        "en": "The identification label gives technical information about the strap, including its material, needed to identify and use it.",
+        "pcm": "The identification label show technical information about strap, including material dem use make am."
+      },
+      "example": {
+        "it": "Prima dell'uso si verifica che l'etichetta della cinghia sia leggibile.",
+        "en": "Before use, check that the strap label is legible.",
+        "pcm": "Before dem use strap, check say person fit read im label."
+      },
+      "illustrationBrief": "Close-up of intact webbing strap attached to a secured crate on European heavy flatbed; callout ETICHETTA IDENTIFICATIVA pointing to sewn label, MATERIALE COSTITUTIVO as conceptual annotation; no invented numerical ratings.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33144.webp"
+    },
+    {
+      "sourceQuestionId": 33145,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "Sull'etichetta delle cinghie utilizzate per l'ancoraggio del carico sul veicolo viene riportato il valore della tensione massima di utilizzo",
+        "en": "The label of straps used for vehicle cargo anchoring shows the maximum usable tension value.",
+        "pcm": "The label for straps wey secure goods for truck show maximum tension value for use."
+      },
+      "explanation": {
+        "it": "L'etichetta riporta le caratteristiche di capacità e tensione previste per il dispositivo. Occorre distinguere i diversi valori riportati, senza superare i limiti indicati dal fabbricante.",
+        "en": "The label specifies the device's capacity and tension characteristics. Distinguish the different listed values and do not exceed manufacturer limits.",
+        "pcm": "Label show capacity and tension characteristics of the strap. Know the difference between values and no exceed manufacturer limits."
+      },
+      "example": {
+        "it": "Si consulta l'etichetta per scegliere un dispositivo adatto alla ritenuta del carico.",
+        "en": "Read the label to choose equipment suitable for securing the cargo.",
+        "pcm": "Dem check label to choose correct equipment to secure goods."
+      },
+      "illustrationBrief": "Macro photo sewn strap specification label on orange intact strap in European truck freight area, callout DATI DI CAPACITÀ E TENSIONE; show no invented numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33146,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": false,
+      "question": {
+        "it": "Sull'etichetta delle cinghie utilizzate per l'ancoraggio del carico sul veicolo viene riportato il valore della tara massima ammessa del veicolo",
+        "en": "The label on vehicle cargo anchoring straps gives the vehicle's maximum permitted tare weight.",
+        "pcm": "The label for straps wey secure goods show maximum tare weight of truck."
+      },
+      "explanation": {
+        "it": "L'etichetta identifica la cinghia e le sue caratteristiche tecniche, non la tara massima del veicolo. I dati del veicolo si verificano nella documentazione pertinente.",
+        "en": "The label identifies the strap and its technical characteristics, not the vehicle's maximum tare weight. Vehicle data are checked in relevant documentation.",
+        "pcm": "Label identify strap and im technical details, no be maximum tare weight of truck. Truck data dey for correct documents."
+      },
+      "example": {
+        "it": "Non si deduce la tara di un autocarro dall'etichetta del dispositivo di ritenuta.",
+        "en": "A truck's tare weight is not determined from a restraint device label.",
+        "pcm": "Person no fit know tare weight of truck from strap label."
+      },
+      "illustrationBrief": "Parked European truck with secured crate and enlarged sewn strap label inset, callout DATI DELLA CINGHIA; separate truck-document icon labeled DATI DEL VEICOLO, no made-up numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33147,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": false,
+      "question": {
+        "it": "Sull'etichetta delle cinghie utilizzate per l'ancoraggio del carico sul veicolo viene riportato il valore della massa massima complessiva del veicolo",
+        "en": "The label on cargo anchoring straps shows the vehicle's maximum gross mass.",
+        "pcm": "The label for cargo straps show maximum total mass of truck."
+      },
+      "explanation": {
+        "it": "Le informazioni sull'etichetta riguardano il dispositivo di ancoraggio. La massa massima complessiva del veicolo è un dato distinto, da verificare nei documenti pertinenti.",
+        "en": "Label information concerns the lashing device. The vehicle's maximum gross mass is separate and is checked in relevant documents.",
+        "pcm": "Label information concern securing equipment. Maximum total truck mass na different thing wey person check for correct documents."
+      },
+      "example": {
+        "it": "Si distingue la capacità della cinghia dai limiti di massa del veicolo.",
+        "en": "Distinguish strap capacity from vehicle mass limits.",
+        "pcm": "Know difference between strap capacity and truck mass limits."
+      },
+      "illustrationBrief": "European heavy flatbed truck and visible restraint strap label, distinct callouts CARATTERISTICHE DELLA CINGHIA and MASSA DEL VEICOLO: DATO DISTINTO; no fabricated numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33148,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": false,
+      "question": {
+        "it": "È vietato l'uso di catene per ancorare direttamente al veicolo carichi molto pesanti",
+        "en": "The use of chains to directly anchor very heavy loads to a vehicle is prohibited.",
+        "pcm": "Dem forbid using chains to directly secure very heavy goods to truck."
+      },
+      "explanation": {
+        "it": "Catene appositamente realizzate per il fissaggio possono essere impiegate nell'ancoraggio diretto di carichi molto pesanti, con punti e dispositivi idonei.",
+        "en": "Purpose-made lashing chains can directly restrain very heavy loads using suitable points and devices.",
+        "pcm": "Correct securing chains fit directly secure very heavy goods with correct anchor points and equipment."
+      },
+      "example": {
+        "it": "Una macchina pesante sul rimorchio viene fissata con catene di ancoraggio idonee.",
+        "en": "A heavy machine on a trailer is secured with suitable lashing chains.",
+        "pcm": "Dem secure heavy machine on trailer with correct chains."
+      },
+      "illustrationBrief": "European low-loader freight vehicle carrying heavy construction machinery, purpose-made chains run to designated lashing points, labels CATENE IDONEE and ANCORAGGIO DIRETTO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33149,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": false,
+      "question": {
+        "it": "È vietato l'uso di funi di acciaio per ancorare direttamente al veicolo carichi molto pesanti",
+        "en": "The use of steel wire ropes to directly anchor very heavy loads to a vehicle is prohibited.",
+        "pcm": "Dem forbid use steel wire ropes to directly secure very heavy goods to truck."
+      },
+      "explanation": {
+        "it": "Funi di acciaio appositamente realizzate e idonee all'ancoraggio possono essere utilizzate per carichi pesanti, secondo le condizioni previste.",
+        "en": "Purpose-made steel wire ropes suitable for lashing can be used for heavy loads under specified conditions.",
+        "pcm": "Steel wire ropes wey dem design for securing fit be used for heavy goods as required conditions talk."
+      },
+      "example": {
+        "it": "Un sistema di ritenuta a fune metallica deve essere adatto al carico e ai punti di fissaggio.",
+        "en": "A wire-rope restraint must be suitable for the load and fixing points.",
+        "pcm": "Steel rope securing system must fit goods and correct anchor points."
+      },
+      "illustrationBrief": "European heavy freight flatbed with industrial machinery and proper steel wire rope lashing assembly with finished eyes connected to designated points, label FUNE DI ACCIAIO IDONEA; no improvised attachment.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33149.webp"
+    },
+    {
+      "sourceQuestionId": 33150,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "Le principali caratteristiche delle catene utilizzate per fissare il carico al veicolo sono lo spessore degli anelli e la qualità del materiale costitutivo",
+        "en": "The main characteristics of chains used to secure cargo to a vehicle are the thickness of the links and the quality of the material.",
+        "pcm": "The main characteristics of chains for securing goods to truck na thickness of links and quality of material."
+      },
+      "explanation": {
+        "it": "Lo spessore degli anelli e le caratteristiche del materiale sono importanti per la capacità della catena; si utilizzano dispositivi con caratteristiche documentate.",
+        "en": "Link thickness and material properties matter for chain capacity; use equipment with documented characteristics.",
+        "pcm": "Thickness of chain links and material quality affect chain capacity; use equipment wey get documented details."
+      },
+      "example": {
+        "it": "Si verifica l'identificazione della catena prima dell'impiego.",
+        "en": "Check chain identification before use.",
+        "pcm": "Dem check chain identification before use."
+      },
+      "illustrationBrief": "Heavy European low-loader truck and close-up of intact purpose-built lashing chain links and identification plate; labels SPESSORE DEGLI ANELLI and QUALITÀ DEL MATERIALE, no invented ratings.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33150.webp"
+    },
+    {
+      "sourceQuestionId": 33151,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "Per il trasporto di merce liquida non pericolosa (ad esempio acqua) tramite veicoli si utilizzano normali cisterne o serbatoi idonei allo scopo",
+        "en": "To carry non-dangerous liquid goods (for instance water) by vehicle, ordinary tanks or reservoirs suitable for the purpose are used.",
+        "pcm": "To carry liquid goods wey no dangerous like water for truck, dem use normal suitable tanks."
+      },
+      "explanation": {
+        "it": "Per liquidi non pericolosi si utilizzano cisterne o serbatoi idonei al prodotto e alle condizioni del trasporto.",
+        "en": "Non-dangerous liquids are carried in tanks suitable for the product and transport conditions.",
+        "pcm": "Dem carry liquid wey no dangerous inside tanks wey suitable for liquid and journey conditions."
+      },
+      "example": {
+        "it": "Un'autocisterna idonea trasporta acqua per l'uso previsto.",
+        "en": "A suitable tanker carries water for its intended use.",
+        "pcm": "Suitable tanker carry water for the work wey dem plan."
+      },
+      "illustrationBrief": "Photorealistic European water tanker truck parked at water supply depot; label CISTERNA IDONEA and ACQUA NON PERICOLOSA; no ADR hazard markings.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33152,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": false,
+      "question": {
+        "it": "I veicoli che trasportano merci pericolose possono essere caricati oltre i limiti della portata massima del veicolo",
+        "en": "Vehicles carrying dangerous goods may be loaded beyond the vehicle's maximum payload limit.",
+        "pcm": "Dem fit load truck wey carry dangerous goods pass maximum payload limit."
+      },
+      "explanation": {
+        "it": "Il trasporto di merci pericolose non autorizza il superamento della portata ammessa: devono essere rispettati i limiti del veicolo e le prescrizioni applicabili.",
+        "en": "Transporting dangerous goods does not allow the permitted payload to be exceeded; vehicle limits and applicable requirements must be respected.",
+        "pcm": "Carrying dangerous goods no allow truck carry pass permitted payload; dem must respect truck limits and relevant rules."
+      },
+      "example": {
+        "it": "Prima della partenza si controllano massa e portata ammesse anche per il trasporto di merci pericolose.",
+        "en": "Before departure, check permitted mass and payload even for dangerous goods transport.",
+        "pcm": "Before journey, check permitted mass and payload even when truck carry dangerous goods."
+      },
+      "illustrationBrief": "European hazardous-goods heavy tanker stationary on weighbridge, neutral correctly proportioned plain orange ADR plate with no invented codes, callouts PORTATA DA RISPETTARE and CONTROLLO MASSA.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33152.webp"
+    },
+    {
+      "sourceQuestionId": 33153,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "I sistemi di fissaggio delle coperture telate delle carrozzerie dei veicoli possono essere del tipo a corde elastiche e anelli passanti",
+        "en": "Fastening systems for canvas vehicle body covers can use elastic cords and through-rings.",
+        "pcm": "The fastening system for truck canvas covers fit use elastic cords and rings wey cord pass through."
+      },
+      "explanation": {
+        "it": "Alcune coperture telate vengono fissate mediante corde elastiche e anelli o passanti idonei, secondo la struttura della carrozzeria.",
+        "en": "Some canvas coverings are fastened using suitable elastic cords and rings or loops, depending on the body design.",
+        "pcm": "Some truck covers dey fastened with correct elastic cords and rings or loops, based on the body design."
+      },
+      "example": {
+        "it": "Si controlla che i dispositivi di chiusura del telo siano integri e correttamente fissati.",
+        "en": "Check that the cover fasteners are intact and properly secured.",
+        "pcm": "Check say cover closing equipment dey intact and dem fasten am correctly."
+      },
+      "illustrationBrief": "European heavy canvas-covered goods truck close view, elastic cord passing through visible metal eyelets and fixed cover fasteners, labels CORDA ELASTICA and ANELLI PASSANTI.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33153.webp"
+    },
+    {
+      "sourceQuestionId": 33154,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "I sistemi di fissaggio delle coperture telate delle carrozzerie dei veicoli possono essere del tipo a teli scorrevoli su guide verticali",
+        "en": "Fastening systems for canvas vehicle body covers may use curtains sliding along vertical guides.",
+        "pcm": "Fastening system for truck canvas covers fit use covers wey slide on vertical guides."
+      },
+      "explanation": {
+        "it": "Le carrozzerie telate possono adottare sistemi scorrevoli con guide, secondo il progetto specifico dell'allestimento.",
+        "en": "Canvas bodies may have sliding-cover systems with guides, depending on the particular equipment design.",
+        "pcm": "Truck body with canvas fit get sliding cover system with guides as the design require."
+      },
+      "example": {
+        "it": "La copertura si movimenta e si blocca secondo le istruzioni dell'allestimento.",
+        "en": "Move and lock the cover according to body equipment instructions.",
+        "pcm": "Dem move and lock cover as equipment instructions talk."
+      },
+      "illustrationBrief": "European heavy goods truck with vertically guided sliding canvas cover, detailed view of guide and fabric edge, labels TELO SCORREVOLE and GUIDA VERTICALE; avoid standard horizontal curtainsider being mislabeled.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33155,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": false,
+      "question": {
+        "it": "L'utilizzo di coperture telate sui veicoli impiegati nei trasporti in regime TIR è vietato",
+        "en": "The use of canvas covers on vehicles engaged in transport under the TIR procedure is prohibited.",
+        "pcm": "Dem forbid canvas covers on trucks wey carry goods under TIR procedure."
+      },
+      "explanation": {
+        "it": "L'impiego di coperture telate non è vietato in assoluto nel regime TIR; devono essere rispettate le condizioni e i requisiti applicabili al veicolo e alla chiusura.",
+        "en": "Canvas covers are not prohibited in all TIR transport; applicable vehicle and closure requirements must be fulfilled.",
+        "pcm": "Canvas covers no dey forbidden for every TIR transport; dem must meet relevant truck and closure requirements."
+      },
+      "example": {
+        "it": "Si verifica l'idoneità dell'allestimento e delle chiusure previste per il regime TIR.",
+        "en": "Check the suitability of the body and required closures for the TIR procedure.",
+        "pcm": "Check if truck body and closure suitable for TIR procedure."
+      },
+      "illustrationBrief": "European heavy tarpaulin-covered articulated freight truck parked with intact securing cable through eyelets and simple TIR placard; label COPERTURA TELATA and CHIUSURA DA VERIFICARE; no claim of certification.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33155.webp"
+    },
+    {
+      "sourceQuestionId": 33156,
+      "officialTopic": 11,
+      "officialGroup": 7160,
+      "answer": true,
+      "question": {
+        "it": "Nel caso di trasporto di veicoli tramite veicoli specificamente attrezzati con guide carrabili (cd. bisarche) si utilizzano, di norma, specifici sistemi di ancoraggio",
+        "en": "When transporting vehicles on purpose-built vehicles with drive-on tracks (car transporters), specific anchoring systems are normally used.",
+        "pcm": "When dem carry vehicles on specially built transport trucks with drive-on tracks, dem normally use special securing systems."
+      },
+      "explanation": {
+        "it": "Le bisarche utilizzano dispositivi di ancoraggio specifici per trattenere i veicoli trasportati, in funzione dell'allestimento e del mezzo caricato.",
+        "en": "Vehicle transporters use dedicated systems to restrain carried vehicles, depending on the transporter design and load.",
+        "pcm": "Vehicle carriers get special securing equipment to hold vehicles wey dem carry, based on carrier design and type of load."
+      },
+      "example": {
+        "it": "Un mezzo trasportato su guide carrabili viene trattenuto con i dispositivi previsti dall'allestimento.",
+        "en": "A vehicle carried on drive-on tracks is restrained using equipment specified for the transporter.",
+        "pcm": "Dem use equipment wey carrier design provide to secure vehicle on drive-on tracks."
+      },
+      "illustrationBrief": "European purpose-built heavy truck transporter carrying a commercial truck cab/chassis (no passenger cars), visible drive-on tracks and suitable wheel restraint system; labels GUIDE CARRABILI and ANCORAGGIO SPECIFICO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc46_33156.webp"
+    }
+  ]
+}

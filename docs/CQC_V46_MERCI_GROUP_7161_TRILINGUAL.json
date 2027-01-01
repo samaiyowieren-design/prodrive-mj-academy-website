@@ -1,0 +1,377 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V46 draft: 16 source-exact Italian statements and keys; new trilingual explanations and examples prepared; illustrations pending; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33157,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "Nel caso di trasporto di veicoli tramite veicoli specificamente attrezzati con guide carrabili (cd. bisarche) si deve aver cura di sistemare i veicoli più pesanti sul piano di carico più vicino alla sede stradale",
+        "en": "When transporting vehicles on purpose-built transporters with drive-on tracks, care must be taken to place the heavier vehicles on the load deck closest to the road.",
+        "pcm": "When dem carry vehicles on specialized transporters with drive-on tracks, dem must put heavier ones for the load deck wey near road most."
+      },
+      "explanation": {
+        "it": "La sistemazione dei veicoli più pesanti sul piano inferiore contribuisce a mantenere più basso il baricentro del complesso, nel rispetto delle masse ammesse.",
+        "en": "Placing the heavier vehicles on the lower deck helps keep the combination's centre of gravity lower, subject to permitted masses.",
+        "pcm": "Putting heavier vehicles on lower deck help keep centre of gravity down, while dem still respect allowed masses."
+      },
+      "example": {
+        "it": "Il carico di una bisarca si pianifica valutando distribuzione delle masse e stabilità.",
+        "en": "Plan the loading of a vehicle transporter by considering mass distribution and stability.",
+        "pcm": "Dem plan transporter load by checking weight distribution and stability."
+      },
+      "illustrationBrief": "Photorealistic European specialist transporter with lower deck carrying a heavier commercial truck chassis and upper lighter commercial chassis if physically plausible; labels PIANO INFERIORE and MASSE DA DISTRIBUIRE; no passenger cars.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33158,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "Nel caso di trasporto di veicoli tramite veicoli specificamente attrezzati con guide carrabili (cd. bisarche) si deve aver cura di caricare il primo veicolo con la parte posteriore rivolta nella direzione di marcia",
+        "en": "When transporting vehicles on purpose-built transporters with drive-on tracks, care must be taken to load the first vehicle with its rear facing the direction of travel.",
+        "pcm": "When dem carry vehicles on transporter with drive-on tracks, dem must load first vehicle with back facing direction of travel."
+      },
+      "explanation": {
+        "it": "Non esiste un obbligo generale di orientare sempre il primo veicolo con la parte posteriore nel senso di marcia. Si segue il piano di carico adatto all'allestimento.",
+        "en": "There is no general requirement always to orient the first vehicle rear-first in the direction of travel. Follow the loading plan appropriate to the transporter.",
+        "pcm": "No general rule say first vehicle must always face back toward direction of travel. Follow loading plan wey fit transporter."
+      },
+      "example": {
+        "it": "L'orientamento dei mezzi caricati viene scelto secondo le caratteristiche del trasporto.",
+        "en": "The orientation of carried vehicles depends on transport characteristics.",
+        "pcm": "Dem choose how vehicles face based on transport conditions."
+      },
+      "illustrationBrief": "European heavy vehicle transporter carrying secured commercial truck chassis facing the same direction as tractor; labels ORIENTAMENTO DA VALUTARE and PIANO DI CARICO; no passenger cars.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33159,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "Nel caso di trasporto di veicoli tramite veicoli specificamente attrezzati con guide carrabili (cd. bisarche) l'ingombro massimo in altezza non deve superare 3 metri",
+        "en": "When transporting vehicles on purpose-built transporters with drive-on tracks, the maximum overall height must not exceed 3 metres.",
+        "pcm": "When dem carry vehicles on transporters with drive-on tracks, overall height must no pass 3 metres."
+      },
+      "explanation": {
+        "it": "Il limite di tre metri indicato nel quesito non è il limite generale applicabile a questo trasporto. Occorre verificare la sagoma ammessa per il veicolo e per il trasporto effettuato.",
+        "en": "The three-metre figure in the question is not the general limit for this transport. Check the permitted dimensions for the vehicle and type of transport.",
+        "pcm": "The three metre wey question talk no be general limit for this transport. Check allowed dimensions for vehicle and type of transport."
+      },
+      "example": {
+        "it": "Prima della partenza si controlla l'altezza del complesso carico rispetto ai limiti applicabili.",
+        "en": "Before departure, compare the height of the loaded vehicle combination with applicable limits.",
+        "pcm": "Before journey, check overall height of loaded transporter against relevant limits."
+      },
+      "illustrationBrief": "European heavy vehicle transporter carrying secured commercial truck chassis with dimensionless vertical arrow from ground to highest point, label ALTEZZA COMPLESSIVA: DA VERIFICARE; no passenger cars or numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33160,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "Il carico sporgente nella parte posteriore del veicolo può strisciare sul terreno",
+        "en": "A load projecting from the rear of a vehicle may drag on the ground.",
+        "pcm": "Cargo wey extend from back of truck fit drag for ground."
+      },
+      "explanation": {
+        "it": "Il carico non deve strisciare sulla strada. La sporgenza deve rispettare i limiti e le condizioni applicabili, senza creare pericolo.",
+        "en": "Cargo must not drag along the road. Projection must comply with applicable limits and conditions without creating danger.",
+        "pcm": "Cargo must no drag for road. The part wey extend must follow limits and conditions without causing danger."
+      },
+      "example": {
+        "it": "Un oggetto indivisibile sporgente resta sollevato da terra e viene fissato e segnalato correttamente.",
+        "en": "A projecting indivisible object stays off the ground and is properly secured and marked.",
+        "pcm": "Indivisible load wey extend outside truck must dey above ground and dem secure and mark am properly."
+      },
+      "illustrationBrief": "Parked European flatbed truck with one long rigid timber beam projecting moderately rearward, square red-white diagonal reflective panel on the outer end, beam clear of road; labels DISTANZA DA TERRA and CARICO SPORGENTE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33161,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "Nel caso di carico sporgente nella parte posteriore, la sporgenza, anche di un solo centimetro, deve essere segnalata in modo idoneo",
+        "en": "If a load projects from the rear, even a projection of only one centimetre must be properly marked.",
+        "pcm": "If cargo extend for back of truck, even one centimetre, dem must mark am correctly."
+      },
+      "explanation": {
+        "it": "La sporgenza longitudinale posteriore, anche minima, richiede la segnalazione prevista. Si verificano anche le altre condizioni di ammissibilità.",
+        "en": "Even minimal rearward longitudinal projection requires the prescribed marking. Check the other conditions of permissibility too.",
+        "pcm": "Even small rear projection need the marking wey rules require. Dem must check other conditions too."
+      },
+      "example": {
+        "it": "Un carico che sporge posteriormente viene segnalato con il dispositivo previsto.",
+        "en": "A rear-projecting load is marked using the prescribed device.",
+        "pcm": "Dem mark load wey extend for back with correct device."
+      },
+      "illustrationBrief": "Parked European heavy flatbed with modest rear projecting rigid timber beam, properly secured and marked with correctly proportioned square red-white diagonal reflective panel at end; callout PANNELLO DI SEGNALAZIONE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33162,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "Nella parte posteriore dei veicoli possono sporgere solo oggetti indivisibili, entro precisi limiti",
+        "en": "Only indivisible objects may project from the rear of vehicles, within precise limits.",
+        "pcm": "Only objects wey person no fit divide fit extend from back of trucks, within correct limits."
+      },
+      "explanation": {
+        "it": "La sporgenza longitudinale posteriore può riguardare cose indivisibili, entro i limiti e con le cautele previsti dalle disposizioni applicabili.",
+        "en": "Rearward longitudinal projection may involve indivisible objects, within prescribed limits and precautions.",
+        "pcm": "Cargo wey extend for back fit be indivisible things, within limits and precautions wey rules require."
+      },
+      "example": {
+        "it": "Una trave indivisibile viene trasportata solo se sporgenza, fissaggio e segnalazione sono conformi.",
+        "en": "An indivisible beam is carried only if projection, restraint and marking comply.",
+        "pcm": "Dem carry single beam only if extension, securing and marking follow rules."
+      },
+      "illustrationBrief": "European heavy parked flatbed truck with single rigid timber beam, suitable restraints, moderate rear projection and square red-white warning panel; labels OGGETTO INDIVISIBILE and SPORGENZA DA VERIFICARE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33163,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "È ammessa la sporgenza del carico nella parte posteriore non oltre i 3/10 della lunghezza del veicolo, entro i limiti di sagoma previsti per la categoria del veicolo",
+        "en": "Rearward projection is permitted up to three-tenths of the vehicle length, within the dimensional limits for the vehicle category.",
+        "pcm": "Cargo fit extend for back of truck no more than three-tenths of truck length, within allowed size limits for vehicle category."
+      },
+      "explanation": {
+        "it": "Il limite della sporgenza posteriore indicato nel quesito si applica insieme ai limiti di sagoma, all'indivisibilità del carico e alle prescrizioni di segnalazione.",
+        "en": "The rear projection limit in the question applies together with dimensional limits, load indivisibility and marking requirements.",
+        "pcm": "The rear projection limit for this question work together with size limits, indivisible cargo and marking requirements."
+      },
+      "example": {
+        "it": "Si verifica la sporgenza rispetto alla lunghezza del veicolo e alla sagoma massima applicabile.",
+        "en": "Check projection against vehicle length and applicable maximum overall dimensions.",
+        "pcm": "Check how far goods extend against truck length and allowed overall size."
+      },
+      "illustrationBrief": "Exact side profile parked heavy European flatbed with long single beam and square reflective marker, simple correctly aligned separate arrows LUNGHEZZA DEL VEICOLO and SPORGENZA POSTERIORE; no numeric measurements drawn.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33164,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "È ammessa la sporgenza del carico nella parte posteriore della carrozzeria fino a 30 cm, in deroga ai limiti di sagoma della categoria di veicolo",
+        "en": "A rearward load projection of up to 30 cm is permitted as an exception to the vehicle category's dimensional limits.",
+        "pcm": "Cargo fit extend for back up to 30 cm even outside the size limits for vehicle category."
+      },
+      "explanation": {
+        "it": "Una sporgenza posteriore non costituisce una deroga generale ai limiti di sagoma: occorre rispettare contemporaneamente le condizioni e i limiti applicabili.",
+        "en": "Rearward projection does not generally waive dimensional limits: applicable conditions and limits must be met together.",
+        "pcm": "Rear projection no mean say truck fit ignore size limits; dem must follow all applicable conditions and limits together."
+      },
+      "example": {
+        "it": "Si controllano la lunghezza complessiva e la sporgenza prima del trasporto.",
+        "en": "Check overall length and projection before transport.",
+        "pcm": "Before transport, check total length and projection."
+      },
+      "illustrationBrief": "Heavy European flatbed exact side profile with properly secured beam projecting behind bed and correctly placed square marker, dimensionless label SAGOMA COMPLESSIVA DA VERIFICARE and SPORGENZA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33165,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "La sporgenza del carico nella parte posteriore deve essere segnalata mediante uno o due pannelli quadrangolari grandi almeno 50x50 cm, a strisce diagonali bianche e rosse retroriflettenti",
+        "en": "Rearward load projection must be marked with one or two quadrangular panels at least 50 by 50 cm, with diagonal retroreflective white and red stripes.",
+        "pcm": "Dem must mark cargo wey extend for back with one or two square panels at least 50 by 50 cm with diagonal reflective white and red stripes."
+      },
+      "explanation": {
+        "it": "La segnalazione della sporgenza longitudinale posteriore richiede i pannelli previsti, di forma e caratteristiche appropriate; il numero dipende dalla configurazione del carico.",
+        "en": "Rear longitudinal projection requires the prescribed panels of suitable shape and characteristics; the number depends on the load configuration.",
+        "pcm": "Rear extension need correct panels with proper shape and features; number depend on how load dey arranged."
+      },
+      "example": {
+        "it": "Un pannello idoneo viene collocato all'estremità della sporgenza nel modo previsto.",
+        "en": "A suitable panel is placed at the outer end of the projection as prescribed.",
+        "pcm": "Dem put correct panel at the end of cargo wey extend, as rules require."
+      },
+      "illustrationBrief": "Close rear view of European flatbed with single timber beam and clearly square 50x50-style retroreflective diagonal red-white panel mounted facing rear at the end; labels PANNELLO QUADRANGOLARE and STRISCE RETRORIFLETTENTI, no fabricated approval marks.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33166,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "Quando il carico sporge longitudinalmente per l'intera larghezza della parte posteriore del veicolo, i pannelli di segnalazione devono essere almeno 4",
+        "en": "When the load projects longitudinally across the entire rear width of the vehicle, at least four warning panels are required.",
+        "pcm": "When cargo extend for back across all truck width, dem must use at least four warning panels."
+      },
+      "explanation": {
+        "it": "Nella configurazione a tutta larghezza si impiegano i pannelli previsti alle due estremità laterali della sporgenza, non almeno quattro come afferma il quesito.",
+        "en": "For the full-width configuration, the prescribed panels are placed at the two side ends of the projection, not at least four as the statement says.",
+        "pcm": "If goods extend across all back width, dem put correct panels at both sides of extension, no be at least four as question talk."
+      },
+      "example": {
+        "it": "Un carico indivisibile che sporge per tutta la larghezza viene segnalato secondo la configurazione prescritta.",
+        "en": "An indivisible load projecting across the full width is marked according to the required configuration.",
+        "pcm": "Dem mark indivisible goods wey extend for all back width as correct arrangement require."
+      },
+      "illustrationBrief": "Rear view stationary European heavy flatbed with ONE rigid indivisible wide panel projecting longitudinally across width of bed, TWO square white-red diagonal reflective markers at the left and right outer ends, proper straps, no other marker.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33167,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "Un errato posizionamento del carico non incide sulla stabilità di marcia del veicolo",
+        "en": "Incorrect load positioning does not affect a vehicle's driving stability.",
+        "pcm": "Wrong cargo position no affect how stable truck dey when e dey move."
+      },
+      "explanation": {
+        "it": "La distribuzione del carico influisce sul baricentro, sulla ripartizione delle masse e sulla stabilità del veicolo.",
+        "en": "Load distribution affects the centre of gravity, mass distribution and vehicle stability.",
+        "pcm": "How dem share cargo weight affect centre of gravity, weight distribution and truck stability."
+      },
+      "example": {
+        "it": "Una sistemazione equilibrata dei colli contribuisce alla stabilità del veicolo.",
+        "en": "Balanced package positioning helps vehicle stability.",
+        "pcm": "Arrange cargo well-balanced to help truck stability."
+      },
+      "illustrationBrief": "European heavy flatbed side view with properly centered secured crates, callouts DISTRIBUZIONE DEL CARICO and STABILITÀ; optional nonnumerical centre marker on uniform crate.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33168,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "Un errato posizionamento del carico può determinare il sovraccarico di uno o più assi",
+        "en": "Incorrect load positioning may overload one or more axles.",
+        "pcm": "Wrong cargo position fit make one or more axles carry too much load."
+      },
+      "explanation": {
+        "it": "La posizione dei colli determina la ripartizione delle masse sugli assi; una distribuzione errata può far superare i limiti ammessi per uno o più assi.",
+        "en": "Package positioning determines mass distribution on axles; incorrect distribution can exceed permitted axle limits.",
+        "pcm": "Position of goods decide how weight spread on axles; wrong arrangement fit pass limits for one or more axles."
+      },
+      "example": {
+        "it": "Si controllano le masse sugli assi prima di partire.",
+        "en": "Check axle loads before departure.",
+        "pcm": "Check weight for each axle before journey."
+      },
+      "illustrationBrief": "European heavy flatbed truck parked on axle weighing platforms with secured heavy crate, gold labels CARICHI SUGLI ASSI and CONTROLLO RIPARTIZIONE, no unsafe overloaded scene or numeric readings.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33169,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "Un errato posizionamento del carico può compromettere la stabilità di marcia del veicolo",
+        "en": "Incorrect load positioning can compromise vehicle driving stability.",
+        "pcm": "Wrong cargo position fit spoil truck stability when e dey move."
+      },
+      "explanation": {
+        "it": "Una ripartizione e una sistemazione non adeguate del carico possono compromettere l'equilibrio del veicolo, specialmente durante le manovre e la marcia in curva.",
+        "en": "Inadequate load distribution and placement may compromise vehicle balance, particularly during manoeuvres and cornering.",
+        "pcm": "Wrong way dem distribute and put load fit spoil truck balance, especially for manoeuvres and bends."
+      },
+      "example": {
+        "it": "Si verifica che la sistemazione non comprometta stabilità e sicurezza.",
+        "en": "Check that load positioning does not compromise stability or safety.",
+        "pcm": "Check say cargo position no spoil stability or safety."
+      },
+      "illustrationBrief": "Parked European heavy flatbed with correctly distributed secured cargo, gold callouts BARICENTRO and DISTRIBUZIONE; no moving crash or exaggerated hazard.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33170,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "Un errato posizionamento del carico può diminuire il rendimento del motore",
+        "en": "Incorrect load positioning may reduce engine efficiency.",
+        "pcm": "Wrong position of goods fit reduce engine efficiency."
+      },
+      "explanation": {
+        "it": "Il quesito distingue gli effetti della distribuzione del carico sulla sicurezza e sugli assi dal rendimento del motore. Un posizionamento errato compromette soprattutto stabilità e ripartizione delle masse.",
+        "en": "The question distinguishes load distribution effects on safety and axles from engine efficiency. Incorrect positioning primarily compromises stability and mass distribution.",
+        "pcm": "Question separate how load position affect safety and axles from engine efficiency. Wrong position mostly affect stability and weight distribution."
+      },
+      "example": {
+        "it": "Si verifica la distribuzione delle masse per la sicurezza del veicolo.",
+        "en": "Check mass distribution for vehicle safety.",
+        "pcm": "Check how weight distribute for truck safety."
+      },
+      "illustrationBrief": "European heavy flatbed with centered secured crates and visible axles; label DISTRIBUZIONE DELLE MASSE, separate neutral engine icon labelled RENDIMENTO MOTORE: CONCETTO DISTINTO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33171,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": true,
+      "question": {
+        "it": "Quando si trasportano merci su un veicolo è indispensabile verificare accuratamente che il carico sia compatibile con portata e volume utili del veicolo",
+        "en": "When carrying goods, it is essential to check carefully that the load is compatible with the vehicle's payload and usable volume.",
+        "pcm": "When truck carry goods, dem must check well say load fit truck payload and usable space."
+      },
+      "explanation": {
+        "it": "Prima di caricare occorre verificare sia le masse ammesse sia lo spazio utile disponibile, in relazione alle caratteristiche della merce.",
+        "en": "Before loading, verify both permitted masses and available usable space relative to the goods.",
+        "pcm": "Before loading, check allowed weight and available usable space based on the type of goods."
+      },
+      "example": {
+        "it": "Un carico ingombrante viene valutato sia per volume sia per massa.",
+        "en": "A bulky load is assessed for both volume and mass.",
+        "pcm": "Dem check bulky goods for volume and weight."
+      },
+      "illustrationBrief": "European heavy box truck open cargo compartment with neat secured packages and a small visible scale or load document symbol, labels VOLUME UTILE and PORTATA DA VERIFICARE; no invented numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33172,
+      "officialTopic": 11,
+      "officialGroup": 7161,
+      "answer": false,
+      "question": {
+        "it": "La verifica della posizione del baricentro di un veicolo carico è irrilevante ai fini della stabilità di marcia del veicolo in curva",
+        "en": "Checking the centre of gravity position of a loaded vehicle is irrelevant to its driving stability when cornering.",
+        "pcm": "Checking centre of gravity of loaded truck no matter for stability when truck dey turn."
+      },
+      "explanation": {
+        "it": "La posizione del baricentro del veicolo carico è importante per la stabilità, anche in curva; va valutata insieme alla distribuzione e al fissaggio del carico.",
+        "en": "The loaded vehicle's centre of gravity position matters for stability, including when cornering; consider it with load distribution and restraint.",
+        "pcm": "Centre of gravity of loaded truck matter for stability even when turning; check am together with cargo distribution and securing."
+      },
+      "example": {
+        "it": "Una distribuzione adeguata e un baricentro opportunamente basso aiutano a mantenere la stabilità.",
+        "en": "A suitable load distribution and appropriately low centre of gravity help maintain stability.",
+        "pcm": "Correct weight distribution and low centre of gravity help truck stay stable."
+      },
+      "illustrationBrief": "Parked European heavy flatbed seen from rear, low evenly distributed secured crates, simple marker BARICENTRO INDICATIVO with note STABILITÀ IN CURVA, no numerical force calculations.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
