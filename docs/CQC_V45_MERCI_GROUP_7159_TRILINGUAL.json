@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V45 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V45 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33125,
@@ -218,7 +218,8 @@
         "pcm": "Dem connect strap to correct anchor ring for truck bed."
       },
       "illustrationBrief": "Close view of a European heavy flatbed truck showing strap hook properly connected to a purpose-built lashing ring on frame; labels CINGHIA and ANELLO DI ANCORAGGIO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33133.webp"
     },
     {
       "sourceQuestionId": 33134,
@@ -241,7 +242,8 @@
         "pcm": "Correct filler separate two packages, and dem still secure goods as required."
       },
       "illustrationBrief": "European box truck cargo area with two restrained wooden crates separated by visible suitable foam spacer; labels MATERIALE RIEMPITIVO and COLLI FISSATI.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33134.webp"
     },
     {
       "sourceQuestionId": 33135,
@@ -264,7 +266,8 @@
         "pcm": "Dem use correct ratchet strap as manufacturer instructions talk."
       },
       "illustrationBrief": "Parked European heavy flatbed truck with correctly secured crate, close-up on intact orange strap and metal ratchet; labels CRICCHETTO TENDITORE and CINGHIA.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33135.webp"
     },
     {
       "sourceQuestionId": 33136,
@@ -287,7 +290,8 @@
         "pcm": "How dem arrange restraint must consider forces for different directions."
       },
       "illustrationBrief": "European flatbed truck with secured crate, clean correctly aligned longitudinal and transverse direction arrows on adjacent pavement; labels LONGITUDINALE and TRASVERSALE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33136.webp"
     },
     {
       "sourceQuestionId": 33137,
@@ -310,7 +314,8 @@
         "pcm": "Dem secure heavy machine with correct chains for designated anchor points."
       },
       "illustrationBrief": "European heavy low-loader truck with parked excavator secured using purpose-made chains and visible designated anchor points; labels CATENE DI ANCORAGGIO and PUNTI PREDISPOSTI.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33137.webp"
     },
     {
       "sourceQuestionId": 33138,
@@ -333,7 +338,8 @@
         "pcm": "Before journey, check if securing system fit the cargo."
       },
       "illustrationBrief": "Parked European flatbed heavy truck with multiple intact tensioned straps, corner protectors, designated lashing rings; labels NUMERO DELLE CINGHIE and TENSIONE DA VERIFICARE; no numeric values.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33138.webp"
     },
     {
       "sourceQuestionId": 33139,
@@ -356,7 +362,8 @@
         "pcm": "Correct antislip mat fit help secure goods, but dem still need proper fastening."
       },
       "illustrationBrief": "European heavy flatbed truck secured crate close view with thin visible anti-slip mat under runners; labels SUPERFICI DI CONTATTO and MATERIALE ANTISCIVOLO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33139.webp"
     },
     {
       "sourceQuestionId": 33140,
@@ -379,7 +386,8 @@
         "pcm": "Dem choose securing method based on cargo and correct conditions, no be how long driver go drive."
       },
       "illustrationBrief": "Parked European heavy flatbed truck secured cargo with label SISTEMA DI ANCORAGGIO, separate neutral clock symbol labeled TEMPO DI GUIDA; avoid invented regulations.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc45_33140.webp"
     }
   ]
 }
