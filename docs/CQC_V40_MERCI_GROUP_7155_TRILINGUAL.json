@@ -1,0 +1,377 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V40 draft: all 16 source-exact Italian statements and keys; new trilingual explanations and examples prepared; illustrations pending; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33061,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Nel trasporto di fusti, bombole o bidoni è obbligatorio utilizzare teli di copertura per evitare la dispersione del materiale trasportato",
+        "en": "When transporting drums, cylinders or cans, it is compulsory to use covers to prevent the transported material from dispersing.",
+        "pcm": "If dem dey carry drums, cylinders or cans, dem must always use cover so the material no go scatter."
+      },
+      "explanation": {
+        "it": "La copertura con teli non è un obbligo generale per tutti questi recipienti. Occorre adottare contenitori e sistemi di contenimento e fissaggio adeguati, nel rispetto delle norme applicabili al carico.",
+        "en": "A tarpaulin is not a universal requirement for all such containers. Suitable containment and securing arrangements are necessary, in accordance with the rules applicable to the cargo.",
+        "pcm": "Tarpaulin no be compulsory for every kind of these containers. Use correct container, containment and securing system as rules for that load require."
+      },
+      "example": {
+        "it": "Fusti chiusi e trattenuti in un veicolo idoneo possono richiedere misure diverse da un semplice telo.",
+        "en": "Closed, secured drums in a suitable vehicle may require measures other than a simple tarpaulin.",
+        "pcm": "Closed drums wey dem secure inside suitable truck fit need measures different from ordinary cover."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy box truck at warehouse, intact closed generic drums secured within suitable rack, separate folded tarpaulin; labels FUSTI CHIUSI E FISSATI / TELO; FALSO — non obbligo generale.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33062,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": true,
+      "question": {
+        "it": "Nel trasporto di fusti, bombole o bidoni, se non si dispone di veicoli appositamente attrezzati, occorre evitare che i contenitori rotolino sul piano di appoggio della carrozzeria",
+        "en": "When transporting drums, cylinders or cans, if specially equipped vehicles are not available, the containers must be prevented from rolling on the vehicle body's supporting surface.",
+        "pcm": "When dem carry drums, cylinders or cans without specially equipped vehicle, dem must stop the containers from rolling for the truck load floor."
+      },
+      "explanation": {
+        "it": "I recipienti cilindrici devono essere trattenuti con sistemi appropriati per evitare il rotolamento e gli spostamenti, anche quando il veicolo non possiede attrezzature specifiche integrate.",
+        "en": "Cylindrical containers must be restrained by suitable means to prevent rolling and displacement, even if the vehicle has no built-in specialised equipment.",
+        "pcm": "Dem must secure round containers with correct system so dem no roll or shift, even if truck no get special equipment built inside."
+      },
+      "example": {
+        "it": "Un supporto idoneo e il fissaggio adeguato possono impedire il rotolamento dei fusti.",
+        "en": "A suitable support and appropriate restraint can prevent drums from rolling.",
+        "pcm": "Correct support and securing fit stop drums from rolling."
+      },
+      "illustrationBrief": "Stationary heavy rigid goods truck with cylindrical generic drums in proper cradles and rated restraint system; labels SUPPORTO ANTIROTOLAMENTO / FISSAGGIO; VERO — impedire il rotolamento.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33063,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": true,
+      "question": {
+        "it": "Il trasporto di collettame può essere effettuato con veicolo munito di carrozzeria furgone",
+        "en": "General mixed consignments can be transported using a vehicle with a box body.",
+        "pcm": "Dem fit carry mixed goods consignments with truck wey get closed box body."
+      },
+      "explanation": {
+        "it": "Il collettame comprende colli di varie merci raggruppati per il trasporto. Una carrozzeria furgone è normalmente adatta se compatibile con le merci e il loro fissaggio.",
+        "en": "General cargo consists of various packages grouped for transport. A box body is normally suitable when compatible with the goods and their securing.",
+        "pcm": "Collettame na different goods packages wey dem group for transport. Closed box body fit serve if e suitable for the goods and securing."
+      },
+      "example": {
+        "it": "Scatole di diversi clienti possono essere distribuite mediante un autocarro furgonato idoneo.",
+        "en": "Boxes from different customers can be delivered in a suitable box-bodied lorry.",
+        "pcm": "Boxes from different customers fit travel inside suitable closed-body lorry."
+      },
+      "illustrationBrief": "Stationary heavy rigid box truck with separate labelled cartons, parcels and correctly restrained palletised general cargo at depot; labels FURGONE / COLLETTAME; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33064,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": true,
+      "question": {
+        "it": "Il trasporto di collettame può essere effettuato con veicolo munito di carrozzeria con cassone aperto",
+        "en": "General mixed consignments can be transported using a vehicle with an open platform body.",
+        "pcm": "Dem fit carry mixed goods consignments with truck wey get open loading body."
+      },
+      "explanation": {
+        "it": "Il collettame può essere trasportato anche su un cassone aperto se caratteristiche, protezione e fissaggio delle merci sono compatibili con questa carrozzeria.",
+        "en": "General cargo can also be carried on an open body if the cargo characteristics, protection and securing are compatible with that body.",
+        "pcm": "Dem fit carry mixed goods for open truck body if goods type, protection and securing fit that body."
+      },
+      "example": {
+        "it": "Merci imballate resistenti alle condizioni previste possono viaggiare su un cassone aperto con fissaggio adeguato.",
+        "en": "Packaged goods suitable for the expected conditions can travel on an open body with appropriate restraint.",
+        "pcm": "Well-packed goods wey fit handle the conditions fit travel for open body if dem secure am well."
+      },
+      "illustrationBrief": "Stationary heavy flatbed truck with open loading body and appropriate anchored straps on stable wrapped crates; labels CASSONE APERTO / COLLI FISSATI; VERO — se idoneo.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33065,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Il trasporto di collettame può essere effettuato con veicolo munito di betoniera",
+        "en": "General mixed consignments can be transported using a vehicle equipped with a concrete mixer.",
+        "pcm": "Dem fit carry general mixed packages with concrete mixer truck."
+      },
+      "explanation": {
+        "it": "La betoniera è progettata per il trasporto e la miscelazione del calcestruzzo. Non costituisce una carrozzeria per il normale trasporto di colli di merci.",
+        "en": "A concrete mixer is designed to carry and mix concrete, not as a body for ordinary packaged general cargo.",
+        "pcm": "Concrete mixer na for carrying and mixing concrete; e no be body for normal mixed goods packages."
+      },
+      "example": {
+        "it": "Per scatole e colli si sceglie una carrozzeria idonea, non il tamburo della betoniera.",
+        "en": "Boxes and packages use an appropriate goods body, not the mixer drum.",
+        "pcm": "For boxes and packages, use correct cargo body, no be concrete mixer drum."
+      },
+      "illustrationBrief": "Two parked European heavy trucks: concrete mixer with correct drum and a box-bodied truck with general packages visible in rear; labels BETONIERA / FURGONE PER COLLI; FALSO — non per collettame.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33066,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Il trasporto di collettame può essere effettuato con veicolo munito di cisterna",
+        "en": "General mixed consignments can be transported using a vehicle equipped with a tank body.",
+        "pcm": "Dem fit carry mixed general goods packages with tanker truck."
+      },
+      "explanation": {
+        "it": "La cisterna è progettata per prodotti sfusi compatibili con il suo allestimento, non per il normale trasporto di colli diversi raggruppati come collettame.",
+        "en": "A tank body is designed for compatible bulk products, not for ordinary grouped consignments of different packages.",
+        "pcm": "Tanker body na for bulk products wey fit the tank design, no be for different mixed packages."
+      },
+      "example": {
+        "it": "Una cisterna idonea può trasportare liquidi; per una serie di scatole serve un corpo di carico appropriato.",
+        "en": "A suitable tanker can carry liquids; a group of boxes needs an appropriate cargo body.",
+        "pcm": "Suitable tanker fit carry liquid; group of boxes need correct cargo body."
+      },
+      "illustrationBrief": "Two parked European heavy goods vehicles, correct cylindrical road tanker contrasted with enclosed box-body truck at parcel depot; labels CISTERNA / COLLETTAME; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33067,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Durante la fase di carico del veicolo, le merci che devono essere consegnate per prime devono essere caricate prima delle altre",
+        "en": "During vehicle loading, the goods to be delivered first must be loaded before the other goods.",
+        "pcm": "When dem load truck, goods wey dem go deliver first must enter before every other goods."
+      },
+      "explanation": {
+        "it": "L'ordine di carico va pianificato in funzione dello scarico. In un allestimento con accesso posteriore, i colli della prima consegna sono normalmente disposti in posizione accessibile, compatibilmente con distribuzione dei pesi e fissaggio.",
+        "en": "Loading order should be planned around unloading. In a rear-access body, first-delivery packages are normally placed accessibly, subject to load distribution and restraint.",
+        "pcm": "Dem suppose plan loading according to unloading. For truck wey dem open from back, first delivery packages normally dey where dem fit reach, as long as weight distribution and safety allow am."
+      },
+      "example": {
+        "it": "Per due consegne da un portellone posteriore, il primo scarico deve poter avvenire senza spostare inutilmente gli altri colli.",
+        "en": "For two rear-door deliveries, the first unloading should be possible without unnecessarily moving the other packages.",
+        "pcm": "For two deliveries from back door, dem suppose fit unload first goods without shifting other packages for nothing."
+      },
+      "illustrationBrief": "Photorealistic side/rear view stationary heavy box truck at loading bay, orderly accessible tagged parcel units at rear and further inside; labels PRIMA CONSEGNA ACCESSIBILE / CONSEGNA SUCCESSIVA; FALSO — pianificare lo scarico.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33068,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Quando si caricano le merci sul veicolo è indifferente tener conto dell'ordine di consegna dei singoli colli",
+        "en": "When loading goods onto a vehicle, it makes no difference whether the delivery order of individual packages is considered.",
+        "pcm": "When dem load truck, e no matter whether dem consider delivery order of each package."
+      },
+      "explanation": {
+        "it": "L'ordine di consegna è un criterio utile per organizzare il carico insieme a stabilità, distribuzione delle masse e sicurezza. Considerarlo riduce movimentazioni inutili durante le consegne.",
+        "en": "Delivery order is useful when organising a load alongside stability, weight distribution and safety. Considering it reduces unnecessary handling during deliveries.",
+        "pcm": "Delivery order important when dem arrange cargo together with stability, weight placement and safety. E reduce unnecessary movement when dem dey deliver."
+      },
+      "example": {
+        "it": "Un autista con più consegne prepara le unità in modo da poter accedere ai colli richiesti alle singole fermate.",
+        "en": "A driver with multiple deliveries arranges the units so the required packages can be accessed at each stop.",
+        "pcm": "Driver wey get many deliveries arrange goods so e fit reach the correct packages for each stop."
+      },
+      "illustrationBrief": "Stationary heavy multi-drop box truck at depot, cargo grouped into clear separate delivery units with visible labels CONSEGNA 1 / CONSEGNA 2 / CONSEGNA 3; FALSO — considerare l'ordine di consegna.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33069,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": true,
+      "question": {
+        "it": "Per il trasporto di rifiuti solidi urbani, è richiesto l'uso di veicoli per trasporto specifico di tali merci",
+        "en": "For transporting municipal solid waste, vehicles specifically intended for transporting such goods are required.",
+        "pcm": "For carrying solid municipal waste, dem need vehicles wey dem design specially for that work."
+      },
+      "explanation": {
+        "it": "I rifiuti solidi urbani richiedono mezzi e allestimenti idonei alla raccolta e al trasporto specifico, nel rispetto delle prescrizioni applicabili.",
+        "en": "Municipal solid waste requires appropriate vehicles and equipment for its specific collection and transport, in accordance with applicable requirements.",
+        "pcm": "Municipal solid waste need correct special collection and transport vehicle, according to rules for that work."
+      },
+      "example": {
+        "it": "Un autocompattatore adibito alla raccolta urbana è un esempio di mezzo specifico per questa attività.",
+        "en": "A waste compactor truck used for municipal collection is an example of a specialised vehicle for this task.",
+        "pcm": "Waste compactor truck for city collection na example of special vehicle for that work."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy municipal refuse collection truck with intact compactor rear and closed waste bins in safe depot; labels AUTOCOMPATTATORE / RIFIUTI SOLIDI URBANI; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33070,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Per il trasporto di mobili d'arredamento è richiesto l'uso di veicoli per trasporto specifico muniti di porta container o casse mobili",
+        "en": "For transporting household furniture, specially equipped container carriers or swap-body vehicles are required.",
+        "pcm": "For carrying house furniture, dem must use special container carrier or swap-body truck."
+      },
+      "explanation": {
+        "it": "Per il trasporto di mobili è necessario un veicolo compatibile con dimensioni, protezione e fissaggio del carico, ma non è in generale richiesto un portacontainer o una cassa mobile.",
+        "en": "Furniture needs a vehicle compatible with its size, protection and restraint, but a container carrier or swap body is not generally required.",
+        "pcm": "Furniture need truck wey fit its size, protection and securing; container carrier or swap body no be general must."
+      },
+      "example": {
+        "it": "Un autocarro furgonato da traslochi può essere adatto a mobili protetti e fissati.",
+        "en": "A box-bodied removal lorry may be suitable for protected and secured furniture.",
+        "pcm": "Closed moving lorry fit carry furniture wey dem protect and secure well."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy box-bodied removal truck with protected furniture appropriately restrained inside at moving depot; labels FURGONE PER TRASLOCHI / MOBILI PROTETTI; FALSO — non obbligo portacontainer.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33071,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Per il trasporto di carta con pallet è richiesto l'uso di veicoli per trasporto specifico muniti di carrozzeria in regime ATP (accordo internazionale trasporto derrate deperibili)",
+        "en": "For transporting paper on pallets, specially equipped vehicles with ATP bodies are required.",
+        "pcm": "For carrying paper on pallets, dem must use special truck body under ATP."
+      },
+      "explanation": {
+        "it": "L'ATP riguarda determinati trasporti di derrate deperibili e le relative attrezzature. La carta pallettizzata non richiede, per questa sola caratteristica, un veicolo ATP.",
+        "en": "ATP concerns specified carriage of perishable foodstuffs and the relevant equipment. Palletised paper does not require an ATP vehicle merely because it is palletised paper.",
+        "pcm": "ATP concern certain transport of perishable food and equipment. Paper wey dey on pallet no need ATP truck just because e be palletised paper."
+      },
+      "example": {
+        "it": "Una carrozzeria furgone asciutta e idonea può proteggere pacchi di carta dall'umidità.",
+        "en": "A suitable dry box body can protect packages of paper from moisture.",
+        "pcm": "Suitable dry box body fit protect packs of paper from water."
+      },
+      "illustrationBrief": "Stationary heavy dry box-bodied lorry with wrapped paper reams on pallets at warehouse; compare with separate refrigerated truck featuring refrigeration unit; labels CARTA PALLETTIZZATA / VEICOLO FRIGORIFERO ATP; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33072,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "Per il trasporto di collettame è richiesto l'uso di veicoli per trasporto specifico muniti di carrozzeria per trasporto di granulati e pulverulenti",
+        "en": "General mixed consignments require specially equipped vehicles with bodies for carrying granules and powders.",
+        "pcm": "For general mixed packages, dem must use special truck body for granules and powders."
+      },
+      "explanation": {
+        "it": "Il collettame è composto da colli diversi, mentre le carrozzerie per granulati e pulverulenti sono concepite per prodotti sfusi specifici. La scelta dipende dalla natura delle merci.",
+        "en": "General cargo consists of various packages, while bodies for granules and powders are designed for particular bulk goods. The choice depends on the nature of the cargo.",
+        "pcm": "Collettame na different packages; body for granules and powders na for particular bulk goods. Cargo type determine correct vehicle."
+      },
+      "example": {
+        "it": "Un furgone per pacchi non deve essere sostituito da un silos per prodotti pulverulenti.",
+        "en": "A parcel box truck does not need to be replaced by a silo vehicle for powdered products.",
+        "pcm": "Parcel box truck no need change to silo truck for powder products."
+      },
+      "illustrationBrief": "Photorealistic two stationary European heavy trucks at freight depot: parcels in box truck and distinct sealed bulk powder silo vehicle; labels COLLETTAME / SILOS PER PULVERULENTI; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33073,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": true,
+      "question": {
+        "it": "Per il trasporto di merci deperibili in regime ATP, è richiesto l'uso di veicoli per trasporto specifico muniti di carrozzeria in regime di temperatura controllata",
+        "en": "For transporting perishable goods under ATP, specialised vehicles with temperature-controlled bodies are required.",
+        "pcm": "For carrying perishable goods under ATP, dem need special vehicles wey get temperature-controlled body."
+      },
+      "explanation": {
+        "it": "Il trasporto di derrate deperibili soggette all'ATP richiede attrezzature conformi alle prescrizioni applicabili, idonee a mantenere le necessarie condizioni termiche.",
+        "en": "Perishable foodstuffs subject to ATP require compliant equipment suitable for maintaining the required thermal conditions.",
+        "pcm": "Perishable food under ATP need correct approved equipment wey fit maintain the temperature conditions wey rules require."
+      },
+      "example": {
+        "it": "Un veicolo frigorifero conforme è impiegato quando le derrate devono essere mantenute alle condizioni termiche prescritte.",
+        "en": "A compliant refrigerated vehicle is used when foodstuffs must be maintained under the prescribed thermal conditions.",
+        "pcm": "Dem use correct refrigerated truck when food must stay for the temperature wey rules require."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy refrigerated goods truck at refrigerated depot, clearly visible front refrigeration unit and insulated closed body; labels GRUPPO FRIGORIFERO / CARROZZERIA ISOTERMICA; VERO — temperatura prescritta.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33074,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": true,
+      "question": {
+        "it": "Per il trasporto di animali vivi è richiesto l'uso di appositi veicoli per trasporto specifico",
+        "en": "For transporting live animals, purpose-built specialised transport vehicles are required.",
+        "pcm": "To carry live animals, dem need suitable vehicles wey dem prepare specially for animal transport."
+      },
+      "explanation": {
+        "it": "Il trasporto di animali vivi richiede mezzi idonei e allestimenti appropriati al benessere e alla sicurezza degli animali, secondo le condizioni previste dalle norme applicabili.",
+        "en": "Live animal transport requires suitable vehicles and equipment appropriate to animal welfare and safety, in accordance with applicable conditions.",
+        "pcm": "Live animal transport need correct trucks and equipment for animal welfare and safety, according to the rules wey apply."
+      },
+      "example": {
+        "it": "Un autocarro per bestiame dispone di allestimenti dedicati, tra cui adeguata ventilazione e divisori, quando richiesti.",
+        "en": "A livestock vehicle has dedicated equipment, including suitable ventilation and partitions where required.",
+        "pcm": "Livestock truck get special equipment, including correct ventilation and partitions where rules require am."
+      },
+      "illustrationBrief": "Photorealistic parked heavy European livestock transport truck, clean ventilated livestock body with secure partitions visible, no distressed animals; labels VEICOLO PER ANIMALI VIVI / VENTILAZIONE; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33075,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": false,
+      "question": {
+        "it": "L'uso dell'autoarticolato è particolarmente indicato quando si trasporta un'esigua quantità di merce",
+        "en": "An articulated vehicle is particularly suitable when transporting a very small amount of goods.",
+        "pcm": "Articulated truck especially suitable when dem carry very small amount of goods."
+      },
+      "explanation": {
+        "it": "L'autoarticolato offre una notevole capacità di carico e deve essere scelto in funzione del volume, della massa e delle esigenze logistiche. Una quantità esigua non giustifica di per sé tale configurazione.",
+        "en": "An articulated vehicle offers substantial carrying capacity and should be selected according to volume, weight and logistics. A very small amount alone does not justify this configuration.",
+        "pcm": "Articulated truck fit carry plenty goods; choose am according to volume, weight and logistics. Small amount alone no be reason to choose am."
+      },
+      "example": {
+        "it": "Per pochi colli può essere più razionale scegliere un veicolo merci di capacità adeguata.",
+        "en": "For a few packages, a goods vehicle of appropriate capacity may be more rational.",
+        "pcm": "For only few packages, e fit make more sense to choose goods vehicle of correct size."
+      },
+      "illustrationBrief": "Photorealistic parked European tractor-semitrailer with large empty cargo capacity, small group of cartons at depot beside a smaller heavy rigid goods truck; labels AUTOARTICOLATO / PICCOLA QUANTITÀ; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33076,
+      "officialTopic": 11,
+      "officialGroup": 7155,
+      "answer": true,
+      "question": {
+        "it": "L'uso di autoarticolati è particolarmente indicato in caso di frazionamento del viaggio grazie all'interscambiabilità del semirimorchio",
+        "en": "Articulated vehicles are particularly suitable when a journey is divided into stages thanks to the interchangeability of semitrailers.",
+        "pcm": "Articulated trucks especially suitable when journey get different stages because dem fit exchange semitrailers."
+      },
+      "explanation": {
+        "it": "La separazione fra trattore stradale e semirimorchio permette di organizzare fasi di trasporto con trattori compatibili diversi, senza dover scaricare necessariamente la merce.",
+        "en": "Separating the road tractor and semitrailer allows transport stages to be organised with different compatible tractors without necessarily unloading the goods.",
+        "pcm": "Because tractor and semitrailer fit separate, dem fit organise journey stages with different compatible tractors without always unloading goods."
+      },
+      "example": {
+        "it": "In un terminal un semirimorchio può essere agganciato da un altro trattore compatibile, rispettando le procedure di sicurezza.",
+        "en": "At a terminal a semitrailer can be coupled to another compatible tractor using the required safety procedures.",
+        "pcm": "For terminal, another compatible tractor fit connect to semitrailer following safety procedure."
+      },
+      "illustrationBrief": "Photorealistic stationary European road tractor and separate supported semitrailer on correctly deployed landing legs at secure freight terminal, second compatible tractor parked separately; labels TRATTORE STRADALE / SEMIRIMORCHIO INTERCAMBIABILE; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}

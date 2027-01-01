@@ -1,0 +1,385 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V40 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33045,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "Le merci movimentate con pallet sono raggruppate in modo da essere possibilmente sovrapponibili",
+        "en": "Goods handled on pallets are grouped so they can be stacked where possible.",
+        "pcm": "Goods wey dem dey move for pallet dey grouped so dem fit stack am when e possible."
+      },
+      "explanation": {
+        "it": "Le merci possono essere raggruppate e sistemate in unità sovrapponibili quando imballaggio, resistenza e condizioni di stabilità lo consentono.",
+        "en": "Goods can be grouped into stackable units when their packaging, strength and stability allow it.",
+        "pcm": "Dem fit group goods as units wey dem fit stack when packaging, strength and stability allow am."
+      },
+      "example": {
+        "it": "Scatole idonee su pallet possono essere sistemate in unità sovrapponibili se il carico rimane stabile.",
+        "en": "Suitable boxes on pallets can form stackable units if the load remains stable.",
+        "pcm": "Suitable boxes on pallet fit form units wey dem fit stack if load still dey stable."
+      },
+      "illustrationBrief": "Photorealistic freight warehouse with parked heavy box-bodied truck at dock, orderly stable uniformly packaged pallet goods designed for stacking, labels MERCI RAGGRUPPATE / SOVRAPPONIBILITÀ SE IDONEE; VERO — se adatte e stabili.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33045.webp"
+    },
+    {
+      "sourceQuestionId": 33046,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "Il pallet è definito anche pedana o bancale",
+        "en": "A pallet is also called a platform or a skid.",
+        "pcm": "Dem dey also call pallet pedana or bancale, meaning platform for goods."
+      },
+      "explanation": {
+        "it": "Pedana e bancale sono denominazioni comuni del pallet, ossia un supporto per raggruppare e movimentare le merci.",
+        "en": "Pedana and bancale are common Italian names for a pallet, the platform used to group and move goods.",
+        "pcm": "Pedana and bancale na common Italian names for pallet, the platform wey dem use group and move goods."
+      },
+      "example": {
+        "it": "Un bancale di legno e una pedana per merci possono indicare un pallet.",
+        "en": "A wooden bancale and a goods pedana can both refer to a pallet.",
+        "pcm": "Wooden bancale and goods pedana fit both mean pallet."
+      },
+      "illustrationBrief": "Heavy lorry at warehouse, close-up isolated intact wooden pallet on level floor, labels PALLET / PEDANA / BANCALE pointing to the same actual base; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33046.webp"
+    },
+    {
+      "sourceQuestionId": 33047,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "Il pallet consente rapide operazioni di trasbordo della merce",
+        "en": "A pallet enables goods to be transshipped quickly.",
+        "pcm": "Pallet dey make transfer of goods from one place or vehicle go another faster."
+      },
+      "explanation": {
+        "it": "Raggruppando più colli in un'unica unità, il pallet può accelerare le operazioni di trasbordo con attrezzature compatibili, evitando di movimentare ogni collo singolarmente.",
+        "en": "By grouping packages into a unit, a pallet can speed up transfer using compatible handling equipment rather than moving each package individually.",
+        "pcm": "As pallet gather plenty packages into one unit, e fit make transfer faster with suitable equipment instead of moving each package one by one."
+      },
+      "example": {
+        "it": "Un carrello elevatore idoneo può spostare un pallet completo durante un trasbordo.",
+        "en": "A suitable forklift can transfer a whole pallet during transshipment.",
+        "pcm": "Suitable forklift fit move complete pallet during transfer."
+      },
+      "illustrationBrief": "Stationary heavy goods lorry at warehouse loading dock with one correctly supported wrapped pallet on suitable stationary forklift forks in clear marked handling lane, labels PALLET COMPLETO / TRASBORDO; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33047.webp"
+    },
+    {
+      "sourceQuestionId": 33048,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "Il pallet è una piattaforma di legno o anche di plastica o di acciaio dotata di traverse e appoggi",
+        "en": "A pallet is a wooden, plastic or steel platform fitted with cross-members and supports.",
+        "pcm": "Pallet na platform of wood, plastic or steel wey get cross-members and supports."
+      },
+      "explanation": {
+        "it": "Il pallet è costituito da una piattaforma e da elementi strutturali di sostegno, realizzati in materiali diversi secondo il tipo e l'impiego.",
+        "en": "A pallet consists of a platform and structural supports made of different materials depending on its type and use.",
+        "pcm": "Pallet get platform and structural supports wey fit be different materials depending on type and use."
+      },
+      "example": {
+        "it": "Un pallet in legno presenta un piano superiore e elementi di appoggio che lo sollevano dal pavimento.",
+        "en": "A wooden pallet has a top deck and supporting elements that raise it above the floor.",
+        "pcm": "Wooden pallet get top deck and support parts wey raise am from floor."
+      },
+      "illustrationBrief": "Heavy warehouse lorry in background, three separate intact pallets of wood, plastic and steel on floor; callouts LEGNO / PLASTICA / ACCIAIO / APPOGGI pointing to actual supports; VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33048.webp"
+    },
+    {
+      "sourceQuestionId": 33049,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "I pallet caricati con merci sono ancorabili tramite corde, catene, fasce in nylon e tenditori",
+        "en": "Pallets loaded with goods can be anchored using ropes, chains, nylon straps and tensioners.",
+        "pcm": "Pallets wey carry goods fit be anchored with ropes, chains, nylon straps and tensioners."
+      },
+      "explanation": {
+        "it": "Il carico su pallet può essere trattenuto mediante dispositivi di ancoraggio e tensionamento idonei al carico, agli ancoraggi del veicolo e al sistema di fissaggio previsto; non tutti i dispositivi sono intercambiabili.",
+        "en": "Pallet loads can be restrained by anchoring and tensioning devices suitable for the load, vehicle anchor points and securing system; not all devices are interchangeable.",
+        "pcm": "Loads wey dey pallet fit secure with anchoring and tensioning devices wey suit load, vehicle anchor points and fixing system; no be all devices fit replace each other."
+      },
+      "example": {
+        "it": "Una cinghia idonea collegata ai punti di ancoraggio previsti può contribuire al fissaggio di un carico su pallet.",
+        "en": "A suitable strap connected to the designated anchor points can help secure a pallet load.",
+        "pcm": "Suitable strap wey dem connect to correct anchor points fit help secure load wey dey pallet."
+      },
+      "illustrationBrief": "Stationary heavy flatbed goods vehicle with properly arranged secured pallet loads and clearly visible appropriate rated restraint straps connected to vehicle anchor points; label CINGHIE IDONEE / PUNTI DI ANCORAGGIO; VERO — dispositivi adatti al carico.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33049.webp"
+    },
+    {
+      "sourceQuestionId": 33050,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Il pallet è una gabbia di ferro avente dimensioni di 120 x 80 x 90 cm",
+        "en": "A pallet is an iron cage measuring 120 by 80 by 90 centimetres.",
+        "pcm": "Pallet na iron cage wey measure 120 by 80 by 90 centimetres."
+      },
+      "explanation": {
+        "it": "Un pallet è una piattaforma per merci, non necessariamente una gabbia metallica. Esistono diversi tipi di pallet e contenitori, senza che la specifica dimensione dell'enunciato definisca ogni pallet.",
+        "en": "A pallet is a goods platform, not necessarily a metal cage. Different pallet and container types exist; the stated size does not define every pallet.",
+        "pcm": "Pallet na platform for goods, no be necessarily metal cage. Different types of pallet and container dey; the dimension for question no define every pallet."
+      },
+      "example": {
+        "it": "Un pallet piatto di legno non è una gabbia metallica.",
+        "en": "A flat wooden pallet is not a metal cage.",
+        "pcm": "Flat wooden pallet no be metal cage."
+      },
+      "illustrationBrief": "Stationary heavy rigid lorry by depot, close-up plain flat wooden pallet on ground beside separate empty wire mesh cage, labels PALLET / GABBIA METALLICA; FALSO — non è una gabbia.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33050.webp"
+    },
+    {
+      "sourceQuestionId": 33051,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Le merci movimentate con pallet non possono mai essere sovrapposte",
+        "en": "Goods handled on pallets can never be stacked.",
+        "pcm": "Goods wey dem dey move on pallets no fit ever stack."
+      },
+      "explanation": {
+        "it": "La sovrapposizione può essere ammessa quando le unità, gli imballaggi, la resistenza e le condizioni di stabilità sono adatti; non è una possibilità valida per qualunque carico.",
+        "en": "Stacking may be possible when the units, packaging, strength and stability conditions are suitable; it is not appropriate for every load.",
+        "pcm": "Dem fit stack when units, packaging, strength and stability suit am; no be for every load."
+      },
+      "example": {
+        "it": "Unità di merce progettate per essere sovrapposte possono essere stoccate in modo stabile.",
+        "en": "Goods units designed to be stacked may be stored stably.",
+        "pcm": "Units wey dem design to stack fit dey stored stable."
+      },
+      "illustrationBrief": "Photorealistic warehouse with heavy lorry visible at dock, two uniformly packaged stable palletized units designed for stacking, label UNITÀ SOVRAPPONIBILI SE IDONEE; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33052,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Il pallet è un carrello elevatore munito di forche per la movimentazione della merce",
+        "en": "A pallet is a forklift fitted with forks to move goods.",
+        "pcm": "Pallet na forklift wey get forks to move goods."
+      },
+      "explanation": {
+        "it": "Il pallet è il supporto sul quale si raggruppano le merci, mentre il carrello elevatore è un mezzo di movimentazione che può sollevare un pallet compatibile.",
+        "en": "A pallet is the support that groups goods; a forklift is handling equipment that can lift a compatible pallet.",
+        "pcm": "Pallet na support wey dem group goods on top; forklift na handling equipment wey fit lift compatible pallet."
+      },
+      "example": {
+        "it": "Le forche di un carrello elevatore possono entrare negli appositi vani di un pallet.",
+        "en": "Forklift forks can enter the designated openings of a pallet.",
+        "pcm": "Forklift forks fit enter correct openings of pallet."
+      },
+      "illustrationBrief": "Heavy truck parked at warehouse, foreground forklift stationary with forks lowered, distinct pallet beside it, labels CARRELLO ELEVATORE / PALLET; FALSO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33053,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Il pallet consiste in bombole ad alta pressione per il trasporto di liquidi",
+        "en": "A pallet consists of high-pressure cylinders for transporting liquids.",
+        "pcm": "Pallet consist of high-pressure cylinders for transporting liquids."
+      },
+      "explanation": {
+        "it": "Il pallet è una piattaforma o un supporto logistico, distinto dai recipienti che possono contenere sostanze. Eventuali bombole sono elementi di carico da gestire con modalità idonee alle loro caratteristiche.",
+        "en": "A pallet is a logistics platform or carrier, distinct from containers that hold substances. Cylinders, where present, are cargo items requiring suitable handling for their characteristics.",
+        "pcm": "Pallet na logistics platform or support, different from containers wey hold substances. Cylinders, if dem dey, na cargo wey need suitable handling for their type."
+      },
+      "example": {
+        "it": "Una piattaforma di legno è un pallet; una bombola è un recipiente.",
+        "en": "A wooden platform is a pallet; a cylinder is a vessel.",
+        "pcm": "Wooden platform na pallet; cylinder na recipiente."
+      },
+      "illustrationBrief": "Heavy warehouse goods vehicle parked, wooden pallet in foreground and distinct generic secured upright cylinders in purpose-designed restraint rack, labels PALLET / RECIPIENTI; FALSO — non sono la stessa cosa.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33054,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Il pallet è un'attrezzatura utilizzata per la movimentazione dei container",
+        "en": "A pallet is equipment used to handle containers.",
+        "pcm": "Pallet na equipment wey dem dey use move shipping containers."
+      },
+      "explanation": {
+        "it": "Il pallet facilita la movimentazione di colli e unità di merce compatibili. I grandi container intermodali richiedono attrezzature idonee specifiche, come sistemi di movimentazione del terminal.",
+        "en": "A pallet facilitates handling of compatible packages and goods units. Large intermodal containers require suitable specialised equipment such as terminal handling systems.",
+        "pcm": "Pallet dey help move compatible packages and goods units. Big intermodal containers need suitable special equipment like terminal handling systems."
+      },
+      "example": {
+        "it": "Un container marittimo viene movimentato con attrezzature compatibili del terminal, non con un normale pallet.",
+        "en": "A shipping container is moved using compatible terminal equipment, not by an ordinary pallet.",
+        "pcm": "Dem move shipping container with compatible terminal equipment, no be ordinary pallet."
+      },
+      "illustrationBrief": "Heavy container lorry at terminal, separate wooden pallet beside warehouse dock and correct container handling gantry in background; labels PALLET PER COLLI / CONTAINER INTERMODALE; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33054.webp"
+    },
+    {
+      "sourceQuestionId": 33055,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "Il pallet è un'attrezzatura adatta alla movimentazione e al trasporto della merce",
+        "en": "A pallet is equipment suitable for handling and transporting goods.",
+        "pcm": "Pallet na equipment wey suit movement and transport of goods."
+      },
+      "explanation": {
+        "it": "Il pallet permette di raggruppare i colli e di movimentarli o trasportarli come unità, purché il carico sia sistemato e stabilizzato in modo idoneo.",
+        "en": "A pallet allows packages to be grouped, handled and transported as a unit when the load is suitably arranged and stabilised.",
+        "pcm": "Pallet dey allow dem group packages, move and transport dem as one unit when load arranged and secured well."
+      },
+      "example": {
+        "it": "Scatole stabilizzate su pallet possono essere movimentate e caricate su un veicolo idoneo.",
+        "en": "Stabilised boxes on a pallet can be handled and loaded onto a suitable vehicle.",
+        "pcm": "Boxes wey dem secure on pallet fit move and load for suitable vehicle."
+      },
+      "illustrationBrief": "Photorealistic warehouse with heavy box truck and correctly wrapped palletized unit resting at dock, labels PALLET / UNITÀ MOVIMENTABILE; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33056,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Le merci movimentate con pallet non devono essere fissate con cinghie perché il loro eventuale movimento potrebbe rompere le cinghie stesse",
+        "en": "Goods on pallets must not be secured with straps because movement could break the straps.",
+        "pcm": "Dem no suppose secure goods on pallets with straps because if dem move e fit break the straps."
+      },
+      "explanation": {
+        "it": "Il carico deve essere stabilizzato con dispositivi di fissaggio idonei e utilizzati correttamente. Il rischio di cedimento non giustifica il lasciare le merci libere di spostarsi.",
+        "en": "Cargo must be stabilised with suitable securing devices used correctly. The risk of failure does not justify leaving goods free to move.",
+        "pcm": "Load must secure with suitable fixing equipment wey dem use correctly. Risk say equipment fit fail no mean goods suppose dey free to shift."
+      },
+      "example": {
+        "it": "Un carico su pallet viene trattenuto con un sistema di fissaggio adatto alla merce e al veicolo.",
+        "en": "A pallet load is restrained with a securing system suited to the goods and vehicle.",
+        "pcm": "Dem secure pallet goods with fixing system wey suit goods and vehicle."
+      },
+      "illustrationBrief": "Stationary heavy flatbed truck with properly positioned pallet cargo and visible appropriate restraint straps, labels MERCI FISSATE / CINGHIE IDONEE; FALSO — impedire spostamenti.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33057,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "I pallet possono essere movimentati con operazioni di trasbordo meccanizzato tramite i transpallets",
+        "en": "Pallets can be handled during mechanised transshipment using pallet trucks.",
+        "pcm": "Dem fit move pallets during mechanised transfer with pallet trucks."
+      },
+      "explanation": {
+        "it": "I transpallet sono attrezzature di movimentazione adatte a sollevare di poco e spostare pallet compatibili; possono agevolare operazioni di trasbordo in condizioni idonee.",
+        "en": "Pallet trucks are handling devices suited to slightly lifting and moving compatible pallets; they can facilitate transshipment under suitable conditions.",
+        "pcm": "Transpallet na equipment wey fit raise compatible pallet small and move am; e fit help transfer for suitable conditions."
+      },
+      "example": {
+        "it": "Un transpallet può spostare un pallet compatibile su una superficie idonea in magazzino.",
+        "en": "A pallet truck can move a compatible pallet on a suitable warehouse surface.",
+        "pcm": "Transpallet fit move compatible pallet on suitable warehouse ground."
+      },
+      "illustrationBrief": "Heavy goods lorry parked at dock, electrically powered pallet truck stationary with short forks correctly under wrapped goods pallet on flat warehouse floor, labels TRANSPALLET / PALLET; VERO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33058,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Nel trasporto di fusti, bombole o bidoni è obbligatorio utilizzare tappetini per aumentare il coefficiente d'attrito tra il piano di carico e il recipiente",
+        "en": "When transporting drums, cylinders or cans, mats must be used to increase the coefficient of friction between the load bed and the containers.",
+        "pcm": "When dem carry drums, cylinders or cans, dem must use mats to increase friction between load bed and containers."
+      },
+      "explanation": {
+        "it": "I tappetini antiscivolo possono contribuire al fissaggio aumentando l'attrito, ma l'obbligo generale di utilizzarli in ogni trasporto di questi recipienti non è quello affermato nel listato. Occorre adottare sistemi idonei al carico.",
+        "en": "Anti-slip mats can assist load securing by increasing friction, but the quiz does not establish a general requirement to use them on every transport of these vessels. Suitable securing systems are needed.",
+        "pcm": "Anti-slip mats fit help secure load by increasing friction, but no general rule for this question say dem must use am for every transport of these containers. Dem need suitable securing system."
+      },
+      "example": {
+        "it": "Recipienti idoneamente trattenuti possono richiedere un sistema di fissaggio scelto secondo le caratteristiche del carico.",
+        "en": "Properly restrained vessels can require a securing system selected for the load's characteristics.",
+        "pcm": "Containers wey properly secure fit need fixing system chosen according to characteristics of the load."
+      },
+      "illustrationBrief": "Stationary heavy goods lorry with upright secured generic drums in suitable restraint rack, a separate close-view optional anti-slip mat shown safely on flat floor, labels RECIPIENTI TRATTENUTI / TAPPETINO ANTISCIVOLO; FALSO — sistema idoneo, non obbligo generale.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33059,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": true,
+      "question": {
+        "it": "Nel trasporto di fusti, bombole o bidoni è necessario utilizzare accorgimenti per evitarne il rotolamento sul piano di carico del veicolo",
+        "en": "When transporting drums, cylinders or cans, precautions must be taken to prevent them rolling on the vehicle load bed.",
+        "pcm": "When dem carry drums, cylinders or cans, measures dey necessary to prevent dem roll on vehicle load bed."
+      },
+      "explanation": {
+        "it": "I recipienti cilindrici devono essere trattenuti per prevenire rotolamento e altri spostamenti, utilizzando sistemi idonei alla loro forma, massa e caratteristiche.",
+        "en": "Cylindrical containers must be restrained to prevent rolling and other movement using suitable systems for their shape, mass and characteristics.",
+        "pcm": "Cylindrical containers must dey restrained to prevent dem rolling or moving, with suitable equipment for shape, weight and characteristics."
+      },
+      "example": {
+        "it": "Recipienti cilindrici sistemati in un supporto appropriato e trattenuti dal sistema previsto non possono rotolare liberamente.",
+        "en": "Cylindrical vessels placed in a suitable cradle and restrained by an appropriate system are not free to roll.",
+        "pcm": "Cylindrical containers wey dem put for suitable holder and secure with appropriate system no fit just roll free."
+      },
+      "illustrationBrief": "Stationary heavy goods truck with cylindrical generic drums held securely in appropriately designed cradles and restraint system, label SUPPORTO ANTIROTOLAMENTO / RECIPIENTI TRATTENUTI; VERO — evitare il rotolamento.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33060,
+      "officialTopic": 11,
+      "officialGroup": 7154,
+      "answer": false,
+      "question": {
+        "it": "Per motivi di sicurezza, nel trasporto di fusti, bombole o bidoni si debbono utilizzare veicoli attrezzati con sponde montacarichi",
+        "en": "For safety reasons, when transporting drums, cylinders or cans, vehicles equipped with tail lifts must be used.",
+        "pcm": "For safety, when dem carry drums, cylinders or cans, na vehicles wey get tail lifts dem must use."
+      },
+      "explanation": {
+        "it": "La sponda montacarichi può essere utile per alcune operazioni di carico o scarico, ma non costituisce un requisito generale per tutti i trasporti di tali recipienti. Servono veicolo e sistemi di fissaggio idonei.",
+        "en": "A tail lift can be useful for certain loading or unloading operations, but is not a general requirement for every transport of such vessels. Suitable vehicles and securing systems are required.",
+        "pcm": "Tail lift fit help for some loading or unloading work, but e no be general requirement for every transport of these containers. Suitable vehicle and fixing system dey necessary."
+      },
+      "example": {
+        "it": "Recipienti possono essere trasportati con veicoli compatibili e adeguatamente trattenuti anche senza sponda montacarichi.",
+        "en": "Vessels can be transported in compatible vehicles and suitably restrained even without a tail lift.",
+        "pcm": "Dem fit carry containers for compatible vehicles with suitable restraint even without tail lift."
+      },
+      "illustrationBrief": "Two heavy compatible goods lorries parked at depot, one with proper lowered tail lift, another without tail lift carrying securely restrained upright generic drums, labels SPONDA MONTACARICHI / VEICOLO IDONEO; FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33060.webp"
+    }
+  ]
+}
