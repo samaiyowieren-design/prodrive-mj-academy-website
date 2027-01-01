@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V38 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V38 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33013,
@@ -26,7 +26,8 @@
         "pcm": "Dem unload one body for depot while lorry collect another wey don ready."
       },
       "illustrationBrief": "Heavy hooklift yard scene: detached body being unloaded safely while a second secured body is mounted, labels CASSONE A TERRA / AUTOCARRO OPERATIVO; VERO — riduce attesa del veicolo.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33013.webp"
     },
     {
       "sourceQuestionId": 33014,
@@ -49,7 +50,8 @@
         "pcm": "Tipping body dey carry loose sand; tail lift dey move packaged goods."
       },
       "illustrationBrief": "Heavy tipper full of gravel below its sidewalls and separate parked box lorry with proper tail lift at loading dock, label CASSONE RIBALTABILE / SPONDA MONTACARICHI; FALSO — non è necessaria la sponda montacarichi.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33014.webp"
     },
     {
       "sourceQuestionId": 33015,
@@ -96,7 +98,8 @@
         "pcm": "Shipping container fit continue journey by road or rail with correct equipment."
       },
       "illustrationBrief": "Photorealistic freight port heavy tractor and container semitrailer beside container crane and freight train, clear CONTAINER / TRAFFICO INTERMODALE labels; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33016.webp"
     },
     {
       "sourceQuestionId": 33017,
@@ -143,7 +146,8 @@
         "pcm": "Pallet of goods na load unit; warehouse worker na person wey dey work."
       },
       "illustrationBrief": "Heavy box truck at loading bay, worker standing safely near wrapped pallet, labels UNITÀ DI CARICO / ADDETTO AL MAGAZZINO; FALSO — l'unità di carico non è il lavoratore.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33018.webp"
     },
     {
       "sourceQuestionId": 33019,
@@ -286,7 +290,8 @@
         "pcm": "Container wey dem fit transfer between different transport modes different from rigid lorry wey get tarpaulin cover."
       },
       "illustrationBrief": "Heavy rigid curtainside truck beside sealed container at intermodal terminal, label AUTOCARRO CON TELONE / UNITÀ DI CARICO; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33024.webp"
     },
     {
       "sourceQuestionId": 33025,
@@ -333,7 +338,8 @@
         "pcm": "Ramp dey provide access to load bed; pallet dey gather goods together."
       },
       "illustrationBrief": "Parked heavy box truck with deployed loading ramp resting on level warehouse ground, wrapped pallet inside, labels RAMPA DI CARICO / PALLET; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33026.webp"
     },
     {
       "sourceQuestionId": 33027,
@@ -356,7 +362,8 @@
         "pcm": "Dem fit drop swap body and later collect am with compatible vehicle."
       },
       "illustrationBrief": "Heavy swap-body transport lorry backing towards a distinct swap body on properly deployed support legs, stationary demonstration, label CASSA MOBILE = UNITÀ DI CARICO; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33027.webp"
     },
     {
       "sourceQuestionId": 33028,
@@ -379,7 +386,8 @@
         "pcm": "Container travel one part by road and another part by rail with suitable equipment."
       },
       "illustrationBrief": "Photorealistic logistics terminal showing heavy container tractor, dedicated freight rail wagon and sealed container, labelled TRATTA STRADALE / TRATTA FERROVIARIA / UNITÀ DI CARICO; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc38_33028.webp"
     }
   ]
 }

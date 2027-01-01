@@ -16,8 +16,21 @@ const seen=new Set(),cardPacks=new Map(),hashes=new Set();for(const f of fs.read
 assert.equal(seen.size,n);for(const q of verified)assert.equal(b.index[q.card],cardPacks.get(q.card));
 const newSampled=new Set();for(let i=0;i<200;i++){const ids=api.examIds('QM',rows);if(n<30){assert.equal(ids.length,0);continue;}assert.equal(ids.length,70);assert.equal(new Set(ids).size,70);assert.equal(ids.filter(id=>byId.get(id).cqcPart==='common').length,40);assert.equal(ids.filter(id=>byId.get(id).cqcPart==='goods').length,30);assert(ids.every(id=>byId.get(id).verifiedOfficial&&!byId.get(id).practiceOnly));assert(api.valid('QM',{exam:true,ids,minutes:90},byId));assert(api.valid('QM',{exam:true,ids,minutes:0},byId));for(const id of ids)if(byId.get(id).officialGroup===7152)newSampled.add(id);}
 if(n>=30)assert.equal(newSampled.size,n-16);
+if(n>=30){
+ const belowThreshold=[...common,...verified.slice(0,29),...legacy];
+ for(let i=0;i<100;i++)assert.equal(api.examIds('QM',belowThreshold).length,0);
+ const atThreshold=[...common,...verified.slice(0,30),...legacy];
+ for(let i=0;i<100;i++){
+   const ids=api.examIds('QM',atThreshold);assert.equal(ids.length,70);
+   assert.equal(new Set(ids).size,70);assert.equal(ids.filter(id=>byId.get(id).cqcPart==='goods').length,30);
+   assert(ids.every(id=>!byId.get(id).practiceOnly&&byId.get(id).verifiedOfficial));
+   assert(!api.valid('QM',{exam:true,ids,minutes:50},byId));
+   assert(!api.valid('QM',{exam:true,ids:[...ids.slice(0,69),ids[0]],minutes:90},byId));
+ }
+}
+
 const fabricated=[...common.slice(0,40),...legacy.slice(0,30)].map(q=>q.id);assert(!api.valid('QM',{exam:true,ids:fabricated,minutes:90},byId));
 const allSourceIDs=new Set();for(const file of ['CQC_V37_MERCI_GROUP_7151_TRILINGUAL.json','CQC_V38_MERCI_GROUP_7152_TRILINGUAL.json','CQC_V38_MERCI_GROUP_7153_TRILINGUAL.json']){const d=JSON.parse(fs.readFileSync(docs+'/'+file));assert.equal(d.questions.length,16);for(const q of d.questions){assert(!allSourceIDs.has(q.sourceQuestionId));allSourceIDs.add(q.sourceQuestionId);const o=ref.get(q.sourceQuestionId);assert(o.text===q.question.it&&o.a===q.answer&&o.group===q.officialGroup);for(const lang of ['it','en','pcm'])for(const key of ['question','explanation','example'])assert(q[key][lang].trim());}}
 assert.equal(allSourceIDs.size,48);assert.equal(report.examEnabled,n>=30);
-Object.assign(report,{testResult:'PASS',sourceExactTextsAndKeys:1929+n,commonRecordsUnchanged:1929,legacyPracticeOnlyPreserved:81,uniqueWebPVerified:n,examSimulationsPassed:n>=30?200:0,insufficientVerifiedSpecialistExamBlockedTests:n<30?200:0,previousRowsConfirmedUnchanged:prior.length,trilingualSourceChecks:48,allNewGroupQuestionsSampled:n>=30?newSampled.size:0,legacyExamRejection:'PASS'});
+Object.assign(report,{testResult:'PASS',sourceExactTextsAndKeys:1929+n,commonRecordsUnchanged:1929,legacyPracticeOnlyPreserved:81,uniqueWebPVerified:n,examSimulationsPassed:n>=30?200:0,insufficientVerifiedSpecialistExamBlockedTests:n<30?200:0,previousRowsConfirmedUnchanged:prior.length,trilingualSourceChecks:48,allNewGroupQuestionsSampled:n>=30?newSampled.size:0,legacyExamRejection:'PASS',examThreshold29BlockedTests:n>=30?100:0,examThreshold30PassedTests:n>=30?100:0,incorrectDurationAndDuplicateIDsRejected:n>=30?'PASS':'NOT YET APPLICABLE'});
 console.log(JSON.stringify(report,null,2));
