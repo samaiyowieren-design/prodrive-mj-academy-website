@@ -1,0 +1,377 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V42 draft: all 16 source-exact Italian statements and keys; new trilingual explanations and examples prepared; illustrations pending; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33093,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": false,
+      "question": {
+        "it": "Gli autocarri di massa massima complessiva inferiore a 3,5 t sono classificati per trasporto specifico",
+        "en": "Lorries with a maximum authorised mass below 3.5 tonnes are classified for specific transport.",
+        "pcm": "Trucks wey maximum authorised mass dey below 3.5 tonnes dey classified for specific transport."
+      },
+      "explanation": {
+        "it": "La classificazione per trasporto specifico non deriva soltanto dalla massa massima complessiva: dipende dalle caratteristiche dell'allestimento e dalla destinazione del veicolo.",
+        "en": "Classification for specific transport does not follow from maximum authorised mass alone; it depends on body characteristics and intended use.",
+        "pcm": "Specific transport classification no depend on maximum mass alone; e depend on body design and purpose."
+      },
+      "example": {
+        "it": "Un normale veicolo per colli non diventa veicolo per trasporto specifico solo in base alla massa indicata.",
+        "en": "An ordinary parcel vehicle does not become a specific-transport vehicle solely because of the stated mass.",
+        "pcm": "Ordinary parcel vehicle no become specific transport vehicle just because of that mass."
+      },
+      "illustrationBrief": "Photorealistic parked European ordinary heavy box-bodied goods truck compared to specialised tanker, both heavy vehicles; labels FURGONE ORDINARIO / CISTERNA SPECIFICA / CLASSIFICAZIONE PER ALLESTIMENTO; avoid illustrating an incorrect mass or passenger vehicle.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33094,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": false,
+      "question": {
+        "it": "I veicoli per trasporto specifico possono esser utilizzati per il trasporto di persone",
+        "en": "Specific-transport vehicles may be used for passenger transport.",
+        "pcm": "Specific transport vehicles fit be used to carry passengers."
+      },
+      "explanation": {
+        "it": "I veicoli per trasporto specifico sono destinati alle particolari merci previste dall'allestimento; non sono veicoli destinati al trasporto di passeggeri.",
+        "en": "Specific-transport vehicles are intended for the particular goods served by their equipment; they are not vehicles intended to transport passengers.",
+        "pcm": "Specific transport trucks na for particular goods wey their equipment fit carry; dem no be passenger transport vehicles."
+      },
+      "example": {
+        "it": "Un'autocisterna per merci non è destinata al trasporto di passeggeri.",
+        "en": "A goods tanker is not intended to carry passengers.",
+        "pcm": "Goods tanker no be vehicle for carrying passengers."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy tanker and closed specialised perishable-food truck at freight depot with no passengers; label VEICOLI PER MERCI SPECIFICHE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33095,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Gli autoveicoli per soccorso stradale sono classificati per uso speciale",
+        "en": "Roadside assistance motor vehicles are classified for special use.",
+        "pcm": "Motor vehicles for roadside assistance dey classified for special use."
+      },
+      "explanation": {
+        "it": "I mezzi attrezzati per il soccorso stradale svolgono una funzione specifica mediante l'allestimento dedicato e appartengono alla categoria dei veicoli per uso speciale.",
+        "en": "Roadside assistance vehicles carry out a dedicated function using specialised equipment and belong to the special-use category.",
+        "pcm": "Roadside assistance vehicles do special work with dedicated equipment and dem dey classified for special use."
+      },
+      "example": {
+        "it": "Un carro attrezzi adibito al soccorso stradale è un esempio di veicolo per uso speciale.",
+        "en": "A recovery vehicle used for roadside assistance is an example of a special-use vehicle.",
+        "pcm": "Recovery truck for roadside assistance na example of special-use vehicle."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy recovery truck with purpose-built tilt platform, winch and amber warning lights at recovery depot; callouts CARRO ATTREZZI / SOCCORSO STRADALE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33096,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Gli autoveicoli per soccorso stradale sono dotati di carrozzeria idonea al trasporto di veicoli",
+        "en": "Roadside assistance motor vehicles are fitted with bodies suitable for carrying vehicles.",
+        "pcm": "Motor vehicles for roadside assistance get body wey suitable for carrying vehicles."
+      },
+      "explanation": {
+        "it": "I mezzi di soccorso stradale possono essere dotati di carrozzerie e dispositivi idonei al recupero e al trasporto dei veicoli, in funzione dell'allestimento.",
+        "en": "Roadside assistance vehicles can be equipped with bodies and devices suitable for recovering and carrying vehicles, depending on their design.",
+        "pcm": "Roadside assistance truck fit get body and equipment wey work for recovering and carrying vehicles, according to design."
+      },
+      "example": {
+        "it": "Un carro attrezzi con pianale idoneo può trasportare un veicolo recuperato secondo le condizioni previste.",
+        "en": "A recovery truck with a suitable platform can carry a recovered vehicle under the prescribed conditions.",
+        "pcm": "Recovery truck with correct platform fit carry recovered vehicle according to required conditions."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy recovery truck for commercial vehicles at depot, empty suitable loading platform and correctly mounted winch clearly visible; callouts PIANALE PORTAVEICOLI / VERRICELLO; no passenger cars.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33097,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Gli autoveicoli muniti di autopompe per calcestruzzo sono classificati per uso speciale",
+        "en": "Motor vehicles equipped with concrete pumps are classified for special use.",
+        "pcm": "Motor vehicles wey get concrete pumps dey classified for special use."
+      },
+      "explanation": {
+        "it": "Un'autopompa per calcestruzzo dispone di attrezzature dedicate al pompaggio e alla distribuzione del calcestruzzo, caratterizzandosi come veicolo per uso speciale.",
+        "en": "A concrete pump truck has dedicated equipment for pumping and delivering concrete, making it a special-use vehicle.",
+        "pcm": "Concrete pump truck get equipment for pumping and placing concrete, so na special-use vehicle."
+      },
+      "example": {
+        "it": "Un'autopompa impiegata in cantiere è un esempio di mezzo per uso speciale.",
+        "en": "A concrete pump truck used on a construction site is an example of a special-use vehicle.",
+        "pcm": "Concrete pump truck for construction site na example of vehicle for special use."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy concrete pump truck with correctly folded articulated pump boom, stowed outriggers and dedicated pump body at construction depot; callouts AUTOPOMPA / BRACCIO DI POMPAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33098,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": false,
+      "question": {
+        "it": "Gli autoveicoli muniti di betoniere sono classificati per uso speciale",
+        "en": "Motor vehicles fitted with concrete mixers are classified for special use.",
+        "pcm": "Motor vehicles wey get concrete mixer dey classified for special use."
+      },
+      "explanation": {
+        "it": "L'autobetoniera è classificata per trasporto specifico, mentre l'autopompa per calcestruzzo è un esempio di veicolo per uso speciale. Si distinguono per funzione e allestimento.",
+        "en": "A concrete mixer truck is classified for specific transport, whereas a concrete pump truck is an example of a special-use vehicle. Their functions and equipment differ.",
+        "pcm": "Concrete mixer truck dey classified for specific transport, while concrete pump truck na example of special-use vehicle. Their work and equipment different."
+      },
+      "example": {
+        "it": "Un mezzo con tamburo miscelatore si distingue da un mezzo dotato di braccio di pompaggio.",
+        "en": "A vehicle with a mixer drum differs from a vehicle fitted with a pumping boom.",
+        "pcm": "Truck with mixer drum different from truck wey get pumping boom."
+      },
+      "illustrationBrief": "Photorealistic two stationary European heavy trucks at building-material depot: concrete mixer with correct drum and concrete pump with folded boom; callouts AUTOBETONIERA · TRASPORTO SPECIFICO / AUTOPOMPA · USO SPECIALE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33099,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": false,
+      "question": {
+        "it": "I veicoli muniti di attrezzature per il trasporto di container sono classificati per uso speciale",
+        "en": "Vehicles fitted with equipment for carrying containers are classified for special use.",
+        "pcm": "Vehicles wey get equipment for carrying containers dey classified for special use."
+      },
+      "explanation": {
+        "it": "Il veicolo allestito per il trasporto di container è destinato al trasporto di una specifica unità di carico; non è classificato per uso speciale soltanto per tale allestimento.",
+        "en": "A vehicle fitted to carry containers is intended to transport a specific load unit; this equipment alone does not classify it for special use.",
+        "pcm": "Truck wey dem fit equipment to carry container na for carrying particular cargo unit; that equipment alone no make am special-use vehicle."
+      },
+      "example": {
+        "it": "Un portacontainer carico mostra un allestimento destinato al trasporto merci.",
+        "en": "A loaded container carrier illustrates equipment intended for goods transport.",
+        "pcm": "Container carrier wey get load show equipment for goods transport."
+      },
+      "illustrationBrief": "Photorealistic parked European tractor-semitrailer container carrier at port terminal with standard shipping container on skeletal chassis, visible twist-lock mounting points; callouts PORTACONTAINER / TRASPORTO MERCI.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33100,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": false,
+      "question": {
+        "it": "I veicoli attrezzati per il trasporto esclusivo di animali vivi sono classificati per uso speciale",
+        "en": "Vehicles equipped exclusively for carrying live animals are classified for special use.",
+        "pcm": "Vehicles wey dem equip exclusively for carrying live animals dey classified for special use."
+      },
+      "explanation": {
+        "it": "I mezzi attrezzati esclusivamente per il trasporto di animali vivi sono destinati al trasporto specifico, non all'uso speciale per il solo fatto di avere tale allestimento.",
+        "en": "Vehicles equipped exclusively for transporting live animals are intended for specific transport, not special use merely because of that equipment.",
+        "pcm": "Vehicles wey dem equip only for live animals na for specific transport, no be special use just because of that equipment."
+      },
+      "example": {
+        "it": "Un autocarro allestito per bestiame è un mezzo per trasporto specifico.",
+        "en": "A lorry equipped to carry livestock is a specific-transport vehicle.",
+        "pcm": "Lorry wey dem equip to carry livestock na specific transport vehicle."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy livestock truck at clean livestock depot, ventilated body and appropriate partitions; callouts TRASPORTO ANIMALI VIVI / TRASPORTO SPECIFICO; no distressed animals.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33101,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Le gru caricatrici installate sui veicoli consentono di caricare e scaricare colli pesanti e di notevoli dimensioni",
+        "en": "Loader cranes installed on vehicles allow heavy and large packages to be loaded and unloaded.",
+        "pcm": "Loader cranes wey dem install for trucks fit load and unload heavy and large packages."
+      },
+      "explanation": {
+        "it": "Le gru caricatrici possono facilitare il carico e lo scarico di colli pesanti o ingombranti, entro i limiti e secondo le condizioni d'impiego dell'attrezzatura.",
+        "en": "Loader cranes can facilitate loading and unloading heavy or bulky packages within equipment limits and conditions of use.",
+        "pcm": "Loader crane fit help load and unload heavy or big packages within equipment limits and conditions of use."
+      },
+      "example": {
+        "it": "Una gru caricatrice idonea può movimentare un collo pesante secondo le procedure di sicurezza.",
+        "en": "A suitable loader crane may handle a heavy package under safe procedures.",
+        "pcm": "Correct loader crane fit handle heavy package following safety procedure."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with folded loader crane behind cab and large industrial crate resting securely on ground; callouts GRU CARICATRICE / COLLO PESANTE; no suspended loads.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33102,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Le gru caricatrici vengono installate, solitamente, dietro la cabina di guida ma possono essere installate anche sullo sbalzo posteriore del veicolo",
+        "en": "Loader cranes are usually installed behind the driver's cab but can also be installed on the vehicle's rear overhang.",
+        "pcm": "Loader cranes normally dey behind driver cab but dem fit also install am for back overhang of vehicle."
+      },
+      "explanation": {
+        "it": "La posizione usuale di una gru caricatrice è dietro la cabina; secondo il progetto e l'allestimento del veicolo si può prevedere anche una collocazione sullo sbalzo posteriore.",
+        "en": "A loader crane is usually positioned behind the cab; depending on vehicle design and equipment, it may also be placed on the rear overhang.",
+        "pcm": "Loader crane normally dey behind cab; according to truck design and equipment, dem fit also put am for back overhang."
+      },
+      "example": {
+        "it": "Due autocarri allestiti diversamente possono avere una gru dietro la cabina o posteriormente.",
+        "en": "Two differently equipped lorries may have a crane behind the cab or at the rear.",
+        "pcm": "Two trucks with different equipment fit get crane behind cab or at the back."
+      },
+      "illustrationBrief": "Photorealistic side-view comparison of two parked European heavy flatbed lorries with compact stowed loader cranes correctly mounted behind cab on first and rear overhang on second; callouts GRU DIETRO CABINA / GRU SULLO SBALZO POSTERIORE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33103,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": false,
+      "question": {
+        "it": "Le gru caricatrici vengono installate, solitamente, davanti alla cabina di guida oppure sullo sbalzo posteriore del veicolo",
+        "en": "Loader cranes are usually installed in front of the driver's cab or on the rear overhang of the vehicle.",
+        "pcm": "Loader cranes normally dey installed in front of driver cab or for the back overhang of truck."
+      },
+      "explanation": {
+        "it": "La sistemazione abituale della gru caricatrice è dietro la cabina, non davanti ad essa. La collocazione sullo sbalzo posteriore è possibile in determinati allestimenti.",
+        "en": "The usual location of a loader crane is behind the cab, not in front of it. A rear-overhang position is possible with certain body designs.",
+        "pcm": "Normal position for loader crane na behind cab, no be in front. E fit dey back overhang for some truck designs."
+      },
+      "example": {
+        "it": "Un autocarro con gru dietro cabina illustra la collocazione usuale.",
+        "en": "A lorry with the loader crane behind the cab illustrates its usual location.",
+        "pcm": "Truck with loader crane behind cab show the normal position."
+      },
+      "illustrationBrief": "Photorealistic heavy stationary flatbed lorry with clearly mounted folded loader crane immediately behind driver's cab; callouts CABINA / GRU DIETRO LA CABINA; no crane in front of cab.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33104,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Le sponde caricatrici sono installate quasi sempre nella parte posteriore del veicolo",
+        "en": "Tail lifts are almost always installed at the rear of the vehicle.",
+        "pcm": "Tail lifts nearly always dey installed for back of truck."
+      },
+      "explanation": {
+        "it": "La sponda caricatrice si trova generalmente nella parte posteriore del veicolo per agevolare l'accesso al piano di carico.",
+        "en": "A tail lift is generally located at the rear of the vehicle to facilitate access to its load platform.",
+        "pcm": "Tail lift normally dey back of truck so e fit make access to cargo floor easier."
+      },
+      "example": {
+        "it": "Un furgone con sponda posteriore può agevolare la movimentazione dei colli.",
+        "en": "A box-bodied lorry with a rear lift can facilitate parcel handling.",
+        "pcm": "Box truck with back lift fit make handling packages easier."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy rigid box truck rear three-quarter view with empty rear tail lift lowered safely to level ground, clear platform; callouts SPONDA CARICATRICE POSTERIORE / PIANO DI CARICO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33105,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": false,
+      "question": {
+        "it": "Le sponde caricatrici sono attrezzature costituite da una pedana mobile che agevola le operazioni di carico ma non quelle di scarico",
+        "en": "Tail lifts are devices made up of a mobile platform that facilitates loading but not unloading.",
+        "pcm": "Tail lifts get moving platform wey help loading but no help unloading."
+      },
+      "explanation": {
+        "it": "La pedana mobile della sponda caricatrice può agevolare sia il carico sia lo scarico delle merci, nel rispetto delle condizioni d'impiego.",
+        "en": "A tail lift's mobile platform can facilitate both loading and unloading, subject to conditions of use.",
+        "pcm": "Moving platform of tail lift fit help both loading and unloading, according to conditions for using am."
+      },
+      "example": {
+        "it": "Una pedana idonea permette di trasferire colli tra terra e piano di carico in entrambe le direzioni.",
+        "en": "A suitable platform allows packages to be transferred between the ground and cargo floor in both directions.",
+        "pcm": "Correct lift platform fit move packages between ground and cargo floor both directions."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy box truck with rear empty hydraulic lift platform at cargo floor level and ground-level dock, clear vertical up/down arrow beside platform optionally; callouts PEDANA MOBILE / CARICO E SCARICO; no active operation.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33106,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Periodicamente è necessario verificare lo stato di efficienza dell'attrezzatura (gru o sponda montacarichi) installata sul veicolo ed eseguire appropriati interventi di manutenzione",
+        "en": "The efficiency of equipment installed on the vehicle, such as a crane or tail lift, must be checked periodically and appropriate maintenance carried out.",
+        "pcm": "Dem must regularly check if equipment wey dey installed for truck, like crane or tail lift, dey work well and do correct maintenance."
+      },
+      "explanation": {
+        "it": "Le condizioni e l'efficienza delle attrezzature installate richiedono controlli periodici e interventi di manutenzione appropriati, secondo le indicazioni e prescrizioni pertinenti.",
+        "en": "The condition and efficiency of installed equipment require periodic checks and appropriate maintenance in accordance with relevant instructions and requirements.",
+        "pcm": "Equipment wey dem install need regular checks and correct maintenance according to instructions and rules wey apply."
+      },
+      "example": {
+        "it": "Un controllo periodico della sponda e dei dispositivi collegati contribuisce a mantenerla efficiente.",
+        "en": "A periodic check of a tail lift and associated devices helps maintain its efficiency.",
+        "pcm": "Regular check of tail lift and connected equipment help keep am working well."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy truck at maintenance garage with safely stowed loader crane and suitable inspection technician using checklist, no active repairs or suspended parts; callouts CONTROLLO PERIODICO / ATTREZZATURA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33107,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "La sistemazione della merce sui veicoli ha notevoli riflessi sulla sicurezza della circolazione stradale",
+        "en": "The arrangement of goods on vehicles has major effects on road traffic safety.",
+        "pcm": "The way dem arrange goods for trucks get big effect on road traffic safety."
+      },
+      "explanation": {
+        "it": "La distribuzione delle masse, la posizione e il fissaggio delle merci incidono sulla stabilità del veicolo e sulla sicurezza della circolazione.",
+        "en": "Weight distribution, cargo placement and securing affect vehicle stability and road traffic safety.",
+        "pcm": "Weight distribution, cargo position and securing affect truck stability and road safety."
+      },
+      "example": {
+        "it": "Un carico distribuito e fissato correttamente contribuisce a ridurre gli spostamenti della merce durante il trasporto.",
+        "en": "Correctly distributed and secured cargo helps reduce displacement of goods during transport.",
+        "pcm": "Cargo wey dem arrange and secure correctly help reduce goods movement during transport."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy open-body goods truck with evenly arranged stable palletised cargo and clearly anchored restraints, balanced composition; callouts DISTRIBUZIONE DEL CARICO / FISSAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33108,
+      "officialTopic": 11,
+      "officialGroup": 7157,
+      "answer": true,
+      "question": {
+        "it": "Le operazioni di carico del veicolo devono essere effettuate con la massima attenzione avendo cura di posizionare e ancorare correttamente la merce da trasportare",
+        "en": "Vehicle loading operations must be carried out with the utmost care, ensuring that the goods to be transported are positioned and secured correctly.",
+        "pcm": "Dem must load vehicle with great care, make sure say goods dey correct position and dem secure am well."
+      },
+      "explanation": {
+        "it": "Le operazioni di carico richiedono attenzione alla distribuzione, alla stabilità e all'ancoraggio delle merci, con dispositivi adeguati al veicolo e al carico.",
+        "en": "Loading operations require care over distribution, stability and restraint, using equipment appropriate to the vehicle and goods.",
+        "pcm": "Loading need care for weight placement, stability and securing, with equipment wey fit vehicle and goods."
+      },
+      "example": {
+        "it": "Una volta sistemato il carico si verifica che sia posizionato e ancorato correttamente prima della partenza.",
+        "en": "Once the load is arranged, its positioning and securing are checked before departure.",
+        "pcm": "After dem arrange goods, dem check the position and securing before departure."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy flatbed truck with stable cargo correctly positioned and suitable rated restraint system attached to proper anchor points; callouts POSIZIONE CORRETTA / ANCORAGGIO; no active unsafe operation.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
