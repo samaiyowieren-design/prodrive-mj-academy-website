@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V47 staging: 16 official Italian questions and keys checked; 7 reviewed illustrated questions integrated; remaining 9 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V47 staging: 16 official Italian questions and keys checked; 15 reviewed illustrated questions integrated; remaining 1 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33157,
@@ -170,7 +170,8 @@
         "pcm": "Check how far goods extend against truck length and allowed overall size."
       },
       "illustrationBrief": "Exact side profile parked heavy European flatbed with long single beam and square reflective marker, simple correctly aligned separate arrows LUNGHEZZA DEL VEICOLO and SPORGENZA POSTERIORE; no numeric measurements drawn.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33163.webp"
     },
     {
       "sourceQuestionId": 33164,
@@ -193,7 +194,8 @@
         "pcm": "Before transport, check total length and projection."
       },
       "illustrationBrief": "Heavy European flatbed exact side profile with properly secured beam projecting behind bed and correctly placed square marker, dimensionless label SAGOMA COMPLESSIVA DA VERIFICARE and SPORGENZA.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33164.webp"
     },
     {
       "sourceQuestionId": 33165,
@@ -239,7 +241,8 @@
         "pcm": "Dem mark indivisible goods wey extend for all back width as correct arrangement require."
       },
       "illustrationBrief": "Rear view stationary European heavy flatbed with ONE rigid indivisible wide panel projecting longitudinally across width of bed, TWO square white-red diagonal reflective markers at the left and right outer ends, proper straps, no other marker.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33166.webp"
     },
     {
       "sourceQuestionId": 33167,
@@ -262,7 +265,8 @@
         "pcm": "Arrange cargo well-balanced to help truck stability."
       },
       "illustrationBrief": "European heavy flatbed side view with properly centered secured crates, callouts DISTRIBUZIONE DEL CARICO and STABILITÀ; optional nonnumerical centre marker on uniform crate.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33167.webp"
     },
     {
       "sourceQuestionId": 33168,
@@ -285,7 +289,8 @@
         "pcm": "Check weight for each axle before journey."
       },
       "illustrationBrief": "European heavy flatbed truck parked on axle weighing platforms with secured heavy crate, gold labels CARICHI SUGLI ASSI and CONTROLLO RIPARTIZIONE, no unsafe overloaded scene or numeric readings.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33168.webp"
     },
     {
       "sourceQuestionId": 33169,
@@ -308,7 +313,8 @@
         "pcm": "Check say cargo position no spoil stability or safety."
       },
       "illustrationBrief": "Parked European heavy flatbed with correctly distributed secured cargo, gold callouts BARICENTRO and DISTRIBUZIONE; no moving crash or exaggerated hazard.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33169.webp"
     },
     {
       "sourceQuestionId": 33170,
@@ -331,7 +337,8 @@
         "pcm": "Check how weight distribute for truck safety."
       },
       "illustrationBrief": "European heavy flatbed with centered secured crates and visible axles; label DISTRIBUZIONE DELLE MASSE, separate neutral engine icon labelled RENDIMENTO MOTORE: CONCETTO DISTINTO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33170.webp"
     },
     {
       "sourceQuestionId": 33171,
@@ -354,7 +361,8 @@
         "pcm": "Dem check bulky goods for volume and weight."
       },
       "illustrationBrief": "European heavy box truck open cargo compartment with neat secured packages and a small visible scale or load document symbol, labels VOLUME UTILE and PORTATA DA VERIFICARE; no invented numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc47_33171.webp"
     },
     {
       "sourceQuestionId": 33172,
