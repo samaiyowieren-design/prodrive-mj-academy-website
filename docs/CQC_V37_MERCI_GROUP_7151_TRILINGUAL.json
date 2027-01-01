@@ -1,0 +1,393 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V37 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 held as trilingual draft; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 32997,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "Le merci non deperibili richiedono un rapido consumo o attenzioni particolari per la conservazione durante il trasporto",
+        "en": "Non-perishable goods require rapid consumption or special attention to preservation during transport.",
+        "pcm": "Goods wey no dey spoil quick need make people use dem quickly or take special care to preserve dem during transport."
+      },
+      "explanation": {
+        "it": "Le merci non deperibili si conservano normalmente più a lungo; le esigenze di rapida consumazione o di conservazione particolare sono tipiche delle merci deperibili.",
+        "en": "Non-perishable goods normally keep longer; the need for quick consumption or special preservation is typical of perishable goods.",
+        "pcm": "Goods wey no dey spoil quick normally fit last longer; na goods wey dey spoil quick usually need quick use or special preservation."
+      },
+      "example": {
+        "it": "Pasta secca e merce in scatola normalmente si conservano più a lungo della carne fresca.",
+        "en": "Dry pasta and canned goods usually keep longer than fresh meat.",
+        "pcm": "Dry pasta and canned food normally last longer than fresh meat."
+      },
+      "illustrationBrief": "Palletised dry packaged goods in a clean enclosed delivery lorry; inset contrasting fresh meat in refrigerated vehicle. Label NON DEPERIBILI / DEPERIBILI; conclusion FALSO — non richiedono consumo rapido.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_32997.webp"
+    },
+    {
+      "sourceQuestionId": 32998,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": true,
+      "question": {
+        "it": "Le merci si distinguono in base allo stato naturale che può essere di tipo solido, liquido e gassoso",
+        "en": "Goods are classified by their natural physical state, which may be solid, liquid or gaseous.",
+        "pcm": "Dem fit classify goods by the physical state wey dem dey: solid, liquid or gas."
+      },
+      "explanation": {
+        "it": "La classificazione per stato fisico distingue merci solide, liquide e gassose; il tipo di stato influisce sulla scelta del veicolo e dell'imballaggio.",
+        "en": "Classification by physical state distinguishes solid, liquid and gaseous goods; the state influences the choice of vehicle and packaging.",
+        "pcm": "When dem classify goods by physical state, dem separate solid, liquid and gas; the state dey affect which vehicle and packaging dem go use."
+      },
+      "example": {
+        "it": "Sacchi di cemento, una cisterna d'acqua e bombole di gas rappresentano i tre stati.",
+        "en": "Bags of cement, a water tanker and gas cylinders illustrate the three states.",
+        "pcm": "Cement bags, water tanker and gas cylinders show the three states."
+      },
+      "illustrationBrief": "Three clear labelled photographic examples: cement bags on a lorry, water tank lorry, securely contained gas cylinders on a transport lorry. SOLIDO / LIQUIDO / GASSOSO. VERO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_32998.webp"
+    },
+    {
+      "sourceQuestionId": 32999,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "Le merci semilavorate sono quelle che hanno subito tutti i processi lavorativi necessari per renderle atte all'uso da parte dei consumatori",
+        "en": "Semi-finished goods are those that have undergone all manufacturing processes necessary to make them ready for use by consumers.",
+        "pcm": "Semi-finished goods na goods wey don pass through all the production work wey make dem ready for consumers to use."
+      },
+      "explanation": {
+        "it": "Un semilavorato ha già subito alcune lavorazioni, ma è destinato a ulteriori fasi produttive. Un prodotto finito è invece pronto per l'uso previsto.",
+        "en": "A semi-finished good has undergone some processing but is intended for further production. A finished product is ready for its intended use.",
+        "pcm": "Semi-finished goods don pass some production work but still need more work. Finished product don ready for the use wey dem make am for."
+      },
+      "example": {
+        "it": "Rotoli di acciaio destinati a una fabbrica non sono ancora il prodotto finito.",
+        "en": "Steel coils destined for a factory are not yet the finished product.",
+        "pcm": "Steel coils wey dey go factory never be the finished product."
+      },
+      "illustrationBrief": "Lorry transporting securely secured steel coils at factory dock, second inset fabricated finished steel product ready for consumer use. SEMILAVORATO / PRODOTTO FINITO. FALSO — lavorazione non completata.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_32999.webp"
+    },
+    {
+      "sourceQuestionId": 33000,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": true,
+      "question": {
+        "it": "Le merci di provenienza nazionale sono quelle prodotte nel territorio nazionale",
+        "en": "Goods of national origin are those produced within the national territory.",
+        "pcm": "Goods of national origin na goods wey dem produce inside the country."
+      },
+      "explanation": {
+        "it": "La provenienza nazionale riguarda il luogo di produzione delle merci, non semplicemente il luogo di carico o di consegna.",
+        "en": "National origin concerns where goods were produced, not merely where they were loaded or delivered.",
+        "pcm": "National origin mean where dem produce the goods, no be only where dem load am or deliver am."
+      },
+      "example": {
+        "it": "Una merce prodotta in Italia e spedita da uno stabilimento italiano è di provenienza nazionale italiana.",
+        "en": "Goods produced in Italy and shipped from an Italian factory are of Italian national origin.",
+        "pcm": "Goods wey dem produce for Italy and send from Italian factory get Italian national origin."
+      },
+      "illustrationBrief": "Photorealistic lorry loading packaged manufactured goods outside Italian factory. Label PRODUZIONE IN ITALIA pointing at factory, MERCE NAZIONALE pointing at cargo. VERO. Do not claim origin from truck plates.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_33000.webp"
+    },
+    {
+      "sourceQuestionId": 33001,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento sono utilizzati per il trasporto dei veicoli in avaria",
+        "en": "Vehicles fitted with demountable-body equipment are used to transport broken-down vehicles.",
+        "pcm": "Vehicles wey get equipment to remove their cargo body na for carrying vehicles wey break down."
+      },
+      "explanation": {
+        "it": "L'attrezzatura di scarramento serve a depositare e riprendere un cassone o una carrozzeria amovibile. Il recupero dei veicoli in avaria richiede attrezzature idonee al recupero.",
+        "en": "Demountable-body equipment is used to set down and pick up a removable container or body. Recovering broken-down vehicles requires suitable recovery equipment.",
+        "pcm": "Scarramento equipment dey drop and pick up removable container or body. To recover vehicle wey break down, dem need proper recovery equipment."
+      },
+      "example": {
+        "it": "Un autocarro scarrabile movimenta un cassone; un carro attrezzi recupera un veicolo in avaria.",
+        "en": "A hook-lift lorry handles a removable container; a recovery vehicle recovers a broken-down vehicle.",
+        "pcm": "Hook-lift lorry dey move removable container; recovery truck dey recover vehicle wey break down."
+      },
+      "illustrationBrief": "Hook-lift lorry collecting detached rectangular skip, inset specialist recovery truck carrying a disabled heavy lorry. CASSONE SCARRABILE / RECUPERO VEICOLO. FALSO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_33001.webp"
+    },
+    {
+      "sourceQuestionId": 33002,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": true,
+      "question": {
+        "it": "Per il trasporto di terra, sabbia e materiali inerti si utilizzano, di norma, veicoli muniti di cassone ribaltabile",
+        "en": "To transport soil, sand and aggregates, vehicles equipped with a tipping body are normally used.",
+        "pcm": "To carry soil, sand and aggregates, dem normally use vehicles wey get tipping body."
+      },
+      "explanation": {
+        "it": "Il cassone ribaltabile contiene materiali sfusi e permette di scaricarli mediante il ribaltamento, quando l'operazione può essere svolta in sicurezza.",
+        "en": "A tipping body contains loose materials and allows unloading by tipping when this can be done safely.",
+        "pcm": "Tipping body dey contain loose materials and fit tip to unload when the operation dey safe."
+      },
+      "example": {
+        "it": "Un autocarro con cassone ribaltabile trasporta sabbia dal deposito al cantiere.",
+        "en": "A tipper lorry carries sand from a depot to a construction site.",
+        "pcm": "Tipper lorry dey carry sand from depot go construction site."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy tipper lorry loaded with sand in quarry; side walls visible, label CASSONE RIBALTABILE and SABBIA. VERO; no tipped load in transit.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_33002.webp"
+    },
+    {
+      "sourceQuestionId": 33003,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": true,
+      "question": {
+        "it": "Per il trasporto di terra, sabbia e materiali inerti si utilizzano, di norma, veicoli classificati mezzo d'opera muniti di cassone ribaltabile",
+        "en": "To transport soil, sand and aggregates, heavy-duty work vehicles fitted with a tipping body are normally used.",
+        "pcm": "To carry soil, sand and aggregates, dem normally use heavy-duty work vehicles wey get tipping body."
+      },
+      "explanation": {
+        "it": "I mezzi d'opera con cassone ribaltabile sono adatti al trasporto di materiali da costruzione e inerti; la classificazione effettiva dipende dalle caratteristiche e dai documenti del veicolo.",
+        "en": "Heavy-duty work vehicles with tipping bodies are suited to construction materials and aggregates; actual classification depends on vehicle characteristics and documentation.",
+        "pcm": "Heavy-duty work vehicle wey get tipping body fit carry construction materials and aggregates; actual classification depend on the vehicle features and documents."
+      },
+      "example": {
+        "it": "Un mezzo d'opera con cassone ribaltabile può trasportare ghiaia in un cantiere.",
+        "en": "A heavy-duty work vehicle with a tipping body can carry gravel at a construction site.",
+        "pcm": "Heavy-duty work vehicle with tipping body fit carry gravel for construction site."
+      },
+      "illustrationBrief": "Heavy four-axle construction tipper carrying gravel on stable worksite, labels MEZZO D’OPERA and CASSONE RIBALTABILE, VERO. No fake certification plates.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_33003.webp"
+    },
+    {
+      "sourceQuestionId": 33004,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento sono studiati dal punto di vista aerodinamico per ridurre il consumo di carburante del veicolo durante il trasporto",
+        "en": "Vehicles fitted with demountable-body equipment are aerodynamically designed to reduce the vehicle's fuel consumption during transport.",
+        "pcm": "Vehicles wey get removable-body equipment dem design their shape for aerodynamics to reduce fuel wey vehicle dey use during transport."
+      },
+      "explanation": {
+        "it": "La funzione caratteristica dello scarramento è rendere il vano di carico amovibile, facilitando sostituzione, carico e scarico. Non è un sistema progettato specificamente per migliorare l'aerodinamica.",
+        "en": "The characteristic function of demountable-body equipment is to make the load space removable, facilitating swapping, loading and unloading. It is not specifically an aerodynamic system.",
+        "pcm": "The main work of scarramento na to make cargo body removable, so swapping, loading and unloading go easier. No be system wey dem design specifically for aerodynamics."
+      },
+      "example": {
+        "it": "Un gancio idraulico preleva il cassone dal piazzale senza avere la funzione di uno spoiler.",
+        "en": "A hydraulic hook picks up a container in the yard; it does not serve as a spoiler.",
+        "pcm": "Hydraulic hook dey pick container for yard; e no be spoiler."
+      },
+      "illustrationBrief": "Side view hook-lift lorry chassis with hydraulic hook clearly pointing to REMOVABLE BODY label, Italian labels GANCIO IDRAULICO and CASSONE AMOVIBILE. FALSO — funzione: scarramento, non aerodinamica.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc36_33004.webp"
+    },
+    {
+      "sourceQuestionId": 33005,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": true,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento sono utili per evitare lunghe soste del cassone mentre il veicolo è inattivo o mentre si provvede al carico della merce",
+        "en": "Vehicles fitted with demountable-body equipment help avoid long periods when the body remains in place while the vehicle is inactive or while goods are being loaded.",
+        "pcm": "Vehicles wey get removable-body equipment help avoid long time wey the body go remain for one place when vehicle no dey work or when dem dey load goods."
+      },
+      "explanation": {
+        "it": "Un cassone può rimanere a terra per il carico mentre l'autocarro è impiegato con un altro cassone. In questo modo si riducono i tempi di immobilizzo del veicolo.",
+        "en": "A container can remain on the ground for loading while the lorry operates with another container. This reduces vehicle downtime.",
+        "pcm": "One container fit remain for ground make dem load am while lorry dey work with another one. This dey reduce time wey lorry stand idle."
+      },
+      "example": {
+        "it": "Mentre un cassone viene caricato in magazzino, il camion può svolgere un altro trasporto con un cassone compatibile.",
+        "en": "While one container is loaded at a warehouse, the lorry can make another trip with a compatible body.",
+        "pcm": "While dem dey load one container for warehouse, lorry fit carry another compatible body go another trip."
+      },
+      "illustrationBrief": "Loading dock with detached container on stable ground being loaded, other hooklift lorry departs slowly with another secured container; labels CASSONE IN CARICO / VEICOLO OPERATIVO. VERO — meno soste del veicolo.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33005.webp"
+    },
+    {
+      "sourceQuestionId": 33006,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento sono necessari per il trasporto delle merci pericolose",
+        "en": "Vehicles fitted with demountable-body equipment are necessary for the transport of dangerous goods.",
+        "pcm": "Vehicles wey get removable-body equipment dey necessary to carry dangerous goods."
+      },
+      "explanation": {
+        "it": "Lo scarramento non costituisce un requisito generale per il trasporto di merci pericolose; il veicolo e le attrezzature devono essere idonei alla merce e alle disposizioni applicabili.",
+        "en": "Demountable-body equipment is not a general requirement for dangerous-goods transport; the vehicle and equipment must be suitable for the goods and applicable rules.",
+        "pcm": "Scarramento no be general requirement to carry dangerous goods; vehicle and equipment must suit the goods and rules wey apply."
+      },
+      "example": {
+        "it": "Un trasporto di merci pericolose può richiedere un veicolo cisterna idoneo, non necessariamente un cassone scarrabile.",
+        "en": "A dangerous-goods load may require a suitable tanker, not necessarily a demountable container.",
+        "pcm": "To carry some dangerous goods dem fit need suitable tanker, no be compulsory to use scarrable container."
+      },
+      "illustrationBrief": "Two different goods vehicles parked in transport depot, one specialist tanker and one hook-lift lorry. CISTERNA / CASSONE SCARRABILE, FALSO — scarramento non sempre necessario. No invented hazard placards.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33006.webp"
+    },
+    {
+      "sourceQuestionId": 33007,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": true,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento sono utili per evitare lunghe soste necessarie per caricare o scaricare il vano di carico",
+        "en": "Vehicles fitted with demountable-body equipment are useful for avoiding lengthy stops needed to load or unload the cargo space.",
+        "pcm": "Vehicles wey get removable-body equipment help avoid long stops wey dem need to load or unload the cargo space."
+      },
+      "explanation": {
+        "it": "Lo scarramento consente di lasciare a terra il vano di carico e di riprenderlo in seguito, riducendo l'attesa dell'autocarro durante carico e scarico.",
+        "en": "Demountable-body equipment allows the load space to be left on the ground and collected later, reducing lorry waiting during loading and unloading.",
+        "pcm": "Scarramento allow dem leave cargo body for ground and pick am later, so lorry no go wait long during loading and unloading."
+      },
+      "example": {
+        "it": "Il camion consegna un cassone vuoto e ne ritira uno già pronto.",
+        "en": "The lorry delivers an empty container and collects one that is already ready.",
+        "pcm": "Lorry drop empty container and collect another wey don ready."
+      },
+      "illustrationBrief": "Hooklift lorry in logistics yard with two distinct containers, one detached and ready, other unloaded. Label CASSONE PRONTO / SCAMBIO CASSONE. VERO — riduce attesa carico/scarico.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33007.webp"
+    },
+    {
+      "sourceQuestionId": 33008,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "Per il trasporto di terra, sabbia e materiali inerti sfusi si utilizzano, di norma, veicoli muniti di piano di carico continuo senza sponde laterali",
+        "en": "To transport loose soil, sand and aggregates, vehicles equipped with a continuous loading platform without side walls are normally used.",
+        "pcm": "To carry loose soil, sand and aggregates, dem normally use vehicles wey get flat load platform without side walls."
+      },
+      "explanation": {
+        "it": "I materiali sfusi devono essere contenuti correttamente. Per terra, sabbia e inerti si utilizza normalmente un cassone con sponde adatte, non un pianale privo di sponde.",
+        "en": "Loose materials must be properly contained. Soil, sand and aggregates are normally carried in a suitable sided body, not on a platform without sides.",
+        "pcm": "Loose materials must dey contained properly. For soil, sand and aggregates, dem normally use body with suitable side walls, no be flat platform without sides."
+      },
+      "example": {
+        "it": "La sabbia è contenuta nel cassone di un autocarro ribaltabile, non su un pianale aperto privo di sponde.",
+        "en": "Sand is contained in the body of a tipper lorry, not on an open platform without side walls.",
+        "pcm": "Sand dey inside tipper body, no be on open flat platform wey no get side walls."
+      },
+      "illustrationBrief": "Compare correctly loaded tipper with tall sidewalls and empty flatbed lorry no sidewalls, at quarry. CASSONE CON SPONDE / PIANALE SENZA SPONDE. FALSO — inerti sfusi nel cassone.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33008.webp"
+    },
+    {
+      "sourceQuestionId": 33009,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "L'attrezzatura scarrabile aumenta la stabilità di marcia del veicolo",
+        "en": "Demountable-body equipment increases the vehicle's stability while driving.",
+        "pcm": "Removable-body equipment dey increase vehicle stability as e dey drive."
+      },
+      "explanation": {
+        "it": "Lo scarramento facilita la movimentazione del cassone, ma non aumenta automaticamente la stabilità di marcia. Contano distribuzione del carico, baricentro, fissaggio e caratteristiche del veicolo.",
+        "en": "Demountable-body equipment helps handle the body but does not automatically increase driving stability. Load distribution, centre of gravity, securing and vehicle characteristics matter.",
+        "pcm": "Scarramento help move the body but e no automatically make the vehicle stable as e dey drive. Load distribution, centre of gravity, securing and vehicle features matter."
+      },
+      "example": {
+        "it": "Anche un cassone scarrabile deve essere fissato correttamente e caricato in modo equilibrato.",
+        "en": "Even a demountable body must be correctly secured and loaded evenly.",
+        "pcm": "Even removable body must dey properly secured and load must balance."
+      },
+      "illustrationBrief": "Stationary hook-lift lorry locked container, educational arrows at balanced cargo distribution inside cutaway and body mounting point; labels BARICENTRO / DISTRIBUZIONE DEL CARICO. FALSO — scarramento non garantisce stabilità.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33009.webp"
+    },
+    {
+      "sourceQuestionId": 33010,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "Per il trasporto di terra, sabbia e materiali inerti si debbono utilizzare esclusivamente veicoli muniti di attrezzatura per lo scarramento delle carrozzerie",
+        "en": "To transport soil, sand and aggregates, only vehicles equipped with body-demounting equipment must be used.",
+        "pcm": "To carry soil, sand and aggregates, na only vehicles wey get equipment to remove cargo body dem must use."
+      },
+      "explanation": {
+        "it": "Non è obbligatorio utilizzare esclusivamente veicoli scarrabili: un normale autocarro con cassone ribaltabile idoneo può trasportare questi materiali.",
+        "en": "There is no requirement to use only demountable-body vehicles: a conventional lorry with a suitable tipping body can carry these materials.",
+        "pcm": "No rule say na only scarrable vehicles dem must use: normal lorry wey get suitable tipping body fit carry these materials."
+      },
+      "example": {
+        "it": "Un normale autocarro ribaltabile può trasportare ghiaia senza attrezzatura di scarramento.",
+        "en": "A conventional tipper can carry gravel without demountable-body equipment.",
+        "pcm": "Normal tipper lorry fit carry gravel without scarramento equipment."
+      },
+      "illustrationBrief": "Two heavy lorries at aggregate depot, conventional fixed-hinge tipper carrying gravel and hooklift vehicle beside it with container. Label RIBALTABILE TRADIZIONALE / SCARRABILE. FALSO — non esclusivamente scarrabili.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33010.webp"
+    },
+    {
+      "sourceQuestionId": 33011,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": false,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento sono utili per ridurre il carico sull'asse posteriore",
+        "en": "Vehicles fitted with demountable-body equipment are useful for reducing the load on the rear axle.",
+        "pcm": "Vehicles wey get removable-body equipment dey useful to reduce load for rear axle."
+      },
+      "explanation": {
+        "it": "La funzione dello scarramento è depositare e riprendere un corpo di carico. Il peso sugli assi dipende da massa e posizione del carico e dalle caratteristiche del veicolo, non dall'attrezzatura in sé.",
+        "en": "Demountable-body equipment sets down and picks up a load body. Axle loading depends on the weight and position of the load and vehicle characteristics, not on the equipment itself.",
+        "pcm": "Scarramento dey drop and collect cargo body. Weight wey dey each axle depend on load weight, load position and vehicle features, no be the equipment alone."
+      },
+      "example": {
+        "it": "Posizionare il carico verso la parte posteriore cambia la ripartizione delle masse sugli assi anche su un veicolo scarrabile.",
+        "en": "Positioning cargo towards the rear changes axle weight distribution even on a demountable-body vehicle.",
+        "pcm": "If dem place load towards back, weight distribution for axles dey change even for scarrable vehicle."
+      },
+      "illustrationBrief": "Static side-view heavy hooklift lorry with secured body and schematic downward arrows over axles, label POSIZIONE DEL CARICO and CARICO ASSE POSTERIORE. FALSO — peso e posizione determinano ripartizione. No invented numeric figures.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33011.webp"
+    },
+    {
+      "sourceQuestionId": 33012,
+      "officialTopic": 11,
+      "officialGroup": 7151,
+      "answer": true,
+      "question": {
+        "it": "I veicoli muniti di attrezzature di scarramento consentono la ottimizzazione dei modi e dei tempi di carico e scarico",
+        "en": "Vehicles fitted with demountable-body equipment allow loading and unloading methods and times to be optimised.",
+        "pcm": "Vehicles wey get removable-body equipment allow dem improve how and how long loading and unloading take."
+      },
+      "explanation": {
+        "it": "Scarrando il vano di carico, le operazioni possono essere organizzate separatamente dall'impiego del veicolo e si può ridurre il tempo fermo dell'autocarro.",
+        "en": "By setting down the load body, the loading arrangements can be organised separately from use of the vehicle, reducing lorry downtime.",
+        "pcm": "When dem drop the cargo body, dem fit arrange loading separately from how dem use lorry; this dey reduce the time lorry stand idle."
+      },
+      "example": {
+        "it": "Un cassone già caricato può essere sostituito a uno vuoto compatibile quando il camion arriva.",
+        "en": "A preloaded container can replace a compatible empty one when the lorry arrives.",
+        "pcm": "When lorry arrive, container wey dem don load fit replace compatible empty one."
+      },
+      "illustrationBrief": "Photorealistic logistics yard hooklift lorry picking up preloaded compatible container, detached empty container beside it, labels CASSONE GIÀ CARICATO / SCAMBIO RAPIDO. VERO — ottimizza tempi di carico e scarico.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc37_33012.webp"
+    }
+  ]
+}

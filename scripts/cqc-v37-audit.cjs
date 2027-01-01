@@ -1,0 +1,20 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),crypto=require('node:crypto'),path=require('node:path');
+process.chdir(path.resolve(__dirname,'..'));
+const old='studia',cur='studia',docs='docs';
+const source=JSON.parse(fs.readFileSync('docs/CQC_V36_MERCI_OFFICIAL_SOURCE_INDEX.json','utf8')),ref=new Map(source.questions.map(q=>[q.id,q]));assert.equal(ref.size,1758);
+const report=JSON.parse(fs.readFileSync(docs+'/CQC_V37_MERCI_PROGRESS.json','utf8')),n=report.verifiedIllustratedSpecialist;
+function load(v){const c=vm.createContext({});const script=(file)=>vm.runInContext(fs.readFileSync(file,'utf8'),c);script(old+'/bank-QM.js');script(old+'/vf/cqc-v34-additions.js');script(old+'/vf/cqc-v35-reconcile.js');script((v===36?old:cur)+'/vf/cqc-v'+v+'-merci-additions.js');script((v===36?old:cur)+'/vf/cqc-v'+v+'-merci.js');vm.runInContext('globalThis.b=BUNDLE;globalThis.api=CQC29',c);return c;}
+const before=load(36),after=load(37),b=after.b,api=after.api;
+const prior=before.api.prepare('QM',before.b.bank.QM).flat(),rows=api.prepare('QM',b.bank.QM).flat(),byId=new Map(rows.map(q=>[q.id,q]));
+assert.equal(rows.length,2010+n);assert.equal(rows.length,byId.size);assert.equal(b.bank.QM.length,13);assert.equal(b.titles.length,13);assert.equal(b.covers.length,13);assert.equal(api.profiles.QM.verified,1929+n);
+const common=rows.filter(q=>q.cqcPart==='common'),verified=rows.filter(q=>q.cqcPart==='goods'&&q.verifiedOfficial),legacy=rows.filter(q=>q.cqcPart==='goods'&&q.practiceOnly);
+assert.equal(common.length,1929);assert.equal(verified.length,n);assert.equal(legacy.length,81);
+for(const q of prior){assert.equal(JSON.stringify(byId.get(q.id)),JSON.stringify(q),'previous question changed '+q.id);}
+assert.equal(new Set(verified.map(q=>q.officialId)).size,n);assert.equal(b.bank.QM[11].length,n);
+for(const q of verified){const o=ref.get(q.officialId);assert(o);assert.equal(q.officialId,q.sourceQuestionId);assert.equal(q.q[0],o.text);assert.equal(q.a,o.a);assert.equal(q.officialTopic,o.topic);assert.equal(q.officialGroup,o.group);for(const field of ['q','e','x'])assert(q[field].length===3&&q[field].every(x=>typeof x==='string'&&x.trim()));}
+const seen=new Set(),cardPacks=new Map(),hashes=new Set();for(const dir of [cur+'/cards'])for(const f of fs.readdirSync(dir).filter(x=>/^p3600[0-3]\.js$/.test(x))){const pack=fs.readFileSync(path.join(dir,f),'utf8').match(/^acceptCards\((\d+),(.*)\);\s*$/s);assert(pack);for(const [card,url] of Object.entries(JSON.parse(pack[2]))){assert(!seen.has(card));seen.add(card);cardPacks.set(card,+pack[1]);const buf=Buffer.from(url.split(',')[1],'base64'),h=crypto.createHash('sha256').update(buf).digest('hex');assert.equal(buf.toString('ascii',0,4),'RIFF');assert.equal(buf.toString('ascii',8,12),'WEBP');assert(!hashes.has(h));hashes.add(h);}}
+assert.equal(seen.size,n);for(const q of verified)assert.equal(b.index[q.card],cardPacks.get(q.card));
+assert(n<30);for(let i=0;i<100;i++)assert.equal(api.examIds('QM',rows).length,0);
+const fabricated=[...common.slice(0,40),...legacy.slice(0,30)].map(q=>q.id);assert(!api.valid('QM',{exam:true,ids:fabricated,minutes:90},byId));
+for(const file of ['CQC_V37_MERCI_GROUP_7151_TRILINGUAL.json','CQC_V37_MERCI_GROUP_7152_TRILINGUAL.json']){const d=JSON.parse(fs.readFileSync(docs+'/'+file));assert.equal(d.questions.length,16);assert.equal(new Set(d.questions.map(q=>q.sourceQuestionId)).size,16);for(const q of d.questions){const o=ref.get(q.sourceQuestionId);assert(o.text===q.question.it&&o.a===q.answer&&o.group===q.officialGroup);for(const lang of ['it','en','pcm'])for(const key of ['question','explanation','example'])assert(q[key][lang].trim());}}
+Object.assign(report,{testResult:'PASS',sourceExactTextsAndKeys:1929+n,commonRecordsUnchanged:1929,legacyPracticeOnlyPreserved:81,uniqueWebPVerified:n,insufficientVerifiedSpecialistExamBlockedTests:100,previousRowsConfirmedUnchanged:prior.length,trilingualSourceChecks:32});console.log(JSON.stringify(report,null,2));
