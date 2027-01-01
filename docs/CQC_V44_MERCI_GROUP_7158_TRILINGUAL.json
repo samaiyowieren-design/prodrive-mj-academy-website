@@ -1,0 +1,396 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V44 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33109,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Il trasporto di carichi sporgenti sui veicoli è sempre vietato",
+        "en": "Transporting loads that project beyond the vehicle is always prohibited.",
+        "pcm": "Transporting cargo wey extend beyond truck always dey forbidden."
+      },
+      "explanation": {
+        "it": "La sporgenza del carico non è vietata in ogni caso. La possibilità di trasporto dipende dai limiti e dalle condizioni di sicurezza e segnalazione previsti dalle norme applicabili.",
+        "en": "A projecting load is not prohibited in every case. Permitted transport depends on applicable dimensional limits, safety requirements and signalling conditions.",
+        "pcm": "Cargo wey extend beyond truck no dey forbidden for every case. E depend on the size limits, safety conditions and marking wey rules require."
+      },
+      "example": {
+        "it": "Prima di trasportare un carico sporgente si verifica che il trasporto sia ammesso nelle condizioni previste.",
+        "en": "Before carrying a projecting load, check whether transport is permitted under the required conditions.",
+        "pcm": "Before dem carry cargo wey extend outside truck, check if transport dey allowed under required conditions."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with long rigid packaged beams secured on suitable bed and clearly visible red-white approved style rear projecting-load panel mounted at the load end; callouts CARICO SPORGENTE / SEGNALAZIONE / CONDIZIONI DA VERIFICARE; no invented numeric limits and no moving vehicle.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33109.webp"
+    },
+    {
+      "sourceQuestionId": 33110,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "L'eventuale perdita del carico deve essere tempestivamente segnalata e, ove non sia possibile l'immediata rimozione, occorre immediatamente informare dell'accaduto i funzionari del PRA (pubblico registro automobilistico)",
+        "en": "Any loss of cargo must be promptly signalled and, if immediate removal is impossible, officials of the Public Motor Vehicle Register must immediately be informed.",
+        "pcm": "If cargo fall from truck, dem must quickly warn people; if dem no fit remove am immediately, dem must tell PRA vehicle register officials immediately."
+      },
+      "explanation": {
+        "it": "Una perdita del carico costituisce un pericolo da segnalare tempestivamente. Il PRA non è l'organo competente per la gestione del pericolo sulla strada; se la rimozione non è possibile occorre rivolgersi alle autorità competenti.",
+        "en": "Lost cargo creates a hazard that must be promptly signalled. The vehicle register is not the authority responsible for managing a road hazard; if removal is impossible, contact the competent authorities.",
+        "pcm": "Cargo wey fall create danger wey dem must quickly signal. PRA no be authority for managing road danger; if removal no possible, contact authorities wey responsible."
+      },
+      "example": {
+        "it": "Un conducente che rileva un ostacolo dovuto al proprio carico deve gestire la situazione in sicurezza e non rivolgersi al registro automobilistico per rimuoverlo.",
+        "en": "A driver discovering a hazard from lost cargo must deal with it safely, not turn to the vehicle register to remove it.",
+        "pcm": "Driver wey notice danger from lost cargo must handle situation safely, no be to ask vehicle register to remove am."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy goods truck in controlled safe roadside training area with safely marked simulated lost-cargo obstacle and warning symbol, no people standing in road; callouts PERICOLO DA SEGNALARE / AUTORITÀ COMPETENTI; no operational scene or emergency number.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33110.webp"
+    },
+    {
+      "sourceQuestionId": 33111,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Per evitare lo spostamento (scivolamento o ribaltamento) del carico sul piano di appoggio della carrozzeria del veicolo è vietato utilizzare cinghie",
+        "en": "To prevent the load moving, sliding or overturning on the vehicle body's support surface, using straps is prohibited.",
+        "pcm": "To prevent cargo from shifting, sliding or falling over on truck loading floor, dem forbid using straps."
+      },
+      "explanation": {
+        "it": "Le cinghie idonee sono dispositivi di ancoraggio del carico e possono contribuire a impedirne lo spostamento o il ribaltamento, se scelte e utilizzate correttamente.",
+        "en": "Suitable straps are cargo-securing devices and can help prevent movement or overturning when correctly selected and used.",
+        "pcm": "Correct straps na load-securing equipment; dem fit help prevent cargo movement or overturning if dem choose and use am well."
+      },
+      "example": {
+        "it": "Un collo può essere fissato con cinghie adeguate e punti di ancoraggio idonei.",
+        "en": "A package can be secured with suitable straps and appropriate anchoring points.",
+        "pcm": "Dem fit secure package with correct straps and anchor points."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with stable cargo and clearly visible suitable cargo ratchet straps attached to anchor points; callouts CINGHIE IDONEE / PUNTI DI ANCORAGGIO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33111.webp"
+    },
+    {
+      "sourceQuestionId": 33112,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": true,
+      "question": {
+        "it": "Nel disporre più colli sul piano di carico della carrozzeria bisogna distribuirli in maniera il più possibile uniforme",
+        "en": "When placing several packages on the vehicle body's load platform, distribute them as uniformly as possible.",
+        "pcm": "When dem put many packages for truck loading floor, dem suppose distribute am as evenly as possible."
+      },
+      "explanation": {
+        "it": "Una distribuzione per quanto possibile uniforme dei colli contribuisce alla stabilità e al corretto riparto delle masse, nel rispetto dei limiti del veicolo e dei carichi sugli assi.",
+        "en": "Distributing packages as evenly as possible contributes to stability and appropriate weight distribution, subject to vehicle and axle limits.",
+        "pcm": "Sharing packages as evenly as possible help stability and correct weight distribution, according to vehicle and axle limits."
+      },
+      "example": {
+        "it": "Collo e pallet si dispongono con criterio evitando concentrazioni inutili del peso.",
+        "en": "Packages and pallets should be arranged carefully, avoiding unnecessary concentrations of weight.",
+        "pcm": "Arrange packages and pallets well and avoid gathering unnecessary weight for one side."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy open-body goods truck side view with multiple comparable palletised crates evenly arranged and secured across load platform; callouts DISTRIBUZIONE UNIFORME / CARICO FISSATO.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33112.webp"
+    },
+    {
+      "sourceQuestionId": 33113,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": true,
+      "question": {
+        "it": "Un unico collo molto pesante deve essere posizionato in corrispondenza della parte centrale del piano di carico della carrozzeria, prendendo le dovute precauzioni",
+        "en": "A single very heavy package must be positioned around the central part of the vehicle body's load platform, taking appropriate precautions.",
+        "pcm": "One very heavy package suppose dey around central part of truck loading floor, with correct precautions."
+      },
+      "explanation": {
+        "it": "Il quesito indica la parte centrale come riferimento per evitare concentrazioni di peso alle estremità. La posizione effettiva deve rispettare la distribuzione dei carichi sugli assi, i limiti e le condizioni di fissaggio del veicolo.",
+        "en": "The question identifies the central area as a reference to avoid concentrating weight at the ends. Actual positioning must respect axle-load distribution, applicable limits and vehicle securing conditions.",
+        "pcm": "The question point to middle area to avoid putting too much weight at the ends. Actual position must follow axle-weight distribution, limits and vehicle securing conditions."
+      },
+      "example": {
+        "it": "Un collo pesante sistemato nella zona centrale deve essere posizionato e ancorato tenendo conto dell'allestimento e delle masse ammesse.",
+        "en": "A heavy package positioned in the central area must be located and secured with regard to body design and permitted loads.",
+        "pcm": "Heavy package wey dey middle area must dey positioned and secured according to truck design and allowed weight."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy rigid flatbed truck in exact side profile, one large heavy machinery crate securely anchored near central load-platform area; callouts ZONA CENTRALE / COLLO PESANTE / CARICHI SUGLI ASSI DA VERIFICARE.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33113.webp"
+    },
+    {
+      "sourceQuestionId": 33114,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Un unico collo molto pesante deve essere posizionato in corrispondenza dell'estremità anteriore del piano di carico della carrozzeria",
+        "en": "A single very heavy package must be positioned at the front end of the vehicle body's load platform.",
+        "pcm": "One very heavy package must dey at front end of truck loading floor."
+      },
+      "explanation": {
+        "it": "Non si deve scegliere automaticamente l'estremità anteriore per un collo molto pesante. Si valuta una posizione equilibrata, con riferimento alla zona centrale e nel rispetto delle masse ammesse sugli assi.",
+        "en": "The front end should not automatically be chosen for a very heavy package. Assess a balanced location, using the central area as a reference and respecting permitted axle loads.",
+        "pcm": "No just choose front end automatically for very heavy package. Check balanced position, with middle area as reference, and follow allowed axle weights."
+      },
+      "example": {
+        "it": "Un collo pesante non va concentrato davanti senza verificare la distribuzione delle masse.",
+        "en": "A heavy package should not be concentrated at the front without checking weight distribution.",
+        "pcm": "No gather very heavy package for front without checking weight distribution."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed rigid truck with securely restrained single large crate in middle portion of platform, open space ahead of it; callouts ZONA CENTRALE / ESTREMITÀ ANTERIORE; do not depict an unsafe actual load.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33114.webp"
+    },
+    {
+      "sourceQuestionId": 33115,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Un unico collo molto pesante può essere posizionato indifferentemente in corrispondenza dell'estremità anteriore o dell'estremità posteriore del piano di carico della carrozzeria",
+        "en": "A single very heavy package can be positioned without distinction at either the front or the rear end of the vehicle body's load platform.",
+        "pcm": "One very heavy package fit dey either front or back end of truck loading floor; e no matter."
+      },
+      "explanation": {
+        "it": "La posizione di un collo pesante non è indifferente: influisce sulla ripartizione delle masse e sulla stabilità. Deve essere valutata in relazione alle caratteristiche del veicolo, ai limiti e al corretto fissaggio.",
+        "en": "The location of a heavy package is not arbitrary: it affects weight distribution and stability. Its position must be assessed against vehicle characteristics, limits and proper securing.",
+        "pcm": "Position of heavy package no be anyhow; e affect weight distribution and stability. Check position according to vehicle design, limits and correct securing."
+      },
+      "example": {
+        "it": "Si sceglie una posizione equilibrata invece di collocare indifferentemente un collo pesante alle estremità.",
+        "en": "Choose a balanced position instead of placing a heavy package arbitrarily at either end.",
+        "pcm": "Choose balanced position instead of putting heavy package anyhow for either end."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy flatbed truck exact side view with single secured heavy machinery crate near centre, visible empty ends; callouts ESTREMITÀ ANTERIORE / POSIZIONE EQUILIBRATA / ESTREMITÀ POSTERIORE.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33115.webp"
+    },
+    {
+      "sourceQuestionId": 33116,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Un unico collo molto pesante deve essere posizionato in corrispondenza dell'estremità posteriore del piano di carico della carrozzeria",
+        "en": "A single very heavy package must be positioned at the rear end of the vehicle body's load platform.",
+        "pcm": "One very heavy package must dey at back end of truck loading floor."
+      },
+      "explanation": {
+        "it": "Non si deve posizionare automaticamente un collo molto pesante all'estremità posteriore. Occorre valutare il riparto delle masse sugli assi, la stabilità e la posizione più adatta.",
+        "en": "A very heavy package should not automatically be placed at the rear end. Assess axle-weight distribution, stability and the most suitable position.",
+        "pcm": "No automatically put very heavy package for back end. Check weight distribution for axles, stability and best suitable position."
+      },
+      "example": {
+        "it": "Un collo pesante nella zona centrale può essere appropriato se sono rispettati i limiti di massa e fissaggio.",
+        "en": "A heavy package near the central area may be appropriate when weight and securing requirements are met.",
+        "pcm": "Heavy package for middle area fit be correct if e obey weight and securing requirements."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy rigid flatbed truck with large heavy securely fastened machine in central bed area, rear overhang empty and visible; callouts COLLO PESANTE / ZONA CENTRALE / ESTREMITÀ POSTERIORE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33117,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Il carico deve essere sistemato in modo che i colli più pesanti siano sistemati sullo sbalzo posteriore della carrozzeria",
+        "en": "The load must be arranged so that the heaviest packages are placed on the rear overhang of the vehicle body.",
+        "pcm": "Dem must arrange cargo so the heaviest packages dey for back overhang of truck body."
+      },
+      "explanation": {
+        "it": "I colli più pesanti non devono essere concentrati sullo sbalzo posteriore. La sistemazione richiede una corretta ripartizione delle masse e il rispetto dei carichi ammessi sugli assi.",
+        "en": "The heaviest packages should not be concentrated on the rear overhang. Load placement requires suitable weight distribution and compliance with permitted axle loads.",
+        "pcm": "Dem no suppose gather heaviest packages for rear overhang. Cargo position need correct weight distribution and follow permitted axle loads."
+      },
+      "example": {
+        "it": "Si evita di concentrare pesi elevati sullo sbalzo posteriore senza una valutazione del riparto delle masse.",
+        "en": "Avoid concentrating heavy weights on the rear overhang without assessing weight distribution.",
+        "pcm": "Avoid gathering heavy weights for back overhang without checking distribution."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy flatbed rigid truck side profile showing substantial secured heavy items toward central area, lighter appropriately secured items further back, clear rear axle and overhang; callouts COLLI PESANTI / SBALZO POSTERIORE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33118,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": true,
+      "question": {
+        "it": "Il carico sistemato sul veicolo deve essere trattenuto in senso orizzontale per evitare che scivoli sul piano di appoggio della carrozzeria",
+        "en": "The load arranged on the vehicle must be restrained horizontally to prevent it sliding on the vehicle body's supporting surface.",
+        "pcm": "Dem must secure cargo for horizontal direction so e no slide on truck loading floor."
+      },
+      "explanation": {
+        "it": "Il carico deve essere trattenuto contro gli spostamenti orizzontali che possono verificarsi durante le accelerazioni, le frenate e le curve, con sistemi appropriati.",
+        "en": "Cargo must be restrained against horizontal movement that may occur during acceleration, braking and cornering, using appropriate systems.",
+        "pcm": "Cargo must dey secured against horizontal movement during acceleration, braking and curves, with correct equipment."
+      },
+      "example": {
+        "it": "Cinghie, sistemi di bloccaggio e ancoraggi idonei possono contribuire a contrastare gli spostamenti sul pianale.",
+        "en": "Suitable straps, blocking devices and anchor points can help resist movement on the load platform.",
+        "pcm": "Correct straps, blocks and anchor points fit help stop movement for loading floor."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with firmly restrained industrial crate, proper blocking and restraint points, restrained horizontal direction illustrated by clean dimensionless arrow beside crate; callouts TRATTENIMENTO ORIZZONTALE / BLOCCAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33119,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Per evitare lo scivolamento del carico sul piano di appoggio della carrozzeria è sempre sufficiente l'attrito tra il carico e il piano di appoggio",
+        "en": "Friction between the load and the supporting surface is always sufficient to prevent the load sliding on the vehicle body's supporting surface.",
+        "pcm": "Friction between cargo and loading floor always enough to stop cargo from sliding."
+      },
+      "explanation": {
+        "it": "L'attrito può contribuire alla stabilità del carico, ma non è sempre sufficiente a impedirne lo scivolamento. Sono necessari sistemi di trattenimento adeguati alle condizioni del trasporto.",
+        "en": "Friction can help load stability but is not always enough to prevent sliding. Appropriate restraint systems are necessary for the transport conditions.",
+        "pcm": "Friction fit help cargo stability, but e no always enough to stop sliding. Correct restraint systems need match transport conditions."
+      },
+      "example": {
+        "it": "Una superficie antiscivolo può integrare un sistema di fissaggio idoneo.",
+        "en": "An anti-slip surface may complement a suitable securing system.",
+        "pcm": "Anti-slip surface fit support correct securing system."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy European flatbed truck with one securely anchored crate, visible anti-slip mat under load and suitable straps; callouts MATERIALE ANTISCIVOLO / FISSAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33120,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Per evitare il sollevamento del carico sistemato sul veicolo è sempre sufficiente la forza peso del carico che lo spinge verso il piano di appoggio",
+        "en": "The weight force of the load pushing it towards the supporting surface is always sufficient to prevent the load lifting from the vehicle.",
+        "pcm": "The load own weight wey push am down always enough to stop am from lifting off truck floor."
+      },
+      "explanation": {
+        "it": "Il peso non garantisce da solo che il carico resti a contatto con il piano in ogni condizione di marcia. Occorre un sistema di fissaggio adeguato anche contro i movimenti verticali.",
+        "en": "Weight alone does not ensure the cargo remains in contact with the platform under all driving conditions. Suitable securing is needed against vertical movement as well.",
+        "pcm": "Cargo weight alone no guarantee say e go remain on floor for every driving condition. E need correct securing against vertical movement too."
+      },
+      "example": {
+        "it": "Un ancoraggio appropriato contribuisce a mantenere un collo associato al piano di carico.",
+        "en": "Appropriate restraint helps keep a package secured to the load platform.",
+        "pcm": "Correct securing help keep package attached to the loading floor."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with properly anchored large crate secured by visible over-the-top restraints, clean vertical arrow illustration only; callouts PESO DEL CARICO / FISSAGGIO CONTRO IL SOLLEVAMENTO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33121,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": true,
+      "question": {
+        "it": "Ai fini della verifica di stabilità del carico occorre individuare la posizione del baricentro della merce sistemata sul piano di appoggio della carrozzeria",
+        "en": "To check load stability, the position of the centre of gravity of the goods arranged on the vehicle body's supporting surface must be identified.",
+        "pcm": "To check cargo stability, dem must know where centre of gravity of goods dey on truck loading floor."
+      },
+      "explanation": {
+        "it": "Il baricentro è un riferimento essenziale per valutare la distribuzione delle masse, la stabilità e il rischio di ribaltamento del carico.",
+        "en": "The centre of gravity is an essential reference for assessing weight distribution, stability and the risk of load overturning.",
+        "pcm": "Centre of gravity na important reference for checking weight distribution, stability and overturning risk."
+      },
+      "example": {
+        "it": "Per un collo pesante si valuta il baricentro in relazione alla base d'appoggio e al sistema di fissaggio.",
+        "en": "For a heavy package, assess its centre of gravity relative to its support footprint and restraint system.",
+        "pcm": "For heavy package, check centre of gravity according to its support base and securing system."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with one simple uniform secured rectangular cargo crate, clean small gold centre-of-gravity cross marker at approximate geometric centre explicitly labelled BARICENTRO INDICATIVO; second label BASE DI APPOGGIO DEL COLLO; no misleading exact calculations.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33122,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Per evitare il rotolamento del carico occorre accertarsi che la risultante della forza peso e della forza di inerzia cada all'interno del perimetro della base di appoggio della carrozzeria",
+        "en": "To prevent a load rolling, it is necessary to ensure that the resultant of the weight force and inertia force falls within the perimeter of the vehicle body's support base.",
+        "pcm": "To stop cargo from rolling, dem must ensure say combined weight and inertia force fall inside perimeter of truck body support base."
+      },
+      "explanation": {
+        "it": "Il criterio della risultante rispetto alla base d'appoggio del singolo collo riguarda la verifica della sua stabilità al ribaltamento, non è una regola sufficiente per prevenire il rotolamento e non va confuso con il perimetro della carrozzeria. Per recipienti cilindrici servono sistemi idonei di trattenimento.",
+        "en": "The resultant relative to the individual package's support footprint is relevant to checking its overturning stability, not a sufficient rule for preventing rolling; it is not the perimeter of the vehicle body. Cylindrical cargo needs suitable restraint.",
+        "pcm": "Combined force position relative to package own support base help check tipping stability; e no be enough rule to stop rolling, and e no be perimeter of truck body. Round containers need correct restraints."
+      },
+      "example": {
+        "it": "Per un recipiente cilindrico si valuta un supporto antirrotolamento e il fissaggio idoneo.",
+        "en": "For a cylindrical container, assess suitable anti-roll support and restraint.",
+        "pcm": "For round container, check correct anti-roll support and securing."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy flatbed truck with cylindrical generic cargo resting in proper anchored cradles and suitable restraints; callouts SUPPORTO ANTIROTOLAMENTO / FISSAGGIO; no force vector misinformation.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33123,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Non occorre assicurarsi che le forze che agiscono sul carico durante la marcia del veicolo possano ribaltarlo sul piano di appoggio in senso longitudinale e trasversale",
+        "en": "It is not necessary to check whether the forces acting on the load during vehicle motion could overturn it on the supporting surface longitudinally or transversely.",
+        "pcm": "E no necessary to check if forces wey act on cargo as truck dey move fit turn am over for front-back or side directions."
+      },
+      "explanation": {
+        "it": "Occorre considerare il rischio di ribaltamento in senso longitudinale e trasversale. Le forze agenti durante la marcia possono compromettere la stabilità se il carico non è disposto e trattenuto adeguatamente.",
+        "en": "Overturning risk must be considered in both the longitudinal and transverse directions. Forces during travel can compromise stability if cargo is not positioned and restrained appropriately.",
+        "pcm": "Dem must consider overturning risk front-back and sideways. Forces during movement fit damage stability if cargo position and restraint no correct."
+      },
+      "example": {
+        "it": "Un collo alto richiede una verifica del rischio di ribaltamento nelle diverse direzioni e sistemi di fissaggio idonei.",
+        "en": "A tall package requires assessment of overturning risk in different directions and appropriate securing.",
+        "pcm": "Tall package need checking for overturning risk in different directions and correct fixing."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with upright secured tall crate, clean arrows indicating longitudinal and transverse possible force directions, no tipping scene; callouts LONGITUDINALE / TRASVERSALE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33124,
+      "officialTopic": 11,
+      "officialGroup": 7158,
+      "answer": false,
+      "question": {
+        "it": "Le forze che agiscono sul carico durante la marcia del veicolo (forza di inerzia, forza centrifuga, ecc.) possono causare il ribaltamento del collo sul piano di carico in avanti e all'indietro ma non lateralmente",
+        "en": "Forces acting on the cargo during vehicle motion, such as inertia and centrifugal force, can cause a package to overturn forwards and backwards on the load platform but not sideways.",
+        "pcm": "Forces wey act on cargo when truck dey move, like inertia and centrifugal force, fit turn package over front and back but no sideways."
+      },
+      "explanation": {
+        "it": "Le accelerazioni, le frenate e le curve possono produrre sollecitazioni diverse. Il rischio di ribaltamento comprende anche la direzione laterale e deve essere valutato insieme alle altre direzioni.",
+        "en": "Acceleration, braking and cornering can create different forces. Overturning risk also includes the lateral direction and must be assessed alongside the other directions.",
+        "pcm": "Acceleration, braking and turning fit create different forces. Overturning risk include sideways too and dem must check am together with other directions."
+      },
+      "example": {
+        "it": "Una curva può sollecitare lateralmente il carico; occorre valutarne la stabilità e il trattenimento.",
+        "en": "A bend can create lateral load forces; its stability and restraint need assessment.",
+        "pcm": "For bend, sideways force fit act on cargo; check stability and correct securing."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy flatbed truck secured upright crate viewed three-quarter, clear arrows for forward rearward and lateral possible force directions, callouts SOLLECITAZIONE LONGITUDINALE / SOLLECITAZIONE LATERALE; no moving crash.",
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33124.webp"
+    }
+  ],
+  "visualReferenceNotes": [
+    {
+      "questionId": 33109,
+      "reference": "Art. 164 CdS and Art. 361 implementing regulation, ACI copies",
+      "urls": [
+        "https://www.aci.it/fileadmin/cds/art-164.php",
+        "https://rivistagiuridica.aci.it/fileadmin/Documenti/regolamento_codice_della_strada.pdf#page=202"
+      ],
+      "scope": "Illustration checked for square diagonally striped white/red rear projecting-load panel; illustration is explanatory, not proof of approval or compliant dimensions."
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V44 draft: 16 source-exact Italian statements and keys; new trilingual explanations and examples prepared; illustrations pending; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33125,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Un collo molto pesante deve essere adeguatamente fissato al veicolo mediante uno o più metodi di ritenuta",
+        "en": "A very heavy package must be adequately secured to the vehicle using one or more restraint methods.",
+        "pcm": "One very heavy package must dey properly secured to truck with one or more restraint methods."
+      },
+      "explanation": {
+        "it": "Un collo molto pesante richiede un sistema di ritenuta adeguato alla sua massa, forma e condizioni di trasporto; si possono combinare più metodi compatibili.",
+        "en": "A very heavy package needs restraint suited to its mass, shape and transport conditions; compatible methods can be combined.",
+        "pcm": "Very heavy package need correct restraint for im weight, shape and transport conditions; dem fit combine methods wey work together."
+      },
+      "example": {
+        "it": "Una macchina pesante su un pianale richiede punti e dispositivi di ancoraggio appropriati.",
+        "en": "A heavy machine on a flatbed requires appropriate lashing points and equipment.",
+        "pcm": "Heavy machine for flatbed need correct anchor points and securing equipment."
+      },
+      "illustrationBrief": "Parked European flatbed truck with heavy machinery secured using purpose-built chains and designated lashing points; labels SISTEMA DI RITENUTA and PUNTI DI ANCORAGGIO; no passenger cars.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33126,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "I colli devono essere sistemati in modo che non si spostino durante la marcia del veicolo",
+        "en": "Packages must be arranged so they do not move while the vehicle is travelling.",
+        "pcm": "Dem must arrange packages so dem no go move when truck dey travel."
+      },
+      "explanation": {
+        "it": "La sistemazione e il fissaggio devono limitare gli spostamenti dei colli dovuti alle sollecitazioni del viaggio.",
+        "en": "Cargo positioning and restraint must prevent packages moving due to forces during transport.",
+        "pcm": "Dem must arrange and secure goods so force during journey no go make dem shift."
+      },
+      "example": {
+        "it": "Collo fissato al pianale con dispositivi adeguati prima della partenza.",
+        "en": "A package secured to the load platform with appropriate equipment before departure.",
+        "pcm": "Dem secure package to truck bed with correct equipment before journey."
+      },
+      "illustrationBrief": "European heavy flatbed truck parked with stable crates secured using suitable straps and corner protectors; labels COLLI STABILI and FISSAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33127,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": false,
+      "question": {
+        "it": "Per evitare lo spostamento del carico durante la marcia del veicolo è indispensabile controllare frequentemente la pressione dei pneumatici",
+        "en": "To prevent the load shifting during travel, it is essential to check tyre pressure frequently.",
+        "pcm": "To stop goods from shifting when truck dey travel, dem must frequently check tyre pressure."
+      },
+      "explanation": {
+        "it": "La pressione dei pneumatici è importante per la sicurezza del veicolo, ma il controllo dei pneumatici non sostituisce la corretta sistemazione e ritenuta del carico.",
+        "en": "Tyre pressure matters for vehicle safety, but checking tyres does not replace correct cargo positioning and restraint.",
+        "pcm": "Tyre pressure important for safety, but checking tyre no replace correct arrangement and securing of goods."
+      },
+      "example": {
+        "it": "Anche con pneumatici alla pressione corretta, un collo non fissato può spostarsi.",
+        "en": "Even with correctly inflated tyres, an unsecured package can move.",
+        "pcm": "Even if tyre get correct pressure, package wey dem no secure fit shift."
+      },
+      "illustrationBrief": "European heavy flatbed truck with secured crates and visible tyre; labels FISSAGGIO DEL CARICO and PRESSIONE PNEUMATICI; distinguish their functions.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33128,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": false,
+      "question": {
+        "it": "Per evitare lo spostamento del carico durante la marcia del veicolo è opportuno ancorarlo alla gru caricatrice",
+        "en": "To prevent the load shifting during travel, it is advisable to anchor it to the loader crane.",
+        "pcm": "To stop cargo from shifting during journey, e good make dem tie am to loader crane."
+      },
+      "explanation": {
+        "it": "La gru caricatrice non costituisce di per sé un punto di ancoraggio del carico; si utilizzano i punti di ancoraggio e i dispositivi previsti per tale funzione.",
+        "en": "A loader crane is not in itself a cargo lashing point; use points and equipment designed for that purpose.",
+        "pcm": "Loader crane no be cargo anchor point by itself; use anchor points and equipment wey dem design for that work."
+      },
+      "example": {
+        "it": "Un collo si ancora ai punti predisposti sul pianale, non alla gru ripiegata.",
+        "en": "A package is secured to designated bed lashing points, not to the folded crane.",
+        "pcm": "Dem secure package to correct anchor points for truck bed, no be to crane wey dem fold."
+      },
+      "illustrationBrief": "European lorry with folded crane behind cab, crate restrained to rated anchor rings on bed; labels GRU CARICATRICE and PUNTI DI ANCORAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33129,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Nel trasporto di grossi colli cilindrici è indispensabile fissare il carico oltre che tramite cinghie anche con appositi cunei che ne impediscano il rotolamento sul piano di appoggio della carrozzeria",
+        "en": "When carrying large cylindrical packages, it is essential to secure them not only with straps but also with suitable wedges that prevent rolling on the vehicle body's supporting surface.",
+        "pcm": "When dem carry big cylindrical cargo, dem must secure am with straps and correct wedges wey stop am from rolling on truck bed."
+      },
+      "explanation": {
+        "it": "Per un collo cilindrico occorre contrastare il rotolamento con dispositivi adatti, come cunei idonei, e assicurare il carico mediante sistemi di ritenuta appropriati.",
+        "en": "A cylindrical load needs suitable anti-roll devices, such as appropriate wedges, and proper restraint systems.",
+        "pcm": "Cylindrical cargo need correct wedges or support to stop rolling and proper restraint to secure am."
+      },
+      "example": {
+        "it": "Un grande cilindro sistemato su supporti antirullamento e trattenuto con dispositivi adeguati.",
+        "en": "A large cylinder set on anti-roll supports and secured with appropriate equipment.",
+        "pcm": "Big cylinder sit on correct support wey stop rolling and dem secure am with proper equipment."
+      },
+      "illustrationBrief": "European heavy flatbed truck carrying a large cylindrical industrial drum seated securely in anchored chocks/cradle and properly restrained; labels CUNEI and CINGHIE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33130,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Il carico sistemato sul veicolo deve essere protetto contro le intemperie e la dispersione",
+        "en": "The load arranged on the vehicle must be protected against weather and dispersal.",
+        "pcm": "Dem must protect goods wey dey on truck against weather and scattering."
+      },
+      "explanation": {
+        "it": "La protezione del carico deve tenere conto delle intemperie e del rischio di dispersione, utilizzando coperture o sistemi adatti alla merce.",
+        "en": "Cargo protection must account for weather and the risk of goods escaping, using coverings or systems suited to the goods.",
+        "pcm": "Dem must protect goods from weather and from scattering with cover or system wey fit the goods."
+      },
+      "example": {
+        "it": "Un cassone con materiale sfuso viene coperto con un sistema idoneo.",
+        "en": "A tipper carrying loose material is covered with a suitable system.",
+        "pcm": "Dem cover tipper wey carry loose material with correct cover."
+      },
+      "illustrationBrief": "Parked European heavy tipper truck with tightly fitted secured tarp over load, labels COPERTURA and PROTEZIONE CONTRO DISPERSIONE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33131,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": false,
+      "question": {
+        "it": "È vietato l'uso di attrezzature ausiliarie quali travi, assi, montanti e pareti mobili per evitare lo spostamento del carico durante il trasporto",
+        "en": "The use of auxiliary equipment such as beams, boards, stanchions and movable walls to prevent cargo shifting during transport is prohibited.",
+        "pcm": "Dem forbid using auxiliary equipment like beams, boards, posts and movable walls to stop goods shifting during journey."
+      },
+      "explanation": {
+        "it": "Attrezzature ausiliarie adeguate possono contribuire al bloccaggio e alla separazione dei colli; devono essere idonee e utilizzate secondo le loro condizioni di impiego.",
+        "en": "Suitable auxiliary equipment can help block and separate packages; it must be appropriate and used according to its conditions of use.",
+        "pcm": "Correct auxiliary equipment fit help block and separate goods; dem must be suitable and used correctly."
+      },
+      "example": {
+        "it": "Una barra di bloccaggio predisposta nel vano di carico contribuisce a trattenere i colli.",
+        "en": "A designated blocking bar in the load compartment helps restrain packages.",
+        "pcm": "Correct blocking bar inside cargo area fit help hold goods in position."
+      },
+      "illustrationBrief": "European heavy box truck cargo compartment with purpose-designed blocking bars engaged in interior load rails; labels BARRA DI BLOCCAGGIO and GUIDE DI FISSAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33132,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Le cinghie utilizzate per fissare il carico sul veicolo non devono essere lacerate, usurate o presentare dispositivi di serraggio (cricchetti tenditori) danneggiati",
+        "en": "Straps used to secure cargo on a vehicle must not be torn or worn or have damaged tightening devices (ratchet tensioners).",
+        "pcm": "Straps wey dem use secure goods for truck must no tear, wear out or get damaged ratchet tensioners."
+      },
+      "explanation": {
+        "it": "Prima dell'uso occorre verificare l'integrità delle cinghie e dei dispositivi di serraggio; gli elementi danneggiati non devono essere utilizzati.",
+        "en": "Before use, inspect straps and tightening devices for damage; damaged components must not be used.",
+        "pcm": "Before dem use strap, check strap and ratchet; no use damaged ones."
+      },
+      "example": {
+        "it": "Una cinghia lacerata viene esclusa dall'impiego e sostituita con una idonea.",
+        "en": "A torn strap is removed from use and replaced with a suitable one.",
+        "pcm": "Dem remove torn strap from use and replace am with correct one."
+      },
+      "illustrationBrief": "European flatbed truck with intact straps on secured cargo plus a clearly separate close-up of damaged detached strap on inspection bench, labels CINGHIA INTEGRA and CINGHIA DANNEGGIATA: NON USARE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33133,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Le cinghie utilizzate per fissare il carico sono ancorate al piano di appoggio del veicolo",
+        "en": "The straps used to secure cargo are anchored to the vehicle's supporting platform.",
+        "pcm": "Dem anchor straps wey secure cargo to truck load platform."
+      },
+      "explanation": {
+        "it": "Il fissaggio avviene mediante punti di ancoraggio del veicolo predisposti e idonei, nel rispetto delle caratteristiche dell'attrezzatura.",
+        "en": "The straps are secured to suitable designated vehicle lashing points in accordance with equipment specifications.",
+        "pcm": "Dem tie straps to suitable anchor points wey truck get for that purpose, as equipment require."
+      },
+      "example": {
+        "it": "La cinghia viene collegata a un anello di ancoraggio previsto sul pianale.",
+        "en": "A strap is attached to a designated lashing ring on the bed.",
+        "pcm": "Dem connect strap to correct anchor ring for truck bed."
+      },
+      "illustrationBrief": "Close view of a European heavy flatbed truck showing strap hook properly connected to a purpose-built lashing ring on frame; labels CINGHIA and ANELLO DI ANCORAGGIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33134,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": false,
+      "question": {
+        "it": "L'interposizione di materiale riempitivo (cartone, gomma piuma, ecc.) tra colli vicini o in contatto tra di loro è vietata",
+        "en": "Placing filling material (cardboard, foam rubber, etc.) between packages that are close together or touching is prohibited.",
+        "pcm": "Dem forbid put filler material like cardboard or foam between packages wey close or touch each other."
+      },
+      "explanation": {
+        "it": "Materiali riempitivi idonei possono ridurre i vuoti e proteggere i colli, ma non sostituiscono i sistemi di ritenuta necessari.",
+        "en": "Suitable filling materials can reduce gaps and protect packages, but do not replace necessary restraint.",
+        "pcm": "Correct filler fit reduce empty space and protect goods, but e no replace securing equipment wey dem need."
+      },
+      "example": {
+        "it": "Un riempitivo appropriato separa due colli, che restano fissati secondo necessità.",
+        "en": "Suitable filler separates two packages that remain secured as necessary.",
+        "pcm": "Correct filler separate two packages, and dem still secure goods as required."
+      },
+      "illustrationBrief": "European box truck cargo area with two restrained wooden crates separated by visible suitable foam spacer; labels MATERIALE RIEMPITIVO and COLLI FISSATI.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33135,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": false,
+      "question": {
+        "it": "È vietato fissare il carico sul veicolo con cinghie serrate tramite apposito cricchetto tenditore",
+        "en": "It is prohibited to secure cargo on a vehicle using straps tightened with a suitable ratchet tensioner.",
+        "pcm": "Dem forbid secure goods for truck with straps wey dem tighten using correct ratchet tensioner."
+      },
+      "explanation": {
+        "it": "Le cinghie dotate di cricchetti tenditori idonei sono un metodo di ritenuta possibile, se utilizzate correttamente e nelle condizioni previste.",
+        "en": "Straps with suitable ratchet tensioners are a possible restraint method when used correctly and under required conditions.",
+        "pcm": "Straps wey get correct ratchet fit secure goods when dem use am correctly under required conditions."
+      },
+      "example": {
+        "it": "Una cinghia idonea con cricchetto viene usata secondo le istruzioni del fabbricante.",
+        "en": "A suitable ratchet strap is used according to manufacturer instructions.",
+        "pcm": "Dem use correct ratchet strap as manufacturer instructions talk."
+      },
+      "illustrationBrief": "Parked European heavy flatbed truck with correctly secured crate, close-up on intact orange strap and metal ratchet; labels CRICCHETTO TENDITORE and CINGHIA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33136,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Le cinghie di ancoraggio del carico devono essere posizionate in modo da evitare lo scorrimento dei colli in senso longitudinale e trasversale",
+        "en": "Cargo lashing straps must be positioned to prevent packages sliding longitudinally and transversely.",
+        "pcm": "Dem must position cargo straps to stop goods sliding along length and across width of truck."
+      },
+      "explanation": {
+        "it": "Il sistema di ancoraggio deve contrastare gli spostamenti del carico sia in senso longitudinale sia trasversale.",
+        "en": "The restraint system must resist load movement both longitudinally and transversely.",
+        "pcm": "The securing system must stop goods from shifting along truck length and sideways too."
+      },
+      "example": {
+        "it": "La disposizione dei dispositivi di ritenuta tiene conto delle sollecitazioni nelle diverse direzioni.",
+        "en": "The arrangement of restraints accounts for forces in different directions.",
+        "pcm": "How dem arrange restraint must consider forces for different directions."
+      },
+      "illustrationBrief": "European flatbed truck with secured crate, clean correctly aligned longitudinal and transverse direction arrows on adjacent pavement; labels LONGITUDINALE and TRASVERSALE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33137,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Nel caso di colli molto pesanti (veicoli, macchine operatrici, ecc.) è indispensabile utilizzare sistemi di ancoraggio a catena o a fune appositamente realizzati",
+        "en": "For very heavy packages (vehicles, machinery, etc.), it is essential to use purpose-built chain or cable anchoring systems.",
+        "pcm": "For very heavy cargo like vehicle or machines, dem must use chain or cable securing system wey dem design for the work."
+      },
+      "explanation": {
+        "it": "Per carichi molto pesanti si impiegano sistemi di ancoraggio appropriati, come catene o funi appositamente realizzate, tenendo conto delle caratteristiche del carico.",
+        "en": "Very heavy loads require appropriate anchoring systems, such as purpose-built chains or cables, considering the load characteristics.",
+        "pcm": "Very heavy goods need correct securing system like chains or cables wey dem design for am, based on the type of goods."
+      },
+      "example": {
+        "it": "Una macchina operatrice viene ancorata con catene idonee nei punti previsti.",
+        "en": "A work machine is anchored with suitable chains at designated points.",
+        "pcm": "Dem secure heavy machine with correct chains for designated anchor points."
+      },
+      "illustrationBrief": "European heavy low-loader truck with parked excavator secured using purpose-made chains and visible designated anchor points; labels CATENE DI ANCORAGGIO and PUNTI PREDISPOSTI.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33138,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Ai fini del corretto ancoraggio dei colli sul veicolo si deve tenere conto del numero e della tensione delle cinghie di ancoraggio",
+        "en": "For correct cargo anchoring on a vehicle, the number and tension of the lashing straps must be considered.",
+        "pcm": "To secure goods correctly for truck, dem must consider number and tension of straps."
+      },
+      "explanation": {
+        "it": "Il numero e la tensione delle cinghie sono elementi da valutare insieme alle caratteristiche del carico, degli ancoraggi e del metodo di ritenuta.",
+        "en": "The number and tension of straps must be considered along with the load, anchor points and restraint method.",
+        "pcm": "Dem must consider number and tension of straps together with type of goods, anchor points and securing method."
+      },
+      "example": {
+        "it": "Prima del trasporto si verifica che il sistema di fissaggio sia adeguato al carico.",
+        "en": "Before transport, check that the restraint system suits the cargo.",
+        "pcm": "Before journey, check if securing system fit the cargo."
+      },
+      "illustrationBrief": "Parked European flatbed heavy truck with multiple intact tensioned straps, corner protectors, designated lashing rings; labels NUMERO DELLE CINGHIE and TENSIONE DA VERIFICARE; no numeric values.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33139,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": true,
+      "question": {
+        "it": "Ai fini del corretto ancoraggio dei colli sul veicolo si deve tenere conto del coefficiente di attrito tra i colli e il piano di appoggio della carrozzeria",
+        "en": "For correct cargo anchoring, the coefficient of friction between the packages and the vehicle body's supporting surface must be considered.",
+        "pcm": "To anchor goods correctly, dem must consider friction coefficient between goods and truck bed."
+      },
+      "explanation": {
+        "it": "L'attrito tra le superfici è un fattore da considerare nella scelta e nella verifica del sistema di ritenuta, insieme alle altre caratteristiche del carico.",
+        "en": "Friction between surfaces is a factor when selecting and checking restraint, alongside the other load characteristics.",
+        "pcm": "Friction between surfaces na one thing dem consider when choosing and checking restraint together with other cargo conditions."
+      },
+      "example": {
+        "it": "Un tappetino antiscivolo idoneo può contribuire alla ritenuta, senza eliminare la necessità di un fissaggio adeguato.",
+        "en": "A suitable anti-slip mat can help restraint, without removing the need for adequate securing.",
+        "pcm": "Correct antislip mat fit help secure goods, but dem still need proper fastening."
+      },
+      "illustrationBrief": "European heavy flatbed truck secured crate close view with thin visible anti-slip mat under runners; labels SUPERFICI DI CONTATTO and MATERIALE ANTISCIVOLO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33140,
+      "officialTopic": 11,
+      "officialGroup": 7159,
+      "answer": false,
+      "question": {
+        "it": "Ai fini del corretto ancoraggio dei colli sul veicolo si deve tenere conto del tempo di guida del conducente",
+        "en": "For correct cargo anchoring on a vehicle, the driver's driving time must be considered.",
+        "pcm": "To secure goods correctly for truck, dem must consider driver driving time."
+      },
+      "explanation": {
+        "it": "Il tempo di guida riguarda l'organizzazione e la sicurezza del viaggio, ma non è un parametro tecnico per determinare il sistema di ancoraggio del carico.",
+        "en": "Driving time concerns journey organisation and safety, but is not a technical parameter for determining cargo restraint.",
+        "pcm": "Driving time concern journey arrangement and safety, but e no be technical parameter to calculate cargo securing system."
+      },
+      "example": {
+        "it": "Il metodo di ritenuta si sceglie in funzione del carico e delle condizioni pertinenti, non della durata di guida.",
+        "en": "Restraint is selected according to the load and relevant conditions, not driving duration.",
+        "pcm": "Dem choose securing method based on cargo and correct conditions, no be how long driver go drive."
+      },
+      "illustrationBrief": "Parked European heavy flatbed truck secured cargo with label SISTEMA DI ANCORAGGIO, separate neutral clock symbol labeled TEMPO DI GUIDA; avoid invented regulations.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
