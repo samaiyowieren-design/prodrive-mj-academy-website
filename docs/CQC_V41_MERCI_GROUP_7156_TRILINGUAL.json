@@ -1,0 +1,377 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "status": "V41 draft: all 16 source-exact Italian statements and keys; new trilingual explanations and examples prepared; illustrations pending; independent bilingual educator review recommended; not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33077,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "Il vantaggio dell'autoarticolato è dato dall'interscambiabilità del semirimorchio",
+        "en": "The advantage of an articulated vehicle is the interchangeability of its semitrailer.",
+        "pcm": "Advantage of articulated truck na say dem fit exchange the semitrailer."
+      },
+      "explanation": {
+        "it": "L'autoarticolato comprende un trattore stradale e un semirimorchio separabili. La possibilità di abbinare semirimorchi compatibili a trattori compatibili agevola l'organizzazione del trasporto.",
+        "en": "An articulated vehicle consists of a separable road tractor and semitrailer. Matching compatible semitrailers to compatible tractors makes freight logistics more flexible.",
+        "pcm": "Articulated truck get road tractor and semitrailer wey fit separate. Dem fit pair compatible tractors and semitrailers to make freight work flexible."
+      },
+      "example": {
+        "it": "Un terminal può organizzare il proseguimento della spedizione con un trattore compatibile diverso, seguendo le procedure di sicurezza.",
+        "en": "A terminal can arrange the next transport stage using a different compatible tractor and required safety procedures.",
+        "pcm": "Terminal fit arrange next transport stage with another compatible tractor, following safety procedure."
+      },
+      "illustrationBrief": "Photorealistic parked European road tractor with two compatible semitrailers supported safely on deployed landing legs in a freight yard; callouts TRATTORE STRADALE / SEMIRIMORCHI INTERCAMBIABILI.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33078,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": false,
+      "question": {
+        "it": "Ai fini della sicurezza del trasporto di merci bisogna evitare di agganciare un rimorchio alla motrice",
+        "en": "For the safety of goods transport, coupling a trailer to the powered vehicle must be avoided.",
+        "pcm": "For safe freight transport, dem must avoid coupling trailer to the motor truck."
+      },
+      "explanation": {
+        "it": "Un rimorchio può essere impiegato in sicurezza quando la motrice e il rimorchio sono compatibili e il complesso rispetta le prescrizioni applicabili. L'aggancio e i controlli devono essere effettuati correttamente.",
+        "en": "A trailer may be used safely when the powered vehicle and trailer are compatible and the combination meets relevant requirements. Coupling and checks must be performed correctly.",
+        "pcm": "Dem fit use trailer safely if the motor truck and trailer fit each other and the combination follow the rules. Coupling and checks must correct."
+      },
+      "example": {
+        "it": "Un autotreno idoneo può trasportare merci dopo i previsti controlli di aggancio e sicurezza.",
+        "en": "A suitable truck-and-trailer combination can carry goods after the required coupling and safety checks.",
+        "pcm": "Suitable truck plus trailer fit carry goods after correct coupling and safety checks."
+      },
+      "illustrationBrief": "Photorealistic parked European rigid drawbar truck coupled to compatible drawbar trailer on level yard, visible correct drawbar connection; callouts MOTRICE / RIMORCHIO / AGGANCIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33079,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "L'uso di autoarticolati è particolarmente indicato nel caso di trasporto intermodale",
+        "en": "Articulated vehicles are particularly suitable for intermodal transport.",
+        "pcm": "Articulated trucks especially suitable for intermodal transport."
+      },
+      "explanation": {
+        "it": "L'autoarticolato può agevolare il trasporto intermodale grazie all'impiego di semirimorchi e unità di carico compatibili con le attrezzature utilizzate nei diversi modi di trasporto.",
+        "en": "Articulated vehicles can facilitate intermodal transport by using semitrailers and load units compatible with the equipment used in different transport modes.",
+        "pcm": "Articulated truck fit help intermodal transport when semitrailers and load units fit the equipment for different transport modes."
+      },
+      "example": {
+        "it": "Un autoarticolato portacontainer può servire un terminal ferroviario attrezzato.",
+        "en": "A container-carrying articulated vehicle can serve an equipped rail terminal.",
+        "pcm": "Articulated container truck fit serve rail terminal wey get correct equipment."
+      },
+      "illustrationBrief": "Photorealistic parked European articulated container truck at intermodal rail terminal, railway flat wagons and container terminal crane visible; callouts AUTOARTICOLATO / CONTAINER / TERMINAL FERROVIARIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33080,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": false,
+      "question": {
+        "it": "È preferibile utilizzare autoarticolati anziché autotreni se le merci trasportate devono essere recapitate a destinatari con sede in un altro Stato",
+        "en": "It is preferable to use articulated vehicles rather than truck-and-trailer combinations when the goods must be delivered to recipients based in another country.",
+        "pcm": "E better to use articulated truck instead of truck plus trailer if goods dey go customers for another country."
+      },
+      "explanation": {
+        "it": "La destinazione in un altro Stato non determina da sola la scelta fra autoarticolato e autotreno. Si valutano le merci, il percorso, la capacità e le norme applicabili.",
+        "en": "A destination in another country does not by itself determine the choice between an articulated vehicle and truck-and-trailer combination. Cargo, route, capacity and applicable rules matter.",
+        "pcm": "Going another country alone no determine whether to choose articulated truck or truck plus trailer. Consider goods, route, capacity and the rules."
+      },
+      "example": {
+        "it": "Entrambi i complessi possono essere idonei a un trasporto internazionale se rispettano le condizioni previste.",
+        "en": "Both combinations may be suitable for international transport if they meet the relevant conditions.",
+        "pcm": "Both kinds of truck fit do international transport if dem meet the required conditions."
+      },
+      "illustrationBrief": "Photorealistic two stationary European heavy freight vehicles at international logistics hub: correctly configured tractor-semitrailer and rigid truck with drawbar trailer; callouts AUTOARTICOLATO / AUTOTRENO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33081,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": false,
+      "question": {
+        "it": "L'uso dell'autotreno è indicato quando si trasportano imbarcazioni lunghe oltre dodici metri",
+        "en": "A truck-and-trailer combination is suitable when transporting boats longer than twelve metres.",
+        "pcm": "Truck plus trailer na the correct choice when dem carry boat wey long pass twelve metres."
+      },
+      "explanation": {
+        "it": "Il trasporto di imbarcazioni lunghe richiede la valutazione delle dimensioni, dell'allestimento, della stabilità e delle eventuali condizioni per il trasporto eccezionale. Non si può ritenere l'autotreno automaticamente indicato solo in base alla lunghezza citata.",
+        "en": "Transporting long boats requires assessment of dimensions, equipment, stability and any conditions for exceptional transport. The stated length alone does not make a truck-and-trailer combination automatically suitable.",
+        "pcm": "To carry long boat, dem need check size, equipment, stability and conditions for exceptional transport if e apply. That length alone no mean say truck plus trailer automatically correct."
+      },
+      "example": {
+        "it": "Per un'imbarcazione di grandi dimensioni si verifica l'idoneità di un mezzo attrezzato e delle condizioni del percorso prima del trasporto.",
+        "en": "For a large boat, the suitability of specialised equipment and route conditions is checked before transport.",
+        "pcm": "For big boat, check correct equipped vehicle and route conditions before transport."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy tractor with specialised boat-carrying low trailer and securely cradled long boat in transport depot, distinct rigid drawbar truck in background; callouts SUPPORTO PER IMBARCAZIONE / DIMENSIONI DA VERIFICARE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33082,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "L'uso dell'autotreno è particolarmente indicato nel caso di frazionamento del carico",
+        "en": "Truck-and-trailer combinations are particularly suitable when the load is divided.",
+        "pcm": "Truck plus trailer especially suitable when dem divide the cargo load."
+      },
+      "explanation": {
+        "it": "L'autotreno dispone di un'unità motrice con spazio di carico e di un rimorchio. La separazione delle unità di carico può essere utile nel frazionamento della merce, secondo le esigenze operative.",
+        "en": "A truck-and-trailer combination has cargo space on the powered vehicle and a trailer. The separate cargo units can help divide a shipment according to operational needs.",
+        "pcm": "Truck plus trailer get cargo space for motor truck and for trailer. Separate cargo units fit help divide goods according to work needs."
+      },
+      "example": {
+        "it": "Merce destinata a differenti fasi di distribuzione può essere organizzata tra motrice e rimorchio, se compatibile con capacità e sicurezza.",
+        "en": "Goods for different distribution stages can be organised between the powered vehicle and trailer, subject to capacity and safety.",
+        "pcm": "Goods for different delivery stages fit enter motor truck and trailer if capacity and safety allow am."
+      },
+      "illustrationBrief": "Photorealistic stationary European rigid box truck and coupled separate box drawbar trailer each with distinct appropriately secured parcel groups visible through open loading access; callouts CARICO MOTRICE / CARICO RIMORCHIO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33083,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "La merce deve essere sistemata sul veicolo in modo tale che sia assicurata la piena visibilità in tutte le direzioni e sia garantita la piena libertà di guida del conducente",
+        "en": "Goods must be placed on the vehicle so that full visibility in all directions and the driver's full freedom to drive are ensured.",
+        "pcm": "Dem must arrange goods for vehicle so driver fit see for all directions and control the vehicle freely."
+      },
+      "explanation": {
+        "it": "La sistemazione del carico non deve impedire la visibilità richiesta né limitare la libertà di guida del conducente; deve inoltre rispettare le altre condizioni di sicurezza.",
+        "en": "Cargo positioning must not obstruct required visibility or limit the driver's ability to drive freely; other safety conditions must also be met.",
+        "pcm": "Cargo arrangement no suppose block visibility wey driver need or stop driver from controlling truck freely; other safety conditions still apply."
+      },
+      "example": {
+        "it": "Un carico sistemato senza ostacolare specchi, visuale o comandi consente al conducente di mantenere il controllo del mezzo.",
+        "en": "A load positioned without obstructing mirrors, visibility or controls allows the driver to maintain control.",
+        "pcm": "Cargo wey no block mirrors, view or controls allow driver control truck."
+      },
+      "illustrationBrief": "Photorealistic parked heavy flatbed goods vehicle with well-positioned secured cargo below and behind cab, clearly unobstructed windshield and mirrors; callouts VISIBILITÀ LIBERA / CARICO SISTEMATO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33084,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "La merce deve essere sistemata sul veicolo in modo tale che non siano superati i limiti di massa e di sagoma previsti dalle vigenti norme",
+        "en": "Goods must be positioned on the vehicle so that the mass and dimensional limits laid down by current regulations are not exceeded.",
+        "pcm": "Dem must arrange cargo so e no pass weight and size limits wey current rules set."
+      },
+      "explanation": {
+        "it": "La sistemazione del carico deve rispettare i limiti di massa e sagoma applicabili al veicolo e al trasporto, comprese le eventuali condizioni specifiche previste dalle norme.",
+        "en": "The cargo arrangement must comply with applicable vehicle and transport mass and dimensional limits, including any specific conditions under the rules.",
+        "pcm": "Cargo arrangement must follow the weight and size limits for vehicle and transport, including any special conditions under rules."
+      },
+      "example": {
+        "it": "Prima della partenza si controllano la massa del complesso e l'ingombro del carico rispetto ai limiti applicabili.",
+        "en": "Before departure the combination weight and cargo dimensions are checked against the applicable limits.",
+        "pcm": "Before departure, check total weight and cargo size against the limits wey apply."
+      },
+      "illustrationBrief": "Photorealistic stationary laden heavy goods truck positioned on weighbridge, stable contained load within body with visible measuring arch; callouts CONTROLLO MASSA / CONTROLLO SAGOMA; no invented numeric values.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33085,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": false,
+      "question": {
+        "it": "Nel trasporto di merci, il carico può essere sistemato sul veicolo anche se viene compromessa la stabilità di marcia",
+        "en": "When carrying goods, the load may be placed on the vehicle even if driving stability is compromised.",
+        "pcm": "When dem carry goods, dem fit arrange cargo even if e make truck unstable for movement."
+      },
+      "explanation": {
+        "it": "Il carico non deve compromettere la stabilità del veicolo. La distribuzione delle masse e il fissaggio devono essere adeguati alle caratteristiche del veicolo e delle merci.",
+        "en": "A load must not compromise vehicle stability. Weight distribution and restraint must be appropriate to the vehicle and cargo.",
+        "pcm": "Cargo no suppose make vehicle unstable. Weight distribution and securing must fit the vehicle and goods."
+      },
+      "example": {
+        "it": "Una disposizione equilibrata e un fissaggio idoneo contribuiscono a mantenere stabile il veicolo durante la marcia.",
+        "en": "Balanced placement and appropriate restraint help maintain vehicle stability while driving.",
+        "pcm": "Balanced cargo arrangement and correct securing help truck remain stable while e dey move."
+      },
+      "illustrationBrief": "Photorealistic stationary heavy flatbed truck with balanced low-profile palletised goods, appropriate tie-downs and clear symmetry; callouts DISTRIBUZIONE EQUILIBRATA / CARICO FISSATO; do not depict moving unstable vehicle.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33086,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": false,
+      "question": {
+        "it": "Tra le carrozzerie permanentemente ancorate alla struttura portante del veicolo vi rientrano le carrozzerie intercambiabili",
+        "en": "Interchangeable bodies are among the bodies permanently anchored to the vehicle's supporting structure.",
+        "pcm": "Interchangeable bodies na among vehicle bodies wey dem attach permanently to chassis."
+      },
+      "explanation": {
+        "it": "Le carrozzerie intercambiabili sono concepite per essere sostituite o trasferite mediante sistemi compatibili. Si distinguono dalle carrozzerie permanentemente ancorate alla struttura del veicolo.",
+        "en": "Interchangeable bodies are designed to be replaced or transferred using compatible systems. They differ from bodies permanently anchored to the supporting structure.",
+        "pcm": "Interchangeable bodies dey designed make dem fit replace or transfer am with correct system. Dem different from body wey attach permanently to chassis."
+      },
+      "example": {
+        "it": "Una cassa mobile appoggiata sui propri sostegni può essere presa in carico da un veicolo compatibile.",
+        "en": "A swap body supported on its own legs can be collected by a compatible vehicle.",
+        "pcm": "Swap body wey stand on its own support legs fit enter compatible vehicle."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy fixed box-body lorry beside separate swap body correctly supported on four legs and compatible chassis; callouts CARROZZERIA FISSA / CASSA MOBILE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33087,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": false,
+      "question": {
+        "it": "È vietato installare, sui veicoli adibiti al trasporto di merci, attrezzature che consentono di caricare, scaricare e trasportare la merce",
+        "en": "Installing equipment for loading, unloading and carrying goods on goods vehicles is prohibited.",
+        "pcm": "Dem forbid installing equipment for loading, unloading and carrying goods on goods trucks."
+      },
+      "explanation": {
+        "it": "I veicoli per il trasporto di merci possono disporre di attrezzature idonee per carico, scarico e trasporto, purché compatibili e conformi alle prescrizioni applicabili.",
+        "en": "Goods vehicles may have suitable loading, unloading and transport equipment provided it is compatible and complies with applicable requirements.",
+        "pcm": "Goods trucks fit get suitable equipment for loading, unloading and carrying goods if e compatible and follow the rules."
+      },
+      "example": {
+        "it": "Una sponda montacarichi appropriata può facilitare le operazioni di carico e scarico.",
+        "en": "A suitable tail lift can facilitate loading and unloading.",
+        "pcm": "Suitable tail lift fit help loading and unloading."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy rigid box truck at logistics depot with correctly installed tail lift lowered to ground, clear unloaded platform; callouts SPONDA MONTACARICHI / ATTREZZATURA IDONEA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33088,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "I veicoli adibiti al trasporto di merci possono essere muniti di accessori rimovibili quali le coperture telate, le sovrasponde e altri",
+        "en": "Goods vehicles may be fitted with removable accessories such as tarpaulin covers, sideboard extensions and others.",
+        "pcm": "Goods trucks fit get removable accessories like tarpaulin covers, higher sideboards and others."
+      },
+      "explanation": {
+        "it": "Sui veicoli merci possono essere presenti accessori rimovibili adatti al trasporto, come teli e sovrasponde, purché installati e utilizzati conformemente ai requisiti applicabili.",
+        "en": "Goods vehicles may have suitable removable accessories such as covers and sideboard extensions, provided they are installed and used in compliance with applicable requirements.",
+        "pcm": "Goods trucks fit get suitable removable accessories like covers and sideboard extensions if installation and use follow the rules."
+      },
+      "example": {
+        "it": "Un cassone può avere sovrasponde rimovibili e una copertura telata idonea alle merci.",
+        "en": "An open body may have removable sideboard extensions and a tarpaulin suitable for the load.",
+        "pcm": "Open truck body fit get removable sideboard extensions and tarpaulin suitable for the goods."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy open-body goods truck with removable sideboard extensions and a properly fitted tarpaulin over part of body, clear separate details; callouts COPERTURA TELATA / SOVRASPONDE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33089,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "Gli autoveicoli muniti di carrozzeria del tipo a cisterne sono classificati per trasporto specifico",
+        "en": "Motor vehicles fitted with tank bodies are classified for specific transport.",
+        "pcm": "Motor vehicles wey get tank body dey classified for specific transport."
+      },
+      "explanation": {
+        "it": "La carrozzeria a cisterna è progettata per il trasporto di determinate merci compatibili con le sue caratteristiche e rientra tra gli allestimenti destinati al trasporto specifico.",
+        "en": "A tank body is designed for particular cargo compatible with its characteristics and is among the body types intended for specific transport.",
+        "pcm": "Tank body na for particular goods wey fit the tank design and e dey among bodies for specific transport."
+      },
+      "example": {
+        "it": "Un'autocisterna per un prodotto compatibile è un esempio di veicolo destinato al trasporto specifico.",
+        "en": "A tanker for a compatible product is an example of a specific-transport vehicle.",
+        "pcm": "Tanker for compatible product na example of specific transport vehicle."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy rigid road tanker with clear cylindrical tank body, technical fittings and no active loading at depot; callouts AUTOCISTERNA / CARROZZERIA A CISTERNA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33090,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "Gli autoveicoli muniti di furgoni isotermici per il trasporto di derrate in regime ATP (accordo internazionale trasporto derrate deperibili) sono classificati per trasporto specifico",
+        "en": "Motor vehicles fitted with insulated vans for transporting foodstuffs under ATP are classified for specific transport.",
+        "pcm": "Motor vehicles wey get insulated box body for food transport under ATP dey classified for specific transport."
+      },
+      "explanation": {
+        "it": "I furgoni isotermici destinati al trasporto di derrate in regime ATP sono allestimenti per il trasporto specifico. L'attrezzatura deve soddisfare le pertinenti condizioni di conformità e conservazione termica.",
+        "en": "Insulated van bodies intended for carriage of foodstuffs under ATP are specific-transport equipment. They must meet the relevant conformity and thermal preservation conditions.",
+        "pcm": "Insulated box bodies for food under ATP na specific transport equipment; dem must meet conformity and temperature conditions wey apply."
+      },
+      "example": {
+        "it": "Un furgone isotermico conforme può proteggere le derrate secondo le condizioni previste per quel trasporto.",
+        "en": "A compliant insulated box body can protect foodstuffs under the required conditions for that transport.",
+        "pcm": "Correct insulated body fit protect food according to conditions for that transport."
+      },
+      "illustrationBrief": "Photorealistic stationary European heavy refrigerated or insulated box-bodied truck at food logistics depot, clearly visible insulated body and refrigeration unit if fitted; callouts FURGONE ISOTERMICO / TRASPORTO DERRATE ATP.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33091,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": true,
+      "question": {
+        "it": "Gli autoveicoli muniti di betoniera sono classificati per trasporto specifico",
+        "en": "Motor vehicles fitted with concrete mixers are classified for specific transport.",
+        "pcm": "Motor vehicles wey get concrete mixer dey classified for specific transport."
+      },
+      "explanation": {
+        "it": "La betoniera è un allestimento destinato al trasporto del calcestruzzo e alla funzione specifica prevista dalla carrozzeria. È classificata per trasporto specifico.",
+        "en": "A concrete mixer body is intended to transport concrete and perform the specific function of that body. It is classified for specific transport.",
+        "pcm": "Concrete mixer body na for carrying concrete and doing the special work of that body. E dey classified for specific transport."
+      },
+      "example": {
+        "it": "Un'autobetoniera impiegata per consegnare calcestruzzo è un veicolo per trasporto specifico.",
+        "en": "A truck mixer used to deliver concrete is a specific-transport vehicle.",
+        "pcm": "Concrete mixer truck wey deliver concrete na specific transport vehicle."
+      },
+      "illustrationBrief": "Photorealistic parked European heavy four-axle concrete mixer truck at construction-material depot, proper drum and folded discharge chute; callouts AUTOBETONIERA / TAMBURO MISCELATORE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33092,
+      "officialTopic": 11,
+      "officialGroup": 7156,
+      "answer": false,
+      "question": {
+        "it": "Gli autoveicoli muniti di carrozzeria del tipo a furgone di massa massima complessiva superiore a 3,5 t sono classificati per trasporto specifico",
+        "en": "Motor vehicles fitted with box bodies and having a maximum authorised mass above 3.5 tonnes are classified for specific transport.",
+        "pcm": "Motor vehicles wey get box body and maximum mass pass 3.5 tonnes dey classified for specific transport."
+      },
+      "explanation": {
+        "it": "Un normale furgone per merci non diventa veicolo per trasporto specifico solo perché ha massa massima complessiva superiore a 3,5 t. La classificazione dipende dalle caratteristiche e dalla destinazione dell'allestimento.",
+        "en": "An ordinary goods box body does not become a specific-transport vehicle merely because maximum authorised mass exceeds 3.5 tonnes. Classification depends on body characteristics and intended use.",
+        "pcm": "Ordinary goods box truck no automatically become specific transport vehicle just because maximum mass pass 3.5 tonnes. Classification depend on body design and purpose."
+      },
+      "example": {
+        "it": "Un autocarro furgonato per colli ordinari si distingue da un autocarro con allestimento specifico, ad esempio una cisterna.",
+        "en": "A box-bodied lorry for ordinary packages differs from a vehicle with special-purpose equipment such as a tanker.",
+        "pcm": "Box lorry for ordinary packages different from truck wey get special equipment like tanker."
+      },
+      "illustrationBrief": "Photorealistic two stationary European heavy goods vehicles, ordinary dry box-body lorry and separate tanker, both clearly heavyweight trucks; callouts FURGONE ORDINARIO / CISTERNA SPECIFICA.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
