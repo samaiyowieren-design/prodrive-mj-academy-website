@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V48 staging: 16 official Italian questions and keys checked; 7 reviewed illustrated questions integrated; remaining 9 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V48 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33173,
@@ -170,7 +170,8 @@
         "pcm": "For exercise, add tare and payload to get total mass when fully loaded."
       },
       "illustrationBrief": "Photorealistic European heavy flatbed with secured cargo, clean simple equation TARA + PORTATA = MASSA COMPLESSIVA A PIENO CARICO, no numerical values.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33179.webp"
     },
     {
       "sourceQuestionId": 33180,
@@ -193,7 +194,8 @@
         "pcm": "Know difference between empty trailer weight and load wey trailer fit carry."
       },
       "illustrationBrief": "European heavy truck and flatbed trailer with securely restrained crates, callouts MASSA DEL RIMORCHIO and CARICO UTILE, no numerical values.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33180.webp"
     },
     {
       "sourceQuestionId": 33181,
@@ -216,7 +218,8 @@
         "pcm": "Weight of truck body no be same as truck payload."
       },
       "illustrationBrief": "Parked European rigid flatbed truck with visible metal drop-side body and properly secured crates, distinct callouts CARROZZERIA and CARICO UTILE; no numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33181.webp"
     },
     {
       "sourceQuestionId": 33182,
@@ -239,7 +242,8 @@
         "pcm": "Consider truck own weight and weight of goods wey e carry."
       },
       "illustrationBrief": "Parked European heavy flatbed with secured crates, labels PORTATA: CARICO UTILE to crates and MASSA COMPLESSIVA to whole loaded vehicle via bracket; no numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33182.webp"
     },
     {
       "sourceQuestionId": 33183,
@@ -286,7 +290,8 @@
         "pcm": "Check weight of loaded truck before journey."
       },
       "illustrationBrief": "European heavy flatbed carrying secured crates stationary on industrial weighbridge; labels MASSA COMPLESSIVA DA VERIFICARE and CARICO EFFETTIVO, no actual measured value.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33184.webp"
     },
     {
       "sourceQuestionId": 33185,
@@ -309,7 +314,8 @@
         "pcm": "Floor area get length and width; multiply am by useful height."
       },
       "illustrationBrief": "Open rear of parked European box truck, empty rectangular cargo compartment, dimensionless shaded actual interior floor labeled SUPERFICIE DEL PIANO and vertical arrow inside labeled ALTEZZA UTILE INTERNA; formula VOLUME = SUPERFICIE × ALTEZZA.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33185.webp"
     },
     {
       "sourceQuestionId": 33186,
@@ -332,7 +338,8 @@
         "pcm": "Length, width and useful height na the dimensions needed for rectangular cargo area."
       },
       "illustrationBrief": "Parked European heavy box truck with open cargo compartment, accurate interior arrows LUNGHEZZA, LARGHEZZA and ALTEZZA UTILE marking three distinct axes, no numerical dimensions.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33186.webp"
     },
     {
       "sourceQuestionId": 33187,
@@ -355,7 +362,8 @@
         "pcm": "Know difference between useful cargo height and overall height from ground."
       },
       "illustrationBrief": "European heavy rigid open drop-side truck, correct length and width arrows on actual bed and vertical arrow from bed floor to body side top, separate label ALTEZZA COMPLESSIVA: LIMITE DISTINTO; no fabricated measurements.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33187.webp"
     },
     {
       "sourceQuestionId": 33188,
@@ -378,7 +386,8 @@
         "pcm": "Check total height from ground reach highest part of loaded truck."
       },
       "illustrationBrief": "Parked European specialized heavy truck with physically plausible over-cab loading platform and small secured cargo, vertical dimensionless arrow ground to highest point, label ALTEZZA COMPLESSIVA DA VERIFICARE; no unverified numbers.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc48_33188.webp"
     }
   ]
 }
