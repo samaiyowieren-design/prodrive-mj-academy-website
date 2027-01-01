@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V40 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V40 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33045,
@@ -170,7 +170,8 @@
         "pcm": "Units wey dem design to stack fit dey stored stable."
       },
       "illustrationBrief": "Photorealistic warehouse with heavy lorry visible at dock, two uniformly packaged stable palletized units designed for stacking, label UNITÀ SOVRAPPONIBILI SE IDONEE; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33051.webp"
     },
     {
       "sourceQuestionId": 33052,
@@ -193,7 +194,8 @@
         "pcm": "Forklift forks fit enter correct openings of pallet."
       },
       "illustrationBrief": "Heavy truck parked at warehouse, foreground forklift stationary with forks lowered, distinct pallet beside it, labels CARRELLO ELEVATORE / PALLET; FALSO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33052.webp"
     },
     {
       "sourceQuestionId": 33053,
@@ -216,7 +218,8 @@
         "pcm": "Wooden platform na pallet; cylinder na recipiente."
       },
       "illustrationBrief": "Heavy warehouse goods vehicle parked, wooden pallet in foreground and distinct generic secured upright cylinders in purpose-designed restraint rack, labels PALLET / RECIPIENTI; FALSO — non sono la stessa cosa.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33053.webp"
     },
     {
       "sourceQuestionId": 33054,
@@ -263,7 +266,8 @@
         "pcm": "Boxes wey dem secure on pallet fit move and load for suitable vehicle."
       },
       "illustrationBrief": "Photorealistic warehouse with heavy box truck and correctly wrapped palletized unit resting at dock, labels PALLET / UNITÀ MOVIMENTABILE; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33055.webp"
     },
     {
       "sourceQuestionId": 33056,
@@ -286,7 +290,8 @@
         "pcm": "Dem secure pallet goods with fixing system wey suit goods and vehicle."
       },
       "illustrationBrief": "Stationary heavy flatbed truck with properly positioned pallet cargo and visible appropriate restraint straps, labels MERCI FISSATE / CINGHIE IDONEE; FALSO — impedire spostamenti.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33056.webp"
     },
     {
       "sourceQuestionId": 33057,
@@ -309,7 +314,8 @@
         "pcm": "Transpallet fit move compatible pallet on suitable warehouse ground."
       },
       "illustrationBrief": "Heavy goods lorry parked at dock, electrically powered pallet truck stationary with short forks correctly under wrapped goods pallet on flat warehouse floor, labels TRANSPALLET / PALLET; VERO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33057.webp"
     },
     {
       "sourceQuestionId": 33058,
@@ -332,7 +338,8 @@
         "pcm": "Containers wey properly secure fit need fixing system chosen according to characteristics of the load."
       },
       "illustrationBrief": "Stationary heavy goods lorry with upright secured generic drums in suitable restraint rack, a separate close-view optional anti-slip mat shown safely on flat floor, labels RECIPIENTI TRATTENUTI / TAPPETINO ANTISCIVOLO; FALSO — sistema idoneo, non obbligo generale.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33058.webp"
     },
     {
       "sourceQuestionId": 33059,
@@ -355,7 +362,8 @@
         "pcm": "Cylindrical containers wey dem put for suitable holder and secure with appropriate system no fit just roll free."
       },
       "illustrationBrief": "Stationary heavy goods truck with cylindrical generic drums held securely in appropriately designed cradles and restraint system, label SUPPORTO ANTIROTOLAMENTO / RECIPIENTI TRATTENUTI; VERO — evitare il rotolamento.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc40_33059.webp"
     },
     {
       "sourceQuestionId": 33060,
