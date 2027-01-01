@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V44 staging: 16 official Italian questions and keys checked; 8 reviewed illustrated questions integrated; remaining 8 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V44 staging: 16 official Italian questions and keys checked; 16 reviewed illustrated questions integrated; remaining 0 text-only; independent bilingual educator review recommended; not live.",
   "questions": [
     {
       "sourceQuestionId": 33109,
@@ -194,7 +194,8 @@
         "pcm": "Heavy package for middle area fit be correct if e obey weight and securing requirements."
       },
       "illustrationBrief": "Photorealistic stationary European heavy rigid flatbed truck with large heavy securely fastened machine in central bed area, rear overhang empty and visible; callouts COLLO PESANTE / ZONA CENTRALE / ESTREMITÀ POSTERIORE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33116.webp"
     },
     {
       "sourceQuestionId": 33117,
@@ -217,7 +218,8 @@
         "pcm": "Avoid gathering heavy weights for back overhang without checking distribution."
       },
       "illustrationBrief": "Photorealistic parked European heavy flatbed rigid truck side profile showing substantial secured heavy items toward central area, lighter appropriately secured items further back, clear rear axle and overhang; callouts COLLI PESANTI / SBALZO POSTERIORE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33117.webp"
     },
     {
       "sourceQuestionId": 33118,
@@ -240,7 +242,8 @@
         "pcm": "Correct straps, blocks and anchor points fit help stop movement for loading floor."
       },
       "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with firmly restrained industrial crate, proper blocking and restraint points, restrained horizontal direction illustrated by clean dimensionless arrow beside crate; callouts TRATTENIMENTO ORIZZONTALE / BLOCCAGGIO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33118.webp"
     },
     {
       "sourceQuestionId": 33119,
@@ -263,7 +266,8 @@
         "pcm": "Anti-slip surface fit support correct securing system."
       },
       "illustrationBrief": "Photorealistic stationary heavy European flatbed truck with one securely anchored crate, visible anti-slip mat under load and suitable straps; callouts MATERIALE ANTISCIVOLO / FISSAGGIO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33119.webp"
     },
     {
       "sourceQuestionId": 33120,
@@ -286,7 +290,8 @@
         "pcm": "Correct securing help keep package attached to the loading floor."
       },
       "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with properly anchored large crate secured by visible over-the-top restraints, clean vertical arrow illustration only; callouts PESO DEL CARICO / FISSAGGIO CONTRO IL SOLLEVAMENTO.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33120.webp"
     },
     {
       "sourceQuestionId": 33121,
@@ -309,7 +314,8 @@
         "pcm": "For heavy package, check centre of gravity according to its support base and securing system."
       },
       "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with one simple uniform secured rectangular cargo crate, clean small gold centre-of-gravity cross marker at approximate geometric centre explicitly labelled BARICENTRO INDICATIVO; second label BASE DI APPOGGIO DEL COLLO; no misleading exact calculations.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33121.webp"
     },
     {
       "sourceQuestionId": 33122,
@@ -332,7 +338,8 @@
         "pcm": "For round container, check correct anti-roll support and securing."
       },
       "illustrationBrief": "Photorealistic parked European heavy flatbed truck with cylindrical generic cargo resting in proper anchored cradles and suitable restraints; callouts SUPPORTO ANTIROTOLAMENTO / FISSAGGIO; no force vector misinformation.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33122.webp"
     },
     {
       "sourceQuestionId": 33123,
@@ -355,7 +362,8 @@
         "pcm": "Tall package need checking for overturning risk in different directions and correct fixing."
       },
       "illustrationBrief": "Photorealistic stationary European heavy flatbed truck with upright secured tall crate, clean arrows indicating longitudinal and transverse possible force directions, no tipping scene; callouts LONGITUDINALE / TRASVERSALE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc44_33123.webp"
     },
     {
       "sourceQuestionId": 33124,
