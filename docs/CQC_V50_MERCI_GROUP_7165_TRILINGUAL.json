@@ -1,0 +1,384 @@
+{
+  "source": {
+    "date": "2025-11-25",
+    "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
+  },
+  "regulatoryReferences": {
+    "dateChecked": "2027-01-02",
+    "articles": [
+      "https://www.aci.it/fileadmin/cds/art-167.php"
+    ],
+    "note": "Article 167 distinction between mass limits, measurement reductions and sanction thresholds retained from group 7164. Exam keys are retained as source, not a blanket legal permission to overload."
+  },
+  "status": "V50 group 7165: 16 official Italian questions and keys checked; draft trilingual translations, explanations and examples prepared; independent bilingual educator review recommended; text-only, not live.",
+  "questions": [
+    {
+      "sourceQuestionId": 33221,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": false,
+      "question": {
+        "it": "Il sovraccarico del veicolo incide sull'efficienza dei dispositivi di illuminazione e segnalazione visiva",
+        "en": "Vehicle overloading affects the efficiency of lighting and visual signalling devices.",
+        "pcm": "Too much load for vehicle dey affect how light and visual signal devices work."
+      },
+      "explanation": {
+        "it": "Nel listato questo enunciato è falso: il sovraccarico riguarda direttamente masse, sospensioni, stabilità e frenata. Non esclude effetti indiretti sull'assetto dei fari; l'illuminazione va controllata separatamente.",
+        "en": "The source bank marks this false: overloading directly concerns mass, suspension, stability and braking. This does not rule out indirect effects on headlamp aim; lighting needs its own checks.",
+        "pcm": "Official answer na false: overload directly concern weight, suspension, balance and brake. E fit still affect how headlamp aim; check light separately."
+      },
+      "example": {
+        "it": "Verificare separatamente massa, assetto e dispositivi luminosi.",
+        "en": "Check mass, vehicle attitude and lights separately.",
+        "pcm": "Check truck weight, position and lights separately."
+      },
+      "illustrationBrief": "Parked heavy truck on industrial weighbridge; separate close-up of headlamp and rear light, labels MASSA and DISPOSITIVI LUMINOSI: CONTROLLI DISTINTI, no implication overloaded lights are safe.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33222,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Il sovraccarico del veicolo incide sull'efficienza delle sospensioni",
+        "en": "Vehicle overloading affects suspension efficiency.",
+        "pcm": "Too much load for vehicle dey affect how suspension work."
+      },
+      "explanation": {
+        "it": "Un carico eccessivo può comprimere e sollecitare le sospensioni oltre le condizioni previste.",
+        "en": "Excessive mass can compress and stress the suspension beyond intended operating conditions.",
+        "pcm": "Too much weight fit press and stress suspension pass wetin dem design am for."
+      },
+      "example": {
+        "it": "Controllare le masse ammesse e le condizioni del sistema di sospensione.",
+        "en": "Check permitted masses and suspension condition.",
+        "pcm": "Check allowed weight and suspension condition."
+      },
+      "illustrationBrief": "Photorealistic parked heavy truck with close-up of correct rear suspension assembly, labels SOSPENSIONI and CARICO ECCESSIVO: SOLLECITAZIONI.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33223,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Il sovraccarico del veicolo incide sulla stabilità di marcia",
+        "en": "Vehicle overloading affects driving stability.",
+        "pcm": "Too much load for vehicle dey affect balance when e dey move."
+      },
+      "explanation": {
+        "it": "Masse e distribuzione non corrette possono compromettere la stabilità del veicolo durante la marcia.",
+        "en": "Incorrect mass and distribution can compromise a vehicle's stability while driving.",
+        "pcm": "If weight too much or no spread well, truck fit lose balance as e dey drive."
+      },
+      "example": {
+        "it": "Controllare massa e distribuzione prima di partire.",
+        "en": "Check mass and distribution before departure.",
+        "pcm": "Check weight and how e spread before commot."
+      },
+      "illustrationBrief": "Parked heavy loaded rigid truck in training yard; conceptual upright side view and load-distribution callouts, labels MASSA and STABILITÀ DI MARCIA, no accident scene.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33224,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Il sovraccarico del veicolo incide sull'efficienza dell'impianto frenante",
+        "en": "Vehicle overloading affects braking-system efficiency.",
+        "pcm": "Too much load for vehicle dey affect how brake system work."
+      },
+      "explanation": {
+        "it": "Un sovraccarico aumenta le sollecitazioni sull'impianto frenante e può comprometterne le prestazioni.",
+        "en": "Overloading increases demands on the braking system and may impair its performance.",
+        "pcm": "Overload make brake system work harder and fit reduce how well e stop."
+      },
+      "example": {
+        "it": "Verificare le masse ammesse e lo stato dei freni.",
+        "en": "Check permitted masses and brake condition.",
+        "pcm": "Check allowed weight and brake condition."
+      },
+      "illustrationBrief": "Photorealistic heavy truck parked in maintenance yard with separate correct truck disc brake detail, labels MASSA ECCESSIVA and IMPIANTO FRENANTE: MAGGIORI SOLLECITAZIONI, no numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33225,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": false,
+      "question": {
+        "it": "Il sovraccarico del veicolo fino al 15% della massa complessiva a pieno carico ammissibile non comporta l'applicazione di sanzioni",
+        "en": "Overloading up to 15% above the permitted maximum laden mass does not result in penalties.",
+        "pcm": "If truck overload reach 15% pass allowed full weight, dem no go give penalty."
+      },
+      "explanation": {
+        "it": "L'enunciato è falso. Le sanzioni e le eventuali riduzioni di misurazione previste dall'articolo 167 non costituiscono un'autorizzazione generale al sovraccarico.",
+        "en": "The statement is false. Article 167 penalties and applicable measurement reductions do not create a general permission to overload.",
+        "pcm": "This talk na false. Penalties and measurement allowance for Article 167 no be general permit to overload."
+      },
+      "example": {
+        "it": "Rispettare la massa ammessa; verificare le disposizioni applicabili al veicolo.",
+        "en": "Respect permitted mass and check the applicable vehicle-specific provisions.",
+        "pcm": "Respect allowed weight; check rules wey concern the vehicle."
+      },
+      "illustrationBrief": "Parked heavy rigid truck fully on weighbridge, labels MASSA EFFETTIVA and MASSA AMMESSA DA RISPETTARE, no percentages or fabricated weights.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33226,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Un errata sistemazione del carico può aumentare il pericolo di ribaltamento del veicolo per il cedimento di una banchina laterale",
+        "en": "Incorrect load arrangement may increase the risk of vehicle rollover if a roadside shoulder gives way.",
+        "pcm": "If dem no arrange load well, truck fit overturn more easily if road shoulder collapse."
+      },
+      "explanation": {
+        "it": "Una distribuzione sfavorevole può accentuare l'instabilità quando il terreno laterale cede.",
+        "en": "Poor distribution can worsen instability when a roadside shoulder gives way.",
+        "pcm": "Bad load arrangement fit make truck balance worse if road side ground collapse."
+      },
+      "example": {
+        "it": "Non utilizzare una banchina la cui portanza sia incerta; verificare la sistemazione del carico.",
+        "en": "Avoid using a shoulder of uncertain supporting capacity; check the load arrangement.",
+        "pcm": "No use road shoulder if you no sure say e fit carry truck; check load arrangement."
+      },
+      "illustrationBrief": "Conceptual training photograph of heavy rigid truck on paved safe area beside visibly crumbling shoulder, callouts BANCHINA CEDEVOLE and CARICO NON EQUILIBRATO, avoid crash and no instruction to enter shoulder.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33227,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Ai fini della sicurezza non si debbono superare le masse massime ammesse sugli assi del veicolo",
+        "en": "For safety, the maximum permitted masses on a vehicle's axles must not be exceeded.",
+        "pcm": "For safety, no pass maximum weight wey dem allow for each axle of vehicle."
+      },
+      "explanation": {
+        "it": "Il rispetto della massa totale non sostituisce il controllo dei limiti ammessi per ogni asse.",
+        "en": "Compliance with total mass does not replace checking the permitted limits for each axle.",
+        "pcm": "Even if total weight correct, you still need check allowed weight for each axle."
+      },
+      "example": {
+        "it": "Confrontare le masse sugli assi con i rispettivi limiti applicabili.",
+        "en": "Compare axle masses with their applicable limits.",
+        "pcm": "Compare weight on each axle with the limit wey concern am."
+      },
+      "illustrationBrief": "Heavy two-axle truck parked on individual axle weighing platforms, precise pointers ASSE ANTERIORE and ASSE POSTERIORE, no numbers.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33228,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Ai fini della sicurezza occorre ripartire correttamente il carico per evitare il sovraccarico sugli assi del veicolo",
+        "en": "For safety, the load must be distributed properly to avoid vehicle axle overloading.",
+        "pcm": "For safety, spread load well so weight no too much for truck axle."
+      },
+      "explanation": {
+        "it": "La ripartizione corretta deve tenere conto della massa gravante su ciascun asse e dei limiti applicabili.",
+        "en": "Correct distribution accounts for mass borne by each axle and applicable limits.",
+        "pcm": "Spread load well and check how much weight each axle carry and allowed limit."
+      },
+      "example": {
+        "it": "Verificare la distribuzione e le masse per asse prima della partenza.",
+        "en": "Check distribution and axle masses before departure.",
+        "pcm": "Check how weight spread and each axle weight before commot."
+      },
+      "illustrationBrief": "Side elevation of parked heavy flatbed with restrained crates along loading bed, pointers MASSA SUGLI ASSI and DISTRIBUZIONE DEL CARICO, no exact load rating.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33229,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Ai fini della sicurezza non si deve concentrare il carico sullo sbalzo posteriore del veicolo",
+        "en": "For safety, the load must not be concentrated on the vehicle's rear overhang.",
+        "pcm": "For safety, no gather load for truck back part wey extend beyond rear axle."
+      },
+      "explanation": {
+        "it": "La concentrazione di massa sullo sbalzo posteriore può alterare la ripartizione sugli assi e la stabilità.",
+        "en": "Concentrating mass on the rear overhang may alter axle loading and stability.",
+        "pcm": "If all weight gather for back beyond rear axle, e fit change axle weight and truck balance."
+      },
+      "example": {
+        "it": "Evitare concentrazioni di massa sullo sbalzo e verificare le masse sugli assi.",
+        "en": "Avoid concentrations on the overhang and check axle masses.",
+        "pcm": "No gather weight for that back extension; check axle weights."
+      },
+      "illustrationBrief": "Parked two-axle rigid flatbed side view and clear bracket from rear axle to rear end labelled SBALZO POSTERIORE; concentrated rear cargo as DA EVITARE only.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33230,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Il carico deve essere sistemato in modo da evitare il sovraccarico su uno dei due assi del veicolo",
+        "en": "The load must be arranged to avoid overloading either of the vehicle's two axles.",
+        "pcm": "Dem must arrange load so weight no too much for either of the two axles."
+      },
+      "explanation": {
+        "it": "La ripartizione deve rispettare i limiti sia dell'asse anteriore sia dell'asse posteriore.",
+        "en": "Distribution must respect both front and rear axle limits.",
+        "pcm": "How load spread must respect both front axle and back axle limits."
+      },
+      "example": {
+        "it": "Verificare separatamente le masse dei due assi.",
+        "en": "Check the mass of each of the two axles separately.",
+        "pcm": "Check weight for each of the two axles separately."
+      },
+      "illustrationBrief": "Parked heavy two-axle rigid truck on individual axle weighing platforms with secured crates, exact two axle labels and LIMITE PER ASSE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33231,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Il baricentro di un veicolo adibito al trasporto di cose con motore anteriore e carrozzeria del tipo a cassone è spostato verso la cabina di guida quando il veicolo è scarico",
+        "en": "The centre of gravity of a front-engine goods vehicle with a cargo-bed body is displaced towards the cab when the vehicle is unloaded.",
+        "pcm": "For front-engine goods truck with cargo bed, centre of gravity dey nearer cab when truck empty."
+      },
+      "explanation": {
+        "it": "In un autocarro del tipo descritto, il motore anteriore contribuisce a spostare il baricentro a vuoto verso la cabina.",
+        "en": "In the described truck, the front engine contributes to the unloaded centre of gravity being towards the cab.",
+        "pcm": "For this kind truck, engine for front help shift centre of gravity towards cab when truck empty."
+      },
+      "example": {
+        "it": "Il baricentro effettivo dipende dalla costruzione e dalle masse del veicolo.",
+        "en": "The actual centre of gravity depends on the vehicle's construction and mass distribution.",
+        "pcm": "Real centre of gravity depend on how dem build truck and how weight spread."
+      },
+      "illustrationBrief": "Photorealistic empty European heavy flatbed side profile, conceptual front-biased centre marker, label BARICENTRO INDICATIVO A VUOTO and MOTORE ANTERIORE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33232,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": false,
+      "question": {
+        "it": "Il baricentro di un veicolo adibito al trasporto di cose con motore anteriore e carrozzeria del tipo a cassone è spostato verso la parte anteriore quando il veicolo è carico",
+        "en": "The centre of gravity of a front-engine goods vehicle with a cargo-bed body is displaced towards the front when the vehicle is loaded.",
+        "pcm": "For front-engine goods truck with cargo bed, centre of gravity dey shift towards front when truck get load."
+      },
+      "explanation": {
+        "it": "Il listato considera falso lo spostamento verso la parte anteriore come regola generale: aggiungendo carico al cassone, il baricentro dipende dalla posizione e dalla massa del carico.",
+        "en": "The source rejects a forward shift as a general rule: adding cargo to the bed changes the centre of gravity depending on the cargo's location and mass.",
+        "pcm": "Official answer na false: as dem add load for bed, centre of gravity depend on where load dey and how much e weigh."
+      },
+      "example": {
+        "it": "Confrontare concettualmente il veicolo a vuoto e quello carico, senza presumere una posizione fissa.",
+        "en": "Conceptually compare the empty and loaded truck without assuming a fixed position.",
+        "pcm": "Compare empty truck and loaded truck; no assume one fixed position."
+      },
+      "illustrationBrief": "Two panels of the same heavy front-engine flatbed empty and loaded, conceptual centre markers shift towards bed when cargo is placed there, labels A VUOTO and A CARICO: BARICENTRO INDICATIVO.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33233,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Se il baricentro del veicolo risulta posizionato verso l'alto rispetto alla sede stradale il veicolo rischia più facilmente il ribaltamento in curva",
+        "en": "If the vehicle's centre of gravity is higher above the road surface, the vehicle is more likely to roll over in a bend.",
+        "pcm": "If truck centre of gravity high from road, e fit overturn more easily for bend."
+      },
+      "explanation": {
+        "it": "Un baricentro alto aumenta il momento ribaltante associato alle accelerazioni laterali in curva.",
+        "en": "A high centre of gravity increases the overturning moment associated with lateral acceleration in a bend.",
+        "pcm": "High centre of gravity make sideways turning effect fit overturn truck more easily for bend."
+      },
+      "example": {
+        "it": "Considerare l'altezza del baricentro nella valutazione della stabilità.",
+        "en": "Consider centre-of-gravity height when assessing stability.",
+        "pcm": "Consider centre of gravity height when checking truck balance."
+      },
+      "illustrationBrief": "Two parked heavy truck rear views carrying low versus tall restrained cargo, conceptual correctly placed centre markers BARICENTRO BASSO and BARICENTRO ALTO, label RISCHIO DI RIBALTAMENTO, not a crash.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33234,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": true,
+      "question": {
+        "it": "Se il baricentro del veicolo risulta posizionato verso l'alto rispetto alla sede stradale può essere compromessa la stabilità di marcia in curva",
+        "en": "If the vehicle's centre of gravity is higher above the road surface, driving stability in bends may be compromised.",
+        "pcm": "If truck centre of gravity high from road, truck balance for bend fit reduce."
+      },
+      "explanation": {
+        "it": "Un baricentro elevato può ridurre il margine di stabilità laterale, in particolare durante la percorrenza di curve.",
+        "en": "A raised centre of gravity may reduce lateral stability margin, especially when cornering.",
+        "pcm": "High centre of gravity fit reduce side balance, especially for bend."
+      },
+      "example": {
+        "it": "La stabilità dipende anche dalla velocità, dalla geometria e dalle condizioni del veicolo.",
+        "en": "Stability also depends on speed, geometry and vehicle condition.",
+        "pcm": "Balance also depend on speed, shape and truck condition."
+      },
+      "illustrationBrief": "Rear view of parked high-sided loaded heavy truck with a conceptual raised centre marker and vertical height reference, labels BARICENTRO ALTO and STABILITÀ LATERALE.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33235,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": false,
+      "question": {
+        "it": "Se il baricentro del veicolo risulta posizionato verso l'alto rispetto alla sede stradale aumenta la stabilità di marcia in curva",
+        "en": "If the vehicle's centre of gravity is higher above the road surface, driving stability in bends increases.",
+        "pcm": "If truck centre of gravity high from road, truck balance increase for bend."
+      },
+      "explanation": {
+        "it": "Al contrario, un baricentro più alto tende a ridurre il margine di stabilità laterale a parità delle altre condizioni.",
+        "en": "On the contrary, a higher centre of gravity tends to reduce lateral stability margin, other conditions being equal.",
+        "pcm": "Na opposite: if other things same, higher centre of gravity fit reduce side balance."
+      },
+      "example": {
+        "it": "Non confondere l'aumento dell'altezza del baricentro con un aumento della stabilità.",
+        "en": "Do not confuse higher centre-of-gravity height with greater stability.",
+        "pcm": "No confuse high centre of gravity with better balance."
+      },
+      "illustrationBrief": "Two photorealistic parked heavy goods trucks in comparative rear-view conceptual teaching panels, low and high centre markers, labels BARICENTRO BASSO and BARICENTRO ALTO: MINORE MARGINE DI STABILITÀ.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    },
+    {
+      "sourceQuestionId": 33236,
+      "officialTopic": 11,
+      "officialGroup": 7165,
+      "answer": false,
+      "question": {
+        "it": "Se il baricentro del veicolo risulta posizionato verso l'alto rispetto alla sede stradale diminuisce l'effetto della forza centrifuga in curva",
+        "en": "If the vehicle's centre of gravity is higher above the road surface, the effect of centrifugal force in bends decreases.",
+        "pcm": "If truck centre of gravity high from road, effect of centrifugal force reduce for bend."
+      },
+      "explanation": {
+        "it": "L'altezza del baricentro non riduce la forza laterale a parità di massa, velocità e raggio; aumenta invece il suo braccio rispetto al piano di appoggio.",
+        "en": "Centre-of-gravity height does not reduce lateral force for the same mass, speed and curve radius; instead, it increases its moment arm relative to the support plane.",
+        "pcm": "Higher centre of gravity no reduce sideways force if mass, speed and bend radius same; instead e increase the leverage from ground."
+      },
+      "example": {
+        "it": "Distinguere la forza laterale dal momento ribaltante.",
+        "en": "Distinguish lateral force from overturning moment.",
+        "pcm": "Know difference between sideways force and overturning effect."
+      },
+      "illustrationBrief": "Conceptual rear elevation of parked heavy truck with high load and marker; horizontal arrow at centre of gravity FORZA LATERALE, vertical bracket from support plane BRACCIO DEL MOMENTO, no numbers or claim of actual measurement.",
+      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+    }
+  ]
+}
