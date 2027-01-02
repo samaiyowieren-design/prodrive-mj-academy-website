@@ -3,7 +3,7 @@
     "date": "2025-11-25",
     "url": "https://www.ilportaledellautomobilista.it/documents/56611/57321/DomandeCqcNuovoListatoItaliano%2B25.11.2025/d71c5860-08c9-41e3-9133-8148e6fcd9fa"
   },
-  "status": "V50 staging: 16 official Italian questions and keys checked; 5 reviewed illustrated questions integrated; remaining 11 text-only; independent bilingual educator review recommended; not live.",
+  "status": "V50 staging: 16 official Italian questions and keys checked; 10 reviewed illustrated questions integrated; remaining 6 text-only; independent bilingual educator review recommended; not live.",
   "regulatoryReferences": {
     "dateChecked": "2027-01-02",
     "articles": [
@@ -107,7 +107,8 @@
         "pcm": "Check how weight spread before dem comot."
       },
       "illustrationBrief": "Two illustrative panels, parked heavy rigid truck with packages clustered immediately behind cab marked DA EVITARE versus cargo spread along bed marked DISTRIBUZIONE DA VERIFICARE.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc50_33208.webp"
     },
     {
       "sourceQuestionId": 33209,
@@ -130,7 +131,8 @@
         "pcm": "Check where centre of gravity dey and axle loads."
       },
       "illustrationBrief": "Parked heavy truck side elevation with secured central low crate, indicative centre of gravity marker on cargo and geometric reference midpoint of loading bed, callouts BARICENTRO INDICATIVO and CENTRO DEL PIANO, no numerical claim.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc50_33209.webp"
     },
     {
       "sourceQuestionId": 33210,
@@ -177,7 +179,8 @@
         "pcm": "Check allowed mass and transport requirements before dem comot."
       },
       "illustrationBrief": "Parked heavy tanker at weighbridge, abstract warning callout MERCI PERICOLOSE and LIMITE DI MASSA DA RISPETTARE, no fabricated ADR plates or numerical ratings.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc50_33211.webp"
     },
     {
       "sourceQuestionId": 33212,
@@ -247,7 +250,8 @@
         "pcm": "Check who get applicable responsibility and respect mass limits."
       },
       "illustrationBrief": "Parked European heavy goods truck in logistics yard with three distinct conceptual role portraits outside vehicle, labels CONDUCENTE, PROPRIETARIO, COMMITTENTE: TRASPORTO PER CONTO ESCLUSIVO; no impersonation of real people.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc50_33214.webp"
     },
     {
       "sourceQuestionId": 33215,
@@ -270,7 +274,8 @@
         "pcm": "Check allowed mass before transport."
       },
       "illustrationBrief": "Parked heavy fuel tanker on weighbridge, callouts BENZINA and MASSA CONSENTITA DA RISPETTARE, no numbers on signs, no loading operations.",
-      "imageStatus": "awaiting unique reviewed illustration; not included in staged topic"
+      "imageStatus": "new image generated; visual and answer label checked; staging only",
+      "imageFile": "cqc50_33215.webp"
     },
     {
       "sourceQuestionId": 33216,
